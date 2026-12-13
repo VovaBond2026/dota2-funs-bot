@@ -12,7 +12,14 @@ TOKEN_URL = "https://id.twitch.tv/oauth2/token"
 
 
 def load_dotenv(path=".env"):
-    """Load KEY=VALUE lines from a .env file into os.environ (if present)."""
+    """Load KEY=VALUE lines from a .env file into os.environ (if present).
+
+    Also strips stray spaces / byte-order marks from secrets already in the
+    environment (a BOM in a header value breaks HTTP requests).
+    """
+    for k, v in list(os.environ.items()):
+        if k.endswith(("_KEY", "_SECRET", "_ID")) and v != v.strip().lstrip("﻿"):
+            os.environ[k] = v.strip().lstrip("﻿")
     if not os.path.exists(path):
         return
     with open(path, encoding="utf-8") as f:
