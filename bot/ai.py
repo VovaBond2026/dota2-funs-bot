@@ -75,6 +75,7 @@ Write all Ukrainian text in natural modern Ukrainian.
 
 
 def make_proxy(src, out):
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     subprocess.run([
         find_ffmpeg(), "-y", "-loglevel", "error", "-i", src, "-t", "60",
         "-vf", "scale=640:-2,fps=2", "-c:v", "libx264", "-crf", "32", "-preset", "veryfast",
