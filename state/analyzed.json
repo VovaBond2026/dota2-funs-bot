@@ -5642,5 +5642,1435 @@
       "language": "en",
       "score": 1.87
     }
+  },
+  "vod2955737615-358": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "what_happens": "Гостік запускає стрім, вітається з глядачами та дивується однотипним нікнеймам у чаті.",
+    "reason": "Звичайний початок трансляції без геймплею, стрімер просто дивиться меню івенту та читає чат.",
+    "best_start": 22.9,
+    "best_end": 49.8,
+    "hook": "Що коїться в чаті у Гостіка",
+    "caption": "Гостік помітив щось дивне у власному чаті перед початком гри. А який найдивніший нік зустрічали ви?",
+    "hashtags": [
+      "#дота2",
+      "#dota2",
+      "#ghostik",
+      "#дота2україна",
+      "#стрімер"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вітаю, шановне товариство, всіх вітаю, ану чекайте."
+      },
+      {
+        "i": 1,
+        "text": "Отак от."
+      },
+      {
+        "i": 2,
+        "text": "Отак от треба зробити."
+      },
+      {
+        "i": 3,
+        "text": "Ну що, всіх вітаю, трясця."
+      },
+      {
+        "i": 4,
+        "text": "А що це за нейрофорте?"
+      },
+      {
+        "i": 5,
+        "text": "Нейрофорте 67, нейрофорте forever..."
+      },
+      {
+        "i": 6,
+        "text": "Нейрофорте forever з двома r..."
+      },
+      {
+        "i": 7,
+        "text": "Просто нейрофорте..."
+      },
+      {
+        "i": 8,
+        "text": "Що це за чат віпів і нейрофорте?"
+      },
+      {
+        "i": 9,
+        "text": "Отаке от питання."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 22.92,
+        "end": 26.2,
+        "text": "Вітаю ваше на товариство, всіх вітаю, а ну чекать.",
+        "words": [
+          {
+            "start": 22.92,
+            "end": 23.6,
+            "word": "Вітаю"
+          },
+          {
+            "start": 23.6,
+            "end": 23.92,
+            "word": "ваше"
+          },
+          {
+            "start": 23.92,
+            "end": 24.12,
+            "word": "на"
+          },
+          {
+            "start": 24.12,
+            "end": 24.74,
+            "word": "товариство,"
+          },
+          {
+            "start": 24.9,
+            "end": 25.24,
+            "word": "всіх"
+          },
+          {
+            "start": 25.24,
+            "end": 25.64,
+            "word": "вітаю,"
+          },
+          {
+            "start": 25.76,
+            "end": 25.76,
+            "word": "а"
+          },
+          {
+            "start": 25.76,
+            "end": 25.86,
+            "word": "ну"
+          },
+          {
+            "start": 25.86,
+            "end": 26.2,
+            "word": "чекать."
+          }
+        ]
+      },
+      {
+        "start": 27.1,
+        "end": 28.02,
+        "text": "Отак от.",
+        "words": [
+          {
+            "start": 27.1,
+            "end": 27.78,
+            "word": "Отак"
+          },
+          {
+            "start": 27.78,
+            "end": 28.02,
+            "word": "от."
+          }
+        ]
+      },
+      {
+        "start": 28.18,
+        "end": 29.48,
+        "text": "Отак от треба зробити.",
+        "words": [
+          {
+            "start": 28.18,
+            "end": 28.86,
+            "word": "Отак"
+          },
+          {
+            "start": 28.86,
+            "end": 28.96,
+            "word": "от"
+          },
+          {
+            "start": 28.96,
+            "end": 29.14,
+            "word": "треба"
+          },
+          {
+            "start": 29.14,
+            "end": 29.48,
+            "word": "зробити."
+          }
+        ]
+      },
+      {
+        "start": 30.04,
+        "end": 31.58,
+        "text": "Ну що, всіх вітаю трясеться.",
+        "words": [
+          {
+            "start": 30.04,
+            "end": 30.22,
+            "word": "Ну"
+          },
+          {
+            "start": 30.22,
+            "end": 30.38,
+            "word": "що,"
+          },
+          {
+            "start": 30.48,
+            "end": 30.74,
+            "word": "всіх"
+          },
+          {
+            "start": 30.74,
+            "end": 31.02,
+            "word": "вітаю"
+          },
+          {
+            "start": 31.02,
+            "end": 31.58,
+            "word": "трясеться."
+          }
+        ]
+      },
+      {
+        "start": 33.4,
+        "end": 35.9,
+        "text": "А що це за нейрофорти?",
+        "words": [
+          {
+            "start": 33.4,
+            "end": 33.98,
+            "word": "А"
+          },
+          {
+            "start": 33.98,
+            "end": 34.1,
+            "word": "що"
+          },
+          {
+            "start": 34.1,
+            "end": 34.26,
+            "word": "це"
+          },
+          {
+            "start": 34.26,
+            "end": 34.84,
+            "word": "за"
+          },
+          {
+            "start": 34.84,
+            "end": 35.9,
+            "word": "нейрофорти?"
+          }
+        ]
+      },
+      {
+        "start": 36.14,
+        "end": 39.12,
+        "text": "Нейрофорти 67, нейрофорти forever.",
+        "words": [
+          {
+            "start": 36.14,
+            "end": 36.82,
+            "word": "Нейрофорти"
+          },
+          {
+            "start": 36.82,
+            "end": 37.72,
+            "word": "67,"
+          },
+          {
+            "start": 38.06,
+            "end": 38.68,
+            "word": "нейрофорти"
+          },
+          {
+            "start": 38.68,
+            "end": 39.12,
+            "word": "forever."
+          }
+        ]
+      },
+      {
+        "start": 40.58,
+        "end": 42.74,
+        "text": "Нейрофорти forever з двома r.",
+        "words": [
+          {
+            "start": 40.58,
+            "end": 41.26,
+            "word": "Нейрофорти"
+          },
+          {
+            "start": 41.26,
+            "end": 41.74,
+            "word": "forever"
+          },
+          {
+            "start": 41.74,
+            "end": 42.04,
+            "word": "з"
+          },
+          {
+            "start": 42.04,
+            "end": 42.32,
+            "word": "двома"
+          },
+          {
+            "start": 42.32,
+            "end": 42.74,
+            "word": "r."
+          }
+        ]
+      },
+      {
+        "start": 43.12,
+        "end": 44.28,
+        "text": "Просто нейрофорти.",
+        "words": [
+          {
+            "start": 43.12,
+            "end": 43.42,
+            "word": "Просто"
+          },
+          {
+            "start": 43.42,
+            "end": 44.28,
+            "word": "нейрофорти."
+          }
+        ]
+      },
+      {
+        "start": 45.2,
+        "end": 48.16,
+        "text": "Що це за чат віпів і нейрофорти?",
+        "words": [
+          {
+            "start": 45.2,
+            "end": 45.46,
+            "word": "Що"
+          },
+          {
+            "start": 45.46,
+            "end": 45.6,
+            "word": "це"
+          },
+          {
+            "start": 45.6,
+            "end": 45.74,
+            "word": "за"
+          },
+          {
+            "start": 45.74,
+            "end": 45.98,
+            "word": "чат"
+          },
+          {
+            "start": 45.98,
+            "end": 47.3,
+            "word": "віпів"
+          },
+          {
+            "start": 47.3,
+            "end": 47.46,
+            "word": "і"
+          },
+          {
+            "start": 47.46,
+            "end": 48.16,
+            "word": "нейрофорти?"
+          }
+        ]
+      },
+      {
+        "start": 48.16,
+        "end": 49.98,
+        "text": "Таке питання.",
+        "words": [
+          {
+            "start": 48.16,
+            "end": 49.56,
+            "word": "Таке"
+          },
+          {
+            "start": 49.56,
+            "end": 49.98,
+            "word": "питання."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2955737615-358",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "stream recording",
+      "title": "🫪Нові рівні Темного Карнавалу з чатом 🫪NAVI vs do konca (екс-бетсруньк) о 20:00",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-11T16:54:02Z",
+      "url": "https://www.twitch.tv/videos/2955737615?t=0h5m58s",
+      "login": "ghostik",
+      "language": "uk",
+      "score": 56.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2955737615-358.mp4"
+    }
+  },
+  "vod2957535643-0": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "what_happens": "Gorgc розмірковує під час ко-стріму, чому боротьба зі стримснайперами робить його Бетменом.",
+    "reason": "Філософські роздуми стрімера кумедні, але це просто розмови під час гри без яскравого ігрового моменту.",
+    "best_start": 18.0,
+    "best_end": 42.0,
+    "hook": "Gorgc пояснив чому він Бетмен у Доті",
+    "caption": "Gorgc вважає, що покарання стримснайперів — це не токсичність, а виконання обов'язків Бетмена. А як ви ставитеся до стримснайперів?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "gorgc",
+      "дота2меми",
+      "dota2highlights"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це як бути Бетменом. Розумієш, про що я? Це має бути зроблено."
+      },
+      {
+        "i": 1,
+        "text": "Вся справа в контексті."
+      },
+      {
+        "i": 2,
+        "text": "Треба поставити їх на місце."
+      },
+      {
+        "i": 3,
+        "text": "Я випив каву. Я буквально Бетмен."
+      },
+      {
+        "i": 4,
+        "text": "Я б'ю злочинців. Це не насильство, якщо ти б'єш злочинців."
+      },
+      {
+        "i": 5,
+        "text": "Зіграємо чесні 60 хвилин, коли стримснайпер снайпить мене 3 роки поспіль?"
+      },
+      {
+        "i": 6,
+        "text": "Я називаю його ідіотом. Це робить мене токсичним? Ні, я ще стримуюсь."
+      },
+      {
+        "i": 7,
+        "text": "Зачекайте хвилинку..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.72,
+        "text": "That's like being Batman. You know what I'm saying you get it has to be done. It has to be done",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.44,
+            "word": "That's"
+          },
+          {
+            "start": 0.44,
+            "end": 0.62,
+            "word": "like"
+          },
+          {
+            "start": 0.62,
+            "end": 0.9,
+            "word": "being"
+          },
+          {
+            "start": 0.9,
+            "end": 1.28,
+            "word": "Batman."
+          },
+          {
+            "start": 1.66,
+            "end": 1.66,
+            "word": "You"
+          },
+          {
+            "start": 1.66,
+            "end": 1.74,
+            "word": "know"
+          },
+          {
+            "start": 1.74,
+            "end": 1.88,
+            "word": "what"
+          },
+          {
+            "start": 1.88,
+            "end": 1.94,
+            "word": "I'm"
+          },
+          {
+            "start": 1.94,
+            "end": 1.98,
+            "word": "saying"
+          },
+          {
+            "start": 1.98,
+            "end": 2.48,
+            "word": "you"
+          },
+          {
+            "start": 2.48,
+            "end": 2.62,
+            "word": "get"
+          },
+          {
+            "start": 2.62,
+            "end": 3.06,
+            "word": "it"
+          },
+          {
+            "start": 3.06,
+            "end": 3.28,
+            "word": "has"
+          },
+          {
+            "start": 3.28,
+            "end": 3.46,
+            "word": "to"
+          },
+          {
+            "start": 3.46,
+            "end": 3.58,
+            "word": "be"
+          },
+          {
+            "start": 3.58,
+            "end": 3.8,
+            "word": "done."
+          },
+          {
+            "start": 4.6,
+            "end": 5.04,
+            "word": "It"
+          },
+          {
+            "start": 5.04,
+            "end": 5.3,
+            "word": "has"
+          },
+          {
+            "start": 5.3,
+            "end": 5.48,
+            "word": "to"
+          },
+          {
+            "start": 5.48,
+            "end": 5.58,
+            "word": "be"
+          },
+          {
+            "start": 5.58,
+            "end": 5.72,
+            "word": "done"
+          }
+        ]
+      },
+      {
+        "start": 9.5,
+        "end": 11.08,
+        "text": "It's it's about context",
+        "words": [
+          {
+            "start": 9.5,
+            "end": 9.94,
+            "word": "It's"
+          },
+          {
+            "start": 9.94,
+            "end": 10.24,
+            "word": "it's"
+          },
+          {
+            "start": 10.24,
+            "end": 10.46,
+            "word": "about"
+          },
+          {
+            "start": 10.46,
+            "end": 11.08,
+            "word": "context"
+          }
+        ]
+      },
+      {
+        "start": 14.32,
+        "end": 16.42,
+        "text": "You have to put them in their place",
+        "words": [
+          {
+            "start": 14.32,
+            "end": 14.76,
+            "word": "You"
+          },
+          {
+            "start": 14.76,
+            "end": 15.2,
+            "word": "have"
+          },
+          {
+            "start": 15.2,
+            "end": 15.34,
+            "word": "to"
+          },
+          {
+            "start": 15.34,
+            "end": 15.58,
+            "word": "put"
+          },
+          {
+            "start": 15.58,
+            "end": 15.76,
+            "word": "them"
+          },
+          {
+            "start": 15.76,
+            "end": 15.86,
+            "word": "in"
+          },
+          {
+            "start": 15.86,
+            "end": 16.0,
+            "word": "their"
+          },
+          {
+            "start": 16.0,
+            "end": 16.42,
+            "word": "place"
+          }
+        ]
+      },
+      {
+        "start": 18.08,
+        "end": 22.68,
+        "text": "As your coffee, I did actually have my coffee. I am literally Batman",
+        "words": [
+          {
+            "start": 18.08,
+            "end": 18.52,
+            "word": "As"
+          },
+          {
+            "start": 18.52,
+            "end": 18.58,
+            "word": "your"
+          },
+          {
+            "start": 18.58,
+            "end": 18.86,
+            "word": "coffee,"
+          },
+          {
+            "start": 18.88,
+            "end": 19.06,
+            "word": "I"
+          },
+          {
+            "start": 19.06,
+            "end": 19.24,
+            "word": "did"
+          },
+          {
+            "start": 19.24,
+            "end": 19.46,
+            "word": "actually"
+          },
+          {
+            "start": 19.46,
+            "end": 19.68,
+            "word": "have"
+          },
+          {
+            "start": 19.68,
+            "end": 19.78,
+            "word": "my"
+          },
+          {
+            "start": 19.78,
+            "end": 19.98,
+            "word": "coffee."
+          },
+          {
+            "start": 21.3,
+            "end": 21.74,
+            "word": "I"
+          },
+          {
+            "start": 21.74,
+            "end": 21.92,
+            "word": "am"
+          },
+          {
+            "start": 21.92,
+            "end": 22.26,
+            "word": "literally"
+          },
+          {
+            "start": 22.26,
+            "end": 22.68,
+            "word": "Batman"
+          }
+        ]
+      },
+      {
+        "start": 24.02,
+        "end": 28.78,
+        "text": "You gotta be I'm beating up criminals. It doesn't count as a violent act if you're beating up criminals",
+        "words": [
+          {
+            "start": 24.02,
+            "end": 24.46,
+            "word": "You"
+          },
+          {
+            "start": 24.46,
+            "end": 24.9,
+            "word": "gotta"
+          },
+          {
+            "start": 24.9,
+            "end": 25.1,
+            "word": "be"
+          },
+          {
+            "start": 25.1,
+            "end": 25.2,
+            "word": "I'm"
+          },
+          {
+            "start": 25.2,
+            "end": 25.38,
+            "word": "beating"
+          },
+          {
+            "start": 25.38,
+            "end": 25.6,
+            "word": "up"
+          },
+          {
+            "start": 25.6,
+            "end": 25.92,
+            "word": "criminals."
+          },
+          {
+            "start": 26.16,
+            "end": 26.28,
+            "word": "It"
+          },
+          {
+            "start": 26.28,
+            "end": 26.54,
+            "word": "doesn't"
+          },
+          {
+            "start": 26.54,
+            "end": 26.8,
+            "word": "count"
+          },
+          {
+            "start": 26.8,
+            "end": 27.02,
+            "word": "as"
+          },
+          {
+            "start": 27.02,
+            "end": 27.14,
+            "word": "a"
+          },
+          {
+            "start": 27.14,
+            "end": 27.42,
+            "word": "violent"
+          },
+          {
+            "start": 27.42,
+            "end": 27.76,
+            "word": "act"
+          },
+          {
+            "start": 27.76,
+            "end": 27.98,
+            "word": "if"
+          },
+          {
+            "start": 27.98,
+            "end": 28.06,
+            "word": "you're"
+          },
+          {
+            "start": 28.06,
+            "end": 28.24,
+            "word": "beating"
+          },
+          {
+            "start": 28.24,
+            "end": 28.42,
+            "word": "up"
+          },
+          {
+            "start": 28.42,
+            "end": 28.78,
+            "word": "criminals"
+          }
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 36.6,
+        "text": "Let's have an honorable 60 minute game as is stream sniper sniping for three years set straight",
+        "words": [
+          {
+            "start": 30.0,
+            "end": 30.4,
+            "word": "Let's"
+          },
+          {
+            "start": 30.4,
+            "end": 30.96,
+            "word": "have"
+          },
+          {
+            "start": 30.96,
+            "end": 31.12,
+            "word": "an"
+          },
+          {
+            "start": 31.12,
+            "end": 31.62,
+            "word": "honorable"
+          },
+          {
+            "start": 31.62,
+            "end": 32.38,
+            "word": "60"
+          },
+          {
+            "start": 32.38,
+            "end": 32.64,
+            "word": "minute"
+          },
+          {
+            "start": 32.64,
+            "end": 33.04,
+            "word": "game"
+          },
+          {
+            "start": 33.04,
+            "end": 33.46,
+            "word": "as"
+          },
+          {
+            "start": 33.46,
+            "end": 33.84,
+            "word": "is"
+          },
+          {
+            "start": 33.84,
+            "end": 34.2,
+            "word": "stream"
+          },
+          {
+            "start": 34.2,
+            "end": 34.56,
+            "word": "sniper"
+          },
+          {
+            "start": 34.56,
+            "end": 35.06,
+            "word": "sniping"
+          },
+          {
+            "start": 35.06,
+            "end": 35.22,
+            "word": "for"
+          },
+          {
+            "start": 35.22,
+            "end": 35.48,
+            "word": "three"
+          },
+          {
+            "start": 35.48,
+            "end": 35.7,
+            "word": "years"
+          },
+          {
+            "start": 35.7,
+            "end": 35.94,
+            "word": "set"
+          },
+          {
+            "start": 35.94,
+            "end": 36.6,
+            "word": "straight"
+          }
+        ]
+      },
+      {
+        "start": 37.14,
+        "end": 43.64,
+        "text": "And I call him a fucking idiot, right? Does that make me toxic? No if anything. I'm underreacting wait a minute. Sorry",
+        "words": [
+          {
+            "start": 37.14,
+            "end": 37.4,
+            "word": "And"
+          },
+          {
+            "start": 37.4,
+            "end": 37.5,
+            "word": "I"
+          },
+          {
+            "start": 37.5,
+            "end": 37.76,
+            "word": "call"
+          },
+          {
+            "start": 37.76,
+            "end": 37.86,
+            "word": "him"
+          },
+          {
+            "start": 37.86,
+            "end": 38.0,
+            "word": "a"
+          },
+          {
+            "start": 38.0,
+            "end": 38.2,
+            "word": "fucking"
+          },
+          {
+            "start": 38.2,
+            "end": 38.56,
+            "word": "idiot,"
+          },
+          {
+            "start": 38.7,
+            "end": 38.94,
+            "word": "right?"
+          },
+          {
+            "start": 39.02,
+            "end": 39.36,
+            "word": "Does"
+          },
+          {
+            "start": 39.36,
+            "end": 39.52,
+            "word": "that"
+          },
+          {
+            "start": 39.52,
+            "end": 39.78,
+            "word": "make"
+          },
+          {
+            "start": 39.78,
+            "end": 40.04,
+            "word": "me"
+          },
+          {
+            "start": 40.04,
+            "end": 40.38,
+            "word": "toxic?"
+          },
+          {
+            "start": 40.84,
+            "end": 41.06,
+            "word": "No"
+          },
+          {
+            "start": 41.06,
+            "end": 41.64,
+            "word": "if"
+          },
+          {
+            "start": 41.64,
+            "end": 41.82,
+            "word": "anything."
+          },
+          {
+            "start": 41.94,
+            "end": 42.04,
+            "word": "I'm"
+          },
+          {
+            "start": 42.04,
+            "end": 42.52,
+            "word": "underreacting"
+          },
+          {
+            "start": 42.52,
+            "end": 43.1,
+            "word": "wait"
+          },
+          {
+            "start": 43.1,
+            "end": 43.2,
+            "word": "a"
+          },
+          {
+            "start": 43.2,
+            "end": 43.36,
+            "word": "minute."
+          },
+          {
+            "start": 43.4,
+            "end": 43.64,
+            "word": "Sorry"
+          }
+        ]
+      },
+      {
+        "start": 44.54,
+        "end": 49.44,
+        "text": "Hold back with the catchy leg, but comes the rest of liquid orchid",
+        "words": [
+          {
+            "start": 44.54,
+            "end": 45.06,
+            "word": "Hold"
+          },
+          {
+            "start": 45.06,
+            "end": 45.38,
+            "word": "back"
+          },
+          {
+            "start": 45.38,
+            "end": 46.12,
+            "word": "with"
+          },
+          {
+            "start": 46.12,
+            "end": 46.28,
+            "word": "the"
+          },
+          {
+            "start": 46.28,
+            "end": 46.54,
+            "word": "catchy"
+          },
+          {
+            "start": 46.54,
+            "end": 46.94,
+            "word": "leg,"
+          },
+          {
+            "start": 46.94,
+            "end": 47.34,
+            "word": "but"
+          },
+          {
+            "start": 47.34,
+            "end": 48.0,
+            "word": "comes"
+          },
+          {
+            "start": 48.0,
+            "end": 48.14,
+            "word": "the"
+          },
+          {
+            "start": 48.14,
+            "end": 48.36,
+            "word": "rest"
+          },
+          {
+            "start": 48.36,
+            "end": 48.52,
+            "word": "of"
+          },
+          {
+            "start": 48.52,
+            "end": 48.8,
+            "word": "liquid"
+          },
+          {
+            "start": 48.8,
+            "end": 49.44,
+            "word": "orchid"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2957535643-0",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "DK vs 1win  - ELIMINATION - Dreamleague Season 30 - Official Co-stream",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-13T11:18:14Z",
+      "url": "https://www.twitch.tv/videos/2957535643?t=0h0m0s",
+      "login": "gorgc",
+      "language": "en",
+      "score": 10.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2957535643-0.mp4"
+    }
+  },
+  "DeadAggressiveAlligatorBuddhaBar-8qT2RSCltRHNgHcH": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "what_happens": "Стрімер mason міркує про ставки в чаті та коментує гру Вівера.",
+    "reason": "Відео складається переважно з повсякденної розмови про ставки та звичайного геймплею без яскравих моментів чи кумедних реакцій, що не зацікавить випадкового глядача.",
+    "best_start": 10.3,
+    "best_end": 44.2,
+    "hook": "Мейсон дивиться ставки в чаті",
+    "caption": "Mason обговорює ставки зі своєю чатнею під час гри. А ви ставите на матчі в Дота 2?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "masondota2",
+      "dota2stream"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Люди більше не ставлять? Бачу лише одного чувака зі ставками. Є програші? Хтось ставив у чаті?"
+      },
+      {
+        "i": 1,
+        "text": "От і все. З'явився вірник у Вівера."
+      },
+      {
+        "i": 2,
+        "text": "Вівер іноді нищить кар'єру. Розвертайся, прожми заклинання, розвертайся. Ти в нормі. Повертайся назад, назад, назад."
+      },
+      {
+        "i": 3,
+        "text": "Я просто типу нищу кар'єру, але..."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 10.3,
+        "end": 17.24,
+        "text": "Do people not bet much anymore? I only see one dude betting. Any bet loss? Any betters in the chat?",
+        "words": [
+          {
+            "start": 10.3,
+            "end": 10.78,
+            "word": "Do"
+          },
+          {
+            "start": 12.54,
+            "end": 13.02,
+            "word": "people"
+          },
+          {
+            "start": 13.02,
+            "end": 13.24,
+            "word": "not"
+          },
+          {
+            "start": 13.24,
+            "end": 13.38,
+            "word": "bet"
+          },
+          {
+            "start": 13.38,
+            "end": 13.66,
+            "word": "much"
+          },
+          {
+            "start": 13.66,
+            "end": 13.9,
+            "word": "anymore?"
+          },
+          {
+            "start": 14.14,
+            "end": 14.16,
+            "word": "I"
+          },
+          {
+            "start": 14.16,
+            "end": 14.26,
+            "word": "only"
+          },
+          {
+            "start": 14.26,
+            "end": 14.42,
+            "word": "see"
+          },
+          {
+            "start": 14.42,
+            "end": 14.64,
+            "word": "one"
+          },
+          {
+            "start": 14.64,
+            "end": 14.76,
+            "word": "dude"
+          },
+          {
+            "start": 14.76,
+            "end": 15.04,
+            "word": "betting."
+          },
+          {
+            "start": 15.22,
+            "end": 15.28,
+            "word": "Any"
+          },
+          {
+            "start": 15.28,
+            "end": 15.48,
+            "word": "bet"
+          },
+          {
+            "start": 15.48,
+            "end": 15.72,
+            "word": "loss?"
+          },
+          {
+            "start": 16.26,
+            "end": 16.42,
+            "word": "Any"
+          },
+          {
+            "start": 16.42,
+            "end": 16.78,
+            "word": "betters"
+          },
+          {
+            "start": 16.78,
+            "end": 16.94,
+            "word": "in"
+          },
+          {
+            "start": 16.94,
+            "end": 17.02,
+            "word": "the"
+          },
+          {
+            "start": 17.02,
+            "end": 17.24,
+            "word": "chat?"
+          }
+        ]
+      },
+      {
+        "start": 20.8,
+        "end": 24.84,
+        "text": "There we go. There's a wind believer.",
+        "words": [
+          {
+            "start": 20.8,
+            "end": 21.28,
+            "word": "There"
+          },
+          {
+            "start": 21.28,
+            "end": 21.42,
+            "word": "we"
+          },
+          {
+            "start": 21.42,
+            "end": 21.66,
+            "word": "go."
+          },
+          {
+            "start": 23.6,
+            "end": 24.0,
+            "word": "There's"
+          },
+          {
+            "start": 24.0,
+            "end": 24.2,
+            "word": "a"
+          },
+          {
+            "start": 24.2,
+            "end": 24.54,
+            "word": "wind"
+          },
+          {
+            "start": 24.54,
+            "end": 24.84,
+            "word": "believer."
+          }
+        ]
+      },
+      {
+        "start": 31.8,
+        "end": 44.18,
+        "text": "Weaver is sniping career sometimes. Turn around, the press spells, turn around. You're fine. Get back now, get back, get back.",
+        "words": [
+          {
+            "start": 31.8,
+            "end": 32.2,
+            "word": "Weaver"
+          },
+          {
+            "start": 32.2,
+            "end": 32.32,
+            "word": "is"
+          },
+          {
+            "start": 32.32,
+            "end": 32.8,
+            "word": "sniping"
+          },
+          {
+            "start": 32.8,
+            "end": 33.08,
+            "word": "career"
+          },
+          {
+            "start": 33.08,
+            "end": 33.44,
+            "word": "sometimes."
+          },
+          {
+            "start": 36.1,
+            "end": 36.5,
+            "word": "Turn"
+          },
+          {
+            "start": 36.5,
+            "end": 36.78,
+            "word": "around,"
+          },
+          {
+            "start": 37.02,
+            "end": 37.06,
+            "word": "the"
+          },
+          {
+            "start": 37.06,
+            "end": 37.24,
+            "word": "press"
+          },
+          {
+            "start": 37.24,
+            "end": 37.52,
+            "word": "spells,"
+          },
+          {
+            "start": 37.72,
+            "end": 37.82,
+            "word": "turn"
+          },
+          {
+            "start": 37.82,
+            "end": 38.14,
+            "word": "around."
+          },
+          {
+            "start": 42.12,
+            "end": 42.52,
+            "word": "You're"
+          },
+          {
+            "start": 42.52,
+            "end": 42.7,
+            "word": "fine."
+          },
+          {
+            "start": 42.9,
+            "end": 42.96,
+            "word": "Get"
+          },
+          {
+            "start": 42.96,
+            "end": 43.14,
+            "word": "back"
+          },
+          {
+            "start": 43.14,
+            "end": 43.34,
+            "word": "now,"
+          },
+          {
+            "start": 43.46,
+            "end": 43.54,
+            "word": "get"
+          },
+          {
+            "start": 43.54,
+            "end": 43.76,
+            "word": "back,"
+          },
+          {
+            "start": 43.96,
+            "end": 43.96,
+            "word": "get"
+          },
+          {
+            "start": 43.96,
+            "end": 44.18,
+            "word": "back."
+          }
+        ]
+      },
+      {
+        "start": 52.96,
+        "end": 54.74,
+        "text": "I'm just like sniping career, but...",
+        "words": [
+          {
+            "start": 52.96,
+            "end": 53.16,
+            "word": "I'm"
+          },
+          {
+            "start": 53.16,
+            "end": 53.26,
+            "word": "just"
+          },
+          {
+            "start": 53.26,
+            "end": 53.36,
+            "word": "like"
+          },
+          {
+            "start": 53.36,
+            "end": 53.72,
+            "word": "sniping"
+          },
+          {
+            "start": 53.72,
+            "end": 53.92,
+            "word": "career,"
+          },
+          {
+            "start": 54.06,
+            "end": 54.74,
+            "word": "but..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "DeadAggressiveAlligatorBuddhaBar-8qT2RSCltRHNgHcH",
+      "streamer": "masondota2",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "TOP 100 SPEEDRUN. ALREADY UP 200 MMR IN 2 DAYS WTF.",
+      "views": 415,
+      "duration": 60,
+      "created_at": "2026-12-09T21:40:25Z",
+      "url": "https://www.twitch.tv/masondota2/clip/DeadAggressiveAlligatorBuddhaBar-8qT2RSCltRHNgHcH",
+      "language": "en",
+      "score": 1.93
+    }
   }
 }
