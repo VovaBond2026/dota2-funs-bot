@@ -46,6 +46,31 @@ def posts_today():
     return n
 
 
+def hours_since_last_post():
+    if not os.path.exists(POSTED):
+        return 999.0
+    with open(POSTED, encoding="utf-8") as f:
+        posted = json.load(f)
+    times = [datetime.fromisoformat(e["meta"]["created"]) for e in posted.values()
+             if e.get("meta", {}).get("created")]
+    if not times:
+        return 999.0
+    return (datetime.now(timezone.utc) - max(times)).total_seconds() / 3600
+
+
+def current_min_score():
+    """Normal bar is MIN_SCORE (7). If nothing has been posted for FALLBACK_AFTER_H
+    hours (3), accept the best clip down to FALLBACK_MIN_SCORE (5), so the channel
+    keeps posting even on days without big moments. Never below that floor."""
+    normal = env_int("MIN_SCORE", 7)
+    gap = hours_since_last_post()
+    if gap >= env_int("FALLBACK_AFTER_H", 3):
+        low = env_int("FALLBACK_MIN_SCORE", 5)
+        print(f"last post {gap:.1f} h ago -> fallback: best clip with score >= {low}")
+        return low
+    return normal
+
+
 def need_new_video(auto):
     daily_max = env_int("DAILY_MAX", 5)
     target = env_int("QUEUE_TARGET", 2)
@@ -78,8 +103,7 @@ def main():
     if not need:
         return
 
-    made = make_posts(check=env_int("CHECK", 10), posts=1,
-                      min_score=env_int("MIN_SCORE", 7))
+    made = make_posts(check=env_int("CHECK", 10), posts=1, min_score=current_min_score())
     for meta_path in made:
         publish(meta_path, draft=not auto)
 
