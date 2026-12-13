@@ -158,6 +158,32 @@ def main():
             print(f"  {c['service']:<10} {c['name']:<20} {c['id']}  paused={c['isQueuePaused']}")
     elif cmd == "publish":
         publish(sys.argv[2], now="--now" in sys.argv, draft="--draft" in sys.argv)
+    elif cmd == "publish-now":
+        # publish every still-scheduled post the bot created (or the given post ids)
+        b = Buffer(os.environ.get("BUFFER_API_KEY"))
+        ids = sys.argv[2:]
+        if not ids:
+            with open(POSTED, encoding="utf-8") as f:
+                ids = [p["post_id"] for e in json.load(f).values() for p in e["posts"].values()]
+        q = """mutation($id: PostId!) { publishPostNow(input: {id: $id}) {
+                 ... on PostActionSuccess { post { id status } }
+                 ... on MutationError { message } } }"""
+        for pid in ids:
+            res = b.gql(q, {"id": pid})["publishPostNow"]
+            print(pid, res.get("post", {}).get("status") or res.get("message"))
+    elif cmd == "status":
+        b = Buffer(os.environ.get("BUFFER_API_KEY"))
+        with open(POSTED, encoding="utf-8") as f:
+            posted = json.load(f)
+        q = "query($id: PostId!) { post(input: {id: $id}) { id status dueAt externalLink } }"
+        for clip, e in posted.items():
+            for service, p in e["posts"].items():
+                try:
+                    post = b.gql(q, {"id": p["post_id"]})["post"]
+                    print(f"{e['meta']['streamer']:<10} {service:<10} {post['status']:<10} "
+                          f"{post.get('externalLink') or ''}")
+                except RuntimeError as err:
+                    print(f"{e['meta']['streamer']:<10} {service:<10} ? {str(err)[:120]}")
     elif cmd == "queue":
         b = Buffer(os.environ.get("BUFFER_API_KEY"))
         for c in b.channels():
