@@ -25,7 +25,7 @@ from media import DOWNLOADS, ROOT, find_ffmpeg
 STATE = os.path.join(ROOT, "state", "vods.json")
 SR = 8000                  # audio sample rate for loudness analysis
 BASELINE_S = 300           # baseline = median loudness of the surrounding 5 min
-MIN_JUMP_DB = 8.0          # how much louder than baseline a moment must be
+MIN_JUMP_DB = 6.0          # how much louder than baseline a moment must be
 GAP_S = 120                # min distance between two moments
 BEFORE_S, AFTER_S = 35, 15 # cut window around the peak (the reaction comes after the play)
 MAX_SCAN_S = int(os.environ.get("VOD_MAX_SCAN_MIN", "180")) * 60   # new audio per VOD per run
@@ -140,57 +140,68 @@ def vod_candidates(tw, streamers, users, live, max_segments=6, per_vod=3):
         user = users.get(s["login"].lower())
         if not user:
             continue
+        # newest two recordings: a stream that just started is short, the previous
+        # one may still hold the best moments
         vids = tw.get("videos", [("user_id", user["id"]), ("type", "archive"),
-                                 ("first", "1")])["data"]
-        if not vids:
-            continue
-        v = vids[0]
-        created = datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-        if now - created > timedelta(days=MAX_AGE_DAYS) or v.get("viewable") != "public":
-            continue
-        stream = live.get(user["id"])
-        if stream and stream.get("game_name") and "dota" not in stream["game_name"].lower():
-            print(f"  VOD {s['name']}: live in {stream['game_name']!r}, skipped")
-            continue
-        total = parse_duration(v["duration"])
-        st = state.setdefault(v["id"], {"streamer": s["name"], "scanned": 0, "cut": []})
-        end = total - EDGE_S
-        start = max(st["scanned"], end - MAX_SCAN_S)
-        if end - start < 120:
-            continue
-        try:
-            info = vod_info(v["url"])
-            if not info["audio"] or not info["video"]:
-                raise RuntimeError("no audio/video stream")
-            ranges = dota_ranges(info["chapters"], total)
-            ctx_start = max(0, start - BASELINE_S // 2)
-            context = (loudness(info["audio"], ctx_start, start - ctx_start)
-                       if start > ctx_start else None)
-            db = loudness(info["audio"], start, end - start)
-        except Exception as e:  # noqa: BLE001 - one VOD must not stop the run
-            print(f"  VOD {s['name']}: skipped ({type(e).__name__}: {str(e)[:120]})")
-            st["scanned"] = end if "subscriber-only" in str(e) else st["scanned"]
-            _save(state)
-            continue
-        in_dota = lambda t: any(a <= t <= b for a, b in ranges)  # noqa: E731
-        peaks = [p for p in find_peaks(db, start, context)
-                 if in_dota(p[0]) and all(abs(p[0] - c) >= GAP_S for c in st["cut"])][:per_vod]
-        video_urls[v["id"]] = info["video"]     # signed URL, kept in memory only
-        st["scanned"] = start + len(db)
-        st["title"] = v["title"]
-        print(f"  VOD {s['name']}: scanned {start // 60}-{st['scanned'] // 60} min, "
-              f"{len(peaks)} moment(s)")
-        for t, jump in peaks:
-            found.append((jump, s, v, t))
-        _save(state)
+                                 ("first", "2")])["data"]
+        for v in vids:
+            _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod)
 
-    # strongest first, but spread over streamers (one loud streamer / ad break
-    # must not take every slot)
+    return _cut(found, state, video_urls, max_segments)
+
+
+def _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod):
+    """Scan the not-yet-scanned audio of one recording; add its peaks to `found`."""
+    created = datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    if now - created > timedelta(days=MAX_AGE_DAYS) or v.get("viewable") != "public":
+        return
+    stream = live.get(user["id"])
+    is_live_vod = stream and stream.get("started_at", "")[:13] <= v["created_at"][:13]
+    if is_live_vod and stream.get("game_name") and "dota" not in stream["game_name"].lower():
+        print(f"  VOD {s['name']}: live in {stream['game_name']!r}, skipped")
+        return
+    total = parse_duration(v["duration"])
+    st = state.setdefault(v["id"], {"streamer": s["name"], "scanned": 0, "cut": []})
+    end = total - EDGE_S
+    start = max(st["scanned"], end - MAX_SCAN_S)
+    if end - start < 120:
+        return
+    try:
+        info = vod_info(v["url"])
+        if not info["audio"] or not info["video"]:
+            raise RuntimeError("no audio/video stream")
+        ranges = dota_ranges(info["chapters"], total)
+        ctx_start = max(0, start - BASELINE_S // 2)
+        context = (loudness(info["audio"], ctx_start, start - ctx_start)
+                   if start > ctx_start else None)
+        db = loudness(info["audio"], start, end - start)
+    except Exception as e:  # noqa: BLE001 - one VOD must not stop the run
+        print(f"  VOD {s['name']}: skipped ({type(e).__name__}: {str(e)[:120]})")
+        if "subscriber-only" in str(e):
+            st["scanned"] = end
+        _save(state)
+        return
+    in_dota = lambda t: any(a <= t <= b for a, b in ranges)  # noqa: E731
+    peaks = [p for p in find_peaks(db, start, context)
+             if in_dota(p[0]) and all(abs(p[0] - c) >= GAP_S for c in st["cut"])][:per_vod]
+    video_urls[v["id"]] = info["video"]     # signed URL, kept in memory only
+    st["scanned"] = start + len(db)
+    st["title"] = v["title"]
+    print(f"  VOD {s['name']}: scanned {start // 60}-{st['scanned'] // 60} min, "
+          f"{len(peaks)} moment(s)")
+    for t, jump in peaks:
+        found.append((jump, s, v, t))
+    _save(state)
+
+
+def _cut(found, state, video_urls, max_segments, per_streamer=2):
+    """Cut the strongest moments, at most `per_streamer` each (one loud streamer or
+    ad break must not take every slot)."""
     found.sort(key=lambda x: x[0], reverse=True)
     picked, per = [], {}
     for item in found:
         name = item[1]["name"]
-        if per.get(name, 0) >= max(1, max_segments // 4):
+        if per.get(name, 0) >= per_streamer:
             continue
         per[name] = per.get(name, 0) + 1
         picked.append(item)
