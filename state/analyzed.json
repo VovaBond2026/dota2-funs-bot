@@ -5398,5 +5398,249 @@
       "language": "en",
       "score": 8.38
     }
+  },
+  "ResoluteBrainyLegNononoCat-bWWz4A2-_gdTFhlU": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "what_happens": "Topson грає на Faceless Void і здобуває Першу Кров на лінії проти Earthshaker.",
+    "reason": "Стандартний розмін та вбивство на ранній стадії гри, без божевільних хайлайтів або кумедних моментів.",
+    "best_start": 22.0,
+    "best_end": 55.0,
+    "hook": "Перша кров від Topson на лінії",
+    "caption": "Topson показує впевнений лейнінг на Faceless Void і забирає First Blood. А ви часто граєте на Faceless Void у цьому патчі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#facelessvoid",
+      "#dota2ukraine"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Бет бісовецьки сильна. Думаю, герой ОП. Я теж так вважаю. Хочу апнути MMR на ній."
+      },
+      {
+        "i": 1,
+        "text": "Менше з тим, сфокусуємося на грі."
+      },
+      {
+        "i": 2,
+        "text": "Треба сфокусуватися."
+      },
+      {
+        "i": 3,
+        "text": "Перемогти."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 6.03,
+        "end": 11.51,
+        "text": "Beth is so fucking good. I think the hero is OP. I think so too. I want to get some 3 MMR playing it",
+        "words": [
+          {
+            "start": 6.03,
+            "end": 6.53,
+            "word": "Beth"
+          },
+          {
+            "start": 6.53,
+            "end": 6.71,
+            "word": "is"
+          },
+          {
+            "start": 6.71,
+            "end": 6.89,
+            "word": "so"
+          },
+          {
+            "start": 6.89,
+            "end": 7.07,
+            "word": "fucking"
+          },
+          {
+            "start": 7.07,
+            "end": 7.31,
+            "word": "good."
+          },
+          {
+            "start": 7.43,
+            "end": 7.49,
+            "word": "I"
+          },
+          {
+            "start": 7.49,
+            "end": 7.65,
+            "word": "think"
+          },
+          {
+            "start": 7.65,
+            "end": 7.77,
+            "word": "the"
+          },
+          {
+            "start": 7.77,
+            "end": 7.89,
+            "word": "hero"
+          },
+          {
+            "start": 7.89,
+            "end": 8.01,
+            "word": "is"
+          },
+          {
+            "start": 8.01,
+            "end": 8.19,
+            "word": "OP."
+          },
+          {
+            "start": 8.95,
+            "end": 9.11,
+            "word": "I"
+          },
+          {
+            "start": 9.11,
+            "end": 9.27,
+            "word": "think"
+          },
+          {
+            "start": 9.27,
+            "end": 9.43,
+            "word": "so"
+          },
+          {
+            "start": 9.43,
+            "end": 9.61,
+            "word": "too."
+          },
+          {
+            "start": 9.81,
+            "end": 9.97,
+            "word": "I"
+          },
+          {
+            "start": 9.97,
+            "end": 10.07,
+            "word": "want"
+          },
+          {
+            "start": 10.07,
+            "end": 10.15,
+            "word": "to"
+          },
+          {
+            "start": 10.15,
+            "end": 10.23,
+            "word": "get"
+          },
+          {
+            "start": 10.23,
+            "end": 10.35,
+            "word": "some"
+          },
+          {
+            "start": 10.35,
+            "end": 10.55,
+            "word": "3"
+          },
+          {
+            "start": 10.55,
+            "end": 10.91,
+            "word": "MMR"
+          },
+          {
+            "start": 10.91,
+            "end": 11.17,
+            "word": "playing"
+          },
+          {
+            "start": 11.17,
+            "end": 11.51,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 12.47,
+        "end": 13.59,
+        "text": "Anyway, let's focus on the game",
+        "words": [
+          {
+            "start": 12.47,
+            "end": 12.79,
+            "word": "Anyway,"
+          },
+          {
+            "start": 12.89,
+            "end": 13.03,
+            "word": "let's"
+          },
+          {
+            "start": 13.03,
+            "end": 13.19,
+            "word": "focus"
+          },
+          {
+            "start": 13.19,
+            "end": 13.35,
+            "word": "on"
+          },
+          {
+            "start": 13.35,
+            "end": 13.41,
+            "word": "the"
+          },
+          {
+            "start": 13.41,
+            "end": 13.59,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 14.31,
+        "end": 14.93,
+        "text": "to focus",
+        "words": [
+          {
+            "start": 14.31,
+            "end": 14.63,
+            "word": "to"
+          },
+          {
+            "start": 14.63,
+            "end": 14.93,
+            "word": "focus"
+          }
+        ]
+      },
+      {
+        "start": 16.01,
+        "end": 16.33,
+        "text": "win",
+        "words": [
+          {
+            "start": 16.01,
+            "end": 16.33,
+            "word": "win"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ResoluteBrainyLegNononoCat-bWWz4A2-_gdTFhlU",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 332,
+      "duration": 60,
+      "created_at": "2026-12-10T09:44:20Z",
+      "url": "https://www.twitch.tv/topson/clip/ResoluteBrainyLegNononoCat-bWWz4A2-_gdTFhlU",
+      "language": "en",
+      "score": 1.87
+    }
   }
 }
