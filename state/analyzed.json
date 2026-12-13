@@ -4901,5 +4901,502 @@
       "language": "en",
       "score": 0.45
     }
+  },
+  "GlutenFreeMildReindeerCclamChamp-Wo5wMTSbLfp4hGWm": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "what_happens": "Gorgc під час стадії піку намагається дізнатися стартовий закуп Boxi, але згадує, що заблокував сайт Dota 2.",
+    "reason": "Кліп містить лише стадію драфту та ходіння по меню без ігрових моментів чи кумедного фейлу, що не зацікавить пересічного глядача.",
+    "best_start": 22.0,
+    "best_end": 58.0,
+    "hook": "Коли заблокував сайт Доти і шукаєш закуп",
+    "caption": "Gorgc намагався подивитися початкові предмети Boxi, але виявилося, що він сам заблокував сайт Dota 2. Де ви зазвичай перевіряєте білди про-гравців?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "gorgc",
+      "dota2memes"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вони не можуть вбити твоїх ейдолонів. Ти також можеш взяти Енігму, якщо граєш на ній."
+      },
+      {
+        "i": 1,
+        "text": "Дарк Сір складніший."
+      },
+      {
+        "i": 2,
+        "text": "Окей."
+      },
+      {
+        "i": 3,
+        "text": "Чорт, як подивитися стартовий закуп Boxi? Я просто хотів побачити, що він купує на старті."
+      },
+      {
+        "i": 4,
+        "text": "Не знаю, що він купує на старті, хтось знає? Чорт, як мені це подивитися?"
+      },
+      {
+        "i": 5,
+        "text": "Чорт."
+      },
+      {
+        "i": 6,
+        "text": "Гілки і один кружечок, серйозно? Я не можу зайти сюди, бо заблокував сайт Dota 2."
+      },
+      {
+        "i": 7,
+        "text": "Чотири гілки..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 6.35,
+        "end": 10.47,
+        "text": "They can't kill your idolants. You can take Enigma too if you play it",
+        "words": [
+          {
+            "start": 6.35,
+            "end": 6.85,
+            "word": "They"
+          },
+          {
+            "start": 6.85,
+            "end": 7.07,
+            "word": "can't"
+          },
+          {
+            "start": 7.07,
+            "end": 7.27,
+            "word": "kill"
+          },
+          {
+            "start": 7.27,
+            "end": 7.45,
+            "word": "your"
+          },
+          {
+            "start": 7.45,
+            "end": 8.03,
+            "word": "idolants."
+          },
+          {
+            "start": 8.19,
+            "end": 8.27,
+            "word": "You"
+          },
+          {
+            "start": 8.27,
+            "end": 8.39,
+            "word": "can"
+          },
+          {
+            "start": 8.39,
+            "end": 8.57,
+            "word": "take"
+          },
+          {
+            "start": 8.57,
+            "end": 8.87,
+            "word": "Enigma"
+          },
+          {
+            "start": 8.87,
+            "end": 9.29,
+            "word": "too"
+          },
+          {
+            "start": 9.29,
+            "end": 9.99,
+            "word": "if"
+          },
+          {
+            "start": 9.99,
+            "end": 10.09,
+            "word": "you"
+          },
+          {
+            "start": 10.09,
+            "end": 10.31,
+            "word": "play"
+          },
+          {
+            "start": 10.31,
+            "end": 10.47,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 11.93,
+        "end": 12.65,
+        "text": "Darkseer harder",
+        "words": [
+          {
+            "start": 11.93,
+            "end": 12.33,
+            "word": "Darkseer"
+          },
+          {
+            "start": 12.33,
+            "end": 12.65,
+            "word": "harder"
+          }
+        ]
+      },
+      {
+        "start": 19.59,
+        "end": 19.99,
+        "text": "Okay",
+        "words": [
+          {
+            "start": 19.59,
+            "end": 19.99,
+            "word": "Okay"
+          }
+        ]
+      },
+      {
+        "start": 22.07,
+        "end": 27.69,
+        "text": "How do we look at boxy starting item build I just wanted to see guys what did he buy and start I",
+        "words": [
+          {
+            "start": 22.07,
+            "end": 22.47,
+            "word": "How"
+          },
+          {
+            "start": 22.47,
+            "end": 22.87,
+            "word": "do"
+          },
+          {
+            "start": 22.87,
+            "end": 22.93,
+            "word": "we"
+          },
+          {
+            "start": 22.93,
+            "end": 23.09,
+            "word": "look"
+          },
+          {
+            "start": 23.09,
+            "end": 23.23,
+            "word": "at"
+          },
+          {
+            "start": 23.23,
+            "end": 23.63,
+            "word": "boxy"
+          },
+          {
+            "start": 23.63,
+            "end": 23.93,
+            "word": "starting"
+          },
+          {
+            "start": 23.93,
+            "end": 24.21,
+            "word": "item"
+          },
+          {
+            "start": 24.21,
+            "end": 24.45,
+            "word": "build"
+          },
+          {
+            "start": 24.45,
+            "end": 24.69,
+            "word": "I"
+          },
+          {
+            "start": 24.69,
+            "end": 24.77,
+            "word": "just"
+          },
+          {
+            "start": 24.77,
+            "end": 24.93,
+            "word": "wanted"
+          },
+          {
+            "start": 24.93,
+            "end": 25.05,
+            "word": "to"
+          },
+          {
+            "start": 25.05,
+            "end": 25.27,
+            "word": "see"
+          },
+          {
+            "start": 25.27,
+            "end": 26.35,
+            "word": "guys"
+          },
+          {
+            "start": 26.35,
+            "end": 26.51,
+            "word": "what"
+          },
+          {
+            "start": 26.51,
+            "end": 26.61,
+            "word": "did"
+          },
+          {
+            "start": 26.61,
+            "end": 26.67,
+            "word": "he"
+          },
+          {
+            "start": 26.67,
+            "end": 26.87,
+            "word": "buy"
+          },
+          {
+            "start": 26.87,
+            "end": 27.03,
+            "word": "and"
+          },
+          {
+            "start": 27.03,
+            "end": 27.29,
+            "word": "start"
+          },
+          {
+            "start": 27.29,
+            "end": 27.69,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 28.57,
+        "end": 35.89,
+        "text": "Don't know what did he buy in the start anyone know fuck. How do I see?",
+        "words": [
+          {
+            "start": 28.57,
+            "end": 28.71,
+            "word": "Don't"
+          },
+          {
+            "start": 28.71,
+            "end": 29.01,
+            "word": "know"
+          },
+          {
+            "start": 32.05,
+            "end": 32.87,
+            "word": "what"
+          },
+          {
+            "start": 32.87,
+            "end": 32.97,
+            "word": "did"
+          },
+          {
+            "start": 32.97,
+            "end": 33.05,
+            "word": "he"
+          },
+          {
+            "start": 33.05,
+            "end": 33.25,
+            "word": "buy"
+          },
+          {
+            "start": 33.25,
+            "end": 33.37,
+            "word": "in"
+          },
+          {
+            "start": 33.37,
+            "end": 33.45,
+            "word": "the"
+          },
+          {
+            "start": 33.45,
+            "end": 33.65,
+            "word": "start"
+          },
+          {
+            "start": 33.65,
+            "end": 33.89,
+            "word": "anyone"
+          },
+          {
+            "start": 33.89,
+            "end": 34.23,
+            "word": "know"
+          },
+          {
+            "start": 34.23,
+            "end": 34.55,
+            "word": "fuck."
+          },
+          {
+            "start": 34.99,
+            "end": 35.39,
+            "word": "How"
+          },
+          {
+            "start": 35.39,
+            "end": 35.49,
+            "word": "do"
+          },
+          {
+            "start": 35.49,
+            "end": 35.57,
+            "word": "I"
+          },
+          {
+            "start": 35.57,
+            "end": 35.89,
+            "word": "see?"
+          }
+        ]
+      },
+      {
+        "start": 39.49,
+        "end": 39.89,
+        "text": "shit",
+        "words": [
+          {
+            "start": 39.49,
+            "end": 39.89,
+            "word": "shit"
+          }
+        ]
+      },
+      {
+        "start": 52.09,
+        "end": 57.85,
+        "text": "Branches in one circle it really I can't go here cuz I blocked the Dota 2 website",
+        "words": [
+          {
+            "start": 52.09,
+            "end": 52.49,
+            "word": "Branches"
+          },
+          {
+            "start": 52.49,
+            "end": 52.67,
+            "word": "in"
+          },
+          {
+            "start": 52.67,
+            "end": 52.79,
+            "word": "one"
+          },
+          {
+            "start": 52.79,
+            "end": 53.07,
+            "word": "circle"
+          },
+          {
+            "start": 53.07,
+            "end": 53.27,
+            "word": "it"
+          },
+          {
+            "start": 53.27,
+            "end": 53.53,
+            "word": "really"
+          },
+          {
+            "start": 53.53,
+            "end": 54.47,
+            "word": "I"
+          },
+          {
+            "start": 56.01,
+            "end": 56.21,
+            "word": "can't"
+          },
+          {
+            "start": 56.21,
+            "end": 56.35,
+            "word": "go"
+          },
+          {
+            "start": 56.35,
+            "end": 56.55,
+            "word": "here"
+          },
+          {
+            "start": 56.55,
+            "end": 56.69,
+            "word": "cuz"
+          },
+          {
+            "start": 56.69,
+            "end": 56.83,
+            "word": "I"
+          },
+          {
+            "start": 56.83,
+            "end": 57.05,
+            "word": "blocked"
+          },
+          {
+            "start": 57.05,
+            "end": 57.23,
+            "word": "the"
+          },
+          {
+            "start": 57.23,
+            "end": 57.37,
+            "word": "Dota"
+          },
+          {
+            "start": 57.37,
+            "end": 57.53,
+            "word": "2"
+          },
+          {
+            "start": 57.53,
+            "end": 57.85,
+            "word": "website"
+          }
+        ]
+      },
+      {
+        "start": 58.37,
+        "end": 59.99,
+        "text": "for breath",
+        "words": [
+          {
+            "start": 58.37,
+            "end": 59.77,
+            "word": "for"
+          },
+          {
+            "start": 59.77,
+            "end": 59.99,
+            "word": "breath"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GlutenFreeMildReindeerCclamChamp-Wo5wMTSbLfp4hGWm",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "🔴Pubs until Yandex vs 1WIN -  PLAYOFFS -  Dreamleague S30 - Official Co-stream🔴",
+      "views": 1219,
+      "duration": 60,
+      "created_at": "2026-12-10T13:22:42Z",
+      "url": "https://www.twitch.tv/gorgc/clip/GlutenFreeMildReindeerCclamChamp-Wo5wMTSbLfp4hGWm",
+      "language": "en",
+      "score": 8.38
+    }
   }
 }
