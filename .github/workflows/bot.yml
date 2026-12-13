@@ -2,8 +2,10 @@ name: dota2_funs bot
 
 on:
   schedule:
-    # every 3 hours from 06:00 to 21:00 Kyiv (UTC+2)
-    - cron: "5 4,7,10,13,16,19 * * *"
+    # Every 30 min, 07:00-01:00 Kyiv (UTC+2). Odd minutes: GitHub drops/delays
+    # many schedules at the top of the hour. A run with nothing to do ends in
+    # ~20 s (precheck), so frequent runs cost few Actions minutes.
+    - cron: "23,53 5-23 * * *"
   workflow_dispatch:
 
 permissions:
