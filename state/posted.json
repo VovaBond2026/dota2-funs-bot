@@ -113,5 +113,89 @@
         "metrics_at": "2026-12-13T17:40:59.776218+00:00"
       }
     }
+  },
+  "SingleBelovedFiddleheadsChocolateRain-C12m3vd49n3KLZaJ": {
+    "meta": {
+      "clip_id": "SingleBelovedFiddleheadsChocolateRain-C12m3vd49n3KLZaJ",
+      "clip_url": "https://www.twitch.tv/gorgc/clip/SingleBelovedFiddleheadsChocolateRain-C12m3vd49n3KLZaJ",
+      "streamer": "Gorgc",
+      "twitch": "https://twitch.tv/gorgc",
+      "video": "C:\\projects\\tt video\\out\\queue\\SingleBelovedFiddleheadsChocolateRain-C12m3vd49n3KLZaJ.mp4",
+      "hook": "Коли санстрайк летить прямо в барак",
+      "caption": "Wisper вирішив добити барак санстрайком, чим розсмішив Malr1ne та всіх глядачів на стрімі Gorgc. А ви пробували контрити катапульти санстрайком?",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dota2memes",
+        "#gorgc",
+        "#malr1ne",
+        "#invoker"
+      ],
+      "score": 7,
+      "what_happens": "У професійному матчі Wisper намагається розбити барак санстрайком, що викликає щирий сміх у Malr1ne та кастерів.",
+      "reason": "Кумедний мемний момент з офіційного про-матчу: нестандартна дія гравця викликає сміх суперника на камері, що чудово працює у коротких відео.",
+      "window": [
+        0.0,
+        18.0
+      ],
+      "model": "gemini-flash-latest",
+      "created": "2026-12-13T20:52:48.517452+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1f05bc409ff95798919891",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "sending",
+        "due": "2026-12-13T20:53:16.846Z"
+      },
+      "instagram": {
+        "post_id": "6b1f05c74e5641fbcce53c2f",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "sending",
+        "due": "2026-12-13T20:53:27.241Z"
+      }
+    }
+  },
+  "vod2957535643-26640": {
+    "meta": {
+      "clip_id": "vod2957535643-26640",
+      "clip_url": "https://www.twitch.tv/videos/2957535643?t=7h24m0s",
+      "streamer": "Gorgc",
+      "twitch": "https://twitch.tv/gorgc",
+      "video": "C:\\projects\\tt video\\out\\queue\\vod2957535643-26640.mp4",
+      "hook": "Помилка першого рівня від Watson",
+      "caption": "Watson на Batrider взяв Flamebreak замість Firefly і не зміг перелетіти через ландшафт, віддавши First Blood! Gorgc просто в шоці. А ви часто прокачуєте не той скіл на 1 рівні?",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#gorgc",
+        "#watson",
+        "#dota2highlights",
+        "#дотамеми"
+      ],
+      "score": 7,
+      "what_happens": "Ватсон на Batrider викачує не той скіл на першому рівні, опиняється в пастці та віддає першу кров.",
+      "reason": "Епічний фейл від топ-1 керрі світу, який припустився дитячої помилки на рівному місці під яскраву реакцію Gorgc.",
+      "window": [
+        33.0,
+        50.0
+      ],
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-13T20:53:05.405002+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1f05d44e5641fbcce54013",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "sending",
+        "due": "2026-12-13T20:53:40.803Z"
+      },
+      "instagram": {
+        "post_id": "6b1f05df57640054289df9e4",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "sending",
+        "due": "2026-12-13T20:53:51.238Z"
+      }
+    }
   }
 }
