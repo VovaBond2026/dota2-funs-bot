@@ -71,7 +71,39 @@ def current_min_score():
     return normal
 
 
+ONE_OFF = os.path.join(ROOT, "state", "one_off.json")
+
+
+def pending_one_off():
+    """ONE_OFF_AT (repo variable, ISO time, e.g. 2026-12-13T21:50:00Z): make exactly one
+    extra video scheduled for that time. Used for tests; ignored once done or past."""
+    at = os.environ.get("ONE_OFF_AT", "").strip()
+    if not at:
+        return None
+    when = datetime.fromisoformat(at.replace("Z", "+00:00"))
+    done = {}
+    if os.path.exists(ONE_OFF):
+        with open(ONE_OFF, encoding="utf-8") as f:
+            done = json.load(f)
+    if at in done or when <= datetime.now(timezone.utc) + timedelta(minutes=10):
+        return None
+    return at
+
+
+def mark_one_off(at, meta_path):
+    done = {}
+    if os.path.exists(ONE_OFF):
+        with open(ONE_OFF, encoding="utf-8") as f:
+            done = json.load(f)
+    done[at] = meta_path
+    with open(ONE_OFF, "w", encoding="utf-8") as f:
+        json.dump(done, f, indent=1)
+
+
 def need_new_video(auto):
+    if pending_one_off():
+        print(f"one-off video pending for {pending_one_off()}")
+        return True
     daily_max = env_int("DAILY_MAX", 5)
     target = env_int("QUEUE_TARGET", 2)
     done = posts_today()
@@ -103,9 +135,16 @@ def main():
     if not need:
         return
 
-    made = make_posts(check=env_int("CHECK", 10), posts=1, min_score=current_min_score())
+    one_off = pending_one_off()
+    min_score = env_int("FALLBACK_MIN_SCORE", 5) if one_off else current_min_score()
+    made = make_posts(check=env_int("CHECK", 10), posts=1, min_score=min_score)
     for meta_path in made:
-        publish(meta_path, draft=not auto)
+        if one_off:
+            print(f"one-off: scheduling for {one_off}")
+            publish(meta_path, draft=not auto, due_at=one_off)
+            mark_one_off(one_off, os.path.basename(meta_path))
+        else:
+            publish(meta_path, draft=not auto)
 
 
 if __name__ == "__main__":

@@ -96,7 +96,7 @@ class Buffer:
                        filter: {status: [scheduled], channelIds: $ch}}) { edges { node { id } } } }"""
         return len(self.gql(q, {"org": self.org_id(), "ch": [channel_id]})["posts"]["edges"])
 
-    def create_post(self, channel, text, asset_id, now=False, draft=False):
+    def create_post(self, channel, text, asset_id, now=False, draft=False, due_at=None):
         metadata = {}
         if channel["service"].lower() == "instagram":
             metadata["instagram"] = {"type": "reel", "shouldShareToFeed": True}
@@ -106,13 +106,15 @@ class Buffer:
                    ... on MutationError { message } } }"""
         inp = {
             "text": text, "channelId": channel["id"], "schedulingType": "automatic",
-            "mode": "shareNow" if now else "addToQueue",
+            "mode": "shareNow" if now else ("customScheduled" if due_at else "addToQueue"),
             "assets": [{"video": {"id": asset_id, "metadata": {"thumbnailOffset": 1000}}}],
         }
         if metadata:
             inp["metadata"] = metadata
         if draft:
             inp["saveToDraft"] = True
+        if due_at and not now:
+            inp["dueAt"] = due_at
         res = self.gql(q, {"input": inp})["createPost"]
         if "post" not in res:
             raise RuntimeError(f"createPost on {channel['service']}: {res.get('message')}")
@@ -124,7 +126,7 @@ def caption_text(meta):
     return f"{meta['caption']}\n\nСтрімер: {meta['twitch']}\n{tags}".strip()
 
 
-def publish(meta_path, now=False, services=("instagram", "tiktok"), draft=False):
+def publish(meta_path, now=False, services=("instagram", "tiktok"), draft=False, due_at=None):
     with open(meta_path, encoding="utf-8") as f:
         meta = json.load(f)
     b = Buffer(os.environ.get("BUFFER_API_KEY"))
@@ -139,7 +141,7 @@ def publish(meta_path, now=False, services=("instagram", "tiktok"), draft=False)
             posted = json.load(f)
     entry = posted.setdefault(meta["clip_id"], {"meta": meta, "posts": {}})
     for c in chans:
-        post = b.create_post(c, caption_text(meta), asset, now=now, draft=draft)
+        post = b.create_post(c, caption_text(meta), asset, now=now, draft=draft, due_at=due_at)
         entry["posts"][c["service"].lower()] = {"post_id": post["id"], "channel_id": c["id"],
                                                 "status": post["status"], "due": post.get("dueAt")}
         print(f"{c['service']}: {post['status']} {post.get('dueAt') or ''} (post {post['id']})")

@@ -28,6 +28,7 @@ jobs:
       MIN_SCORE: ${{ vars.MIN_SCORE || '7' }}
       FALLBACK_AFTER_H: ${{ vars.FALLBACK_AFTER_H || '3' }}
       FALLBACK_MIN_SCORE: ${{ vars.FALLBACK_MIN_SCORE || '5' }}
+      ONE_OFF_AT: ${{ vars.ONE_OFF_AT || '' }}
       CHECK: ${{ vars.CHECK || '8' }}
       VOD_SEGMENTS: ${{ vars.VOD_SEGMENTS || '8' }}
       PYTHONUNBUFFERED: "1"
