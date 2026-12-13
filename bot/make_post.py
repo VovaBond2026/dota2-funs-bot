@@ -1,0 +1,135 @@
+"""One full cycle: find fresh clips -> let Gemini judge them -> render the best one.
+
+  python bot/make_post.py                 # analyse up to 4 candidates, render the best
+  python bot/make_post.py --check 6 --posts 2
+
+Output for each post: out/queue/<clip_id>.mp4 + .json (hook, caption, hashtags, score...).
+Analysed clips are cached in state/analyzed.json so Gemini is never asked twice.
+"""
+
+import argparse
+import json
+import os
+import sys
+from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(__file__))
+from twitch import load_dotenv  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+load_dotenv(os.path.join(ROOT, ".env"))
+
+from ai import analyze_clip  # noqa: E402
+from fetch_clips import collect, load_used, save_used  # noqa: E402
+from media import download_clip, render_vertical  # noqa: E402
+from subtitles import karaoke_ass, phrases_ass, shift, transcribe  # noqa: E402
+
+ANALYZED = os.path.join(ROOT, "state", "analyzed.json")
+QUEUE = os.path.join(ROOT, "out", "queue")
+
+
+def load_json(path, default):
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    return default
+
+
+def save_json(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", type=int, default=12, help="how many candidates to analyse")
+    ap.add_argument("--posts", type=int, default=1, help="how many videos to render")
+    ap.add_argument("--min-score", type=int, default=7,
+                    help="post nothing rather than a clip below this Gemini score")
+    args = ap.parse_args()
+    make_posts(args.check, args.posts, args.min_score)
+
+
+def make_posts(check=12, posts=1, min_score=7):
+    """Render up to `posts` videos; return the list of their .json metadata paths."""
+    made = []
+    with open(os.path.join(ROOT, "config", "streamers.json"), encoding="utf-8") as f:
+        streamers = {s["name"]: s for s in json.load(f)["streamers"]}
+    analyzed = load_json(ANALYZED, {})
+
+    report, candidates = collect(check)
+    print(f"{len(candidates)} fresh candidates")
+
+    scored = []
+    for c in candidates:
+        s = streamers[c["streamer"]]
+        if c["id"] in analyzed:
+            a = analyzed[c["id"]]
+        else:
+            print(f"- analysing [{c['streamer']}] {c['title'][:50]!r} ({c['views']} views)")
+            try:
+                src = download_clip(c["url"], c["id"])
+                segs, lang = transcribe(src, lang=s["lang"])
+                a = analyze_clip(src, c["streamer"], s["lang"], c["title"], c["duration"], segs)
+            except Exception as e:  # one broken clip must not stop the whole run
+                print(f"    skipped: {type(e).__name__}: {str(e)[:150]}")
+                continue
+            a["segments"] = segs
+            a["candidate"] = c
+            analyzed[c["id"]] = a
+            save_json(ANALYZED, analyzed)
+        print(f"    score {a['highlight_score']}/10 - {a['what_happens']}")
+        if a["is_dota_gameplay"] and a["highlight_score"] >= min_score:
+            scored.append((a["highlight_score"], c["score"], c, a))
+
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    if not scored:
+        print("No clip is good enough right now. Try again later.")
+        return made
+
+    used = load_used()
+    os.makedirs(QUEUE, exist_ok=True)
+    for _, _, c, a in scored[:posts]:
+        s = streamers[c["streamer"]]
+        login = s["login"]
+        src = download_clip(c["url"], c["id"])
+        start = max(0.0, float(a["best_start"]) - 0.5)
+        end = min(float(c["duration"]), float(a["best_end"]) + 0.5)
+        if end - start < 6:
+            start, end = 0.0, float(c["duration"])
+
+        subs_path = os.path.join(ROOT, "out", "tmp", f"{c['id']}.ass")
+        segs = a["segments"]
+        if s["lang"] == "uk":
+            karaoke_ass(shift(segs, start, end), subs_path)
+        else:
+            uk = {t["i"]: t["text"] for t in a.get("subtitles_uk", [])}
+            items = [dict(start=seg["start"], end=seg["end"], text=uk.get(i, ""))
+                     for i, seg in enumerate(segs)]
+            phrases_ass(items, subs_path, start, end)
+
+        out = os.path.join(QUEUE, f"{c['id']}.mp4")
+        render_vertical(src, out, a["hook"], credit=f"twitch.tv/{login}", srt=subs_path,
+                        cam=s.get("cam"), start=start, max_seconds=end - start)
+        meta = {
+            "clip_id": c["id"], "clip_url": c["url"], "streamer": c["streamer"],
+            "twitch": f"https://twitch.tv/{login}", "video": out,
+            "hook": a["hook"], "caption": a["caption"],
+            "hashtags": ["#" + h.lstrip("#").replace(" ", "") for h in a["hashtags"]],
+            "score": a["highlight_score"], "what_happens": a["what_happens"],
+            "reason": a["reason"], "window": [round(start, 1), round(end, 1)],
+            "model": a.get("_model"), "created": datetime.now(timezone.utc).isoformat(),
+        }
+        meta_path = os.path.join(QUEUE, f"{c['id']}.json")
+        save_json(meta_path, meta)
+        used[c["id"]] = meta["created"]
+        save_used(used)
+        made.append(meta_path)
+        print(f"\nREADY: {out}\n  hook: {a['hook']}\n  caption: {a['caption']}\n"
+              f"  tags: {' '.join(a['hashtags'])}\n  score {a['highlight_score']}: {a['reason']}")
+    return made
+
+
+if __name__ == "__main__":
+    main()

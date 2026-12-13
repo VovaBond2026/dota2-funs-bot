@@ -1,0 +1,85 @@
+{
+  "HedonisticAbstruseNeanderthalTheRinger-50a8gAKTySf52yHx": {
+    "meta": {
+      "clip_id": "HedonisticAbstruseNeanderthalTheRinger-50a8gAKTySf52yHx",
+      "clip_url": "https://www.twitch.tv/dendi/clip/HedonisticAbstruseNeanderthalTheRinger-50a8gAKTySf52yHx",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "C:\\projects\\tt video\\out\\queue\\HedonisticAbstruseNeanderthalTheRinger-50a8gAKTySf52yHx.mp4",
+      "hook": "Коли згорів у Доті але побачив котика",
+      "caption": "Денді показує ідеальний спосіб заспокоїти нерви після чергового фатального замесу. А як ви справляєтеся з тілтом?",
+      "hashtags": [
+        "#дота2",
+        "#dota2",
+        "#dendi",
+        "#денді",
+        "#дота2меми",
+        "#dota2highlights"
+      ],
+      "score": 8,
+      "what_happens": "Денді емоційно помирає під час важкої бійки та згоряє, але одразу ж перемикається на ніжне спілкування з домашнім улюбленцем.",
+      "reason": "Миттєвий перехід від жорсткого тілту й криків до милого лепетання до тваринки створює дуже смішний контраст, який чудово заходить глядачам.",
+      "window": [
+        2.5,
+        29.0
+      ],
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-13T02:28:12.960620+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1e033c4e5641fbcc97de1a",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-13T07:22:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1e033ccc218f1d977c8a80",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-13T04:15:00.000Z"
+      }
+    }
+  },
+  "GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w": {
+    "meta": {
+      "clip_id": "GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w",
+      "clip_url": "https://www.twitch.tv/topson/clip/GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "C:\\projects\\tt video\\out\\queue\\GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w.mp4",
+      "hook": "Топсон знищує ворога за декілька секунд",
+      "caption": "Topson показав ідеальне комбо на Hoodwink та легко забрав фраг. Який ваш улюблений герой для швидких сольних вбивств?",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#hoodwink",
+        "#дота2українською"
+      ],
+      "score": 7,
+      "what_happens": "Topson на Hoodwink впевнено знищує ворожого героя за допомогою точного комбо зі Sharpshooter.",
+      "reason": "Чіткий і ефектний момент із соло-кілом та впевненими репліками Топсона.",
+      "window": [
+        1.0,
+        13.5
+      ],
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-13T02:28:27.002281+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1e03454e5641fbcc97df77",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-13T10:22:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1e034574fb13340928bd7f",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-13T11:54:00.000Z"
+      }
+    }
+  }
+}

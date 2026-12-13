@@ -1,0 +1,143 @@
+"""Gemini: judge a clip, write the hook / caption / hashtags, translate captions.
+
+The clip is sent as a small low-res proxy (Gemini samples video at ~1 fps anyway),
+so one request stays well under the inline size limit.
+"""
+
+import base64
+import json
+import os
+import subprocess
+import time
+import urllib.error
+import urllib.request
+
+from media import ROOT, find_ffmpeg
+
+API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash",
+                      "gemini-flash-latest", "gemini-3.5-flash-lite"] if m]
+PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")
+
+SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "highlight_score": {"type": "INTEGER", "description": "1-10, how likely this goes viral as a TikTok"},
+        "is_dota_gameplay": {"type": "BOOLEAN"},
+        "what_happens": {"type": "STRING", "description": "Ukrainian, 1 sentence"},
+        "reason": {"type": "STRING", "description": "Ukrainian, why this score"},
+        "best_start": {"type": "NUMBER", "description": "seconds, where the moment starts"},
+        "best_end": {"type": "NUMBER", "description": "seconds, where it ends"},
+        "hook": {"type": "STRING", "description": "Ukrainian on-screen hook, max 8 words, no emoji"},
+        "caption": {"type": "STRING", "description": "Ukrainian post caption, 1-2 short sentences + a question"},
+        "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "subtitles_uk": {
+            "type": "ARRAY",
+            "items": {"type": "OBJECT", "properties": {
+                "i": {"type": "INTEGER"}, "text": {"type": "STRING"}},
+                "required": ["i", "text"]},
+        },
+    },
+    "required": ["highlight_score", "is_dota_gameplay", "what_happens", "reason",
+                 "best_start", "best_end", "hook", "caption", "hashtags", "subtitles_uk"],
+}
+
+PROMPT = """You edit a Ukrainian TikTok / Instagram Reels channel @dota2_funs about Dota 2.
+You get a Twitch clip of the streamer {streamer} (a former pro player; streams in {lang_name}).
+Clip title on Twitch: {title!r}. Length: {duration:.0f}s.
+Speech transcript by segment (index: start-end: text):
+{transcript}
+
+Watch the video and listen to it. Then:
+1. highlight_score: 1-10. Be strict: most clips are NOT worth posting.
+   Ask: would a random Dota player who doesn't know this streamer stop scrolling,
+   watch to the end and send it to a friend?
+   9-10 = insane play, huge fail, hilarious or iconic reaction/rage, something people
+          will quote; clear without any context.
+   7-8  = a clear, satisfying moment with a payoff (kill, outplay, throw, funny line)
+          that a stranger understands in 3 seconds.
+   5-6  = mildly interesting, talking/commentary, a reaction without a visible reason,
+          needs context. (Not good enough to post.)
+   1-4  = menus, hero picking, waiting, just talking, nothing happens. Not Dota -> 1.
+   Do not give 7+ just because the streamer is famous or talks a lot.
+2. best_start / best_end: the tight window with the moment (TikTok-friendly, 8-45s), keep
+   enough context to understand it.
+3. hook: the text on screen in the first second, in Ukrainian, max 8 words, no emoji.
+   It must create curiosity or tension about THIS moment (not generic), e.g. a question,
+   a bold claim or "дивись, що буде далі". Use the streamer's name when it helps.
+4. caption: Ukrainian post text, 1-2 short sentences that add context + one question to
+   the viewers to get comments. Mention the streamer.
+5. hashtags: 3-6, mix of broad and specific (#dota2 #дота2 + hero / streamer / moment).
+6. subtitles_uk: for EVERY transcript segment, a natural, short Ukrainian translation
+   (keep slang and emotion; if already Ukrainian, copy it with typos fixed). Never Russian.
+Write all Ukrainian text in natural modern Ukrainian.
+{playbook}"""
+
+
+def make_proxy(src, out):
+    subprocess.run([
+        find_ffmpeg(), "-y", "-loglevel", "error", "-i", src, "-t", "60",
+        "-vf", "scale=640:-2,fps=2", "-c:v", "libx264", "-crf", "32", "-preset", "veryfast",
+        "-c:a", "aac", "-ac", "1", "-b:a", "48k", out,
+    ], check=True)
+    return out
+
+
+def _call(model, body, key):
+    req = urllib.request.Request(
+        API.format(model=model), data=json.dumps(body).encode(),
+        headers={"Content-Type": "application/json", "x-goog-api-key": key},
+    )
+    with urllib.request.urlopen(req, timeout=180) as r:
+        return json.load(r)
+
+
+def analyze_clip(src, streamer, lang, title, duration, segments):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise SystemExit("GEMINI_API_KEY is not set in .env")
+
+    proxy = make_proxy(src, os.path.join(ROOT, "out", "tmp", "proxy.mp4"))
+    with open(proxy, "rb") as f:
+        video_b64 = base64.b64encode(f.read()).decode()
+
+    transcript = "\n".join(
+        f"{i}: {s['start']:.1f}-{s['end']:.1f}: {s['text']}" for i, s in enumerate(segments)
+    ) or "(no speech)"
+    playbook = ""
+    if os.path.exists(PLAYBOOK):
+        with open(PLAYBOOK, encoding="utf-8") as f:
+            playbook = "\nWhat has worked on this channel so far (follow it):\n" + f.read()
+
+    prompt = PROMPT.format(streamer=streamer, lang_name={"uk": "Ukrainian"}.get(lang, "English"),
+                           title=title, duration=duration, transcript=transcript,
+                           playbook=playbook)
+    body = {
+        "contents": [{"parts": [
+            {"inline_data": {"mime_type": "video/mp4", "data": video_b64}},
+            {"text": prompt},
+        ]}],
+        "generationConfig": {"responseMimeType": "application/json",
+                             "responseSchema": SCHEMA, "temperature": 0.7},
+    }
+
+    last_err = None
+    for model in MODELS:
+        for attempt in range(3):
+            try:
+                data = _call(model, body, key)
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                result = json.loads(text)
+                result["_model"] = model
+                return result
+            except urllib.error.HTTPError as e:
+                last_err = f"{model}: HTTP {e.code} {e.read()[:300]!r}"
+                print(f"    Gemini {last_err[:160]}")
+                if e.code in (429, 500, 503):
+                    time.sleep(10 * (attempt + 1))
+                    continue
+                break
+            except (KeyError, IndexError, json.JSONDecodeError) as e:
+                last_err = f"{model}: bad response {e}"
+                break
+    raise RuntimeError(f"Gemini failed: {last_err}")

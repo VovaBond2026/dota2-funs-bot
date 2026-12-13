@@ -1,0 +1,88 @@
+"""Entry point for the scheduled (cloud) run.
+
+Each run makes at most one new video, and only if needed:
+  * today's posts < DAILY_MAX (default 5)
+  * the Buffer queue holds fewer than QUEUE_TARGET posts (default 2) per channel
+Then the best fresh clip (Gemini score >= MIN_SCORE, default 7) is rendered and sent
+to Buffer: queued for automatic posting if AUTO_PUBLISH=1, otherwise saved as a
+Buffer draft for you to approve in the Buffer app.
+"""
+
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(__file__))
+from twitch import load_dotenv  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+load_dotenv(os.path.join(ROOT, ".env"))
+
+from buffer import POSTED, Buffer, publish  # noqa: E402
+from make_post import make_posts  # noqa: E402
+
+KYIV = timezone(timedelta(hours=2))
+
+
+def env_int(name, default):
+    try:
+        return int(os.environ.get(name, default))
+    except ValueError:
+        return default
+
+
+def posts_today():
+    if not os.path.exists(POSTED):
+        return 0
+    with open(POSTED, encoding="utf-8") as f:
+        posted = json.load(f)
+    today = datetime.now(KYIV).date()
+    n = 0
+    for entry in posted.values():
+        created = entry.get("meta", {}).get("created")
+        if created and datetime.fromisoformat(created).astimezone(KYIV).date() == today:
+            n += 1
+    return n
+
+
+def need_new_video(auto):
+    daily_max = env_int("DAILY_MAX", 5)
+    target = env_int("QUEUE_TARGET", 2)
+    done = posts_today()
+    print(f"posts today: {done}/{daily_max}, mode: {'auto-queue' if auto else 'drafts'}")
+    if done >= daily_max:
+        print("Daily limit reached.")
+        return False
+    if auto:
+        b = Buffer(os.environ.get("BUFFER_API_KEY"))
+        counts = {c["service"]: b.scheduled_count(c["id"]) for c in b.channels()
+                  if not c["isDisconnected"]}
+        print("queue:", counts)
+        if counts and min(counts.values()) >= target:
+            print("Queue is full enough, nothing to do.")
+            return False
+    return True
+
+
+def main():
+    auto = os.environ.get("AUTO_PUBLISH", "0") == "1"
+    need = need_new_video(auto)
+    if "--precheck" in sys.argv:
+        # lets the workflow skip installing heavy tools when there is nothing to do
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a", encoding="utf-8") as f:
+                f.write(f"need={'1' if need else '0'}\n")
+        return
+    if not need:
+        return
+
+    made = make_posts(check=env_int("CHECK", 10), posts=1,
+                      min_score=env_int("MIN_SCORE", 7))
+    for meta_path in made:
+        publish(meta_path, draft=not auto)
+
+
+if __name__ == "__main__":
+    main()

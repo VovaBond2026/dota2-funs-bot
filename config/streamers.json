@@ -1,0 +1,25 @@
+{
+  "_cam_help": "cam = webcam box in the source frame as [x, y, w, h] fractions (0..1), measured from clip thumbnails on 2026-12-13. null = no webcam found, use the blurred layout.",
+  "streamers": [
+    { "login": "ghostik",        "name": "Ghostik",        "lang": "uk", "cam": [0.75, 0.00, 0.25, 0.25] },
+    { "login": "dendi",          "name": "Dendi",          "lang": "en", "cam": [0.125, 0.755, 0.17, 0.245] },
+    { "login": "singsing",       "name": "SingSing",       "lang": "en", "cam": [0.765, 0.00, 0.235, 0.22] },
+    { "login": "qojqva",         "name": "qojqva",         "lang": "en", "cam": null },
+    { "login": "gorgc",          "name": "Gorgc",          "lang": "en", "cam": [0.83, 0.22, 0.17, 0.22] },
+    { "login": "masondota2",     "name": "masondota2",     "lang": "en", "cam": [0.00, 0.75, 0.135, 0.25] },
+    { "login": "admiralbulldog", "name": "AdmiralBulldog", "lang": "en", "cam": [0.80, 0.33, 0.20, 0.27] },
+    { "login": "topson",         "name": "Topson",         "lang": "en", "cam": null }
+  ],
+  "selection": {
+    "dota2_game_id": "29595",
+    "blocked_clip_languages": ["ru"],
+    "min_clip_seconds": 8,
+    "min_views": 5,
+    "clips_per_streamer": 20,
+    "max_per_streamer_in_top": 3,
+    "pool_days": 7,
+    "fallback_days": [7, 30, 90],
+    "live_bonus": 1.5,
+    "age_decay": 1.2
+  }
+}
