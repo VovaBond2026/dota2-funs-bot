@@ -15,6 +15,7 @@ State (what was scanned, which peaks were cut) lives in state/vods.json.
 import json
 import os
 import subprocess
+import time
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -25,7 +26,10 @@ from media import DOWNLOADS, ROOT, find_ffmpeg
 STATE = os.path.join(ROOT, "state", "vods.json")
 SR = 8000                  # audio sample rate for loudness analysis
 BASELINE_S = 300           # baseline = median loudness of the surrounding 5 min
-MIN_JUMP_DB = 6.0          # how much louder than baseline a moment must be
+MIN_JUMP_DB = 5.0          # how much louder than baseline a moment must be
+CHUNK_S = 20 * 60          # audio is read in 20-min chunks; progress is saved after each
+CHUNK_TIMEOUT_S = 240      # a stuck chunk is skipped, never retried forever
+SCAN_BUDGET_S = int(os.environ.get("VOD_TIME_BUDGET_S", "600"))  # all VOD reading per run
 GAP_S = 120                # min distance between two moments
 BEFORE_S, AFTER_S = 35, 15 # cut window around the peak (the reaction comes after the play)
 MAX_SCAN_S = int(os.environ.get("VOD_MAX_SCAN_MIN", "180")) * 60   # new audio per VOD per run
@@ -70,12 +74,13 @@ def parse_duration(s):
     return p.get("h", 0) * 3600 + p.get("m", 0) * 60 + p.get("s", 0)
 
 
-def loudness(hls, start, dur):
+def loudness(hls, start, dur, timeout=CHUNK_TIMEOUT_S):
     """dB loudness per second for [start, start+dur) of an HLS audio stream."""
     raw = subprocess.run(
-        [find_ffmpeg(), "-loglevel", "error", "-ss", str(int(start)), "-i", hls,
+        [find_ffmpeg(), "-loglevel", "error", "-rw_timeout", "15000000",
+         "-ss", str(int(start)), "-i", hls,
          "-t", str(int(dur)), "-vn", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
-        capture_output=True, timeout=1800,
+        capture_output=True, timeout=timeout,
     ).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
     n = len(a) // SR
@@ -96,7 +101,9 @@ def find_peaks(db, offset, context_db=None):
     peaks = []
     for i in range(shift, len(full)):
         lo, hi = max(0, i - half), min(len(full), i + half)
-        base = np.median(full[lo:hi])
+        # floor the baseline: next to a muted / silent stretch the median is very low
+        # and any normal talking would look like a huge "jump"
+        base = max(np.median(full[lo:hi]), -48.0)
         jump = smooth[i] - base
         if jump >= MIN_JUMP_DB and smooth[i] > -35:      # ignore muted / silent parts
             peaks.append((offset + (i - shift), float(jump)))
@@ -136,6 +143,7 @@ def vod_candidates(tw, streamers, users, live, max_segments=6, per_vod=3):
     now = datetime.now(timezone.utc)
     found = []                                  # (jump, streamer, vod, t)
     video_urls = {}
+    deadline = time.monotonic() + SCAN_BUDGET_S
     for s in streamers:
         user = users.get(s["login"].lower())
         if not user:
@@ -145,12 +153,15 @@ def vod_candidates(tw, streamers, users, live, max_segments=6, per_vod=3):
         vids = tw.get("videos", [("user_id", user["id"]), ("type", "archive"),
                                  ("first", "2")])["data"]
         for v in vids:
-            _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod)
+            if time.monotonic() > deadline:
+                print("  VOD scan: time budget used, the rest waits for the next run")
+                return _cut(found, state, video_urls, max_segments)
+            _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod, deadline)
 
     return _cut(found, state, video_urls, max_segments)
 
 
-def _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod):
+def _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod, deadline):
     """Scan the not-yet-scanned audio of one recording; add its peaks to `found`."""
     created = datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     if now - created > timedelta(days=MAX_AGE_DAYS) or v.get("viewable") != "public":
@@ -170,26 +181,52 @@ def _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod):
         info = vod_info(v["url"])
         if not info["audio"] or not info["video"]:
             raise RuntimeError("no audio/video stream")
-        ranges = dota_ranges(info["chapters"], total)
-        ctx_start = max(0, start - BASELINE_S // 2)
-        context = (loudness(info["audio"], ctx_start, start - ctx_start)
-                   if start > ctx_start else None)
-        db = loudness(info["audio"], start, end - start)
     except Exception as e:  # noqa: BLE001 - one VOD must not stop the run
         print(f"  VOD {s['name']}: skipped ({type(e).__name__}: {str(e)[:120]})")
         if "subscriber-only" in str(e):
             st["scanned"] = end
         _save(state)
         return
+    ranges = dota_ranges(info["chapters"], total)
     in_dota = lambda t: any(a <= t <= b for a, b in ranges)  # noqa: E731
-    peaks = [p for p in find_peaks(db, start, context)
-             if in_dota(p[0]) and all(abs(p[0] - c) >= GAP_S for c in st["cut"])][:per_vod]
     video_urls[v["id"]] = info["video"]     # signed URL, kept in memory only
-    st["scanned"] = start + len(db)
     st["title"] = v["title"]
-    print(f"  VOD {s['name']}: scanned {start // 60}-{st['scanned'] // 60} min, "
-          f"{len(peaks)} moment(s)")
-    for t, jump in peaks:
+
+    # Newest audio first (freshest moments), in chunks; progress is saved after each
+    # chunk and a chunk that fails or hangs is skipped instead of retried forever.
+    first = start
+    peaks, pos, skipped = [], end, 0
+    while pos > first and time.monotonic() < deadline:
+        c0 = max(first, pos - CHUNK_S)
+        if not any(a < pos and b > c0 for a, b in ranges):
+            pos = c0
+            continue
+        ctx0 = max(0, c0 - BASELINE_S // 2)
+        try:
+            db = loudness(info["audio"], ctx0, pos - ctx0)
+        except Exception as e:  # noqa: BLE001
+            print(f"  VOD {s['name']}: chunk {c0 // 60}-{pos // 60} min skipped ({type(e).__name__})")
+            skipped += 1
+            pos = c0
+            continue
+        ctx_len = c0 - ctx0
+        if len(db) > ctx_len + 30:
+            peaks += find_peaks(db[ctx_len:], c0, db[:ctx_len] if ctx_len else None)
+        pos = c0
+    # The newest part (pos..end) has been looked at. If the time budget ran out,
+    # the older rest is dropped on purpose: fresh moments matter more than old ones.
+    st["scanned"] = end
+    peaks = [p for p in sorted(peaks, key=lambda p: p[1], reverse=True)
+             if in_dota(p[0]) and all(abs(p[0] - c) >= GAP_S for c in st["cut"])]
+    chosen = []
+    for p in peaks:
+        if all(abs(p[0] - q[0]) >= GAP_S for q in chosen):
+            chosen.append(p)
+        if len(chosen) == per_vod:
+            break
+    print(f"  VOD {s['name']}: looked at {pos // 60}-{end // 60} min "
+          f"({skipped} chunk(s) skipped), {len(chosen)} moment(s)")
+    for t, jump in chosen:
         found.append((jump, s, v, t))
     _save(state)
 
