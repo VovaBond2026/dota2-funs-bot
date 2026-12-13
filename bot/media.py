@@ -100,7 +100,8 @@ def split_filters(cam, font, hook_file, credit, watermark):
 
 
 def render_vertical(src, out_path, hook, credit, watermark="@dota2_funs",
-                    srt=None, max_seconds=59, cam=None, start=0.0):
+                    srt=None, max_seconds=59, cam=None, start=0.0, teaser=None):
+    """teaser = (start_s, length_s): a short piece shown first, before the clip."""
     ffmpeg = find_ffmpeg()
     font = ff_path(find_font())
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
@@ -115,7 +116,7 @@ def render_vertical(src, out_path, hook, credit, watermark="@dota2_funs",
         filters = split_filters(cam, font, hook_file, credit, watermark)
     else:
         filters = blurred_filters(font, hook_file, credit, watermark)
-    return _encode(ffmpeg, src, out_path, filters, srt, max_seconds, start)
+    return _encode(ffmpeg, src, out_path, filters, srt, max_seconds, start, teaser)
 
 
 def blurred_filters(font, hook_file, credit, watermark):
@@ -142,7 +143,39 @@ def blurred_filters(font, hook_file, credit, watermark):
     ]
 
 
-def _encode(ffmpeg, src, out_path, filters, srt, max_seconds, start=0.0):
+def _with_teaser(filters, teaser_start, teaser_len, start, dur, src):
+    """Prepend a short teaser (the most striking instant) before the clip itself.
+
+    Two trimmed inputs of the same file are joined with concat; every "[0:v]" the
+    layout filters use is fed from a split of the joined stream.
+    """
+    uses = sum(f.count("[0:v]") for f in filters)
+    labels = [f"[src{i}]" for i in range(uses)]
+    head = [
+        "[0:v]fps=30,setsar=1[t0v];[1:v]fps=30,setsar=1[t1v];"
+        "[0:a]aresample=48000[t0a];[1:a]aresample=48000[t1a];"
+        "[t0v][t0a][t1v][t1a]concat=n=2:v=1:a=1[cv][ca]",
+        f"[cv]split={uses}{''.join(labels)}",
+        "[ca]loudnorm=I=-14:TP=-1.5:LRA=11[aout]",
+    ]
+    out, i = [], 0
+    for f in filters:
+        while "[0:v]" in f:
+            f = f.replace("[0:v]", labels[i], 1)
+            i += 1
+        out.append(f)
+    inputs = ["-ss", f"{teaser_start:.2f}", "-t", f"{teaser_len:.2f}", "-i", src,
+              "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", src]
+    return head + out, inputs
+
+
+def _encode(ffmpeg, src, out_path, filters, srt, max_seconds, start=0.0, teaser=None):
+    if teaser:
+        filters, inputs = _with_teaser(filters, teaser[0], teaser[1], start, max_seconds, src)
+        audio = ["-map", "[aout]"]
+    else:
+        inputs = ["-ss", f"{start:.2f}", "-t", f"{max_seconds:.2f}", "-i", src]
+        audio = ["-map", "0:a?", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11"]
     last = "v3"
     if srt and srt.lower().endswith(".ass"):
         filters.append(f"[v3]subtitles='{ff_path(srt)}'[v4]")
@@ -156,11 +189,9 @@ def _encode(ffmpeg, src, out_path, filters, srt, max_seconds, start=0.0):
         last = "v4"
 
     cmd = [
-        ffmpeg, "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{max_seconds:.2f}",
-        "-i", src,
+        ffmpeg, "-y", "-loglevel", "error", *inputs,
         "-filter_complex", ";".join(filters),
-        "-map", f"[{last}]", "-map", "0:a?",
-        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+        "-map", f"[{last}]", *audio,
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
         "-r", "30", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
         "-movflags", "+faststart", out_path,

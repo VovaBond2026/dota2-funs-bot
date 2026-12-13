@@ -20,6 +20,7 @@ MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash",
                       "gemini-flash-lite-latest"] if m]
 PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")              # written by learn.py
 PLAYBOOK_MANUAL = os.path.join(ROOT, "config", "playbook_manual.md")  # written by people
+TRENDS = os.path.join(ROOT, "state", "trends.md")                    # written by trends.py
 
 SCHEMA = {
     "type": "OBJECT",
@@ -30,7 +31,9 @@ SCHEMA = {
         "reason": {"type": "STRING", "description": "Ukrainian, why this score"},
         "best_start": {"type": "NUMBER", "description": "seconds, where the moment starts"},
         "best_end": {"type": "NUMBER", "description": "seconds, where it ends"},
+        "peak_time": {"type": "NUMBER", "description": "seconds, the single most striking instant (the kill / fail / loudest reaction)"},
         "hook": {"type": "STRING", "description": "Ukrainian on-screen hook, max 8 words, no emoji"},
+        "seo_line": {"type": "STRING", "description": "first caption line for search: streamer + hero + what happens + 'Dota 2'"},
         "caption": {"type": "STRING", "description": "Ukrainian post caption, 1-2 short sentences + a question"},
         "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
         "subtitles_uk": {
@@ -41,7 +44,8 @@ SCHEMA = {
         },
     },
     "required": ["highlight_score", "is_dota_gameplay", "what_happens", "reason",
-                 "best_start", "best_end", "hook", "caption", "hashtags", "subtitles_uk"],
+                 "best_start", "best_end", "peak_time", "hook", "seo_line", "caption",
+                 "hashtags", "subtitles_uk"],
 }
 
 PROMPT = """You edit a Ukrainian TikTok / Instagram Reels channel @dota2_funs about Dota 2.
@@ -62,14 +66,22 @@ Watch the video and listen to it. Then:
           needs context. (Not good enough to post.)
    1-4  = menus, hero picking, waiting, just talking, nothing happens. Not Dota -> 1.
    Do not give 7+ just because the streamer is famous or talks a lot.
-2. best_start / best_end: the tight window with the moment (TikTok-friendly, 8-45s), keep
-   enough context to understand it.
+2. best_start / best_end: a SHORT window, 12-25 seconds (never more than 25). Start 1-2 s
+   before the action begins, end right after the payoff and the streamer's reaction.
+   Cut all waiting / walking / talking before it. Short clips get watched to the end.
+   peak_time: the single most striking second inside that window (the kill, the fail,
+   the loudest reaction) - it is shown as a 1.5 s teaser at the very start and used as
+   the cover.
 3. hook: the text on screen in the first second, in Ukrainian, max 8 words, no emoji.
    It must create curiosity or tension about THIS moment (not generic), e.g. a question,
    a bold claim or "дивись, що буде далі". Use the streamer's name when it helps.
-4. caption: Ukrainian post text, 1-2 short sentences that add context + one question to
+4. seo_line: the first line of the caption, written for TikTok / Instagram search:
+   streamer name + hero + what happens + "Dota 2", e.g.
+   "Topson Hoodwink соло кіл за 3 секунди | Dota 2". Ukrainian, max ~70 characters.
+   caption: Ukrainian post text, 1-2 short sentences that add context + one question to
    the viewers to get comments. Mention the streamer.
-5. hashtags: 3-6, mix of broad and specific (#dota2 #дота2 + hero / streamer / moment).
+5. hashtags: exactly 3-4 precise ones: #dota2 or #дота2, plus the hero and the streamer
+   (e.g. #dota2 #hoodwink #topson #дота2українською). No generic spam tags.
 6. subtitles_uk: for EVERY transcript segment, a natural, short Ukrainian translation
    (keep slang and emotion; if already Ukrainian, copy it with typos fixed). Never Russian.
 Write all Ukrainian text in natural modern Ukrainian.
@@ -132,7 +144,8 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
     ) or "(no speech)"
     playbook = ""
     for path, title in ((PLAYBOOK_MANUAL, "Rules from the channel owner (always follow)"),
-                        (PLAYBOOK, "What has worked on this channel so far (follow it)")):
+                        (PLAYBOOK, "What has worked on this channel so far (follow it)"),
+                        (TRENDS, "What makes Dota 2 shorts go viral right now (use as hints)")):
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 playbook += f"\n{title}:\n" + f.read()

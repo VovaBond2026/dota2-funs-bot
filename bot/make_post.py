@@ -51,6 +51,32 @@ def main():
     make_posts(args.check, args.posts, args.min_score)
 
 
+MAX_LEN_S = 25.0   # TikTok watch-through: short clips win (Topson's 13 s clip ~10x others)
+MIN_LEN_S = 10.0
+TEASER_S = 1.5
+
+
+def clip_window(a, duration):
+    """(start, end, peak) of the part to post: Gemini's window, forced to 10-25 s and
+    kept around the peak moment."""
+    start = max(0.0, float(a["best_start"]) - 0.5)
+    end = min(duration, float(a["best_end"]) + 0.5)
+    peak = a.get("peak_time")
+    peak = float(peak) if peak is not None and 0 <= float(peak) <= duration else None
+    if end - start > MAX_LEN_S:
+        if peak is not None and peak > start + MAX_LEN_S - 4:
+            # keep ~15 s before the peak and the reaction after it
+            start = max(0.0, peak - 15.0)
+        end = min(duration, start + MAX_LEN_S)
+    if end - start < MIN_LEN_S:
+        center = peak if peak is not None else (start + end) / 2
+        start = max(0.0, center - MIN_LEN_S * 0.6)
+        end = min(duration, start + MIN_LEN_S)
+    if peak is not None and not (start <= peak <= end):
+        peak = None
+    return start, end, peak
+
+
 def streamers_behind_share(streamers, window=10):
     """Names of streamers whose share of the last `window` posts is below their
     configured "share" (e.g. Topson 0.4)."""
@@ -143,31 +169,45 @@ def make_posts(check=12, posts=1, min_score=7):
         src = c.get("local_path")
         if not src or not os.path.exists(src):
             src = download_clip(c["url"], c["id"])
-        start = max(0.0, float(a["best_start"]) - 0.5)
-        end = min(float(c["duration"]), float(a["best_end"]) + 0.5)
-        if end - start < 6:
-            start, end = 0.0, float(c["duration"])
+        start, end, peak = clip_window(a, float(c["duration"]))
+        # 1.5 s teaser of the most striking instant first: the first second of the
+        # video is the action itself, then the clip plays from the start
+        teaser_len = TEASER_S if peak is not None else 0.0
+        teaser = (max(0.0, peak - TEASER_S / 2), teaser_len) if teaser_len else None
 
         subs_path = os.path.join(ROOT, "out", "tmp", f"{c['id']}.ass")
         segs = a["segments"]
         if s["lang"] == "uk":
-            karaoke_ass(shift(segs, start, end), subs_path)
+            karaoke_ass(shift(segs, start, end), subs_path, offset=teaser_len)
         else:
             uk = {t["i"]: t["text"] for t in a.get("subtitles_uk", [])}
             items = [dict(start=seg["start"], end=seg["end"], text=uk.get(i, ""))
                      for i, seg in enumerate(segs)]
-            phrases_ass(items, subs_path, start, end)
+            phrases_ass(items, subs_path, start, end, offset=teaser_len)
 
         out = os.path.join(QUEUE, f"{c['id']}.mp4")
-        render_vertical(src, out, a["hook"], credit=f"twitch.tv/{login}", srt=subs_path,
-                        cam=s.get("cam"), start=start, max_seconds=end - start)
+        try:
+            render_vertical(src, out, a["hook"], credit=f"twitch.tv/{login}", srt=subs_path,
+                            cam=s.get("cam"), start=start, max_seconds=end - start,
+                            teaser=teaser)
+        except Exception as e:  # noqa: BLE001 - never lose a good clip over the teaser
+            print(f"    teaser render failed ({type(e).__name__}), rendering without it")
+            teaser_len = 0.0
+            if s["lang"] == "uk":
+                karaoke_ass(shift(segs, start, end), subs_path)
+            else:
+                phrases_ass(items, subs_path, start, end)
+            render_vertical(src, out, a["hook"], credit=f"twitch.tv/{login}", srt=subs_path,
+                            cam=s.get("cam"), start=start, max_seconds=end - start)
         meta = {
             "clip_id": c["id"], "clip_url": c["url"], "streamer": c["streamer"],
             "twitch": f"https://twitch.tv/{login}", "video": out,
-            "hook": a["hook"], "caption": a["caption"],
-            "hashtags": ["#" + h.lstrip("#").replace(" ", "") for h in a["hashtags"]],
+            "hook": a["hook"], "caption": a["caption"], "seo_line": a.get("seo_line", ""),
+            "hashtags": ["#" + h.lstrip("#").replace(" ", "") for h in a["hashtags"]][:4],
             "score": a["highlight_score"], "what_happens": a["what_happens"],
             "reason": a["reason"], "window": [round(start, 1), round(end, 1)],
+            "length_s": round(end - start + teaser_len, 1),
+            "cover_ms": int(teaser_len * 500) if teaser_len else 1000,
             "model": a.get("_model"), "created": datetime.now(timezone.utc).isoformat(),
         }
         meta_path = os.path.join(QUEUE, f"{c['id']}.json")

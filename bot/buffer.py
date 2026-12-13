@@ -96,10 +96,18 @@ class Buffer:
                        filter: {status: [scheduled], channelIds: $ch}}) { edges { node { id } } } }"""
         return len(self.gql(q, {"org": self.org_id(), "ch": [channel_id]})["posts"]["edges"])
 
-    def create_post(self, channel, text, asset_id, now=False, draft=False, due_at=None):
+    def create_post(self, channel, text, asset_id, now=False, draft=False, due_at=None,
+                    cover_ms=1000, trial=None):
         metadata = {}
         if channel["service"].lower() == "instagram":
-            metadata["instagram"] = {"type": "reel", "shouldShareToFeed": True}
+            ig = {"type": "reel", "shouldShareToFeed": True}
+            if trial is None:
+                trial = os.environ.get("IG_TRIAL_REELS", "1") == "1"
+            if trial:
+                # Trial Reel: shown to non-followers first, shared with followers
+                # automatically if it performs (account has very few followers)
+                ig["trialReelGraduationStrategy"] = "automatic"
+            metadata["instagram"] = ig
         q = """mutation($input: CreatePostInput!) {
                  createPost(input: $input) {
                    ... on PostActionSuccess { post { id status dueAt } }
@@ -107,7 +115,7 @@ class Buffer:
         inp = {
             "text": text, "channelId": channel["id"], "schedulingType": "automatic",
             "mode": "shareNow" if now else ("customScheduled" if due_at else "addToQueue"),
-            "assets": [{"video": {"id": asset_id, "metadata": {"thumbnailOffset": 1000}}}],
+            "assets": [{"video": {"id": asset_id, "metadata": {"thumbnailOffset": int(cover_ms)}}}],
         }
         if metadata:
             inp["metadata"] = metadata
@@ -116,14 +124,22 @@ class Buffer:
         if due_at and not now:
             inp["dueAt"] = due_at
         res = self.gql(q, {"input": inp})["createPost"]
+        if "post" not in res and trial and "trial" in str(res.get("message", "")).lower():
+            # this account / API refused a trial reel: post a normal reel instead
+            print(f"    trial reel refused ({res.get('message')}), posting a normal reel")
+            return self.create_post(channel, text, asset_id, now, draft, due_at, cover_ms, False)
         if "post" not in res:
             raise RuntimeError(f"createPost on {channel['service']}: {res.get('message')}")
         return res["post"]
 
 
 def caption_text(meta):
-    tags = " ".join(meta.get("hashtags", []))
-    return f"{meta['caption']}\n\nСтрімер: {meta['twitch']}\n{tags}".strip()
+    """SEO line first (TikTok / Instagram search reads the start of the caption),
+    then the caption with its question, the streamer link and 3-4 precise tags."""
+    tags = " ".join(meta.get("hashtags", [])[:4])
+    seo = meta.get("seo_line", "").strip()
+    head = f"{seo}\n\n" if seo else ""
+    return f"{head}{meta['caption']}\n\nСтрімер: {meta['twitch']}\n{tags}".strip()
 
 
 def publish(meta_path, now=False, services=("instagram", "tiktok"), draft=False, due_at=None):
@@ -141,7 +157,8 @@ def publish(meta_path, now=False, services=("instagram", "tiktok"), draft=False,
             posted = json.load(f)
     entry = posted.setdefault(meta["clip_id"], {"meta": meta, "posts": {}})
     for c in chans:
-        post = b.create_post(c, caption_text(meta), asset, now=now, draft=draft, due_at=due_at)
+        post = b.create_post(c, caption_text(meta), asset, now=now, draft=draft, due_at=due_at,
+                             cover_ms=meta.get("cover_ms", 1000))
         entry["posts"][c["service"].lower()] = {"post_id": post["id"], "channel_id": c["id"],
                                                 "status": post["status"], "due": post.get("dueAt")}
         print(f"{c['service']}: {post['status']} {post.get('dueAt') or ''} (post {post['id']})")

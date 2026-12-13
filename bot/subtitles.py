@@ -82,8 +82,9 @@ def _chunks(words):
         yield chunk
 
 
-def karaoke_ass(segments, out_path):
-    """Original speech, current word highlighted in yellow."""
+def karaoke_ass(segments, out_path, offset=0.0):
+    """Original speech, current word highlighted in yellow. `offset` delays all
+    captions (e.g. by the length of a teaser shown before the clip)."""
     lines = [_header()]
     words = [w for s in segments for w in s["words"]]
     for chunk in _chunks(words):
@@ -93,12 +94,13 @@ def karaoke_ass(segments, out_path):
             for j, x in enumerate(chunk):
                 t = _esc(x["word"])
                 parts.append("{\\c&H00E5FF&}" + t + "{\\c&HFFFFFF&}" if j == i else t)
-            lines.append(f"Dialogue: 0,{_ts(w['start'])},{_ts(end)},Cap,,0,0,0,,{' '.join(parts)}\n")
+            lines.append(f"Dialogue: 0,{_ts(w['start'] + offset)},{_ts(end + offset)},"
+                         f"Cap,,0,0,0,,{' '.join(parts)}\n")
     _write(out_path, lines)
     return out_path
 
 
-def phrases_ass(items, out_path, start=0.0, end=None):
+def phrases_ass(items, out_path, start=0.0, end=None, offset=0.0):
     """items: [{start, end, text}] (e.g. translated segments). Split into short chunks.
 
     Chunks are timed on the original timeline first and only then cut to the
@@ -122,7 +124,7 @@ def phrases_ass(items, out_path, start=0.0, end=None):
             a, b = it["start"] + k * dur, it["start"] + (k + 1) * dur
             if b <= start or a >= end:
                 continue
-            a, b = max(a, start) - start, min(b, end) - start
+            a, b = max(a, start) - start + offset, min(b, end) - start + offset
             lines.append(f"Dialogue: 0,{_ts(a)},{_ts(b)},Cap,,0,0,0,,{_esc(' '.join(g))}\n")
     _write(out_path, lines)
     return out_path

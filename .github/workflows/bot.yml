@@ -31,6 +31,7 @@ jobs:
       ONE_OFF_AT: ${{ vars.ONE_OFF_AT || '' }}
       CHECK: ${{ vars.CHECK || '8' }}
       VOD_SEGMENTS: ${{ vars.VOD_SEGMENTS || '8' }}
+      IG_TRIAL_REELS: ${{ vars.IG_TRIAL_REELS || '1' }}
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v5
@@ -42,6 +43,10 @@ jobs:
       - name: Learn from published videos (metrics -> weights -> playbook)
         continue-on-error: true
         run: python bot/learn.py
+
+      - name: Trend research (refreshes itself once a week)
+        continue-on-error: true
+        run: python bot/trends.py
 
       - name: Is a new video needed?
         id: pre
