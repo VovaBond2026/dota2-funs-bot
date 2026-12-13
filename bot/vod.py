@@ -1,0 +1,220 @@
+"""Find highlight moments in full stream recordings (VODs) by sound.
+
+Viewer-made clips are rare for English / Ukrainian Dota streams, so the bot also
+cuts its own moments:
+  1. take the newest VOD of each streamer (a live stream's VOD grows while live);
+  2. read only its audio track straight from Twitch (HLS, no full download) for the
+     part not scanned yet;
+  3. find "excitement peaks": seconds much louder than the streamer's own recent
+     baseline (shouting, laughing, rage, hype);
+  4. cut ~50 s of video around each top peak -> a candidate that goes through the
+     normal Gemini judging / rendering path.
+State (what was scanned, which peaks were cut) lives in state/vods.json.
+"""
+
+import json
+import os
+import subprocess
+import sys
+from datetime import datetime, timedelta, timezone
+
+import numpy as np
+
+from media import DOWNLOADS, ROOT, find_ffmpeg
+
+STATE = os.path.join(ROOT, "state", "vods.json")
+SR = 8000                  # audio sample rate for loudness analysis
+BASELINE_S = 300           # baseline = median loudness of the surrounding 5 min
+MIN_JUMP_DB = 8.0          # how much louder than baseline a moment must be
+GAP_S = 120                # min distance between two moments
+BEFORE_S, AFTER_S = 35, 15 # cut window around the peak (the reaction comes after the play)
+MAX_SCAN_S = int(os.environ.get("VOD_MAX_SCAN_MIN", "180")) * 60   # new audio per VOD per run
+MAX_AGE_DAYS = 3           # ignore older recordings
+EDGE_S = 60                # keep away from the live edge (segments still being written)
+
+
+def _yt_url(page_url, fmt):
+    out = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-g",
+                          "-f", fmt, page_url], capture_output=True, text=True, timeout=120)
+    if out.returncode != 0 or not out.stdout.strip():
+        raise RuntimeError(f"yt-dlp: {out.stderr.strip()[:200]}")
+    return out.stdout.strip().splitlines()[0]
+
+
+def vod_info(page_url):
+    """yt-dlp metadata: stream URLs by format id + game chapters [(start, end, game)]."""
+    out = subprocess.run([sys.executable, "-m", "yt_dlp", "-q", "--no-warnings", "-J", page_url],
+                         capture_output=True, text=True, timeout=180)
+    if out.returncode != 0:
+        raise RuntimeError(f"yt-dlp: {out.stderr.strip()[:200]}")
+    info = json.loads(out.stdout)
+    urls = {f["format_id"]: f["url"] for f in info.get("formats", []) if f.get("url")}
+    best = max((f for f in info.get("formats", []) if f.get("height") and f["height"] <= 1080),
+               key=lambda f: (f["height"], f.get("fps") or 0), default=None)
+    chapters = [(c["start_time"], c["end_time"], c.get("title", ""))
+                for c in info.get("chapters") or []]
+    return {"audio": urls.get("Audio_Only"), "video": best["url"] if best else None,
+            "chapters": chapters}
+
+
+def dota_ranges(chapters, total):
+    """Time ranges where the game was Dota 2 (whole VOD if Twitch gave no chapters)."""
+    if not chapters:
+        return [(0, total)]
+    return [(a, b) for a, b, title in chapters if "dota" in title.lower()]
+
+
+def parse_duration(s):
+    import re
+    p = dict((u, int(v)) for v, u in re.findall(r"(\d+)([hms])", s))
+    return p.get("h", 0) * 3600 + p.get("m", 0) * 60 + p.get("s", 0)
+
+
+def loudness(hls, start, dur):
+    """dB loudness per second for [start, start+dur) of an HLS audio stream."""
+    raw = subprocess.run(
+        [find_ffmpeg(), "-loglevel", "error", "-ss", str(int(start)), "-i", hls,
+         "-t", str(int(dur)), "-vn", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+        capture_output=True, timeout=1800,
+    ).stdout
+    a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    n = len(a) // SR
+    if n == 0:
+        return np.zeros(0)
+    rms = np.sqrt(np.mean(a[: n * SR].reshape(n, SR) ** 2, axis=1) + 1e-10)
+    return 20 * np.log10(rms)
+
+
+def find_peaks(db, offset, context_db=None):
+    """Return [(time_s, jump_db)] of moments much louder than their local baseline."""
+    if len(db) < 30:
+        return []
+    full = np.concatenate([context_db, db]) if context_db is not None else db
+    shift = len(full) - len(db)
+    smooth = np.convolve(full, np.ones(3) / 3, mode="same")
+    half = BASELINE_S // 2
+    peaks = []
+    for i in range(shift, len(full)):
+        lo, hi = max(0, i - half), min(len(full), i + half)
+        base = np.median(full[lo:hi])
+        jump = smooth[i] - base
+        if jump >= MIN_JUMP_DB and smooth[i] > -35:      # ignore muted / silent parts
+            peaks.append((offset + (i - shift), float(jump)))
+    # keep the strongest peak in every GAP_S window
+    peaks.sort(key=lambda p: p[1], reverse=True)
+    chosen = []
+    for t, j in peaks:
+        if all(abs(t - c[0]) >= GAP_S for c in chosen):
+            chosen.append((t, j))
+    return chosen
+
+
+def cut_segment(video_hls, start, dur, out):
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    subprocess.run([find_ffmpeg(), "-y", "-loglevel", "error", "-ss", str(int(start)),
+                    "-i", video_hls, "-t", str(int(dur)), "-c", "copy",
+                    "-bsf:a", "aac_adtstoasc", out], check=True, timeout=600)
+    return out
+
+
+def _load():
+    if os.path.exists(STATE):
+        with open(STATE, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def _save(state):
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    with open(STATE, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=1)
+
+
+def vod_candidates(tw, streamers, users, live, max_segments=6, per_vod=3):
+    """Scan new audio of each streamer's newest VOD and cut the best moments."""
+    state = _load()
+    now = datetime.now(timezone.utc)
+    found = []                                  # (jump, streamer, vod, t)
+    video_urls = {}
+    for s in streamers:
+        user = users.get(s["login"].lower())
+        if not user:
+            continue
+        vids = tw.get("videos", [("user_id", user["id"]), ("type", "archive"),
+                                 ("first", "1")])["data"]
+        if not vids:
+            continue
+        v = vids[0]
+        created = datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        if now - created > timedelta(days=MAX_AGE_DAYS) or v.get("viewable") != "public":
+            continue
+        stream = live.get(user["id"])
+        if stream and stream.get("game_name") and "dota" not in stream["game_name"].lower():
+            print(f"  VOD {s['name']}: live in {stream['game_name']!r}, skipped")
+            continue
+        total = parse_duration(v["duration"])
+        st = state.setdefault(v["id"], {"streamer": s["name"], "scanned": 0, "cut": []})
+        end = total - EDGE_S
+        start = max(st["scanned"], end - MAX_SCAN_S)
+        if end - start < 120:
+            continue
+        try:
+            info = vod_info(v["url"])
+            if not info["audio"] or not info["video"]:
+                raise RuntimeError("no audio/video stream")
+            ranges = dota_ranges(info["chapters"], total)
+            ctx_start = max(0, start - BASELINE_S // 2)
+            context = (loudness(info["audio"], ctx_start, start - ctx_start)
+                       if start > ctx_start else None)
+            db = loudness(info["audio"], start, end - start)
+        except Exception as e:  # noqa: BLE001 - one VOD must not stop the run
+            print(f"  VOD {s['name']}: skipped ({type(e).__name__}: {str(e)[:120]})")
+            st["scanned"] = end if "subscriber-only" in str(e) else st["scanned"]
+            _save(state)
+            continue
+        in_dota = lambda t: any(a <= t <= b for a, b in ranges)  # noqa: E731
+        peaks = [p for p in find_peaks(db, start, context)
+                 if in_dota(p[0]) and all(abs(p[0] - c) >= GAP_S for c in st["cut"])][:per_vod]
+        video_urls[v["id"]] = info["video"]     # signed URL, kept in memory only
+        st["scanned"] = start + len(db)
+        st["title"] = v["title"]
+        print(f"  VOD {s['name']}: scanned {start // 60}-{st['scanned'] // 60} min, "
+              f"{len(peaks)} moment(s)")
+        for t, jump in peaks:
+            found.append((jump, s, v, t))
+        _save(state)
+
+    # strongest first, but spread over streamers (one loud streamer / ad break
+    # must not take every slot)
+    found.sort(key=lambda x: x[0], reverse=True)
+    picked, per = [], {}
+    for item in found:
+        name = item[1]["name"]
+        if per.get(name, 0) >= max(1, max_segments // 4):
+            continue
+        per[name] = per.get(name, 0) + 1
+        picked.append(item)
+        if len(picked) == max_segments:
+            break
+    candidates = []
+    for jump, s, v, t in picked:
+        seg_start = max(0, t - BEFORE_S)
+        cid = f"vod{v['id']}-{int(seg_start)}"
+        path = os.path.join(DOWNLOADS, f"{cid}.mp4")
+        try:
+            cut_segment(video_urls[v["id"]], seg_start, BEFORE_S + AFTER_S, path)
+        except Exception as e:  # noqa: BLE001
+            print(f"  cut failed for {s['name']} @{int(t)}s: {e}")
+            continue
+        state[v["id"]]["cut"].append(int(t))
+        h, rem = divmod(int(seg_start), 3600)
+        m, sec = divmod(rem, 60)
+        candidates.append({
+            "id": cid, "streamer": s["name"], "streamer_lang": s["lang"],
+            "source": "stream recording", "title": v["title"], "views": 0,
+            "duration": float(BEFORE_S + AFTER_S), "created_at": v["created_at"],
+            "url": f"{v['url']}?t={h}h{m}m{sec}s", "login": s["login"],
+            "language": s["lang"], "score": round(jump, 1), "local_path": path,
+        })
+    _save(state)
+    return candidates

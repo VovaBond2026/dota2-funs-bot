@@ -16,7 +16,8 @@ from media import ROOT, find_ffmpeg
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash",
-                      "gemini-flash-latest", "gemini-3.5-flash-lite"] if m]
+                      "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash-lite",
+                      "gemini-flash-lite-latest"] if m]
 PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")
 
 SCHEMA = {
@@ -156,9 +157,11 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
                 return result
             except urllib.error.HTTPError as e:
                 last_err = f"{model}: HTTP {e.code} {e.read()[:300]!r}"
-                print(f"    Gemini {last_err[:160]}")
-                if e.code in (429, 500, 503):
-                    time.sleep(10 * (attempt + 1))
+                print(f"    Gemini {last_err[:100]}")
+                if e.code == 503:      # overloaded: try the next model quickly
+                    break
+                if e.code in (429, 500):
+                    time.sleep(15 * (attempt + 1))
                     continue
                 break
             except (KeyError, IndexError, json.JSONDecodeError) as e:

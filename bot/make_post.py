@@ -51,6 +51,16 @@ def main():
     make_posts(args.check, args.posts, args.min_score)
 
 
+def scan_vods(streamers, max_segments):
+    from twitch import Twitch
+    from vod import vod_candidates
+    tw = Twitch(os.environ.get("TWITCH_CLIENT_ID"), os.environ.get("TWITCH_CLIENT_SECRET"))
+    lst = list(streamers.values())
+    users = tw.users([s["login"] for s in lst])
+    live = tw.live_streams([u["id"] for u in users.values()])
+    return vod_candidates(tw, lst, users, live, max_segments=max_segments)
+
+
 def make_posts(check=12, posts=1, min_score=7):
     """Render up to `posts` videos; return the list of their .json metadata paths."""
     made = []
@@ -58,8 +68,18 @@ def make_posts(check=12, posts=1, min_score=7):
         streamers = {s["name"]: s for s in json.load(f)["streamers"]}
     analyzed = load_json(ANALYZED, {})
 
-    report, candidates = collect(check)
-    print(f"{len(candidates)} fresh candidates")
+    # 1) moments the bot finds itself in the newest stream recordings (by sound)
+    vod_cands = []
+    if os.environ.get("VOD_SCAN", "1") == "1":
+        try:
+            vod_cands = scan_vods(streamers, int(os.environ.get("VOD_SEGMENTS", "6")))
+        except Exception as e:  # noqa: BLE001 - fall back to viewer clips only
+            print(f"VOD scan failed: {type(e).__name__}: {str(e)[:200]}")
+    # 2) clips made by viewers on Twitch
+    report, clip_cands = collect(check)
+    used = load_used()
+    candidates = [c for c in vod_cands if c["id"] not in used] + clip_cands
+    print(f"{len(vod_cands)} moments from stream recordings + {len(clip_cands)} viewer clips")
 
     scored = []
     for c in candidates:
@@ -69,7 +89,7 @@ def make_posts(check=12, posts=1, min_score=7):
         else:
             print(f"- analysing [{c['streamer']}] {c['title'][:50]!r} ({c['views']} views)")
             try:
-                src = download_clip(c["url"], c["id"])
+                src = c.get("local_path") or download_clip(c["url"], c["id"])
                 segs, lang = transcribe(src, lang=s["lang"])
                 a = analyze_clip(src, c["streamer"], s["lang"], c["title"], c["duration"], segs)
             except Exception as e:  # one broken clip must not stop the whole run
@@ -93,7 +113,9 @@ def make_posts(check=12, posts=1, min_score=7):
     for _, _, c, a in scored[:posts]:
         s = streamers[c["streamer"]]
         login = s["login"]
-        src = download_clip(c["url"], c["id"])
+        src = c.get("local_path")
+        if not src or not os.path.exists(src):
+            src = download_clip(c["url"], c["id"])
         start = max(0.0, float(a["best_start"]) - 0.5)
         end = min(float(c["duration"]), float(a["best_end"]) + 0.5)
         if end - start < 6:
