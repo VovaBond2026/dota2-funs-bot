@@ -145,14 +145,30 @@
       "tiktok": {
         "post_id": "6b1f05bc409ff95798919891",
         "channel_id": "6b1df6065ead0a865db3f789",
-        "status": "sending",
-        "due": "2026-12-13T20:53:16.846Z"
+        "status": "sent",
+        "due": "2026-12-13T20:53:16.846Z",
+        "sent_at": "2026-12-13T20:53:59.425Z",
+        "link": "https://tiktok.com/@dota2_funs/video/7718894568900529429",
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_at": "2026-12-13T20:54:20.170002+00:00"
       },
       "instagram": {
         "post_id": "6b1f05c74e5641fbcce53c2f",
         "channel_id": "6b1df5755ead0a865db3f31f",
         "status": "sending",
-        "due": "2026-12-13T20:53:27.241Z"
+        "due": "2026-12-13T20:53:27.241Z",
+        "sent_at": null,
+        "link": null,
+        "metrics_at": "2026-12-13T20:54:20.170002+00:00"
       }
     }
   },
@@ -188,13 +204,70 @@
         "post_id": "6b1f05d44e5641fbcce54013",
         "channel_id": "6b1df6065ead0a865db3f789",
         "status": "sending",
-        "due": "2026-12-13T20:53:40.803Z"
+        "due": "2026-12-13T20:53:40.803Z",
+        "sent_at": null,
+        "link": null,
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_at": "2026-12-13T20:54:20.170002+00:00"
       },
       "instagram": {
         "post_id": "6b1f05df57640054289df9e4",
         "channel_id": "6b1df5755ead0a865db3f31f",
         "status": "sending",
-        "due": "2026-12-13T20:53:51.238Z"
+        "due": "2026-12-13T20:53:51.238Z",
+        "sent_at": null,
+        "link": null,
+        "metrics_at": "2026-12-13T20:54:20.170002+00:00"
+      }
+    }
+  },
+  "AnimatedWittyPineappleTooSpicy-nKk-MsUwaycPDXjn": {
+    "meta": {
+      "clip_id": "AnimatedWittyPineappleTooSpicy-nKk-MsUwaycPDXjn",
+      "clip_url": "https://www.twitch.tv/ghostik/clip/AnimatedWittyPineappleTooSpicy-nKk-MsUwaycPDXjn",
+      "streamer": "Ghostik",
+      "twitch": "https://twitch.tv/ghostik",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/AnimatedWittyPineappleTooSpicy-nKk-MsUwaycPDXjn.mp4",
+      "hook": "Ghostik оцінив новий донат",
+      "caption": "Глядачі на стрімах Гостіка як завжди вміють здивувати своїми донатами. А ви часто надсилаєте кумедні донати стрімерам?",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#ghostik",
+        "#дота2українською",
+        "#дотамеми"
+      ],
+      "score": 6,
+      "what_happens": "Глядач надіслав Гостіку чудернацький донат про нового героя, на що стрімер відреагував засудженням про всяк випадок.",
+      "reason": "Забавна озвучка донату та класична реакція стрімера, проте це просто розмова без яскравого ігрового моменту.",
+      "window": [
+        0.0,
+        31.3
+      ],
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-13T20:59:50.237946+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1f0748409ff9579891e34c",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-13T21:50:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1f0748409ff9579891e34d",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-13T21:50:00.000Z"
       }
     }
   }
