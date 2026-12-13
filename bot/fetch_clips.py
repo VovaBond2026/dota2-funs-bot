@@ -87,7 +87,10 @@ def score(clip, source, sel, now):
     return s
 
 
-def collect(top):
+PRIORITY_EXTRA = 8   # how many clips of a prioritised streamer are checked per run
+
+
+def collect(top, priority=None):
     load_dotenv(os.path.join(ROOT, ".env"))
     with open(CONFIG, encoding="utf-8") as f:
         cfg = json.load(f)
@@ -116,7 +119,8 @@ def collect(top):
         # Also look at the week's most-watched clips: a great moment from 3 days ago
         # beats a boring one from an hour ago. Fresher clips still score higher.
         seen = {c["id"] for c in clips}
-        week = tw.clips(user["id"], iso(now - timedelta(days=sel.get("pool_days", 7))),
+        days = s.get("pool_days", sel.get("pool_days", 7))
+        week = tw.clips(user["id"], iso(now - timedelta(days=days)),
                         iso(now), first=sel["clips_per_streamer"])
         clips = [(source, c) for c in clips] + [("this week", c) for c in week
                                                  if c["id"] not in seen]
@@ -147,14 +151,18 @@ def collect(top):
         report.append((s["name"], source, kept))
 
     candidates.sort(key=lambda c: c["score"], reverse=True)
-    picked, per_streamer = [], {}
+    priority = set(priority or [])
+    # prioritised streamers (below their target share) first, with a bigger cap
+    first = [c for c in candidates if c["streamer"] in priority][:PRIORITY_EXTRA]
+    picked, per_streamer = list(first), {}
+    taken = {c["id"] for c in first}
     cap = sel.get("max_per_streamer_in_top", 2)
     for c in candidates:
-        if per_streamer.get(c["streamer"], 0) >= cap:
+        if c["id"] in taken or per_streamer.get(c["streamer"], 0) >= cap:
             continue
         per_streamer[c["streamer"]] = per_streamer.get(c["streamer"], 0) + 1
         picked.append(c)
-        if len(picked) == top:
+        if len(picked) >= top + len(first):
             break
     return report, picked
 

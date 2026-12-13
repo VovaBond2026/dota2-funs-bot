@@ -18,7 +18,8 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateC
 MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash",
                       "gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash-lite",
                       "gemini-flash-lite-latest"] if m]
-PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")
+PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")              # written by learn.py
+PLAYBOOK_MANUAL = os.path.join(ROOT, "config", "playbook_manual.md")  # written by people
 
 SCHEMA = {
     "type": "OBJECT",
@@ -130,9 +131,11 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
         f"{i}: {s['start']:.1f}-{s['end']:.1f}: {s['text']}" for i, s in enumerate(segments)
     ) or "(no speech)"
     playbook = ""
-    if os.path.exists(PLAYBOOK):
-        with open(PLAYBOOK, encoding="utf-8") as f:
-            playbook = "\nWhat has worked on this channel so far (follow it):\n" + f.read()
+    for path, title in ((PLAYBOOK_MANUAL, "Rules from the channel owner (always follow)"),
+                        (PLAYBOOK, "What has worked on this channel so far (follow it)")):
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                playbook += f"\n{title}:\n" + f.read()
 
     prompt = PROMPT.format(streamer=streamer, lang_name={"uk": "Ukrainian"}.get(lang, "English"),
                            title=title, duration=duration, transcript=transcript,

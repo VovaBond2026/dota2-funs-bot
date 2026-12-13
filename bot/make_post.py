@@ -51,6 +51,25 @@ def main():
     make_posts(args.check, args.posts, args.min_score)
 
 
+def streamers_behind_share(streamers, window=10):
+    """Names of streamers whose share of the last `window` posts is below their
+    configured "share" (e.g. Topson 0.4)."""
+    targets = {n: s["share"] for n, s in streamers.items() if s.get("share")}
+    if not targets:
+        return []
+    posted = load_json(os.path.join(ROOT, "state", "posted.json"), {})
+    recent = sorted((e["meta"] for e in posted.values() if e.get("meta")),
+                    key=lambda m: m.get("created", ""))[-window:]
+    behind = []
+    for name, target in targets.items():
+        mine = sum(1 for m in recent if m.get("streamer") == name)
+        share = mine / len(recent) if recent else 0
+        print(f"{name}: {mine}/{len(recent)} recent posts ({share:.0%}), target {target:.0%}")
+        if share < target:
+            behind.append(name)
+    return behind
+
+
 def scan_vods(streamers, max_segments):
     from twitch import Twitch
     from vod import vod_candidates
@@ -75,8 +94,13 @@ def make_posts(check=12, posts=1, min_score=7):
             vod_cands = scan_vods(streamers, int(os.environ.get("VOD_SEGMENTS", "6")))
         except Exception as e:  # noqa: BLE001 - fall back to viewer clips only
             print(f"VOD scan failed: {type(e).__name__}: {str(e)[:200]}")
+    # streamers below their target share of recent posts (e.g. Topson 40%) get
+    # priority: more of their clips are checked and they win the pick
+    behind = streamers_behind_share(streamers)
+    if behind:
+        print("below target share, prioritised:", ", ".join(behind))
     # 2) clips made by viewers on Twitch
-    report, clip_cands = collect(check)
+    report, clip_cands = collect(check, priority=behind)
     used = load_used()
     candidates = [c for c in vod_cands if c["id"] not in used] + clip_cands
     print(f"{len(vod_cands)} moments from stream recordings + {len(clip_cands)} viewer clips")
@@ -100,10 +124,13 @@ def make_posts(check=12, posts=1, min_score=7):
             analyzed[c["id"]] = a
             save_json(ANALYZED, analyzed)
         print(f"    score {a['highlight_score']}/10 - {a['what_happens']}")
-        if a["is_dota_gameplay"] and a["highlight_score"] >= min_score:
-            scored.append((a["highlight_score"], c["score"], c, a))
+        prio = c["streamer"] in behind
+        # a prioritised streamer's clip may be one point below the bar
+        if a["is_dota_gameplay"] and a["highlight_score"] >= min_score - (1 if prio else 0):
+            scored.append((1 if prio else 0, a["highlight_score"], c["score"], c, a))
 
-    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    scored.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    scored = [x[1:] for x in scored]
     if not scored:
         print("No clip is good enough right now. Try again later.")
         return made

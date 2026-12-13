@@ -164,7 +164,8 @@ def vod_candidates(tw, streamers, users, live, max_segments=6, per_vod=3):
 def _scan_vod(v, s, user, live, state, now, found, video_urls, per_vod, deadline):
     """Scan the not-yet-scanned audio of one recording; add its peaks to `found`."""
     created = datetime.strptime(v["created_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-    if now - created > timedelta(days=MAX_AGE_DAYS) or v.get("viewable") != "public":
+    max_age = s.get("vod_max_age_days", MAX_AGE_DAYS)
+    if now - created > timedelta(days=max_age) or v.get("viewable") != "public":
         return
     stream = live.get(user["id"])
     is_live_vod = stream and stream.get("started_at", "")[:13] <= v["created_at"][:13]
