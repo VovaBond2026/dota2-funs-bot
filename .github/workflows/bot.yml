@@ -35,6 +35,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Learn from published videos (metrics -> weights -> playbook)
+        continue-on-error: true
+        run: python bot/learn.py
+
       - name: Is a new video needed?
         id: pre
         run: python bot/run_cycle.py --precheck
@@ -60,12 +64,13 @@ jobs:
         if: steps.pre.outputs.need == '1'
         run: python bot/run_cycle.py
 
-      - name: Save bot memory (used clips, analyses, posts)
-        if: always() && steps.pre.outputs.need == '1'
+      - name: Save bot memory (used clips, analyses, posts, metrics, playbook)
+        if: always()
         run: |
           git config user.name "dota2-funs-bot"
           git config user.email "dota2-funs-bot@users.noreply.github.com"
           git add state/
-          git diff --cached --quiet || git commit -m "bot: update state [skip ci]"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "bot: update state [skip ci]"
           git pull --rebase --autostash -q || true
           git push -q

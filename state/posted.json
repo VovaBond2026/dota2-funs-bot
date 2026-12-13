@@ -30,14 +30,30 @@
       "tiktok": {
         "post_id": "6b1e033c4e5641fbcc97de1a",
         "channel_id": "6b1df6065ead0a865db3f789",
-        "status": "scheduled",
-        "due": "2026-12-13T07:22:00.000Z"
+        "status": "sent",
+        "due": "2026-12-13T07:22:00.000Z",
+        "sent_at": "2026-12-13T02:41:57.173Z",
+        "link": "https://tiktok.com/@dota2_funs/video/7718612915741330689",
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_at": "2026-12-13T02:44:56.341079+00:00"
       },
       "instagram": {
         "post_id": "6b1e033ccc218f1d977c8a80",
         "channel_id": "6b1df5755ead0a865db3f31f",
-        "status": "scheduled",
-        "due": "2026-12-13T04:15:00.000Z"
+        "status": "sent",
+        "due": "2026-12-13T04:15:00.000Z",
+        "sent_at": "2026-12-13T02:41:13.961Z",
+        "link": "https://www.instagram.com/reel/Dg30-JTpaKE/",
+        "metrics_at": "2026-12-13T02:44:56.341079+00:00"
       }
     }
   },
@@ -71,14 +87,30 @@
       "tiktok": {
         "post_id": "6b1e03454e5641fbcc97df77",
         "channel_id": "6b1df6065ead0a865db3f789",
-        "status": "scheduled",
-        "due": "2026-12-13T10:22:00.000Z"
+        "status": "sent",
+        "due": "2026-12-13T10:22:00.000Z",
+        "sent_at": "2026-12-13T02:40:57.569Z",
+        "link": "https://tiktok.com/@dota2_funs/video/7718612917578452242",
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_at": "2026-12-13T02:44:56.341079+00:00"
       },
       "instagram": {
         "post_id": "6b1e034574fb13340928bd7f",
         "channel_id": "6b1df5755ead0a865db3f31f",
-        "status": "scheduled",
-        "due": "2026-12-13T11:54:00.000Z"
+        "status": "sent",
+        "due": "2026-12-13T11:54:00.000Z",
+        "sent_at": "2026-12-13T02:43:13.180Z",
+        "link": "https://www.instagram.com/reel/Dg31C5kvq5T/",
+        "metrics_at": "2026-12-13T02:44:56.341079+00:00"
       }
     }
   }

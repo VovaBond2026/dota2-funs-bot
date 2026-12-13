@@ -93,6 +93,29 @@ def _call(model, body, key):
         return json.load(r)
 
 
+def generate_text(prompt, temperature=0.4):
+    """Plain text answer from Gemini (no video)."""
+    key = os.environ.get("GEMINI_API_KEY")
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": temperature}}
+    last_err = None
+    for model in MODELS:
+        for attempt in range(3):
+            try:
+                data = _call(model, body, key)
+                return data["candidates"][0]["content"]["parts"][0]["text"].strip()
+            except urllib.error.HTTPError as e:
+                last_err = f"{model}: HTTP {e.code}"
+                if e.code in (429, 500, 503):
+                    time.sleep(10 * (attempt + 1))
+                    continue
+                break
+            except (KeyError, IndexError) as e:
+                last_err = f"{model}: bad response {e}"
+                break
+    raise RuntimeError(f"Gemini failed: {last_err}")
+
+
 def analyze_clip(src, streamer, lang, title, duration, segments):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:

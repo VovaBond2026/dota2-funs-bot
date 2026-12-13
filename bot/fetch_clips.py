@@ -99,6 +99,13 @@ def collect(top):
     users = tw.users([s["login"] for s in cfg["streamers"]])
     live = tw.live_streams([u["id"] for u in users.values()])
 
+    # learned from the channel's results by learn.py (1.0 = average streamer)
+    weights_path = os.path.join(ROOT, "state", "streamer_weights.json")
+    weights = {}
+    if os.path.exists(weights_path):
+        with open(weights_path, encoding="utf-8") as f:
+            weights = json.load(f)
+
     candidates, report = [], []
     for s in cfg["streamers"]:
         user = users.get(s["login"].lower())
@@ -134,7 +141,7 @@ def collect(top):
                 "created_at": c["created_at"],
                 "url": c["url"],
                 "language": c.get("language"),
-                "score": round(score(c, src_label, sel, now), 2),
+                "score": round(score(c, src_label, sel, now) * weights.get(s["name"], 1.0), 2),
             })
             kept += 1
         report.append((s["name"], source, kept))
