@@ -145,7 +145,7 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
     playbook = ""
     for path, title in ((PLAYBOOK_MANUAL, "Rules from the channel owner (always follow)"),
                         (PLAYBOOK, "What has worked on this channel so far (follow it)"),
-                        (TRENDS, "What makes Dota 2 shorts go viral right now (use as hints)")):
+                        (TRENDS, "What makes Dota 2 shorts go viral right now (follow it)")):
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 playbook += f"\n{title}:\n" + f.read()
