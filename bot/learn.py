@@ -32,12 +32,16 @@ LEARN_META = os.path.join(STATE, "learn_meta.json")
 LOG = os.path.join(STATE, "learning_log.md")
 KYIV = timezone(timedelta(hours=2))
 
-REFRESH_HOURS = 6        # re-read metrics at most this often per post
+# Buffer refreshes metrics on its own, about once a day per channel, and the first
+# numbers can arrive ~20 h after posting. A long throttle here could read zeros just
+# before that refresh and then sit on them for hours, so re-read every hour (cheap:
+# one small query per post).
+REFRESH_HOURS = 1        # re-read metrics at most this often per post
 TRACK_DAYS = 30          # Buffer stops refreshing metrics after ~30 days
 MIN_POSTS = 3            # posts with views needed before writing a playbook
 
 Q_POST = """query($id: PostId!) { post(input: {id: $id}) {
-              status sentAt externalLink metrics { type value } } }"""
+              status sentAt externalLink metricsUpdatedAt metrics { type value } } }"""
 
 
 def load(path, default):
@@ -57,7 +61,7 @@ def parse(ts):
     return datetime.fromisoformat(ts.replace("Z", "+00:00"))
 
 
-def refresh_metrics(posted, now):
+def refresh_metrics(posted, now, force=False):
     b = Buffer(os.environ.get("BUFFER_API_KEY"))
     changed = 0
     for entry in posted.values():
@@ -66,7 +70,7 @@ def refresh_metrics(posted, now):
             if sent and now - parse(sent) > timedelta(days=TRACK_DAYS):
                 continue
             last = p.get("metrics_at")
-            if last and now - parse(last) < timedelta(hours=REFRESH_HOURS):
+            if not force and last and now - parse(last) < timedelta(hours=REFRESH_HOURS):
                 continue
             try:
                 post = b.gql(Q_POST, {"id": p["post_id"]})["post"]
@@ -78,6 +82,8 @@ def refresh_metrics(posted, now):
             p["link"] = post.get("externalLink") or p.get("link")
             if post.get("metrics"):
                 p["metrics"] = {m["type"]: m["value"] for m in post["metrics"]}
+            # when Buffer itself last pulled numbers from TikTok / Instagram
+            p["metrics_src_at"] = post.get("metricsUpdatedAt") or p.get("metrics_src_at")
             p["metrics_at"] = now.isoformat()
             changed += 1
     return changed
@@ -169,7 +175,7 @@ def main():
     if not posted:
         print("No posts yet.")
         return
-    changed = refresh_metrics(posted, now)
+    changed = refresh_metrics(posted, now, force="--force" in sys.argv)
     save(POSTED, posted)
     data = rows(posted)
     with_views = [r for r in data if r["total"]["views"] > 0]
