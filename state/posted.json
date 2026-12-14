@@ -446,13 +446,31 @@
         "post_id": "6b1f7261cc218f1d97e83425",
         "channel_id": "6b1df6065ead0a865db3f789",
         "status": "scheduled",
-        "due": "2026-12-14T11:53:00.000Z"
+        "due": "2026-12-14T11:53:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_src_at": "2026-12-14T04:36:49.138Z",
+        "metrics_at": "2026-12-14T05:01:27.823726+00:00"
       },
       "instagram": {
         "post_id": "6b1f72614e5641fbcc032168",
         "channel_id": "6b1df5755ead0a865db3f31f",
         "status": "scheduled",
-        "due": "2026-12-14T12:30:00.000Z"
+        "due": "2026-12-14T12:30:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics_src_at": "2026-12-14T04:36:49.426Z",
+        "metrics_at": "2026-12-14T05:01:27.823726+00:00"
       }
     }
   }
