@@ -1,0 +1,16 @@
+{
+ "_about": "YouTube channels with Dota 2 shorts that bot/competitors.py follows. Add or remove freely: name is free text, channel_id is the UC... id from the channel page.",
+ "channels": [
+  {"name": "Травоман DotA (RU, streamer clips)", "handle": "@tpabomah_", "channel_id": "UCt9kDudA1tTXS7TR-g2X_-A"},
+  {"name": "Dota Watafak (WTF moments)", "handle": "@DotaWatafak", "channel_id": "UC18NaGQLruOEw65eQE3bNbg"},
+  {"name": "Gorgc (official)", "handle": "@Gorgc", "channel_id": "UCPkaARl89RCckNE_D7tj-aA"},
+  {"name": "Dendi (official)", "handle": "@Dendi", "channel_id": "UCp-DAd_HRMKPIjFWkVDYQ5g"},
+  {"name": "Gorgc Clips", "handle": "@gorgcclips", "channel_id": "UClWrcKaHLUsVODYitXyKxFg"},
+  {"name": "Dota ClipStorm", "handle": "@ClipStorm-i2n", "channel_id": "UCA7wthrPh8Mpad7fxXFJ75g"},
+  {"name": "Pirate (dota shorts)", "handle": "@dota_pirate", "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA"},
+  {"name": "Dota Labyrinth", "handle": "@sequencescs", "channel_id": "UCOXm6GHAAL3zpUrsE97vcCA"},
+  {"name": "Rampage Clip TV", "handle": "@RampageClipTV", "channel_id": "UCtvE9M0mFxG8LDVW2Z9ye0g"},
+  {"name": "Mr. ABC Dota 2", "handle": "@abcgaming.dota2", "channel_id": "UC7ABycwsDkO9elhI5rWcbbA"},
+  {"name": "VOODOOSH HIGHLIGHTS (RU)", "handle": "@VOODOOSHHIGHLIGHTS", "channel_id": "UCjyZZR09IVISyFvkr-DlLqQ"}
+ ]
+}

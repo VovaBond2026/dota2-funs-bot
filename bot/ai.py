@@ -21,6 +21,7 @@ MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash",
 PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")              # written by learn.py
 PLAYBOOK_MANUAL = os.path.join(ROOT, "config", "playbook_manual.md")  # written by people
 TRENDS = os.path.join(ROOT, "state", "trends.md")                    # written by trends.py
+COMPETITORS = os.path.join(ROOT, "state", "competitors.md")         # written by competitors.py
 
 SCHEMA = {
     "type": "OBJECT",
@@ -145,7 +146,9 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
     playbook = ""
     for path, title in ((PLAYBOOK_MANUAL, "Rules from the channel owner (always follow)"),
                         (PLAYBOOK, "What has worked on this channel so far (follow it)"),
-                        (TRENDS, "What makes Dota 2 shorts go viral right now (follow it)")):
+                        (TRENDS, "What makes Dota 2 shorts go viral right now (follow it)"),
+                        (COMPETITORS, "Why competitors' Dota 2 shorts took off or flopped, "
+                                      "from second-by-second breakdowns (follow it)")):
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 playbook += f"\n{title}:\n" + f.read()

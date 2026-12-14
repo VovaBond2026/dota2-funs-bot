@@ -48,6 +48,11 @@ jobs:
         continue-on-error: true
         run: python bot/trends.py
 
+      - name: Competitor research (which shorts took off elsewhere and why)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python bot/competitors.py
+
       - name: Is a new video needed?
         id: pre
         run: python bot/run_cycle.py --precheck
