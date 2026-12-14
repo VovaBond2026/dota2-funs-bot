@@ -44,7 +44,7 @@
           "totalTimeWatched": 82.92,
           "averageTimeWatched": 13.78
         },
-        "metrics_at": "2026-12-14T14:31:20.676718+00:00",
+        "metrics_at": "2026-12-14T16:31:16.164588+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -629,13 +629,31 @@
         "post_id": "6b2017610a7a3b3299f4f131",
         "channel_id": "6b1df6065ead0a865db3f789",
         "status": "scheduled",
-        "due": "2026-12-15T04:07:00.000Z"
+        "due": "2026-12-15T04:07:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_src_at": "2026-12-14T16:20:49.746Z",
+        "metrics_at": "2026-12-14T16:31:16.164588+00:00"
       },
       "instagram": {
         "post_id": "6b201762b8cec1aefa9df5c5",
         "channel_id": "6b1df5755ead0a865db3f31f",
         "status": "scheduled",
-        "due": "2026-12-15T07:00:00.000Z"
+        "due": "2026-12-15T07:00:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics_src_at": "2026-12-14T16:20:50.296Z",
+        "metrics_at": "2026-12-14T16:31:16.164588+00:00"
       }
     }
   }
