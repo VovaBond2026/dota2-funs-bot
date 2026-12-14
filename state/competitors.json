@@ -2447,6 +2447,128 @@
    ],
    "language": "English",
    "who": "Gorgc and Puppey"
+  },
+  "_LkQgqsmyNw": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=_LkQgqsmyNw",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg INSANE Rampage #dota2 #дота2",
+   "published": "2026-12-12T16:00:14+00:00",
+   "views": 106097,
+   "ratio": 19.58,
+   "analysed_at": "2026-12-14T10:31:25+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 12.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down view of the map in a dark forest biome, Lone Druid moving around trees near the bottom left.",
+   "first_2s_audio": "Ambient in-game music and sound effects of footsteps and spells casting in the distance.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Lone Druid rolls into action as Pudge with Rolling Ball ability."
+    },
+    {
+     "t": 2.0,
+     "what": "Teamfight breaks out with multiple enemy heroes casting spells and clashing."
+    },
+    {
+     "t": 5.0,
+     "what": "Hero secures a double kill, announcer voice calls it out."
+    },
+    {
+     "t": 7.0,
+     "what": "Triple kill and Ultra kill notifications appear on screen in rapid succession."
+    },
+    {
+     "t": 9.0,
+     "what": "Rampage announcement plays as the last surviving enemies are cleared out."
+    },
+    {
+     "t": 11.0,
+     "what": "Surviving hero retreats slightly as the fight concludes."
+    }
+   ],
+   "payoff_at_s": 9.0,
+   "ending": "cut right after the rampage and action settles",
+   "loops": false,
+   "layout": "9:16 vertical crop with game hud visible at top and bottom, standard spectator perspective",
+   "editing": "clean continuous gameplay clip with announcer sound effects, no heavy meme inserts or zooming",
+   "subtitles": "none",
+   "sound": "game sound effects, announcer voice calling out kill streaks up to Rampage, background music",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop and achievement highlight with trending tags for algorithm boost",
+   "why": "The video succeeds because it cuts straight into high-intensity teamfight action with zero fluff, rapidly escalating through multikills directly to a Rampage within 9 seconds, delivering a satisfying visual and auditory payoff that appeals to any gamer.",
+   "copy_for_us": "Always start the short immediately as a teamfight or high-stakes moment begins to hook the viewer instantly, and let the announcer's killstreak sounds drive the climax.",
+   "replicable": 5,
+   "heroes": [
+    "Lone Druid",
+    "Pudge"
+   ],
+   "language": "English",
+   "who": "Bex & Bogg"
+  },
+  "XocdwM-399A": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=XocdwM-399A",
+   "channel": "Dota ClipStorm",
+   "title": "Topson made Bex & Bogg look BROKEN 😳",
+   "published": "2026-12-12T12:23:35+00:00",
+   "views": 264644,
+   "ratio": 15.79,
+   "analysed_at": "2026-12-14T10:31:40+00:00",
+   "model": "gemini-flash-lite-latest",
+   "duration_s": 51,
+   "content_type": "pro fail",
+   "first_2s_visual": "Topson with glasses and headset looking at the screen with Dota 2 gameplay below him and the hook text 'TOPSON BROKE THE NEW HERO'.",
+   "first_2s_audio": "Game sound effects of spells and Topson speaking calmly.",
+   "hook_text": "TOPSON BROKE THE NEW HERO",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson reacting with a serious face while playing Dota 2 with the new hero."
+    },
+    {
+     "t": 5,
+     "what": "Topson casts abilities and comments 'They're kinda strong'."
+    },
+    {
+     "t": 14,
+     "what": "Camera pans on the map showing team fights and kills."
+    },
+    {
+     "t": 28,
+     "what": "Topson's team engages in another chaotic skirmish."
+    },
+    {
+     "t": 39,
+     "what": "First blood kill scored, Topson smiles."
+    },
+    {
+     "t": 43,
+     "what": "Topson laughing and chatting in Russian while playing."
+    }
+   ],
+   "payoff_at_s": 39,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 crop, top half facecam of Topson, bottom half Dota 2 gameplay.",
+   "editing": "split screen, auto-subtitles, occasional zooms on gameplay actions.",
+   "subtitles": "yellow and white caption style, centered, word-by-word highlights.",
+   "sound": "game sounds mixed with Topson speaking English then Russian, moderate loudness.",
+   "emotion": "laugh",
+   "context_needed": true,
+   "title_analysis": "curiosity and name drop of Topson with clickbait framing about a broken hero",
+   "why": "The video capitalized on curiosity about a new hero and the star power of Topson. The first two seconds immediately set up a strong hook with bold text and professional framing, holding viewer attention through the chaotic team fights until the satisfying payoff kill at 39s and the streamer's genuine laugh.",
+   "copy_for_us": "Always include a bold, high-contrast hook text in the first second and keep the streamer's facecam visible at the top for personal connection.",
+   "replicable": 4,
+   "heroes": [
+    "Tiny",
+    "Ringmaster"
+   ],
+   "language": "English, Russian",
+   "who": "Topson"
   }
  },
  "synth_at": "2026-12-14T10:21:54+00:00",
