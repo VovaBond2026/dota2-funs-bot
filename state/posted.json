@@ -44,7 +44,7 @@
           "totalTimeWatched": 82.92,
           "averageTimeWatched": 13.78
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -54,7 +54,7 @@
         "due": "2026-12-13T04:15:00.000Z",
         "sent_at": "2026-12-13T02:41:13.961Z",
         "link": "https://www.instagram.com/reel/Dg30-JTpaKE/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -114,7 +114,7 @@
           "totalTimeWatched": 603.28,
           "averageTimeWatched": 11.27
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -124,7 +124,7 @@
         "due": "2026-12-13T11:54:00.000Z",
         "sent_at": "2026-12-13T02:43:13.180Z",
         "link": "https://www.instagram.com/reel/Dg31C5kvq5T/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics": {
           "reactions": 2,
           "comments": 0,
@@ -185,7 +185,7 @@
           "totalTimeWatched": 39.6,
           "averageTimeWatched": 9.9
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -195,7 +195,7 @@
         "due": "2026-12-13T20:53:27.241Z",
         "sent_at": "2026-12-13T20:54:24.983Z",
         "link": "https://www.instagram.com/reel/Dg5yEPzhs_z/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -256,7 +256,7 @@
           "totalTimeWatched": 20.05,
           "averageTimeWatched": 10.38
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -266,7 +266,7 @@
         "due": "2026-12-13T20:53:51.238Z",
         "sent_at": "2026-12-13T20:54:50.581Z",
         "link": "https://www.instagram.com/reel/Dg5yHLmzwQo/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -326,7 +326,7 @@
           "totalTimeWatched": 24.8,
           "averageTimeWatched": 9.36
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -336,7 +336,7 @@
         "due": "2026-12-13T21:50:00.000Z",
         "sent_at": "2026-12-13T21:30:57.646Z",
         "link": "https://www.instagram.com/reel/Dg52SwuRDi2/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics": {
           "reactions": 2,
           "comments": 0,
@@ -398,7 +398,7 @@
           "totalTimeWatched": 0,
           "averageTimeWatched": 0
         },
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:28.447Z"
       },
       "instagram": {
@@ -408,7 +408,7 @@
         "due": "2026-12-14T04:02:00.000Z",
         "sent_at": "2026-12-14T09:49:16.115Z",
         "link": "https://www.instagram.com/reel/Dg7KvS3PIlw/",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00",
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00",
         "metrics_src_at": "2026-12-14T00:34:28.747Z"
       }
     }
@@ -521,7 +521,7 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-14T08:02:52.356Z",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00"
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00"
       },
       "instagram": {
         "post_id": "6b1fa2accc218f1d97f65231",
@@ -531,7 +531,50 @@
         "sent_at": null,
         "link": null,
         "metrics_src_at": "2026-12-14T08:02:52.803Z",
-        "metrics_at": "2026-12-14T11:01:30.857745+00:00"
+        "metrics_at": "2026-12-14T12:01:32.139824+00:00"
+      }
+    }
+  },
+  "CleverSwissSrirachaPrimeMe-VecUH7SyVcgTdK8p": {
+    "meta": {
+      "clip_id": "CleverSwissSrirachaPrimeMe-VecUH7SyVcgTdK8p",
+      "clip_url": "https://www.twitch.tv/dendi/clip/CleverSwissSrirachaPrimeMe-VecUH7SyVcgTdK8p",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/CleverSwissSrirachaPrimeMe-VecUH7SyVcgTdK8p.mp4",
+      "hook": "Як Dendi обирає предмети в Доті",
+      "caption": "Dendi розмірковує про вибір предметів і довіряє рішення колесу фортуни. А який ваш найулюбленіший предмет у нинішньому патчі?",
+      "seo_line": "",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#dota2memes"
+      ],
+      "score": 5,
+      "what_happens": "Dendi жартує про логіку вибору предметів у гравців та іронічно радіє випаданню Orchid у рулетці Crownfall.",
+      "reason": "Забавні роздуми та реакція Денді на міні-гру Crownfall, але відсутній безпосередній геймплей чи яскравий ігровий момент.",
+      "window": [
+        5.5,
+        29.5
+      ],
+      "length_s": 24.0,
+      "cover_ms": 1000,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-14T12:03:16.846816+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1fdb069e4e4b490626c64d",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-14T18:30:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1fdb06412c7935f397a9c3",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-14T19:55:00.000Z"
       }
     }
   }
