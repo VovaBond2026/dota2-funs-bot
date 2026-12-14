@@ -548,7 +548,7 @@
      15579
     ]
    ],
-   "ratio": 0.38
+   "ratio": 0.43
   },
   "0fdLo-85O8Q": {
    "channel": "Gorgc (official)",
@@ -566,7 +566,7 @@
      31819
     ]
    ],
-   "ratio": 0.78
+   "ratio": 0.89
   },
   "qHpvqQ8f1vA": {
    "channel": "Gorgc (official)",
@@ -584,7 +584,7 @@
      44716
     ]
    ],
-   "ratio": 1.1
+   "ratio": 1.24
   },
   "4jw57PmUoGk": {
    "channel": "Gorgc (official)",
@@ -602,7 +602,7 @@
      29049
     ]
    ],
-   "ratio": 0.72
+   "ratio": 0.81
   },
   "7l1YIcVtGFg": {
    "channel": "Gorgc (official)",
@@ -620,7 +620,7 @@
      35949
     ]
    ],
-   "ratio": 0.89
+   "ratio": 1.0
   },
   "ri9tK3GoFIM": {
    "channel": "Gorgc (official)",
@@ -638,7 +638,7 @@
      45765
     ]
    ],
-   "ratio": 1.13
+   "ratio": 1.27
   },
   "DrELvPROAFA": {
    "channel": "Gorgc (official)",
@@ -656,7 +656,7 @@
      62749
     ]
    ],
-   "ratio": 1.55
+   "ratio": 1.75
   },
   "DDyTx42hI-c": {
    "channel": "Gorgc (official)",
@@ -674,7 +674,7 @@
      46963
     ]
    ],
-   "ratio": 1.16
+   "ratio": 1.31
   },
   "G0YXpGWXJUI": {
    "channel": "Gorgc (official)",
@@ -692,7 +692,7 @@
      57066
     ]
    ],
-   "ratio": 1.41
+   "ratio": 1.59
   },
   "pf0je38NFhU": {
    "channel": "Gorgc (official)",
@@ -710,7 +710,7 @@
      64831
     ]
    ],
-   "ratio": 1.6
+   "ratio": 1.8
   },
   "i8pN-cHkbHQ": {
    "channel": "Gorgc (official)",
@@ -728,7 +728,7 @@
      36014
     ]
    ],
-   "ratio": 0.89
+   "ratio": 1.0
   },
   "TE-cTagMqmA": {
    "channel": "Gorgc (official)",
@@ -746,7 +746,7 @@
      12532
     ]
    ],
-   "ratio": 0.31
+   "ratio": 0.35
   },
   "ICraCV1htjw": {
    "channel": "Gorgc (official)",
@@ -764,7 +764,7 @@
      58568
     ]
    ],
-   "ratio": 1.44
+   "ratio": 1.63
   },
   "EgpAsI39Ya0": {
    "channel": "Gorgc (official)",
@@ -782,7 +782,7 @@
      45202
     ]
    ],
-   "ratio": 1.11
+   "ratio": 1.26
   },
   "jvYo6iRZIIs": {
    "channel": "Gorgc (official)",
@@ -796,7 +796,7 @@
      43458
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.21
   },
   "X15F3aJsfic": {
    "channel": "Dendi (official)",
@@ -2746,7 +2746,7 @@
      13638
     ]
    ],
-   "ratio": 0.34
+   "ratio": 0.38
   },
   "UJoBIgQGV_Y": {
    "channel": "Dendi (official)",
@@ -3005,7 +3005,7 @@
  "medians": {
   "UCt9kDudA1tTXS7TR-g2X_-A": 68099,
   "UC18NaGQLruOEw65eQE3bNbg": 51661,
-  "UCPkaARl89RCckNE_D7tj-aA": 40575,
+  "UCPkaARl89RCckNE_D7tj-aA": 35949,
   "UCp-DAd_HRMKPIjFWkVDYQ5g": 29349,
   "UClWrcKaHLUsVODYitXyKxFg": 18707,
   "UCA7wthrPh8Mpad7fxXFJ75g": 16825,
