@@ -18716,5 +18716,886 @@
       "score": 31.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2958488899-5717.mp4"
     }
+  },
+  "vod2958488899-13573": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "what_happens": "Денді забув приховати пошук гри та під час завантаження спілкується з чатом про стрімснайперів.",
+    "reason": "У відео немає геймплею чи епічного моменту, лише чорний екран завантаження та розмова зі глядачами.",
+    "best_start": 4.0,
+    "best_end": 20.0,
+    "peak_time": 7.0,
+    "hook": "Денді забув сховати пошук",
+    "seo_line": "Dendi забув приховати пошук гри | Dota 2",
+    "caption": "Dendi випадково показав пошук гри на стрімі та почав опитувати стрімснайперів у чаті. А як ви ставитеся до стрімснайперів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чекайте, я забув сховати пошук? Ой, чорт. Ну добре."
+      },
+      {
+        "i": 1,
+        "text": "Якщо ти стрімснайпер,"
+      },
+      {
+        "i": 2,
+        "text": "пиши 2 в чат. Якщо ти в моїй грі — пиши 3. Якщо ти трохи бом-бом — пиши 67."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.66,
+        "end": 8.8,
+        "text": "Wait, I forgot to hide search. Oh, shit. Okay",
+        "words": [
+          {
+            "start": 4.66,
+            "end": 5.22,
+            "word": "Wait,"
+          },
+          {
+            "start": 5.28,
+            "end": 5.38,
+            "word": "I"
+          },
+          {
+            "start": 5.38,
+            "end": 5.62,
+            "word": "forgot"
+          },
+          {
+            "start": 5.62,
+            "end": 5.78,
+            "word": "to"
+          },
+          {
+            "start": 5.78,
+            "end": 5.94,
+            "word": "hide"
+          },
+          {
+            "start": 5.94,
+            "end": 6.24,
+            "word": "search."
+          },
+          {
+            "start": 7.18,
+            "end": 7.68,
+            "word": "Oh,"
+          },
+          {
+            "start": 7.68,
+            "end": 8.0,
+            "word": "shit."
+          },
+          {
+            "start": 8.56,
+            "end": 8.8,
+            "word": "Okay"
+          }
+        ]
+      },
+      {
+        "start": 10.24,
+        "end": 11.64,
+        "text": "If you stream sniper",
+        "words": [
+          {
+            "start": 10.24,
+            "end": 10.74,
+            "word": "If"
+          },
+          {
+            "start": 10.74,
+            "end": 10.88,
+            "word": "you"
+          },
+          {
+            "start": 10.88,
+            "end": 11.14,
+            "word": "stream"
+          },
+          {
+            "start": 11.14,
+            "end": 11.64,
+            "word": "sniper"
+          }
+        ]
+      },
+      {
+        "start": 12.74,
+        "end": 35.92,
+        "text": "Type 2 in the chat if you in my game type 3 if you a little bit bom bom type 6 7",
+        "words": [
+          {
+            "start": 12.74,
+            "end": 13.24,
+            "word": "Type"
+          },
+          {
+            "start": 13.24,
+            "end": 13.56,
+            "word": "2"
+          },
+          {
+            "start": 13.56,
+            "end": 13.7,
+            "word": "in"
+          },
+          {
+            "start": 13.7,
+            "end": 13.8,
+            "word": "the"
+          },
+          {
+            "start": 13.8,
+            "end": 14.04,
+            "word": "chat"
+          },
+          {
+            "start": 17.33,
+            "end": 18.31,
+            "word": "if"
+          },
+          {
+            "start": 18.31,
+            "end": 18.45,
+            "word": "you"
+          },
+          {
+            "start": 18.45,
+            "end": 18.59,
+            "word": "in"
+          },
+          {
+            "start": 18.59,
+            "end": 18.73,
+            "word": "my"
+          },
+          {
+            "start": 18.73,
+            "end": 19.05,
+            "word": "game"
+          },
+          {
+            "start": 19.05,
+            "end": 19.33,
+            "word": "type"
+          },
+          {
+            "start": 19.33,
+            "end": 19.65,
+            "word": "3"
+          },
+          {
+            "start": 19.65,
+            "end": 20.67,
+            "word": "if"
+          },
+          {
+            "start": 33.54,
+            "end": 33.68,
+            "word": "you"
+          },
+          {
+            "start": 33.68,
+            "end": 33.8,
+            "word": "a"
+          },
+          {
+            "start": 33.8,
+            "end": 33.92,
+            "word": "little"
+          },
+          {
+            "start": 33.92,
+            "end": 34.12,
+            "word": "bit"
+          },
+          {
+            "start": 34.12,
+            "end": 34.9,
+            "word": "bom"
+          },
+          {
+            "start": 34.9,
+            "end": 35.14,
+            "word": "bom"
+          },
+          {
+            "start": 35.14,
+            "end": 35.42,
+            "word": "type"
+          },
+          {
+            "start": 35.42,
+            "end": 35.64,
+            "word": "6"
+          },
+          {
+            "start": 35.64,
+            "end": 35.92,
+            "word": "7"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2958488899-13573",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "DOTA untill SAD(never) -> PATH OF EXILE HARDCORE!!! act2",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-14T12:01:12Z",
+      "url": "https://www.twitch.tv/videos/2958488899?t=3h46m13s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2958488899-13573.mp4"
+    }
+  },
+  "vod2958514057-2913": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "what_happens": "Горг сумно реагує на смерті у команді під час гри в Dota 2.",
+    "reason": "Момент містить лише розмову та сумну реакцію стрімера на загальний стан гри без яскравого ігрового хайлайту чи факапу, через що залученість буде низькою.",
+    "best_start": 29.0,
+    "best_end": 44.0,
+    "peak_time": 32.5,
+    "hook": "Горг не витримав цієї гри",
+    "seo_line": "Gorgc сумна смерть та емоції Dota 2",
+    "caption": "Коли гра йде шкереберть з перших хвилин. А ви часто згораєте в пабликах?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "gorgc",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "All this death is so sad"
+      },
+      {
+        "i": 1,
+        "text": "Lich baits them down here by showing on the fucking out"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 19.89,
+        "end": 33.66,
+        "text": "All this death is so sad",
+        "words": [
+          {
+            "start": 19.89,
+            "end": 20.57,
+            "word": "All"
+          },
+          {
+            "start": 32.22,
+            "end": 32.56,
+            "word": "this"
+          },
+          {
+            "start": 32.56,
+            "end": 32.88,
+            "word": "death"
+          },
+          {
+            "start": 32.88,
+            "end": 33.06,
+            "word": "is"
+          },
+          {
+            "start": 33.06,
+            "end": 33.22,
+            "word": "so"
+          },
+          {
+            "start": 33.22,
+            "end": 33.66,
+            "word": "sad"
+          }
+        ]
+      },
+      {
+        "start": 44.47,
+        "end": 49.13,
+        "text": "Lich baits them down here by showing on the fucking out",
+        "words": [
+          {
+            "start": 44.47,
+            "end": 45.15,
+            "word": "Lich"
+          },
+          {
+            "start": 45.15,
+            "end": 45.83,
+            "word": "baits"
+          },
+          {
+            "start": 45.83,
+            "end": 45.95,
+            "word": "them"
+          },
+          {
+            "start": 45.95,
+            "end": 46.23,
+            "word": "down"
+          },
+          {
+            "start": 46.23,
+            "end": 46.59,
+            "word": "here"
+          },
+          {
+            "start": 46.59,
+            "end": 47.79,
+            "word": "by"
+          },
+          {
+            "start": 47.79,
+            "end": 48.15,
+            "word": "showing"
+          },
+          {
+            "start": 48.15,
+            "end": 48.43,
+            "word": "on"
+          },
+          {
+            "start": 48.43,
+            "end": 48.53,
+            "word": "the"
+          },
+          {
+            "start": 48.53,
+            "end": 48.79,
+            "word": "fucking"
+          },
+          {
+            "start": 48.79,
+            "end": 49.13,
+            "word": "out"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2958514057-2913",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "TOURNAMENT PRATICE AND STUFF LOCK IN",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-14T12:54:31Z",
+      "url": "https://www.twitch.tv/videos/2958514057?t=0h48m33s",
+      "login": "gorgc",
+      "language": "en",
+      "score": 16.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2958514057-2913.mp4"
+    }
+  },
+  "TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "what_happens": "Денді грає на стримі, обговорює ситуацію в грі та намагається захистити базу на тлі напруженого моменту.",
+    "reason": "Момент містить розмову та очікування, без яскравого сольного хайлайту чи факапу, який міг би завіруситися серед широкої аудиторії.",
+    "best_start": 32.0,
+    "best_end": 48.0,
+    "peak_time": 40.0,
+    "hook": "Денді не витримав напруги в Дота 2",
+    "seo_line": "Dendi грає в Dota 2 та захищає базу",
+    "caption": "Коли гра затягнулася до найвищого градуса емоцій. А ви б витримали такий тиск?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я мертвий. Купіть це або якусь хр*нь."
+      },
+      {
+        "i": 1,
+        "text": "Цього недостатньо. Тіні вийде."
+      },
+      {
+        "i": 2,
+        "text": "Повністю, повністю."
+      },
+      {
+        "i": 3,
+        "text": "Потрібен бар."
+      },
+      {
+        "i": 4,
+        "text": "Тіні може вбити нас, я думаю."
+      },
+      {
+        "i": 5,
+        "text": "Середня вежа ворога впала."
+      },
+      {
+        "i": 6,
+        "text": "Спускайтеся до бази."
+      },
+      {
+        "i": 7,
+        "text": "Ваш трон під моїм контролем."
+      },
+      {
+        "i": 8,
+        "text": "Не можу продовжувати."
+      },
+      {
+        "i": 9,
+        "text": "Гей, продовжуй триматися."
+      },
+      {
+        "i": 10,
+        "text": "Будь ласка, хлопці."
+      },
+      {
+        "i": 11,
+        "text": "Тихо, тихо, бро."
+      },
+      {
+        "i": 12,
+        "text": "Замовкни."
+      },
+      {
+        "i": 13,
+        "text": "Перемога Світла."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.58,
+        "end": 4.46,
+        "text": "I'm dead. Buy this or some shit.",
+        "words": [
+          {
+            "start": 1.58,
+            "end": 2.26,
+            "word": "I'm"
+          },
+          {
+            "start": 2.26,
+            "end": 2.58,
+            "word": "dead."
+          },
+          {
+            "start": 2.98,
+            "end": 3.3,
+            "word": "Buy"
+          },
+          {
+            "start": 3.3,
+            "end": 3.64,
+            "word": "this"
+          },
+          {
+            "start": 3.64,
+            "end": 3.94,
+            "word": "or"
+          },
+          {
+            "start": 3.94,
+            "end": 4.16,
+            "word": "some"
+          },
+          {
+            "start": 4.16,
+            "end": 4.46,
+            "word": "shit."
+          }
+        ]
+      },
+      {
+        "start": 8.17,
+        "end": 9.45,
+        "text": "It's not enough. Tiny will be out.",
+        "words": [
+          {
+            "start": 8.17,
+            "end": 8.25,
+            "word": "It's"
+          },
+          {
+            "start": 8.25,
+            "end": 8.37,
+            "word": "not"
+          },
+          {
+            "start": 8.37,
+            "end": 8.63,
+            "word": "enough."
+          },
+          {
+            "start": 8.77,
+            "end": 8.91,
+            "word": "Tiny"
+          },
+          {
+            "start": 8.91,
+            "end": 9.09,
+            "word": "will"
+          },
+          {
+            "start": 9.09,
+            "end": 9.21,
+            "word": "be"
+          },
+          {
+            "start": 9.21,
+            "end": 9.45,
+            "word": "out."
+          }
+        ]
+      },
+      {
+        "start": 9.67,
+        "end": 10.23,
+        "text": "All the way, all the way.",
+        "words": [
+          {
+            "start": 9.67,
+            "end": 9.81,
+            "word": "All"
+          },
+          {
+            "start": 9.81,
+            "end": 9.97,
+            "word": "the"
+          },
+          {
+            "start": 9.97,
+            "end": 10.11,
+            "word": "way,"
+          },
+          {
+            "start": 10.11,
+            "end": 10.11,
+            "word": "all"
+          },
+          {
+            "start": 10.11,
+            "end": 10.11,
+            "word": "the"
+          },
+          {
+            "start": 10.11,
+            "end": 10.23,
+            "word": "way."
+          }
+        ]
+      },
+      {
+        "start": 10.23,
+        "end": 10.65,
+        "text": "Need bar.",
+        "words": [
+          {
+            "start": 10.23,
+            "end": 10.43,
+            "word": "Need"
+          },
+          {
+            "start": 10.43,
+            "end": 10.65,
+            "word": "bar."
+          }
+        ]
+      },
+      {
+        "start": 17.5,
+        "end": 18.9,
+        "text": "Tiny can kill us, I think.",
+        "words": [
+          {
+            "start": 17.5,
+            "end": 17.98,
+            "word": "Tiny"
+          },
+          {
+            "start": 17.98,
+            "end": 18.16,
+            "word": "can"
+          },
+          {
+            "start": 18.16,
+            "end": 18.4,
+            "word": "kill"
+          },
+          {
+            "start": 18.4,
+            "end": 18.6,
+            "word": "us,"
+          },
+          {
+            "start": 18.62,
+            "end": 18.68,
+            "word": "I"
+          },
+          {
+            "start": 18.68,
+            "end": 18.9,
+            "word": "think."
+          }
+        ]
+      },
+      {
+        "start": 19.1,
+        "end": 21.14,
+        "text": "The enemy's middle tower has fallen.",
+        "words": [
+          {
+            "start": 19.1,
+            "end": 19.18,
+            "word": "The"
+          },
+          {
+            "start": 19.18,
+            "end": 19.72,
+            "word": "enemy's"
+          },
+          {
+            "start": 19.72,
+            "end": 19.96,
+            "word": "middle"
+          },
+          {
+            "start": 19.96,
+            "end": 20.38,
+            "word": "tower"
+          },
+          {
+            "start": 20.38,
+            "end": 20.78,
+            "word": "has"
+          },
+          {
+            "start": 20.78,
+            "end": 21.14,
+            "word": "fallen."
+          }
+        ]
+      },
+      {
+        "start": 21.54,
+        "end": 22.32,
+        "text": "Get down to stand.",
+        "words": [
+          {
+            "start": 21.54,
+            "end": 21.68,
+            "word": "Get"
+          },
+          {
+            "start": 21.68,
+            "end": 21.9,
+            "word": "down"
+          },
+          {
+            "start": 21.9,
+            "end": 22.14,
+            "word": "to"
+          },
+          {
+            "start": 22.14,
+            "end": 22.32,
+            "word": "stand."
+          }
+        ]
+      },
+      {
+        "start": 24.9,
+        "end": 26.78,
+        "text": "Your ancient is under my charge.",
+        "words": [
+          {
+            "start": 24.9,
+            "end": 25.16,
+            "word": "Your"
+          },
+          {
+            "start": 25.16,
+            "end": 25.68,
+            "word": "ancient"
+          },
+          {
+            "start": 25.68,
+            "end": 26.0,
+            "word": "is"
+          },
+          {
+            "start": 26.0,
+            "end": 26.24,
+            "word": "under"
+          },
+          {
+            "start": 26.24,
+            "end": 26.48,
+            "word": "my"
+          },
+          {
+            "start": 26.48,
+            "end": 26.78,
+            "word": "charge."
+          }
+        ]
+      },
+      {
+        "start": 27.56,
+        "end": 28.26,
+        "text": "Can't keep going.",
+        "words": [
+          {
+            "start": 27.56,
+            "end": 27.88,
+            "word": "Can't"
+          },
+          {
+            "start": 27.88,
+            "end": 27.98,
+            "word": "keep"
+          },
+          {
+            "start": 27.98,
+            "end": 28.26,
+            "word": "going."
+          }
+        ]
+      },
+      {
+        "start": 32.24,
+        "end": 33.22,
+        "text": "Hey, be keeping going.",
+        "words": [
+          {
+            "start": 32.24,
+            "end": 32.72,
+            "word": "Hey,"
+          },
+          {
+            "start": 32.8,
+            "end": 32.86,
+            "word": "be"
+          },
+          {
+            "start": 32.86,
+            "end": 33.0,
+            "word": "keeping"
+          },
+          {
+            "start": 33.0,
+            "end": 33.22,
+            "word": "going."
+          }
+        ]
+      },
+      {
+        "start": 33.72,
+        "end": 34.54,
+        "text": "Please, guys.",
+        "words": [
+          {
+            "start": 33.72,
+            "end": 34.2,
+            "word": "Please,"
+          },
+          {
+            "start": 34.36,
+            "end": 34.54,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 34.94,
+        "end": 35.88,
+        "text": "Chill, chill, bro.",
+        "words": [
+          {
+            "start": 34.94,
+            "end": 35.42,
+            "word": "Chill,"
+          },
+          {
+            "start": 35.52,
+            "end": 35.66,
+            "word": "chill,"
+          },
+          {
+            "start": 35.76,
+            "end": 35.88,
+            "word": "bro."
+          }
+        ]
+      },
+      {
+        "start": 36.28,
+        "end": 36.58,
+        "text": "Shut up.",
+        "words": [
+          {
+            "start": 36.28,
+            "end": 36.34,
+            "word": "Shut"
+          },
+          {
+            "start": 36.34,
+            "end": 36.58,
+            "word": "up."
+          }
+        ]
+      },
+      {
+        "start": 58.47,
+        "end": 59.43,
+        "text": "Radiant victory.",
+        "words": [
+          {
+            "start": 58.47,
+            "end": 58.95,
+            "word": "Radiant"
+          },
+          {
+            "start": 58.95,
+            "end": 59.43,
+            "word": "victory."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "INSANE COMEBACK BASE RACE",
+      "views": 9,
+      "duration": 60,
+      "created_at": "2026-12-14T13:17:51Z",
+      "url": "https://www.twitch.tv/dendi/clip/TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8",
+      "language": "en",
+      "score": 2.01
+    }
   }
 }
