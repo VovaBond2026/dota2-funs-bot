@@ -31,3 +31,18 @@
 11. **Design primarily for TikTok algorithmic distribution:** TikTok drove 73% to 95% of total reach and views per clip. Instagram is currently algorithmic-locked (flat reach of 112–120 across all 5 clips, regardless of post quality); treat IG as a secondary archive until TikTok traction ramps up.
 12. **Discard clips scored <7 by Gemini:** The lowest-rated video (Ghostik, score 6) ranked last across almost all metrics. Set the auto-publishing threshold to $\ge 7$.
 13. **Give TikTok videos at least 12–24h to mature before evaluating:** Topson and Dendi (age 22h) had full distribution cycles. Gorgc and Watson (age 4h) still show potential relative to their initial hours, but early velocity is strictly dictated by the first 3 seconds and completion rate.
+
+## 2026-12-15 00:01 — 9 videos
+
+* **Keep clip length strictly under 15 seconds**: *Strong evidence (N=5)* — The best performing clip (Topson, 3,655 views) was 12.5s long with a 90% completion rate (11.27s avg watch time). Clips longer than 25s (Dendi 26.5s, Ghostik 31.3s) capped out at 283–501 views with <50% retention.
+* **Prioritize high-skill gameplay over talk/donations**: *Moderate evidence (N=5)* — Sharp, fast-paced plays outranked chat interactions and viewer donates (Ghostik donate clip performed worst at 283 views).
+* **Prioritize global tier-1 pros (e.g., Topson)**: *Tentative evidence (N=1 top outlier)* — Topson's highlight generated 7x more views than Gorgc, Dendi, or Ghostik clips.
+* **Use action-and-result on-screen hooks**: Frame the outcome clearly to drive retention. Example: `"Топсон знищує ворога за декілька секунд"` worked best. Avoid passive titles like `"Ghostik оцінив новий донат"`.
+* **Use situational "Коли..." hooks for emotion/fail clips**: *Moderate evidence (N=5)* — Clips using situational hooks like `"Коли згорів у Доті але побачив котика"` or `"Коли санстрайк летить прямо в барак"` achieved the highest engagement rates on TikTok (2.5%–2.8%).
+* **Keep on-screen hook length under 6 words**: Ensure immediate readability within the first second to prevent scrolling.
+* **Focus optimization primarily on TikTok retention**: *Strong evidence (N=5)* — TikTok drives over 90% of total views (up to 3.4k vs ~165 on IG). Instagram reach is currently hard-capped around 110–120 views regardless of clip quality.
+* **Cut setup filler and start directly on the action**: Eliminate streamer intro dialogue; start within 0.5s of the main play or fail to maximize the 3-second hook rate.
+* **Always end captions with a direct, hero/play-specific question**: Prompt comments by asking viewer preference or experience. Example: `"Який ваш улюблений герой для швидких сольних вбивств?"` or `"А як ви справляєтеся з тілтом?"`.
+* **Use a fixed 4 to 6 hashtag stack**: Combine core tags (`#dota2`, `#дота2`), local tag (`#дота2українською`), streamer tag (`#topson`), and specific hero/category tag (`#hoodwink`, `#dota2memes`). Avoid over-tagging.
+* **Prefer early morning / early day Kyiv posting slots**: *Tentative evidence (N=5)* — The 04:40 Kyiv post yielded 3.6k views, while late-night slots (22:50–23:30 Kyiv) consistently performed poorly (283–544 views). Avoid late-night bulk posting.
+* **Avoid low-impact game fails**: *Tentative evidence (N=2)* — Minor early-game blunders (e.g., Watson level 1 skill fail) generated minimal interest (363 views, lowest reactions at 3). Select fails with higher comedic value.

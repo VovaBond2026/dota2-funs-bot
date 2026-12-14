@@ -95,19 +95,24 @@
  },
  "2958488899": {
   "streamer": "Dendi",
-  "scanned": 14394,
+  "scanned": 19180,
   "cut": [
    6025,
    5752,
    13608,
-   13433
+   13433,
+   15193,
+   15031
   ],
   "title": "DOTA untill SAD(never) -> PATH OF EXILE HARDCORE!!! act2"
  },
  "2958552405": {
   "streamer": "Gorgc",
-  "scanned": 7009,
-  "cut": [],
+  "scanned": 22230,
+  "cut": [
+   16700,
+   16470
+  ],
   "title": "TOURNAMENT PRATICE AND STUFF LOCK IN"
  },
  "2958514057": {
@@ -118,5 +123,11 @@
    2948
   ],
   "title": "TOURNAMENT PRATICE AND STUFF LOCK IN"
+ },
+ "2958421180": {
+  "streamer": "SingSing",
+  "scanned": 29841,
+  "cut": [],
+  "title": "SPIRIT WALKER - ENDGAME [DROPS ENABLED]"
  }
 }
