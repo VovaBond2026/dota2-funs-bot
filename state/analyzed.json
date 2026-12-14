@@ -14397,53 +14397,56 @@
   "vod2954587085-29285": {
     "highlight_score": 3,
     "is_dota_gameplay": true,
-    "what_happens": "Topson роздумує про важливість фарму та нетворсу на початку матчу.",
-    "reason": "У відео відсутній екшен, немає вбивств чи яскравих емоцій, лише звичайна розмова стримера під час ходьби з фонтану.",
-    "best_start": 29.5,
-    "best_end": 49.5,
-    "peak_time": 35.0,
-    "hook": "Топсон пояснює головне правило фарму",
-    "seo_line": "Topson роздумує про фарм на Nyx Assassin | Dota 2",
-    "caption": "Topson ділиться своїми думками про важливість нетворсу на початку гри. А ви частіше фармите чи одразу йдете у бій?",
+    "what_happens": "Topson роздумує про важливість фарму та нетворсу на Hoodwink перед початком бійки.",
+    "reason": "У кліпі немає яскравого хайлайту, екшену чи фейлу, це лише звичайні роздуми стримера на початку гри.",
+    "best_start": 30.0,
+    "best_end": 50.0,
+    "peak_time": 49.0,
+    "hook": "Топсон пояснює головне правило",
+    "seo_line": "Topson Hoodwink роздуми про нетворс та фарм | Dota 2",
+    "caption": "Топсон розповів, чому на цьому герої критично важливо тримати високий нетворс. Згодні з його думкою?",
     "hashtags": [
-      "#dota2ui"
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Дивись, Жук. Тут купа людей, яких ти можеш з'їсти."
+        "text": "Дивись, жук! Тут купа людей, яких ти можеш з'їсти!"
       },
       {
         "i": 1,
-        "text": "Приготуйтеся до битви."
+        "text": "Готуйтеся до битви!"
       },
       {
         "i": 2,
-        "text": "Перемога у кишені."
+        "text": "Перемога у нас у кишені."
       },
       {
         "i": 3,
-        "text": "Думаю, мені треба більше розслабитися, просто фармити."
+        "text": "Думаю, мені треба більше чилити, просто фармити."
       },
       {
         "i": 4,
-        "text": "Отримати шмотки, бо якщо ти просядеш за нетворсом, цей герой нічого не робить."
+        "text": "Купити шмотки, бо якщо просядеш за нетворсом, цей герой нічого не робить."
       },
       {
         "i": 5,
-        "text": "Треба вміти тримати нетворс."
+        "text": "Треба вміти тримати рівень нетворсу."
       },
       {
         "i": 6,
-        "text": "Добре, бій."
+        "text": "Добре, бій!"
       }
     ],
     "_model": "gemini-3.5-flash",
     "segments": [
       {
         "start": 9.3,
-        "end": 13.04,
-        "text": "Look, Bog. Tons of people here you can eat.",
+        "end": 13.12,
+        "text": "Look, Bog! Tons of people here you can eat!",
         "words": [
           {
             "start": 9.3,
@@ -14453,7 +14456,7 @@
           {
             "start": 10.1,
             "end": 10.34,
-            "word": "Bog."
+            "word": "Bog!"
           },
           {
             "start": 10.94,
@@ -14477,77 +14480,77 @@
           },
           {
             "start": 12.22,
-            "end": 12.4,
+            "end": 12.42,
             "word": "you"
           },
           {
-            "start": 12.4,
+            "start": 12.42,
             "end": 12.64,
             "word": "can"
           },
           {
             "start": 12.64,
-            "end": 13.04,
-            "word": "eat."
+            "end": 13.12,
+            "word": "eat!"
           }
         ]
       },
       {
-        "start": 17.47,
+        "start": 17.63,
         "end": 19.01,
-        "text": "Prepare for battle.",
+        "text": "Prepare for battle!",
         "words": [
           {
-            "start": 17.47,
-            "end": 18.07,
+            "start": 17.63,
+            "end": 18.15,
             "word": "Prepare"
           },
           {
-            "start": 18.07,
+            "start": 18.15,
             "end": 18.67,
             "word": "for"
           },
           {
             "start": 18.67,
             "end": 19.01,
-            "word": "battle."
+            "word": "battle!"
           }
         ]
       },
       {
-        "start": 25.1,
-        "end": 26.52,
+        "start": 25.18,
+        "end": 26.56,
         "text": "It's in the bag.",
         "words": [
           {
-            "start": 25.1,
+            "start": 25.18,
             "end": 25.7,
             "word": "It's"
           },
           {
             "start": 25.7,
-            "end": 26.0,
+            "end": 25.98,
             "word": "in"
           },
           {
-            "start": 26.0,
+            "start": 25.98,
             "end": 26.16,
             "word": "the"
           },
           {
             "start": 26.16,
-            "end": 26.52,
+            "end": 26.56,
             "word": "bag."
           }
         ]
       },
       {
-        "start": 30.08,
+        "start": 30.16,
         "end": 32.32,
         "text": "I think I need to chill more, like just farm.",
         "words": [
           {
-            "start": 30.08,
+            "start": 30.16,
             "end": 30.38,
             "word": "I"
           },
@@ -14573,11 +14576,11 @@
           },
           {
             "start": 30.8,
-            "end": 31.0,
+            "end": 31.02,
             "word": "chill"
           },
           {
-            "start": 31.0,
+            "start": 31.02,
             "end": 31.26,
             "word": "more,"
           },
@@ -14599,12 +14602,12 @@
         ]
       },
       {
-        "start": 32.7,
+        "start": 32.72,
         "end": 38.92,
         "text": "Got my items, because if you fall off the network, this hero just doesn't do anything.",
         "words": [
           {
-            "start": 32.7,
+            "start": 32.72,
             "end": 33.0,
             "word": "Got"
           },
@@ -14619,7 +14622,7 @@
             "word": "items,"
           },
           {
-            "start": 33.64,
+            "start": 33.62,
             "end": 33.76,
             "word": "because"
           },
@@ -14650,7 +14653,7 @@
           },
           {
             "start": 35.58,
-            "end": 36.54,
+            "end": 36.56,
             "word": "network,"
           },
           {
@@ -14686,12 +14689,12 @@
         ]
       },
       {
-        "start": 39.76,
-        "end": 42.26,
-        "text": "Need to be able to keep up the network.",
+        "start": 39.84,
+        "end": 42.18,
+        "text": "Need to be able to keep up in network.",
         "words": [
           {
-            "start": 39.76,
+            "start": 39.84,
             "end": 40.36,
             "word": "Need"
           },
@@ -14712,11 +14715,11 @@
           },
           {
             "start": 40.72,
-            "end": 40.94,
+            "end": 40.92,
             "word": "to"
           },
           {
-            "start": 40.94,
+            "start": 40.92,
             "end": 41.64,
             "word": "keep"
           },
@@ -14727,30 +14730,30 @@
           },
           {
             "start": 41.86,
-            "end": 41.9,
-            "word": "the"
+            "end": 41.98,
+            "word": "in"
           },
           {
-            "start": 41.9,
-            "end": 42.26,
+            "start": 41.98,
+            "end": 42.18,
             "word": "network."
           }
         ]
       },
       {
-        "start": 49.18,
-        "end": 49.52,
-        "text": "Okay, fight.",
+        "start": 49.1,
+        "end": 49.5,
+        "text": "Okay, fight!",
         "words": [
           {
-            "start": 49.18,
+            "start": 49.1,
             "end": 49.34,
             "word": "Okay,"
           },
           {
             "start": 49.42,
-            "end": 49.52,
-            "word": "fight."
+            "end": 49.5,
+            "word": "fight!"
           }
         ]
       }
@@ -14774,59 +14777,59 @@
   "vod2954587085-30664": {
     "highlight_score": 6,
     "is_dota_gameplay": true,
-    "what_happens": "Топсон повертається на мід, потрапляє у масовий заміс і миттєво гине.",
-    "reason": "Динамічний командний бій, у якому Топсона швидко зливають, хоча його реакція досить спокійна.",
+    "what_happens": "Топсон повертається на мід і разом із командою миттєво помирає від нищівного Echo Slam ворожого Earthshaker.",
+    "reason": "Ефектний розрив пачки героїв ультимейтом Шейкера, проте реакція Топсона надто флегматична й буденна для вірусного тіктока.",
     "best_start": 23.0,
-    "best_end": 38.0,
-    "peak_time": 31.5,
-    "hook": "Топсон повертається на мід і одразу гине",
-    "seo_line": "Topson заміс на міді та швидка смерть Dota 2",
-    "caption": "Топсон вирішив повернутися на центральну лінію, але суперники підготували жорсткий заміс. Чи варто було входити у цей бій?",
+    "best_end": 37.0,
+    "peak_time": 32.5,
+    "hook": "Топсон зловив ідеальний Ехо Слем",
+    "seo_line": "Topson Pugna зловив ідеальний Echo Slam | Dota 2",
+    "caption": "Ось так карають за відсутність віжну на міді. Топсон навіть клікнути кнопку не встиг! Як вам врив від Шейкера?",
     "hashtags": [
       "#dota2",
       "#дота2",
       "#topson",
-      "#дота2українською"
+      "#pugna"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Вашу центральну вежу атакують"
+        "text": "ваша центральна вежа під атакою"
       },
       {
         "i": 1,
-        "text": "Вона не дійде до центру"
+        "text": "один вийшов показатися на міді"
       },
       {
         "i": 2,
-        "text": "Вашу центральну вежу атакують"
+        "text": "ваша центральна вежа під атакою"
       },
       {
         "i": 3,
-        "text": "Усі зникли, обережно тут"
+        "text": "мене нема, обережно тут"
       },
       {
         "i": 4,
-        "text": "Я повертаюся на мід"
+        "text": "я повертаюся на мід"
       },
       {
         "i": 5,
-        "text": "Так, пограймо в Доту"
+        "text": "ага, погнали пограємо в доту"
       },
       {
         "i": 6,
-        "text": "Вороги просто роблять муви"
+        "text": "вороги просто роблять муви"
       },
       {
         "i": 7,
-        "text": "Він ніхрена не робить"
+        "text": "він нічого не робить"
       },
       {
         "i": 8,
-        "text": "Скільки грошей дає цей кіл?"
+        "text": "скільки золота за цей кіл?"
       }
     ],
-    "_model": "gemini-3.5-flash",
+    "_model": "gemini-flash-latest",
     "segments": [
       {
         "start": 0.0,
@@ -14840,11 +14843,11 @@
           },
           {
             "start": 0.14,
-            "end": 0.46,
+            "end": 0.48,
             "word": "middle"
           },
           {
-            "start": 0.46,
+            "start": 0.48,
             "end": 0.88,
             "word": "tower"
           },
@@ -14868,35 +14871,35 @@
       {
         "start": 1.88,
         "end": 3.68,
-        "text": "it won't get to show mid",
+        "text": "did one guy to show mid",
         "words": [
           {
             "start": 1.88,
             "end": 2.78,
-            "word": "it"
+            "word": "did"
           },
           {
             "start": 2.78,
-            "end": 3.0,
-            "word": "won't"
+            "end": 2.94,
+            "word": "one"
           },
           {
-            "start": 3.0,
-            "end": 3.1,
-            "word": "get"
+            "start": 2.94,
+            "end": 3.12,
+            "word": "guy"
           },
           {
-            "start": 3.1,
-            "end": 3.3,
+            "start": 3.12,
+            "end": 3.24,
             "word": "to"
           },
           {
-            "start": 3.3,
-            "end": 3.44,
+            "start": 3.24,
+            "end": 3.42,
             "word": "show"
           },
           {
-            "start": 3.44,
+            "start": 3.42,
             "end": 3.68,
             "word": "mid"
           }
@@ -15037,11 +15040,11 @@
         "words": [
           {
             "start": 35.42,
-            "end": 35.8,
+            "end": 35.78,
             "word": "enemy"
           },
           {
-            "start": 35.8,
+            "start": 35.78,
             "end": 36.06,
             "word": "just"
           },
@@ -15058,17 +15061,17 @@
         ]
       },
       {
-        "start": 36.8,
-        "end": 40.3,
+        "start": 38.64,
+        "end": 40.32,
         "text": "he's not doing shit",
         "words": [
           {
-            "start": 36.8,
-            "end": 37.3,
+            "start": 38.64,
+            "end": 39.16,
             "word": "he's"
           },
           {
-            "start": 37.3,
+            "start": 39.16,
             "end": 39.28,
             "word": "not"
           },
@@ -15079,18 +15082,18 @@
           },
           {
             "start": 39.7,
-            "end": 40.3,
+            "end": 40.32,
             "word": "shit"
           }
         ]
       },
       {
-        "start": 40.3,
+        "start": 40.32,
         "end": 44.69,
         "text": "how much money does this kill?",
         "words": [
           {
-            "start": 40.3,
+            "start": 40.32,
             "end": 41.12,
             "word": "how"
           },
@@ -15101,11 +15104,11 @@
           },
           {
             "start": 44.03,
-            "end": 44.19,
+            "end": 44.21,
             "word": "money"
           },
           {
-            "start": 44.19,
+            "start": 44.21,
             "end": 44.37,
             "word": "does"
           },
@@ -15141,14 +15144,14 @@
   "BlatantSneakyGnatTwitchRaid-_I0TUpDev4fa6cLu": {
     "highlight_score": 2,
     "is_dota_gameplay": false,
-    "what_happens": "Топсон сидить на стадії драфту і ліниво розмірковує, чи встигне він пікнути героя без бінду.",
-    "reason": "У відео немає геймплею — лише екран драфту і спокійні роздуми стрімера, що не зацікавить пересічного глядача.",
+    "what_happens": "Топсон сидить на стадії драфту та лінується налаштовувати бінди для вибору героя.",
+    "reason": "Повна відсутність геймплею, на екрані лише стадія вибору героїв без жодного екшену чи смішного моменту.",
     "best_start": 4.0,
-    "best_end": 16.0,
+    "best_end": 18.0,
     "peak_time": 7.5,
-    "hook": "Коли лінь налаштовувати бінди",
-    "seo_line": "Topson драфт та роздуми перед грою | Dota 2",
-    "caption": "Топсон занадто розслаблений перед каткою. А ви налаштовуєте бінди наперед?",
+    "hook": "Топсону лінь навіть взяти героя",
+    "seo_line": "Topson драфт та вибір героя Dota 2",
+    "caption": "Топсону лінь навіть налаштувати клавіші перед грою. А як ви готуєтеся до драфту?",
     "hashtags": [
       "#dota2",
       "#дота2",
@@ -15158,31 +15161,31 @@
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Черга ворогів обирати. Все добре, хлопці, я просто спробую взяти його."
+        "text": "Черга ворога пікати. Все гаразд, хлопці. Я просто спробую його взяти"
       },
       {
         "i": 1,
-        "text": "Мені просто ліньки налаштовувати якісь бінди."
+        "text": "Все добре. Мені просто лінь налаштовувати якісь кнопки"
       },
       {
         "i": 2,
-        "text": "Якщо хтось забере раніше — та й байдуже."
+        "text": "Якщо хтось забере його раніше за мене, то байдуже"
       }
     ],
     "_model": "gemini-flash-latest",
     "segments": [
       {
         "start": 0.0,
-        "end": 7.8,
-        "text": "Enemies turn to pick it's okay. It's okay guys. I'll just try to pick him. It's okay",
+        "end": 6.94,
+        "text": "Enemies turn to pick it's okay. It's okay guys. I'll just try to pick him",
         "words": [
           {
             "start": 0.0,
-            "end": 0.76,
+            "end": 0.78,
             "word": "Enemies"
           },
           {
-            "start": 0.76,
+            "start": 0.78,
             "end": 1.04,
             "word": "turn"
           },
@@ -15222,12 +15225,12 @@
             "word": "guys."
           },
           {
-            "start": 5.54,
-            "end": 5.88,
+            "start": 5.52,
+            "end": 5.9,
             "word": "I'll"
           },
           {
-            "start": 5.88,
+            "start": 5.9,
             "end": 6.08,
             "word": "just"
           },
@@ -15249,42 +15252,37 @@
           {
             "start": 6.7,
             "end": 6.94,
-            "word": "him."
-          },
+            "word": "him"
+          }
+        ]
+      },
+      {
+        "start": 6.94,
+        "end": 10.88,
+        "text": "It's okay. I'm too lazy to try to set up some buttons",
+        "words": [
           {
-            "start": 7.14,
+            "start": 6.94,
             "end": 7.62,
             "word": "It's"
           },
           {
             "start": 7.62,
             "end": 7.8,
-            "word": "okay"
-          }
-        ]
-      },
-      {
-        "start": 7.8,
-        "end": 10.84,
-        "text": "I'm I'm too lazy to try to set up some point",
-        "words": [
-          {
-            "start": 7.8,
-            "end": 8.04,
-            "word": "I'm"
+            "word": "okay."
           },
           {
-            "start": 8.04,
+            "start": 7.92,
             "end": 8.34,
             "word": "I'm"
           },
           {
             "start": 8.34,
-            "end": 8.46,
+            "end": 8.48,
             "word": "too"
           },
           {
-            "start": 8.46,
+            "start": 8.48,
             "end": 8.66,
             "word": "lazy"
           },
@@ -15305,11 +15303,11 @@
           },
           {
             "start": 9.46,
-            "end": 9.9,
+            "end": 9.92,
             "word": "set"
           },
           {
-            "start": 9.9,
+            "start": 9.92,
             "end": 10.06,
             "word": "up"
           },
@@ -15320,23 +15318,23 @@
           },
           {
             "start": 10.32,
-            "end": 10.84,
-            "word": "point"
+            "end": 10.88,
+            "word": "buttons"
           }
         ]
       },
       {
-        "start": 12.14,
-        "end": 14.4,
+        "start": 12.12,
+        "end": 14.38,
         "text": "People will pick it before me then whatever",
         "words": [
           {
-            "start": 12.14,
-            "end": 12.62,
+            "start": 12.12,
+            "end": 12.6,
             "word": "People"
           },
           {
-            "start": 12.62,
+            "start": 12.6,
             "end": 12.78,
             "word": "will"
           },
@@ -15367,7 +15365,7 @@
           },
           {
             "start": 13.96,
-            "end": 14.4,
+            "end": 14.38,
             "word": "whatever"
           }
         ]
@@ -15384,25 +15382,25 @@
       "created_at": "2026-12-10T10:12:30Z",
       "url": "https://www.twitch.tv/topson/clip/BlatantSneakyGnatTwitchRaid-_I0TUpDev4fa6cLu",
       "language": "en",
-      "score": 1.27
+      "score": 1.26
     }
   },
   "SucculentBusyAlfalfaRedCoat-DLt-LLJDlLElC9IH": {
     "highlight_score": 3,
-    "is_dota_gameplay": true,
-    "what_happens": "Топсон аналізує збірку предметів та пояснює, чому витрачати золото на інтелект у цьому білді недоцільно.",
-    "reason": "У відео немає активного геймплею, боїв чи яскравих емоцій — лише обговорення предметів у меню.",
-    "best_start": 23.0,
-    "best_end": 45.0,
-    "peak_time": 35.0,
-    "hook": "Топсон розбирає помилки у збірці предметів",
-    "seo_line": "Topson розбір білду предметів в меню | Dota 2",
-    "caption": "Topson критикує збірку через даремне витрачання 2000 золота на інтелект. Згодні з його аналізом?",
+    "is_dota_gameplay": false,
+    "what_happens": "Topson розбирає білд через Meteor Hammer та пояснює, чому купувати інтелект на даного героя — це марнування 2000 золота.",
+    "reason": "Кліп складається виключно з розмов у меню гри та розбору предметів, без динамічного геймплею чи яскравіх емоцій.",
+    "best_start": 31.0,
+    "best_end": 52.0,
+    "peak_time": 43.0,
+    "hook": "Топсон розкритикував популярний білд",
+    "seo_line": "Topson розбір предметів білд Meteor Hammer Dota 2",
+    "caption": "Topson пояснив, чому збірка через інтелект є марнуванням золота. Погоджуєтесь з його думкою?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#topson",
-      "#дота2українською"
+      "dota2",
+      "топсон",
+      "topson",
+      "дота2українською"
     ],
     "subtitles_uk": [
       {
@@ -15411,27 +15409,27 @@
       },
       {
         "i": 1,
-        "text": "Новий молот спрацьовує кожного разу."
+        "text": "Новий молот спрацьовує щоразу."
       },
       {
         "i": 2,
-        "text": "Пасивки Войда? Так, знаю. Купувати не варто. Навіть на мід Войда."
+        "text": "Войд Пастур? Так, я знаю. Його не варто купувати. Навіть на мідового Войда."
       },
       {
         "i": 3,
-        "text": "Занадто багато грошей витрачено даремно на інтелект."
+        "text": "Занадто багато даремно витрачених грошей на інтелект."
       },
       {
         "i": 4,
-        "text": "Якби білд був іншим, це могло б бути чудово, але ти витрачаєш стільки грошей на інтелект. Це справді погано."
+        "text": "Якби збірка була іншою, це могло б бути дуже добре, але ти витрачаєш стільки грошей на інтелект. Це справді погано."
       },
       {
         "i": 5,
-        "text": "Фактично, ти просто витрачаєш..."
+        "text": "По суті, ти витрачаєш ніби..."
       },
       {
         "i": 6,
-        "text": "Фактично, ти даремно витрачаєш 2000 золота. Якби збірка була іншою, це було б добре."
+        "text": "По суті, ти марнуєш 2000 золота. Якби збірка була іншою, було б добре."
       }
     ],
     "_model": "gemini-3.5-flash",
@@ -15498,11 +15496,11 @@
           },
           {
             "start": 7.46,
-            "end": 7.9,
+            "end": 7.92,
             "word": "Let's"
           },
           {
-            "start": 7.9,
+            "start": 7.92,
             "end": 8.02,
             "word": "see"
           },
@@ -15551,27 +15549,27 @@
         ]
       },
       {
-        "start": 17.76,
-        "end": 22.4,
-        "text": "Void pastures. Yeah, I know. It's not worth it to buy. Even as a mid void.",
+        "start": 17.72,
+        "end": 22.54,
+        "text": "Void pastures? Yeah, I know. It's not worth it to buy. Even as a mid Void.",
         "words": [
           {
-            "start": 17.76,
-            "end": 18.2,
+            "start": 17.72,
+            "end": 18.18,
             "word": "Void"
           },
           {
-            "start": 18.2,
+            "start": 18.18,
             "end": 18.64,
-            "word": "pastures."
+            "word": "pastures?"
           },
           {
-            "start": 19.02,
+            "start": 18.94,
             "end": 19.22,
             "word": "Yeah,"
           },
           {
-            "start": 19.44,
+            "start": 19.48,
             "end": 19.74,
             "word": "I"
           },
@@ -15592,11 +15590,11 @@
           },
           {
             "start": 20.36,
-            "end": 20.62,
+            "end": 20.6,
             "word": "worth"
           },
           {
-            "start": 20.62,
+            "start": 20.6,
             "end": 20.78,
             "word": "it"
           },
@@ -15611,12 +15609,12 @@
             "word": "buy."
           },
           {
-            "start": 21.5,
-            "end": 21.8,
+            "start": 21.46,
+            "end": 21.82,
             "word": "Even"
           },
           {
-            "start": 21.8,
+            "start": 21.82,
             "end": 21.96,
             "word": "as"
           },
@@ -15632,18 +15630,18 @@
           },
           {
             "start": 22.2,
-            "end": 22.4,
-            "word": "void."
+            "end": 22.54,
+            "word": "Void."
           }
         ]
       },
       {
-        "start": 23.34,
+        "start": 23.38,
         "end": 25.24,
         "text": "Too much wasted money on intelligence.",
         "words": [
           {
-            "start": 23.34,
+            "start": 23.38,
             "end": 23.56,
             "word": "Too"
           },
@@ -15675,12 +15673,12 @@
         ]
       },
       {
-        "start": 31.78,
+        "start": 31.76,
         "end": 37.92,
         "text": "If the buildup was different, it could be very good, but you're wasting so much money on ints. It's really not good.",
         "words": [
           {
-            "start": 31.78,
+            "start": 31.76,
             "end": 32.22,
             "word": "If"
           },
@@ -15696,16 +15694,16 @@
           },
           {
             "start": 32.68,
-            "end": 32.82,
+            "end": 32.84,
             "word": "was"
           },
           {
-            "start": 32.82,
+            "start": 32.84,
             "end": 33.2,
             "word": "different,"
           },
           {
-            "start": 33.52,
+            "start": 33.5,
             "end": 33.68,
             "word": "it"
           },
@@ -15781,28 +15779,28 @@
           },
           {
             "start": 37.52,
-            "end": 37.68,
+            "end": 37.7,
             "word": "not"
           },
           {
-            "start": 37.68,
+            "start": 37.7,
             "end": 37.92,
             "word": "good."
           }
         ]
       },
       {
-        "start": 39.5,
+        "start": 39.48,
         "end": 41.48,
         "text": "Basically, you're wasting like...",
         "words": [
           {
-            "start": 39.5,
+            "start": 39.48,
             "end": 39.94,
             "word": "Basically,"
           },
           {
-            "start": 40.02,
+            "start": 40.04,
             "end": 40.16,
             "word": "you're"
           },
@@ -15819,12 +15817,12 @@
         ]
       },
       {
-        "start": 42.54,
-        "end": 52.15,
+        "start": 42.56,
+        "end": 52.13,
         "text": "Basically, you're wasting 2000 golds. If the buildup was different, it would be good.",
         "words": [
           {
-            "start": 42.54,
+            "start": 42.56,
             "end": 43.1,
             "word": "Basically,"
           },
@@ -15845,7 +15843,7 @@
           },
           {
             "start": 43.8,
-            "end": 44.42,
+            "end": 44.44,
             "word": "golds."
           },
           {
@@ -15870,11 +15868,11 @@
           },
           {
             "start": 46.34,
-            "end": 47.7,
+            "end": 47.68,
             "word": "different,"
           },
           {
-            "start": 51.39,
+            "start": 51.45,
             "end": 51.73,
             "word": "it"
           },
@@ -15890,7 +15888,7 @@
           },
           {
             "start": 51.97,
-            "end": 52.15,
+            "end": 52.13,
             "word": "good."
           }
         ]
@@ -15910,35 +15908,243 @@
       "score": 0.97
     }
   },
-  "RelievedFrigidVampireCopyThis-FM9DsoXdaZubkFdS": {
-    "highlight_score": 1,
-    "is_dota_gameplay": false,
-    "what_happens": "Топсон переглядає таблицю результатів після матчу та переходить до драфту нової гри.",
-    "reason": "У відео немає ігрового процесу — лише меню після матчу та екран вибору героїв.",
-    "best_start": 0.0,
-    "best_end": 12.0,
-    "peak_time": 3.0,
-    "hook": "Топсон шукає статистику після гри",
-    "seo_line": "Topson переглядає статистику матчу | Dota 2",
-    "caption": "Коли гра закінчилася, а статистику глянути не вдалося. Часто дивитесь цифри після матчу?",
+  "TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "what_happens": "Topson випробовує здібності Ringmaster під час файту та оцінює їхню дальність і шкоду.",
+    "reason": "Топсон тестує нового героя Ringmaster у бою та коментує його скіли, проте момент помірно цікавий і без видовищного кіла.",
+    "best_start": 42.0,
+    "best_end": 58.0,
+    "peak_time": 48.0,
+    "hook": "Topson тестує скіли Ringmaster",
+    "seo_line": "Topson Ringmaster бій та тест здібностей героя Dota 2",
+    "caption": "Topson перевіряє радіус та шкоду здібностей Ringmaster під час файту. Як вам новий герой?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#topson",
-      "#дота2українською"
+      "dota2",
+      "дота2",
+      "topson",
+      "ringmaster"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Та блін, не можу глянути статистику"
+        "text": "Він женеться... Ця анімація атаки нагадує мені Пака. Повільна, снаряд такий самий."
+      },
+      {
+        "i": 1,
+        "text": "Гарна дальність... Класна бомба! Бий себе... Хлопець майже помер."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 24.19,
+        "text": "on a london oh you're chasing this your animation reminds me of buck very slow projectile seems the",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.22,
+            "word": "on"
+          },
+          {
+            "start": 0.22,
+            "end": 0.3,
+            "word": "a"
+          },
+          {
+            "start": 0.3,
+            "end": 0.86,
+            "word": "london"
+          },
+          {
+            "start": 0.86,
+            "end": 1.96,
+            "word": "oh"
+          },
+          {
+            "start": 13.77,
+            "end": 14.15,
+            "word": "you're"
+          },
+          {
+            "start": 14.15,
+            "end": 14.37,
+            "word": "chasing"
+          },
+          {
+            "start": 14.37,
+            "end": 15.35,
+            "word": "this"
+          },
+          {
+            "start": 19.57,
+            "end": 19.71,
+            "word": "your"
+          },
+          {
+            "start": 19.71,
+            "end": 19.99,
+            "word": "animation"
+          },
+          {
+            "start": 19.99,
+            "end": 20.37,
+            "word": "reminds"
+          },
+          {
+            "start": 20.37,
+            "end": 20.63,
+            "word": "me"
+          },
+          {
+            "start": 20.63,
+            "end": 20.73,
+            "word": "of"
+          },
+          {
+            "start": 20.73,
+            "end": 21.01,
+            "word": "buck"
+          },
+          {
+            "start": 21.01,
+            "end": 22.45,
+            "word": "very"
+          },
+          {
+            "start": 22.45,
+            "end": 22.87,
+            "word": "slow"
+          },
+          {
+            "start": 22.87,
+            "end": 23.79,
+            "word": "projectile"
+          },
+          {
+            "start": 23.79,
+            "end": 23.97,
+            "word": "seems"
+          },
+          {
+            "start": 23.97,
+            "end": 24.19,
+            "word": "the"
+          }
+        ]
+      },
+      {
+        "start": 24.19,
+        "end": 57.75,
+        "text": "same has a good range hit yourself the guy just almost died",
+        "words": [
+          {
+            "start": 24.19,
+            "end": 24.55,
+            "word": "same"
+          },
+          {
+            "start": 38.47,
+            "end": 40.39,
+            "word": "has"
+          },
+          {
+            "start": 43.66,
+            "end": 43.74,
+            "word": "a"
+          },
+          {
+            "start": 43.74,
+            "end": 43.9,
+            "word": "good"
+          },
+          {
+            "start": 43.9,
+            "end": 44.32,
+            "word": "range"
+          },
+          {
+            "start": 44.32,
+            "end": 45.32,
+            "word": "hit"
+          },
+          {
+            "start": 49.99,
+            "end": 50.35,
+            "word": "yourself"
+          },
+          {
+            "start": 50.35,
+            "end": 52.75,
+            "word": "the"
+          },
+          {
+            "start": 56.75,
+            "end": 56.93,
+            "word": "guy"
+          },
+          {
+            "start": 56.93,
+            "end": 57.11,
+            "word": "just"
+          },
+          {
+            "start": 57.11,
+            "end": 57.37,
+            "word": "almost"
+          },
+          {
+            "start": 57.37,
+            "end": 57.75,
+            "word": "died"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 198,
+      "duration": 60,
+      "created_at": "2026-12-10T10:17:00Z",
+      "url": "https://www.twitch.tv/topson/clip/TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR",
+      "language": "en",
+      "score": 0.92
+    }
+  },
+  "RelievedFrigidVampireCopyThis-FM9DsoXdaZubkFdS": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "what_happens": "Топсон переглядає післяматчеву статистику та переходить до драфту нової гри.",
+    "reason": "Немає ігрового процесу або цікавого моменту, лише меню статистики та очікування драфту.",
+    "best_start": 0.0,
+    "best_end": 12.0,
+    "peak_time": 3.0,
+    "hook": "Топсон не може глянути статистику",
+    "seo_line": "Topson баг статистики після матчу Dota 2",
+    "caption": "Топсон намагається глянути післяматчеву статистику. Часто у вас багується Дота?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2україна"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Блін, я не можу подивитися статистику."
       }
     ],
     "_model": "gemini-flash-latest",
     "segments": [
       {
         "start": 2.42,
-        "end": 4.46,
-        "text": "Yeah, I can't see the stats",
+        "end": 4.44,
+        "text": "Yeah, fuck, I cannot see the stats.",
         "words": [
           {
             "start": 2.42,
@@ -15946,29 +16152,34 @@
             "word": "Yeah,"
           },
           {
-            "start": 3.02,
-            "end": 3.38,
+            "start": 3.0,
+            "end": 3.14,
+            "word": "fuck,"
+          },
+          {
+            "start": 3.34,
+            "end": 3.42,
             "word": "I"
           },
           {
-            "start": 3.38,
-            "end": 3.6,
-            "word": "can't"
+            "start": 3.42,
+            "end": 3.54,
+            "word": "cannot"
           },
           {
-            "start": 3.6,
+            "start": 3.54,
             "end": 3.78,
             "word": "see"
           },
           {
             "start": 3.78,
-            "end": 3.94,
+            "end": 3.92,
             "word": "the"
           },
           {
-            "start": 3.94,
-            "end": 4.46,
-            "word": "stats"
+            "start": 3.92,
+            "end": 4.44,
+            "word": "stats."
           }
         ]
       }
@@ -15984,74 +16195,42 @@
       "created_at": "2026-12-10T11:05:59Z",
       "url": "https://www.twitch.tv/topson/clip/RelievedFrigidVampireCopyThis-FM9DsoXdaZubkFdS",
       "language": "en",
-      "score": 0.81
+      "score": 0.8
     }
   },
   "CarefulArtsyClipsmomDatBoi-KsEH29XDbT4oxzq1": {
-    "highlight_score": 2,
-    "is_dota_gameplay": false,
-    "what_happens": "Topson розмірковує про сильні та слабкі сторони Dazzle під час стадії вибору героїв.",
-    "reason": "У відео немає ігрового процесу чи яскравих моментів — лише роздуми стримера на екрані піків.",
-    "best_start": 13.0,
-    "best_end": 35.0,
-    "peak_time": 23.0,
-    "hook": "Topson про сильні сторони Dazzle",
-    "seo_line": "Topson оцінює Dazzle на стадії піків | Dota 2",
-    "caption": "Topson ділиться думками про Dazzle під час вибору героїв. А як вам цей герой у нинішньому патчі?",
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "what_happens": "Топсон вибирає героя на драфті та міркує про його сильні та слабкі сторони.",
+    "reason": "Кліп складається виключно з фази драфту та роздумів стрімера в меню, тут немає жодної ігрової дії, кілів чи факапів.",
+    "best_start": 0.0,
+    "best_end": 7.5,
+    "peak_time": 1.0,
+    "hook": "Топсон обирає героя на драфті",
+    "seo_line": "Topson вибір героя та роздуми на драфті Dota 2",
+    "caption": "Що думаєте про цей вибір героя? Пишіть у коментарях!",
     "hashtags": [
       "#dota2",
+      "#дота2",
       "#topson",
-      "#dazzle",
       "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Завжди доводиться грати проти якогось лайна, у них Алхімік. У нас хороший пік."
+        "text": "Завжди граю якусь фігню"
       },
       {
         "i": 1,
-        "text": "Для Дастіна."
-      },
-      {
-        "i": 2,
-        "text": "Але герой веселий. Хочу зіграти на ньому більше після однієї гри."
-      },
-      {
-        "i": 3,
-        "text": "Веселий герой."
-      },
-      {
-        "i": 4,
-        "text": "Божевільний командний боєць."
-      },
-      {
-        "i": 5,
-        "text": "Проблема в тому, що він повільний. Єдине, що дратує — мала мобільність."
-      },
-      {
-        "i": 6,
-        "text": "Він швидкий під ультою, але без неї дуже..."
-      },
-      {
-        "i": 7,
-        "text": "Дуже..."
-      },
-      {
-        "i": 8,
-        "text": "Повільний. Войд виглядає непогано проти їхнього піку."
-      },
-      {
-        "i": 9,
-        "text": "Натискає Dilation і той сумує."
+        "text": "Герой прикольний, хочу грати ще"
       }
     ],
-    "_model": "gemini-3.5-flash",
+    "_model": "gemini-3.5-flash-lite",
     "segments": [
       {
         "start": 0.85,
-        "end": 7.89,
-        "text": "Always end up playing some bullshit against we have a gen alch. We have a good lineup for",
+        "end": 8.99,
+        "text": "Always end up playing some bullshit against we have a Chen, Alc, we have a good lineup for a dozen bit",
         "words": [
           {
             "start": 0.85,
@@ -16080,16 +16259,16 @@
           },
           {
             "start": 2.01,
-            "end": 2.45,
+            "end": 2.43,
             "word": "bullshit"
           },
           {
-            "start": 2.45,
-            "end": 2.89,
+            "start": 2.43,
+            "end": 2.87,
             "word": "against"
           },
           {
-            "start": 2.89,
+            "start": 2.87,
             "end": 3.67,
             "word": "we"
           },
@@ -16100,23 +16279,23 @@
           },
           {
             "start": 5.63,
-            "end": 5.77,
+            "end": 5.75,
             "word": "a"
           },
           {
-            "start": 5.77,
-            "end": 5.95,
-            "word": "gen"
+            "start": 5.75,
+            "end": 5.97,
+            "word": "Chen,"
           },
           {
-            "start": 5.95,
+            "start": 6.19,
             "end": 6.59,
-            "word": "alch."
+            "word": "Alc,"
           },
           {
-            "start": 6.77,
+            "start": 6.69,
             "end": 7.13,
-            "word": "We"
+            "word": "we"
           },
           {
             "start": 7.13,
@@ -16142,48 +16321,46 @@
             "start": 7.65,
             "end": 7.89,
             "word": "for"
-          }
-        ]
-      },
-      {
-        "start": 8.37,
-        "end": 8.95,
-        "text": "Dastin bit",
-        "words": [
-          {
-            "start": 8.37,
-            "end": 8.73,
-            "word": "Dastin"
           },
           {
-            "start": 8.73,
-            "end": 8.95,
+            "start": 7.89,
+            "end": 8.03,
+            "word": "a"
+          },
+          {
+            "start": 8.03,
+            "end": 8.65,
+            "word": "dozen"
+          },
+          {
+            "start": 8.65,
+            "end": 8.99,
             "word": "bit"
           }
         ]
       },
       {
-        "start": 13.16,
+        "start": 12.7,
         "end": 17.64,
         "text": "The hero is fun though. I want to play it more after one game. I think I want to play it more",
         "words": [
           {
-            "start": 13.16,
+            "start": 12.7,
             "end": 13.52,
             "word": "The"
           },
           {
             "start": 13.52,
-            "end": 13.62,
+            "end": 13.6,
             "word": "hero"
           },
           {
-            "start": 13.62,
-            "end": 13.72,
+            "start": 13.6,
+            "end": 13.74,
             "word": "is"
           },
           {
-            "start": 13.72,
+            "start": 13.74,
             "end": 13.9,
             "word": "fun"
           },
@@ -16193,12 +16370,12 @@
             "word": "though."
           },
           {
-            "start": 14.32,
-            "end": 14.68,
+            "start": 14.48,
+            "end": 14.7,
             "word": "I"
           },
           {
-            "start": 14.68,
+            "start": 14.7,
             "end": 14.92,
             "word": "want"
           },
@@ -16214,11 +16391,11 @@
           },
           {
             "start": 15.14,
-            "end": 15.22,
+            "end": 15.2,
             "word": "it"
           },
           {
-            "start": 15.22,
+            "start": 15.2,
             "end": 15.36,
             "word": "more"
           },
@@ -16238,12 +16415,12 @@
             "word": "game."
           },
           {
-            "start": 16.6,
-            "end": 16.7,
+            "start": 16.62,
+            "end": 16.72,
             "word": "I"
           },
           {
-            "start": 16.7,
+            "start": 16.72,
             "end": 16.98,
             "word": "think"
           },
@@ -16280,22 +16457,22 @@
         ]
       },
       {
-        "start": 21.0,
+        "start": 20.92,
         "end": 21.78,
         "text": "It's a fun hero",
         "words": [
           {
-            "start": 21.0,
+            "start": 20.92,
             "end": 21.36,
             "word": "It's"
           },
           {
             "start": 21.36,
-            "end": 21.46,
+            "end": 21.42,
             "word": "a"
           },
           {
-            "start": 21.46,
+            "start": 21.42,
             "end": 21.54,
             "word": "fun"
           },
@@ -16307,36 +16484,41 @@
         ]
       },
       {
-        "start": 22.86,
-        "end": 24.56,
+        "start": 22.72,
+        "end": 24.48,
         "text": "Some insane teamfighter",
         "words": [
           {
-            "start": 22.86,
-            "end": 23.22,
+            "start": 22.72,
+            "end": 23.16,
             "word": "Some"
           },
           {
-            "start": 23.22,
-            "end": 23.58,
+            "start": 23.16,
+            "end": 23.6,
             "word": "insane"
           },
           {
-            "start": 23.58,
-            "end": 24.56,
+            "start": 23.6,
+            "end": 24.48,
             "word": "teamfighter"
           }
         ]
       },
       {
-        "start": 29.36,
-        "end": 34.5,
-        "text": "Problem is it's a bit slow only only annoying part about the hero. He has low mobility",
+        "start": 29.24,
+        "end": 30.64,
+        "text": "The problem is it's a bit slow",
         "words": [
           {
-            "start": 29.36,
+            "start": 29.24,
+            "end": 29.46,
+            "word": "The"
+          },
+          {
+            "start": 29.46,
             "end": 29.72,
-            "word": "Problem"
+            "word": "problem"
           },
           {
             "start": 29.72,
@@ -16362,19 +16544,26 @@
             "start": 30.36,
             "end": 30.64,
             "word": "slow"
+          }
+        ]
+      },
+      {
+        "start": 31.46,
+        "end": 34.52,
+        "text": "Only only annoying part about the hero. He has low mobility",
+        "words": [
+          {
+            "start": 31.46,
+            "end": 31.9,
+            "word": "Only"
           },
           {
-            "start": 30.64,
-            "end": 31.88,
+            "start": 31.9,
+            "end": 32.2,
             "word": "only"
           },
           {
-            "start": 31.88,
-            "end": 32.18,
-            "word": "only"
-          },
-          {
-            "start": 32.18,
+            "start": 32.2,
             "end": 32.78,
             "word": "annoying"
           },
@@ -16399,7 +16588,7 @@
             "word": "hero."
           },
           {
-            "start": 33.74,
+            "start": 33.76,
             "end": 33.8,
             "word": "He"
           },
@@ -16415,18 +16604,18 @@
           },
           {
             "start": 34.08,
-            "end": 34.5,
+            "end": 34.52,
             "word": "mobility"
           }
         ]
       },
       {
-        "start": 35.82,
-        "end": 38.22,
-        "text": "He's fast during ulti, but without ulti. He's very",
+        "start": 35.74,
+        "end": 40.38,
+        "text": "He's fast during ulti, but without ulti he's very very slow",
         "words": [
           {
-            "start": 35.82,
+            "start": 35.74,
             "end": 36.18,
             "word": "He's"
           },
@@ -16442,11 +16631,11 @@
           },
           {
             "start": 36.62,
-            "end": 37.0,
+            "end": 36.98,
             "word": "ulti,"
           },
           {
-            "start": 37.0,
+            "start": 37.04,
             "end": 37.18,
             "word": "but"
           },
@@ -16458,54 +16647,47 @@
           {
             "start": 37.5,
             "end": 37.84,
-            "word": "ulti."
+            "word": "ulti"
           },
           {
-            "start": 37.94,
+            "start": 37.84,
             "end": 38.0,
-            "word": "He's"
+            "word": "he's"
           },
           {
             "start": 38.0,
             "end": 38.22,
             "word": "very"
-          }
-        ]
-      },
-      {
-        "start": 38.96,
-        "end": 39.32,
-        "text": "very",
-        "words": [
-          {
-            "start": 38.96,
-            "end": 39.32,
-            "word": "very"
-          }
-        ]
-      },
-      {
-        "start": 40.08,
-        "end": 47.96,
-        "text": "Slow. Void seemed pretty good against tex. I mean, Void for sure is good against tex",
-        "words": [
-          {
-            "start": 40.08,
-            "end": 40.42,
-            "word": "Slow."
           },
           {
-            "start": 45.14,
+            "start": 38.22,
+            "end": 39.34,
+            "word": "very"
+          },
+          {
+            "start": 39.34,
+            "end": 40.38,
+            "word": "slow"
+          }
+        ]
+      },
+      {
+        "start": 45.12,
+        "end": 48.06,
+        "text": "Void seems pretty good against tex. I mean Void for sure is good against tex",
+        "words": [
+          {
+            "start": 45.12,
             "end": 45.48,
             "word": "Void"
           },
           {
             "start": 45.48,
-            "end": 45.64,
-            "word": "seemed"
+            "end": 45.62,
+            "word": "seems"
           },
           {
-            "start": 45.64,
+            "start": 45.62,
             "end": 45.92,
             "word": "pretty"
           },
@@ -16521,7 +16703,7 @@
           },
           {
             "start": 46.26,
-            "end": 46.58,
+            "end": 46.6,
             "word": "tex."
           },
           {
@@ -16531,11 +16713,11 @@
           },
           {
             "start": 46.74,
-            "end": 46.84,
-            "word": "mean,"
+            "end": 46.82,
+            "word": "mean"
           },
           {
-            "start": 46.94,
+            "start": 46.82,
             "end": 47.06,
             "word": "Void"
           },
@@ -16546,11 +16728,11 @@
           },
           {
             "start": 47.14,
-            "end": 47.28,
+            "end": 47.3,
             "word": "sure"
           },
           {
-            "start": 47.28,
+            "start": 47.3,
             "end": 47.4,
             "word": "is"
           },
@@ -16561,38 +16743,38 @@
           },
           {
             "start": 47.52,
-            "end": 47.74,
+            "end": 47.7,
             "word": "against"
           },
           {
-            "start": 47.74,
-            "end": 47.96,
+            "start": 47.7,
+            "end": 48.06,
             "word": "tex"
           }
         ]
       },
       {
-        "start": 49.94,
+        "start": 49.88,
         "end": 51.32,
-        "text": "Press dilation and he's sad",
+        "text": "He's prestidation and he's sad",
         "words": [
           {
-            "start": 49.94,
-            "end": 50.28,
-            "word": "Press"
+            "start": 49.88,
+            "end": 50.24,
+            "word": "He's"
           },
           {
-            "start": 50.28,
-            "end": 50.62,
-            "word": "dilation"
+            "start": 50.24,
+            "end": 50.6,
+            "word": "prestidation"
           },
           {
-            "start": 50.62,
-            "end": 50.78,
+            "start": 50.6,
+            "end": 50.8,
             "word": "and"
           },
           {
-            "start": 50.78,
+            "start": 50.8,
             "end": 51.1,
             "word": "he's"
           },
@@ -16621,19 +16803,19 @@
   "BlushingTastyDiamondMVGame-jk6NF6c7VTtkJRTI": {
     "highlight_score": 3,
     "is_dota_gameplay": true,
-    "what_happens": "Ghostik тестує здібності в демо-режимі та жартує, що Valve віддали розробку Доти на аутсорс.",
-    "reason": "Звичайний огляд скілів у лобі без динаміки, файтів чи гучного рейву — для ТікТок занадто нудно.",
-    "best_start": 6.4,
-    "best_end": 24.5,
-    "peak_time": 21.5,
-    "hook": "Valve віддали Доту на аутсорс",
-    "seo_line": "Ghostik тестує новий Аганім і дивується Valve | Dota 2",
-    "caption": "Ghostik в шоці, що Valve відразу додали Аганім і Шард новому герою. Як вам такі зміни?",
+    "what_happens": "Ghostik розбирає нові здібності та ефекти Аганіма в демо-режимі Dota 2.",
+    "reason": "Звичайне обговорення оновлення та вивчення опису здібностей без динамічного геймплею чи екшену.",
+    "best_start": 5.0,
+    "best_end": 25.0,
+    "peak_time": 19.0,
+    "hook": "Ghostik оцінює новий патч Dota 2",
+    "seo_line": "Ghostik оглядає нові здібності та Аганім в Dota 2",
+    "caption": "Ghostik вивчає нові здібності та дивується рішенням розробників. Як вам зміни у грі?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#ghostik",
-      "#дота2українською"
+      "dota2",
+      "дота2",
+      "ghostik",
+      "дота2українською"
     ],
     "subtitles_uk": [
       {
@@ -16642,26 +16824,30 @@
       },
       {
         "i": 1,
-        "text": "А, у неї є Аганім?"
+        "text": "А у неї Аганім?"
       },
       {
         "i": 2,
-        "text": "Нова здібність, йо-майо."
+        "text": "Ну, вас здібністю маю."
       },
       {
         "i": 3,
-        "text": "Блін, це нетипово для Valve, що вони додали Аганім і Шард новому герою. Я прямо не впізнаю, вони на аутсорс віддали Доту чи шо?"
+        "text": "Блін, це нетипово виглядає, що вони додали Аганім і шард. Я прямо не впізнаю."
       },
       {
         "i": 4,
-        "text": "Поняли? І цей спел також накладає ефект цього божевілля."
+        "text": "Вони може когось взяли на аутсорс, віддали Доту чи що?"
+      },
+      {
+        "i": 5,
+        "text": "Поняли? І цей спелл також дає ефект цього божевілля."
       }
     ],
-    "_model": "gemini-flash-latest",
+    "_model": "gemini-3.5-flash",
     "segments": [
       {
         "start": 0.0,
-        "end": 4.64,
+        "end": 4.66,
         "text": "Ага, якщо я відійшов далеко, я розірву щупальсь ось ці.",
         "words": [
           {
@@ -16691,11 +16877,11 @@
           },
           {
             "start": 2.92,
-            "end": 3.0,
+            "end": 2.98,
             "word": "я"
           },
           {
-            "start": 3.0,
+            "start": 2.98,
             "end": 3.48,
             "word": "розірву"
           },
@@ -16711,28 +16897,28 @@
           },
           {
             "start": 4.44,
-            "end": 4.64,
+            "end": 4.66,
             "word": "ці."
           }
         ]
       },
       {
-        "start": 6.4,
+        "start": 6.36,
         "end": 8.12,
         "text": "А у неї аганім?",
         "words": [
           {
-            "start": 6.4,
+            "start": 6.36,
             "end": 6.88,
             "word": "А"
           },
           {
             "start": 6.88,
-            "end": 7.04,
+            "end": 7.02,
             "word": "у"
           },
           {
-            "start": 7.04,
+            "start": 7.02,
             "end": 7.32,
             "word": "неї"
           },
@@ -16744,27 +16930,27 @@
         ]
       },
       {
-        "start": 11.38,
+        "start": 11.34,
         "end": 13.02,
         "text": "Ну, вас з дібністью маю.",
         "words": [
           {
-            "start": 11.38,
+            "start": 11.34,
             "end": 11.86,
             "word": "Ну,"
           },
           {
-            "start": 11.9,
+            "start": 11.92,
             "end": 12.08,
             "word": "вас"
           },
           {
             "start": 12.08,
-            "end": 12.3,
+            "end": 12.26,
             "word": "з"
           },
           {
-            "start": 12.3,
+            "start": 12.26,
             "end": 12.82,
             "word": "дібністью"
           },
@@ -16777,8 +16963,8 @@
       },
       {
         "start": 17.41,
-        "end": 23.99,
-        "text": "Блін, це не типово вилював, що вони додали аганім мишарного герою, я прямо не впізнаю, вони вже когось взяли, на отцов світ дали доти чи шо.",
+        "end": 21.49,
+        "text": "Блін, це не типово вилював, що вони додали аганім мишарного героя. Я прямо впізнаю.",
         "words": [
           {
             "start": 17.41,
@@ -16832,13 +17018,13 @@
           },
           {
             "start": 19.91,
-            "end": 20.49,
-            "word": "герою,"
+            "end": 20.55,
+            "word": "героя."
           },
           {
-            "start": 20.65,
+            "start": 20.67,
             "end": 20.75,
-            "word": "я"
+            "word": "Я"
           },
           {
             "start": 20.75,
@@ -16847,26 +17033,28 @@
           },
           {
             "start": 20.95,
-            "end": 21.11,
-            "word": "не"
-          },
-          {
-            "start": 21.11,
             "end": 21.49,
-            "word": "впізнаю,"
-          },
+            "word": "впізнаю."
+          }
+        ]
+      },
+      {
+        "start": 21.57,
+        "end": 24.01,
+        "text": "Вони вже когось взяли, наводцов світ дали доти чи шо.",
+        "words": [
           {
             "start": 21.57,
             "end": 21.69,
-            "word": "вони"
+            "word": "Вони"
           },
           {
             "start": 21.69,
-            "end": 21.93,
+            "end": 21.95,
             "word": "вже"
           },
           {
-            "start": 21.93,
+            "start": 21.95,
             "end": 22.23,
             "word": "когось"
           },
@@ -16877,16 +17065,11 @@
           },
           {
             "start": 22.63,
-            "end": 22.71,
-            "word": "на"
+            "end": 22.97,
+            "word": "наводцов"
           },
           {
-            "start": 22.71,
-            "end": 22.99,
-            "word": "отцов"
-          },
-          {
-            "start": 22.99,
+            "start": 22.97,
             "end": 23.17,
             "word": "світ"
           },
@@ -16907,23 +17090,23 @@
           },
           {
             "start": 23.75,
-            "end": 23.99,
+            "end": 24.01,
             "word": "шо."
           }
         ]
       },
       {
-        "start": 25.47,
+        "start": 25.41,
         "end": 29.77,
-        "text": "Поняли? І цей спіл, він також так задає ефекту з цього божевілля.",
+        "text": "Поняли? І цей спіл він також так задає ефекту з цього божевілля.",
         "words": [
           {
-            "start": 25.47,
-            "end": 25.95,
+            "start": 25.41,
+            "end": 25.93,
             "word": "Поняли?"
           },
           {
-            "start": 26.29,
+            "start": 26.27,
             "end": 26.43,
             "word": "І"
           },
@@ -16935,15 +17118,15 @@
           {
             "start": 26.93,
             "end": 27.61,
-            "word": "спіл,"
+            "word": "спіл"
           },
           {
-            "start": 27.63,
-            "end": 27.77,
+            "start": 27.61,
+            "end": 27.75,
             "word": "він"
           },
           {
-            "start": 27.77,
+            "start": 27.75,
             "end": 28.07,
             "word": "також"
           },
@@ -16995,42 +17178,46 @@
     }
   },
   "CleanFuriousSushiCmonBruh-H6AclGPWy6SFWXT2": {
-    "highlight_score": 4,
+    "highlight_score": 7,
     "is_dota_gameplay": true,
-    "what_happens": "Топсон на Dazzle забирає First Blood на руні та спокійно йде фармити мід.",
-    "reason": "Звичайний фраг на руні першого рівня та рутинний лайнінг без яскравих моментів чи емоцій.",
-    "best_start": 2.0,
-    "best_end": 16.0,
-    "peak_time": 6.0,
-    "hook": "Топсон робить легкий First Blood",
-    "seo_line": "Topson Dazzle First Blood на старті гри Dota 2",
-    "caption": "Легкий старт на міді для Топсона на Dazzle. А як часто ви забираєте First Blood?",
+    "what_happens": "Topson на Dazzle ідеально передбачає каст Фісури від Earthshaker і робить легкий кіл на лайні.",
+    "reason": "Чіткий момент із розворотом від Топсона, де він заздалегідь читає дію ворога та карає його.",
+    "best_start": 19.5,
+    "best_end": 35.5,
+    "peak_time": 31.0,
+    "hook": "Топсон читає ворога наперед",
+    "seo_line": "Topson Dazzle геніальний розворот на миді Dota 2",
+    "caption": "Точний прочитаний момент від Топсона на мидовому Даззлі! Як вам такий макро-контроль?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#topson",
-      "#dazzle"
+      "dota2",
+      "topson",
+      "dazzle",
+      "дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Фарм, фарм, фарм, гроші, смакота, пуш її, я знав що так буде."
+        "text": "Фарм, фарм, грошики, смачно. Тисни її! Я знав, що так і буде."
+      },
+      {
+        "i": 1,
+        "text": "Їхнього кур'єра було вбито."
       }
     ],
-    "_model": "gemini-flash-latest",
+    "_model": "gemini-3.5-flash",
     "segments": [
       {
-        "start": 9.97,
+        "start": 10.05,
         "end": 23.02,
-        "text": "farm, farm, farm, money, yummy, push her, I knew it would happen.",
+        "text": "farm, farm, farm, money, yummy, push her, I knew it would happen",
         "words": [
           {
-            "start": 9.97,
-            "end": 10.53,
+            "start": 10.05,
+            "end": 10.57,
             "word": "farm,"
           },
           {
-            "start": 10.53,
+            "start": 10.57,
             "end": 11.09,
             "word": "farm,"
           },
@@ -17045,7 +17232,7 @@
             "word": "money,"
           },
           {
-            "start": 12.31,
+            "start": 12.33,
             "end": 12.59,
             "word": "yummy,"
           },
@@ -17082,7 +17269,39 @@
           {
             "start": 22.8,
             "end": 23.02,
-            "word": "happen."
+            "word": "happen"
+          }
+        ]
+      },
+      {
+        "start": 23.02,
+        "end": 57.82,
+        "text": "his courier has been killed",
+        "words": [
+          {
+            "start": 23.02,
+            "end": 23.68,
+            "word": "his"
+          },
+          {
+            "start": 56.36,
+            "end": 56.98,
+            "word": "courier"
+          },
+          {
+            "start": 56.98,
+            "end": 57.24,
+            "word": "has"
+          },
+          {
+            "start": 57.24,
+            "end": 57.44,
+            "word": "been"
+          },
+          {
+            "start": 57.44,
+            "end": 57.82,
+            "word": "killed"
           }
         ]
       }
@@ -17104,14 +17323,14 @@
   "JoyousRudeWatercressCclamChamp-1XtHlg9QaXe8vi4H": {
     "highlight_score": 1,
     "is_dota_gameplay": false,
-    "what_happens": "Топсон перебуває на стадії драфту та вибору ліній, коментуючи пік союзників.",
-    "reason": "У кліпі немає геймплею, лише меню драфту та звичайне очікування вибору без яскравих емоцій чи жартів.",
+    "what_happens": "Топсон сидить на стадії драфту та коментує вибір ліній союзниками.",
+    "reason": "Кліп містить лише екран вибору героїв (меню драфту) без геймплею, яскравих емоцій чи смішних моментів.",
     "best_start": 18.0,
-    "best_end": 30.0,
+    "best_end": 28.0,
     "peak_time": 22.0,
-    "hook": "Топсон вже незадоволений драфтом",
-    "seo_line": "Topson драфт та вибір ролей у Dota 2",
-    "caption": "Топсон ще до початку матчу розуміє, що гра буде непростою. Чи часто у вас крадуть лінію на стадії драфту?",
+    "hook": "Топсон уже програв драфт",
+    "seo_line": "Topson драфт реакція | Dota 2",
+    "caption": "Топсону знову забирають лінію ще на драфті. Чи буває у вас таке в пабліках?",
     "hashtags": [
       "#dota2",
       "#дота2",
@@ -17121,11 +17340,11 @@
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Черга ворогів... Ваш вибір... Вороги обирають..."
+        "text": "Черга ворогів пікати... твоя черга вибирати... черга ворогів..."
       },
       {
         "i": 1,
-        "text": "Ні, ми будемо грати з цим..."
+        "text": "Черга ворогів... Ні, ми будемо грати з цим..."
       },
       {
         "i": 2,
@@ -17171,31 +17390,31 @@
           },
           {
             "start": 4.24,
-            "end": 4.54,
+            "end": 4.52,
             "word": "pick"
           },
           {
-            "start": 4.54,
+            "start": 4.52,
             "end": 5.54,
             "word": "your"
           },
           {
             "start": 14.95,
-            "end": 15.41,
+            "end": 15.39,
             "word": "enemies"
           },
           {
-            "start": 15.41,
+            "start": 15.39,
             "end": 15.81,
             "word": "to"
           },
           {
             "start": 15.81,
-            "end": 16.01,
+            "end": 15.99,
             "word": "pick"
           },
           {
-            "start": 16.01,
+            "start": 15.99,
             "end": 16.25,
             "word": "to"
           },
@@ -17207,12 +17426,12 @@
         ]
       },
       {
-        "start": 19.97,
+        "start": 19.99,
         "end": 23.31,
-        "text": "Enemies turn to pick no, we're gonna play with this",
+        "text": "Enemies turn to pick no we're gonna play with this",
         "words": [
           {
-            "start": 19.97,
+            "start": 19.99,
             "end": 20.57,
             "word": "Enemies"
           },
@@ -17233,11 +17452,11 @@
           },
           {
             "start": 21.41,
-            "end": 21.81,
-            "word": "no,"
+            "end": 21.79,
+            "word": "no"
           },
           {
-            "start": 21.99,
+            "start": 21.79,
             "end": 22.45,
             "word": "we're"
           },
@@ -17248,11 +17467,11 @@
           },
           {
             "start": 22.55,
-            "end": 22.81,
+            "end": 22.79,
             "word": "play"
           },
           {
-            "start": 22.81,
+            "start": 22.79,
             "end": 22.97,
             "word": "with"
           },
@@ -17264,12 +17483,12 @@
         ]
       },
       {
-        "start": 24.69,
+        "start": 24.71,
         "end": 25.95,
         "text": "Sky's gonna take my lane",
         "words": [
           {
-            "start": 24.69,
+            "start": 24.71,
             "end": 25.29,
             "word": "Sky's"
           },
