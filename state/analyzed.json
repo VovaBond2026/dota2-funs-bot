@@ -18219,5 +18219,502 @@
       "language": "en",
       "score": 0.43
     }
+  },
+  "vod2958488899-5990": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "what_happens": "Тіммейт у голосовому чаті жорстко згорів через безглуздий купол Войда під вежу без пачки кріпів.",
+    "reason": "Типовий токсичний рейдж союзника в пабліку, сам Денді майже не реагує й нічого видатного не робить.",
+    "best_start": 36.5,
+    "best_end": 45.5,
+    "peak_time": 40.5,
+    "hook": "Денді слухає рейдж тіммейта",
+    "seo_line": "Dendi Void Spirit рейдж союзника на купол | Dota 2",
+    "caption": "Коли союзний Войд ставить купол без кріпів під тавер і одразу ловить базу в войс. Хто винен у цій ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Якого біса, б**ть, тут навіть кріпів нема, куди ти лізеш на Войді, клоун?"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.32,
+        "end": 43.97,
+        "text": "What the hell, there is even no Cree wave, where are you going on Void, you clown?",
+        "words": [
+          {
+            "start": 1.32,
+            "end": 1.76,
+            "word": "What"
+          },
+          {
+            "start": 1.76,
+            "end": 2.2,
+            "word": "the"
+          },
+          {
+            "start": 35.99,
+            "end": 40.71,
+            "word": "hell,"
+          },
+          {
+            "start": 40.87,
+            "end": 41.09,
+            "word": "there"
+          },
+          {
+            "start": 41.09,
+            "end": 41.33,
+            "word": "is"
+          },
+          {
+            "start": 41.33,
+            "end": 41.49,
+            "word": "even"
+          },
+          {
+            "start": 41.49,
+            "end": 41.77,
+            "word": "no"
+          },
+          {
+            "start": 41.77,
+            "end": 42.03,
+            "word": "Cree"
+          },
+          {
+            "start": 42.03,
+            "end": 42.33,
+            "word": "wave,"
+          },
+          {
+            "start": 42.45,
+            "end": 42.61,
+            "word": "where"
+          },
+          {
+            "start": 42.61,
+            "end": 42.69,
+            "word": "are"
+          },
+          {
+            "start": 42.69,
+            "end": 42.81,
+            "word": "you"
+          },
+          {
+            "start": 42.81,
+            "end": 43.03,
+            "word": "going"
+          },
+          {
+            "start": 43.03,
+            "end": 43.21,
+            "word": "on"
+          },
+          {
+            "start": 43.21,
+            "end": 43.55,
+            "word": "Void,"
+          },
+          {
+            "start": 43.61,
+            "end": 43.69,
+            "word": "you"
+          },
+          {
+            "start": 43.69,
+            "end": 43.97,
+            "word": "clown?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2958488899-5990",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "DOTA untill SAD(never) -> PATH OF EXILE HARDCORE!!! act2",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-14T12:01:12Z",
+      "url": "https://www.twitch.tv/videos/2958488899?t=1h39m50s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2958488899-5990.mp4"
+    }
+  },
+  "vod2958488899-5717": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "what_happens": "Денді під час файту випадково блінкається прямо в натовп ворогів і шоковано обурюється багу.",
+    "reason": "Емоційна реакція на місклік/баг блінка, але бійка виглядає хаотично без чіткого яскравого хайлайту або переможного моменту.",
+    "best_start": 25.0,
+    "best_end": 42.0,
+    "peak_time": 33.5,
+    "hook": "Денді в шоці від цього блінка",
+    "seo_line": "Dendi Tiny фейл із блінком у натовп ворогів Dota 2",
+    "caption": "Денді не зрозумів, як його герой блінкнувся прямо під удар. Баг гри чи жорсткий місклік?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi",
+      "#tiny"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Знову активна руна, чуваки. Цього разу Найт Сталкер з ультимейтом,"
+      },
+      {
+        "i": 1,
+        "text": "але якщо ми готові, можемо забрати Тіні. Іду! Що?! Мій блінк не збився?!"
+      },
+      {
+        "i": 2,
+        "text": "Ви бачили, я клікнув сюди, а він все одно блінкнувся всередину! Як це працює?"
+      },
+      {
+        "i": 3,
+        "text": "Якого милого?! Мій герой все одно блінкнувся туди, я ж буквально клікнув сюди!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 11.05,
+        "end": 15.35,
+        "text": "active rune again guys this time nice stalker can come with ulti but if we're",
+        "words": [
+          {
+            "start": 11.05,
+            "end": 11.67,
+            "word": "active"
+          },
+          {
+            "start": 11.67,
+            "end": 11.97,
+            "word": "rune"
+          },
+          {
+            "start": 11.97,
+            "end": 12.19,
+            "word": "again"
+          },
+          {
+            "start": 12.19,
+            "end": 12.51,
+            "word": "guys"
+          },
+          {
+            "start": 12.51,
+            "end": 12.85,
+            "word": "this"
+          },
+          {
+            "start": 12.85,
+            "end": 13.05,
+            "word": "time"
+          },
+          {
+            "start": 13.05,
+            "end": 13.21,
+            "word": "nice"
+          },
+          {
+            "start": 13.21,
+            "end": 13.55,
+            "word": "stalker"
+          },
+          {
+            "start": 13.55,
+            "end": 13.69,
+            "word": "can"
+          },
+          {
+            "start": 13.69,
+            "end": 13.91,
+            "word": "come"
+          },
+          {
+            "start": 13.91,
+            "end": 14.01,
+            "word": "with"
+          },
+          {
+            "start": 14.01,
+            "end": 14.37,
+            "word": "ulti"
+          },
+          {
+            "start": 14.37,
+            "end": 14.51,
+            "word": "but"
+          },
+          {
+            "start": 14.51,
+            "end": 15.15,
+            "word": "if"
+          },
+          {
+            "start": 15.15,
+            "end": 15.35,
+            "word": "we're"
+          }
+        ]
+      },
+      {
+        "start": 15.35,
+        "end": 37.6,
+        "text": "ready we can kill tiny coming what like my blink didn't get cancelled you saw",
+        "words": [
+          {
+            "start": 15.35,
+            "end": 15.55,
+            "word": "ready"
+          },
+          {
+            "start": 15.55,
+            "end": 15.93,
+            "word": "we"
+          },
+          {
+            "start": 15.93,
+            "end": 16.27,
+            "word": "can"
+          },
+          {
+            "start": 16.27,
+            "end": 16.49,
+            "word": "kill"
+          },
+          {
+            "start": 16.49,
+            "end": 16.75,
+            "word": "tiny"
+          },
+          {
+            "start": 19.6,
+            "end": 20.68,
+            "word": "coming"
+          },
+          {
+            "start": 32.58,
+            "end": 33.98,
+            "word": "what"
+          },
+          {
+            "start": 33.98,
+            "end": 35.12,
+            "word": "like"
+          },
+          {
+            "start": 35.12,
+            "end": 35.4,
+            "word": "my"
+          },
+          {
+            "start": 35.4,
+            "end": 35.62,
+            "word": "blink"
+          },
+          {
+            "start": 35.62,
+            "end": 35.94,
+            "word": "didn't"
+          },
+          {
+            "start": 35.94,
+            "end": 36.08,
+            "word": "get"
+          },
+          {
+            "start": 36.08,
+            "end": 36.54,
+            "word": "cancelled"
+          },
+          {
+            "start": 36.54,
+            "end": 37.28,
+            "word": "you"
+          },
+          {
+            "start": 37.28,
+            "end": 37.6,
+            "word": "saw"
+          }
+        ]
+      },
+      {
+        "start": 37.6,
+        "end": 43.94,
+        "text": "like clicked here and it's still blinked inside how does that work what the",
+        "words": [
+          {
+            "start": 37.6,
+            "end": 37.9,
+            "word": "like"
+          },
+          {
+            "start": 37.9,
+            "end": 38.14,
+            "word": "clicked"
+          },
+          {
+            "start": 38.14,
+            "end": 38.6,
+            "word": "here"
+          },
+          {
+            "start": 38.6,
+            "end": 39.0,
+            "word": "and"
+          },
+          {
+            "start": 39.0,
+            "end": 39.24,
+            "word": "it's"
+          },
+          {
+            "start": 39.24,
+            "end": 39.4,
+            "word": "still"
+          },
+          {
+            "start": 39.4,
+            "end": 39.88,
+            "word": "blinked"
+          },
+          {
+            "start": 39.88,
+            "end": 40.22,
+            "word": "inside"
+          },
+          {
+            "start": 40.22,
+            "end": 40.98,
+            "word": "how"
+          },
+          {
+            "start": 40.98,
+            "end": 41.18,
+            "word": "does"
+          },
+          {
+            "start": 41.18,
+            "end": 41.4,
+            "word": "that"
+          },
+          {
+            "start": 41.4,
+            "end": 41.82,
+            "word": "work"
+          },
+          {
+            "start": 41.82,
+            "end": 43.74,
+            "word": "what"
+          },
+          {
+            "start": 43.74,
+            "end": 43.94,
+            "word": "the"
+          }
+        ]
+      },
+      {
+        "start": 43.94,
+        "end": 48.92,
+        "text": "fuck my hero still blinked in like you so literally clicked here",
+        "words": [
+          {
+            "start": 43.94,
+            "end": 44.12,
+            "word": "fuck"
+          },
+          {
+            "start": 44.12,
+            "end": 45.22,
+            "word": "my"
+          },
+          {
+            "start": 45.22,
+            "end": 45.54,
+            "word": "hero"
+          },
+          {
+            "start": 45.54,
+            "end": 45.84,
+            "word": "still"
+          },
+          {
+            "start": 45.84,
+            "end": 46.32,
+            "word": "blinked"
+          },
+          {
+            "start": 46.32,
+            "end": 46.4,
+            "word": "in"
+          },
+          {
+            "start": 46.4,
+            "end": 47.24,
+            "word": "like"
+          },
+          {
+            "start": 47.24,
+            "end": 47.42,
+            "word": "you"
+          },
+          {
+            "start": 47.42,
+            "end": 47.7,
+            "word": "so"
+          },
+          {
+            "start": 47.7,
+            "end": 48.08,
+            "word": "literally"
+          },
+          {
+            "start": 48.08,
+            "end": 48.52,
+            "word": "clicked"
+          },
+          {
+            "start": 48.52,
+            "end": 48.92,
+            "word": "here"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2958488899-5717",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "DOTA untill SAD(never) -> PATH OF EXILE HARDCORE!!! act2",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-14T12:01:12Z",
+      "url": "https://www.twitch.tv/videos/2958488899?t=1h35m17s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2958488899-5717.mp4"
+    }
   }
 }
