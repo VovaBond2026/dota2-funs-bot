@@ -50,7 +50,7 @@ jobs:
 
       - name: Competitor research (which shorts took off elsewhere and why)
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 18
         run: python bot/competitors.py
 
       - name: Is a new video needed?

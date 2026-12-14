@@ -51,6 +51,8 @@ FLOP_MIN_AGE_H = 96      # and call it a flop only after 4 days
 MAX_AGE_D = 30           # forget older videos
 MAX_DEEP_PER_DAY = 6     # Gemini breakdowns a day (winners first)
 MAX_FLOPS_PER_DAY = 2
+MAX_PER_RUN = 3          # one run is every 30 min: spread the breakdowns over the day
+TIME_BUDGET_S = 600      # stop starting new breakdowns after 10 min in one run
 SYNTH_EVERY_H = 20
 
 UA = {"User-Agent": "Mozilla/5.0 (dota2-funs-bot research)", "Accept-Language": "en"}
@@ -244,7 +246,7 @@ def analyse(store, medians, force=False):
     if budget <= 0 and not force:
         print(f"competitors: {done_today} breakdowns today, daily limit reached")
         return 0
-    budget = max(budget, 1)
+    budget = min(max(budget, 1), MAX_PER_RUN)
     wins, flops = candidates(store)
     flops_today = sum(1 for a in an.values()
                       if a.get("analysed_at", "")[:10] == today and a["kind"] == "flop")
@@ -254,7 +256,11 @@ def analyse(store, medians, force=False):
     print(f"competitors: {len(wins)} unanalysed winners, {len(flops)} flops, "
           f"analysing {len(queue)} now")
     n = 0
+    started = time.monotonic()
     for kind, vid, v in queue:
+        if time.monotonic() - started > TIME_BUDGET_S:
+            print("competitors: time budget used, the rest waits for the next run")
+            break
         try:
             a = deep_dive(kind, vid, v, medians[v["channel_id"]])
         except Exception as e:  # noqa: BLE001 - try again on a later run
@@ -327,20 +333,21 @@ def main():
         fetch(store, cfg["channels"])
         save(STORE, store)
     medians = score(store)
-    new = 0
-    if os.environ.get("GEMINI_API_KEY"):
-        new = analyse(store, medians, force)
-    else:
+    if not os.environ.get("GEMINI_API_KEY"):
         print("competitors: GEMINI_API_KEY not set, skipping breakdowns")
-    save(STORE, store)
+        return
+    # summary first (cheap, text only), so a slow video breakdown can never block it
     synth_at = store.get("synth_at")
     stale = not synth_at or now_utc() - datetime.fromisoformat(synth_at) >= timedelta(hours=SYNTH_EVERY_H)
     fresh = len(store.get("analyses", {})) != store.get("synth_count")
-    if os.environ.get("GEMINI_API_KEY") and (force or (stale and fresh) or not os.path.exists(INSIGHTS)):
-        synthesise(store)
+    if force or (fresh and (stale or not os.path.exists(INSIGHTS))):
+        try:
+            synthesise(store)
+        except Exception as e:  # noqa: BLE001
+            print(f"competitors: synthesis failed ({str(e)[:120]})")
         save(STORE, store)
-    elif not new:
-        print("competitors: nothing new to summarise")
+    analyse(store, medians, force)
+    save(STORE, store)
 
 
 if __name__ == "__main__":
