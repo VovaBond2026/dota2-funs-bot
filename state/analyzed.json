@@ -17528,5 +17528,696 @@
       "language": "en",
       "score": 0.49
     }
+  },
+  "SleepyUninterestedSparrowYouDontSay-F8pxdqOBiLTl1_ZW": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "what_happens": "Аналітики на студії обговорюють несподівану п'яту вирішальну карту гранд-фіналу, поки Gorgc спостерігає за ефіром.",
+    "reason": "Повна відсутність ігрового процесу — звичайне обговорення на студії аналітики без яскравого панчлайну чи вибухової реакції.",
+    "best_start": 12.0,
+    "best_end": 26.5,
+    "peak_time": 18.7,
+    "hook": "Несподівана 5 карта фіналу",
+    "seo_line": "Gorgc дивиться студію аналітики 5 карта фіналу Dota 2",
+    "caption": "Аналітики в шоці від камбеку та п'ятої карти у фіналі. Хто забере вирішальну гру?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Давно такого не було, але це правда, погано закінчилося."
+      },
+      {
+        "i": 1,
+        "text": "Справжня помилка, це була дуже дивна гра, будь-хто міг померти."
+      },
+      {
+        "i": 2,
+        "text": "Вони роблять одну помилку, щоб здаватися людьми, а потім камбекають."
+      },
+      {
+        "i": 3,
+        "text": "П'ята гра! Не вірю, що ми отримаємо п'яту карту, не очікував."
+      },
+      {
+        "i": 4,
+        "text": "Для останнього турніру року, не рахуючи стрімерського..."
+      },
+      {
+        "i": 5,
+        "text": "Останній турнір року — це найкраще, на що можна сподіватися!"
+      },
+      {
+        "i": 6,
+        "text": "П'ята гра!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.76,
+        "text": "for a long time but sure true that age badly though played that much true",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.2,
+            "word": "for"
+          },
+          {
+            "start": 0.2,
+            "end": 0.38,
+            "word": "a"
+          },
+          {
+            "start": 0.38,
+            "end": 0.52,
+            "word": "long"
+          },
+          {
+            "start": 0.52,
+            "end": 0.76,
+            "word": "time"
+          },
+          {
+            "start": 0.76,
+            "end": 0.9,
+            "word": "but"
+          },
+          {
+            "start": 0.9,
+            "end": 1.12,
+            "word": "sure"
+          },
+          {
+            "start": 1.12,
+            "end": 1.92,
+            "word": "true"
+          },
+          {
+            "start": 1.92,
+            "end": 3.68,
+            "word": "that"
+          },
+          {
+            "start": 3.68,
+            "end": 3.98,
+            "word": "age"
+          },
+          {
+            "start": 3.98,
+            "end": 4.48,
+            "word": "badly"
+          },
+          {
+            "start": 4.48,
+            "end": 4.84,
+            "word": "though"
+          },
+          {
+            "start": 4.84,
+            "end": 5.42,
+            "word": "played"
+          },
+          {
+            "start": 5.42,
+            "end": 5.66,
+            "word": "that"
+          },
+          {
+            "start": 5.66,
+            "end": 6.44,
+            "word": "much"
+          },
+          {
+            "start": 6.44,
+            "end": 7.76,
+            "word": "true"
+          }
+        ]
+      },
+      {
+        "start": 7.76,
+        "end": 11.84,
+        "text": "mistake it was a very mysterious game like anyone could have blown up they",
+        "words": [
+          {
+            "start": 7.76,
+            "end": 8.1,
+            "word": "mistake"
+          },
+          {
+            "start": 8.1,
+            "end": 8.48,
+            "word": "it"
+          },
+          {
+            "start": 8.48,
+            "end": 8.62,
+            "word": "was"
+          },
+          {
+            "start": 8.62,
+            "end": 8.76,
+            "word": "a"
+          },
+          {
+            "start": 8.76,
+            "end": 9.02,
+            "word": "very"
+          },
+          {
+            "start": 9.02,
+            "end": 9.26,
+            "word": "mysterious"
+          },
+          {
+            "start": 9.26,
+            "end": 9.88,
+            "word": "game"
+          },
+          {
+            "start": 9.88,
+            "end": 10.14,
+            "word": "like"
+          },
+          {
+            "start": 10.14,
+            "end": 10.52,
+            "word": "anyone"
+          },
+          {
+            "start": 10.52,
+            "end": 10.76,
+            "word": "could"
+          },
+          {
+            "start": 10.76,
+            "end": 10.86,
+            "word": "have"
+          },
+          {
+            "start": 10.86,
+            "end": 11.12,
+            "word": "blown"
+          },
+          {
+            "start": 11.12,
+            "end": 11.4,
+            "word": "up"
+          },
+          {
+            "start": 11.4,
+            "end": 11.84,
+            "word": "they"
+          }
+        ]
+      },
+      {
+        "start": 11.84,
+        "end": 18.7,
+        "text": "make one mistake to seem human but then they're gonna run it all back game five",
+        "words": [
+          {
+            "start": 11.84,
+            "end": 12.18,
+            "word": "make"
+          },
+          {
+            "start": 12.18,
+            "end": 12.44,
+            "word": "one"
+          },
+          {
+            "start": 12.44,
+            "end": 12.84,
+            "word": "mistake"
+          },
+          {
+            "start": 12.84,
+            "end": 13.14,
+            "word": "to"
+          },
+          {
+            "start": 13.14,
+            "end": 13.46,
+            "word": "seem"
+          },
+          {
+            "start": 13.46,
+            "end": 13.88,
+            "word": "human"
+          },
+          {
+            "start": 13.88,
+            "end": 14.18,
+            "word": "but"
+          },
+          {
+            "start": 14.18,
+            "end": 14.34,
+            "word": "then"
+          },
+          {
+            "start": 14.34,
+            "end": 14.5,
+            "word": "they're"
+          },
+          {
+            "start": 14.5,
+            "end": 14.6,
+            "word": "gonna"
+          },
+          {
+            "start": 14.6,
+            "end": 15.02,
+            "word": "run"
+          },
+          {
+            "start": 15.02,
+            "end": 15.24,
+            "word": "it"
+          },
+          {
+            "start": 15.24,
+            "end": 15.42,
+            "word": "all"
+          },
+          {
+            "start": 15.42,
+            "end": 15.72,
+            "word": "back"
+          },
+          {
+            "start": 15.72,
+            "end": 17.58,
+            "word": "game"
+          },
+          {
+            "start": 17.58,
+            "end": 18.7,
+            "word": "five"
+          }
+        ]
+      },
+      {
+        "start": 18.7,
+        "end": 21.52,
+        "text": "I can't believe we're getting game five tonight I did not expect that but all",
+        "words": [
+          {
+            "start": 18.7,
+            "end": 18.84,
+            "word": "I"
+          },
+          {
+            "start": 18.84,
+            "end": 19.08,
+            "word": "can't"
+          },
+          {
+            "start": 19.08,
+            "end": 19.18,
+            "word": "believe"
+          },
+          {
+            "start": 19.18,
+            "end": 19.32,
+            "word": "we're"
+          },
+          {
+            "start": 19.32,
+            "end": 19.44,
+            "word": "getting"
+          },
+          {
+            "start": 19.44,
+            "end": 19.68,
+            "word": "game"
+          },
+          {
+            "start": 19.68,
+            "end": 19.84,
+            "word": "five"
+          },
+          {
+            "start": 19.84,
+            "end": 20.08,
+            "word": "tonight"
+          },
+          {
+            "start": 20.08,
+            "end": 20.26,
+            "word": "I"
+          },
+          {
+            "start": 20.26,
+            "end": 20.36,
+            "word": "did"
+          },
+          {
+            "start": 20.36,
+            "end": 20.5,
+            "word": "not"
+          },
+          {
+            "start": 20.5,
+            "end": 20.76,
+            "word": "expect"
+          },
+          {
+            "start": 20.76,
+            "end": 21.0,
+            "word": "that"
+          },
+          {
+            "start": 21.0,
+            "end": 21.28,
+            "word": "but"
+          },
+          {
+            "start": 21.28,
+            "end": 21.52,
+            "word": "all"
+          }
+        ]
+      },
+      {
+        "start": 21.52,
+        "end": 25.12,
+        "text": "right for the last tournament of the year except for the streamer tournament",
+        "words": [
+          {
+            "start": 21.52,
+            "end": 21.72,
+            "word": "right"
+          },
+          {
+            "start": 21.72,
+            "end": 21.94,
+            "word": "for"
+          },
+          {
+            "start": 21.94,
+            "end": 22.1,
+            "word": "the"
+          },
+          {
+            "start": 22.1,
+            "end": 22.5,
+            "word": "last"
+          },
+          {
+            "start": 22.5,
+            "end": 23.0,
+            "word": "tournament"
+          },
+          {
+            "start": 23.0,
+            "end": 23.4,
+            "word": "of"
+          },
+          {
+            "start": 23.4,
+            "end": 23.58,
+            "word": "the"
+          },
+          {
+            "start": 23.58,
+            "end": 23.8,
+            "word": "year"
+          },
+          {
+            "start": 23.8,
+            "end": 24.44,
+            "word": "except"
+          },
+          {
+            "start": 24.44,
+            "end": 24.56,
+            "word": "for"
+          },
+          {
+            "start": 24.56,
+            "end": 24.66,
+            "word": "the"
+          },
+          {
+            "start": 24.66,
+            "end": 24.9,
+            "word": "streamer"
+          },
+          {
+            "start": 24.9,
+            "end": 25.12,
+            "word": "tournament"
+          }
+        ]
+      },
+      {
+        "start": 25.12,
+        "end": 28.12,
+        "text": "happening today like the last one of the year this is what is the best we",
+        "words": [
+          {
+            "start": 25.12,
+            "end": 25.38,
+            "word": "happening"
+          },
+          {
+            "start": 25.38,
+            "end": 25.62,
+            "word": "today"
+          },
+          {
+            "start": 25.62,
+            "end": 26.18,
+            "word": "like"
+          },
+          {
+            "start": 26.18,
+            "end": 26.48,
+            "word": "the"
+          },
+          {
+            "start": 26.48,
+            "end": 26.66,
+            "word": "last"
+          },
+          {
+            "start": 26.66,
+            "end": 26.82,
+            "word": "one"
+          },
+          {
+            "start": 26.82,
+            "end": 26.88,
+            "word": "of"
+          },
+          {
+            "start": 26.88,
+            "end": 26.98,
+            "word": "the"
+          },
+          {
+            "start": 26.98,
+            "end": 27.06,
+            "word": "year"
+          },
+          {
+            "start": 27.06,
+            "end": 27.24,
+            "word": "this"
+          },
+          {
+            "start": 27.24,
+            "end": 27.4,
+            "word": "is"
+          },
+          {
+            "start": 27.4,
+            "end": 27.52,
+            "word": "what"
+          },
+          {
+            "start": 27.52,
+            "end": 27.78,
+            "word": "is"
+          },
+          {
+            "start": 27.78,
+            "end": 27.88,
+            "word": "the"
+          },
+          {
+            "start": 27.88,
+            "end": 28.0,
+            "word": "best"
+          },
+          {
+            "start": 28.0,
+            "end": 28.12,
+            "word": "we"
+          }
+        ]
+      },
+      {
+        "start": 28.12,
+        "end": 29.3,
+        "text": "can hope for right game five",
+        "words": [
+          {
+            "start": 28.12,
+            "end": 28.2,
+            "word": "can"
+          },
+          {
+            "start": 28.2,
+            "end": 28.32,
+            "word": "hope"
+          },
+          {
+            "start": 28.32,
+            "end": 28.46,
+            "word": "for"
+          },
+          {
+            "start": 28.46,
+            "end": 28.6,
+            "word": "right"
+          },
+          {
+            "start": 28.6,
+            "end": 29.02,
+            "word": "game"
+          },
+          {
+            "start": 29.02,
+            "end": 29.3,
+            "word": "five"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SleepyUninterestedSparrowYouDontSay-F8pxdqOBiLTl1_ZW",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-13",
+      "title": "Liquid vs Yandex (1:2) - GRAND FINALS - Dreamleague Season 30 - Official Co-stream",
+      "views": 177,
+      "duration": 30,
+      "created_at": "2026-12-13T21:05:08Z",
+      "url": "https://www.twitch.tv/gorgc/clip/SleepyUninterestedSparrowYouDontSay-F8pxdqOBiLTl1_ZW",
+      "language": "en",
+      "score": 11.95
+    }
+  },
+  "WimpyTubularMeerkatImGlitch-HTHyXyG2pOPfmPhX": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "what_happens": "Topson в Ability Draft нацьковує ейдолонів на квопу та стрибає під вежу, але кліп обривається без завершення кіла.",
+    "reason": "Кліп обрізаний на півслові без чіткого завершення моменту і без яскравих емоцій стрімера.",
+    "best_start": 3.0,
+    "best_end": 12.0,
+    "peak_time": 11.0,
+    "hook": "Топсон тестує дику збірку в Дота",
+    "seo_line": "Topson Void Spirit пресує мідера в Ability Draft | Dota 2",
+    "caption": "Topson розважається в Ability Draft ейдолонами на міді. Це геніальний драфт чи суцільний рандом?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вперед, мої малюки, бийте його"
+      },
+      {
+        "i": 1,
+        "text": "Він зараз отримає"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 3.57,
+        "end": 7.31,
+        "text": "Go my little babies hit him",
+        "words": [
+          {
+            "start": 3.57,
+            "end": 4.11,
+            "word": "Go"
+          },
+          {
+            "start": 4.11,
+            "end": 4.37,
+            "word": "my"
+          },
+          {
+            "start": 4.37,
+            "end": 4.67,
+            "word": "little"
+          },
+          {
+            "start": 4.67,
+            "end": 5.91,
+            "word": "babies"
+          },
+          {
+            "start": 5.91,
+            "end": 6.99,
+            "word": "hit"
+          },
+          {
+            "start": 6.99,
+            "end": 7.31,
+            "word": "him"
+          }
+        ]
+      },
+      {
+        "start": 8.67,
+        "end": 9.69,
+        "text": "He's gonna get",
+        "words": [
+          {
+            "start": 8.67,
+            "end": 9.31,
+            "word": "He's"
+          },
+          {
+            "start": 9.31,
+            "end": 9.43,
+            "word": "gonna"
+          },
+          {
+            "start": 9.43,
+            "end": 9.69,
+            "word": "get"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "WimpyTubularMeerkatImGlitch-HTHyXyG2pOPfmPhX",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "father of the year",
+      "views": 99,
+      "duration": 13.1,
+      "created_at": "2026-12-10T10:21:45Z",
+      "url": "https://www.twitch.tv/topson/clip/WimpyTubularMeerkatImGlitch-HTHyXyG2pOPfmPhX",
+      "language": "en",
+      "score": 0.43
+    }
   }
 }

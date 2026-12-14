@@ -44,7 +44,7 @@
           "totalTimeWatched": 82.92,
           "averageTimeWatched": 13.78
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -54,7 +54,7 @@
         "due": "2026-12-13T04:15:00.000Z",
         "sent_at": "2026-12-13T02:41:13.961Z",
         "link": "https://www.instagram.com/reel/Dg30-JTpaKE/",
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -114,7 +114,7 @@
           "totalTimeWatched": 603.28,
           "averageTimeWatched": 11.27
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -124,7 +124,7 @@
         "due": "2026-12-13T11:54:00.000Z",
         "sent_at": "2026-12-13T02:43:13.180Z",
         "link": "https://www.instagram.com/reel/Dg31C5kvq5T/",
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics": {
           "reactions": 2,
           "comments": 0,
@@ -185,7 +185,7 @@
           "totalTimeWatched": 39.6,
           "averageTimeWatched": 9.9
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -195,7 +195,7 @@
         "due": "2026-12-13T20:53:27.241Z",
         "sent_at": "2026-12-13T20:54:24.983Z",
         "link": "https://www.instagram.com/reel/Dg5yEPzhs_z/",
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -256,7 +256,7 @@
           "totalTimeWatched": 20.05,
           "averageTimeWatched": 10.38
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -266,7 +266,7 @@
         "due": "2026-12-13T20:53:51.238Z",
         "sent_at": "2026-12-13T20:54:50.581Z",
         "link": "https://www.instagram.com/reel/Dg5yHLmzwQo/",
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -326,7 +326,7 @@
           "totalTimeWatched": 24.8,
           "averageTimeWatched": 9.36
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:33.028Z"
       },
       "instagram": {
@@ -336,7 +336,7 @@
         "due": "2026-12-13T21:50:00.000Z",
         "sent_at": "2026-12-13T21:30:57.646Z",
         "link": "https://www.instagram.com/reel/Dg52SwuRDi2/",
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics": {
           "reactions": 2,
           "comments": 0,
@@ -398,7 +398,7 @@
           "totalTimeWatched": 0,
           "averageTimeWatched": 0
         },
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:28.447Z"
       },
       "instagram": {
@@ -408,8 +408,51 @@
         "due": "2026-12-14T04:02:00.000Z",
         "sent_at": null,
         "link": null,
-        "metrics_at": "2026-12-14T03:31:07.628504+00:00",
+        "metrics_at": "2026-12-14T04:31:18.669918+00:00",
         "metrics_src_at": "2026-12-14T00:34:28.747Z"
+      }
+    }
+  },
+  "TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR": {
+    "meta": {
+      "clip_id": "TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR",
+      "clip_url": "https://www.twitch.tv/topson/clip/TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TacitGoodMonkeyKlappa-IyS_npApa8ASHCYR.mp4",
+      "hook": "Topson тестує скіли Ringmaster",
+      "caption": "Topson перевіряє радіус та шкоду здібностей Ringmaster під час файту. Як вам новий герой?",
+      "seo_line": "Topson Ringmaster бій та тест здібностей героя Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#ringmaster"
+      ],
+      "score": 6,
+      "what_happens": "Topson випробовує здібності Ringmaster під час файту та оцінює їхню дальність і шкоду.",
+      "reason": "Топсон тестує нового героя Ringmaster у бою та коментує його скіли, проте момент помірно цікавий і без видовищного кіла.",
+      "window": [
+        41.5,
+        58.5
+      ],
+      "length_s": 18.5,
+      "cover_ms": 750,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-14T04:36:46.966439+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1f7261cc218f1d97e83425",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-14T11:53:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1f72614e5641fbcc032168",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-14T12:30:00.000Z"
       }
     }
   }
