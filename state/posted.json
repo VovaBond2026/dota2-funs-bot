@@ -460,17 +460,17 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-14T04:36:49.138Z",
-        "metrics_at": "2026-12-14T12:31:11.480238+00:00"
+        "metrics_at": "2026-12-14T13:31:14.369325+00:00"
       },
       "instagram": {
         "post_id": "6b1f72614e5641fbcc032168",
         "channel_id": "6b1df5755ead0a865db3f31f",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-14T12:30:00.000Z",
-        "sent_at": null,
-        "link": null,
+        "sent_at": "2026-12-14T12:33:06.944Z",
+        "link": "https://www.instagram.com/reel/Dg7daAxxiE_/",
         "metrics_src_at": "2026-12-14T04:36:49.426Z",
-        "metrics_at": "2026-12-14T12:31:11.480238+00:00"
+        "metrics_at": "2026-12-14T13:31:14.369325+00:00"
       }
     }
   },
@@ -582,7 +582,7 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-14T12:03:18.551Z",
-        "metrics_at": "2026-12-14T12:31:11.480238+00:00"
+        "metrics_at": "2026-12-14T13:31:14.369325+00:00"
       },
       "instagram": {
         "post_id": "6b1fdb06412c7935f397a9c3",
@@ -592,7 +592,7 @@
         "sent_at": null,
         "link": null,
         "metrics_src_at": "2026-12-14T12:03:19.014Z",
-        "metrics_at": "2026-12-14T12:31:11.480238+00:00"
+        "metrics_at": "2026-12-14T13:31:14.369325+00:00"
       }
     }
   }
