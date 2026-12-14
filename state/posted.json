@@ -44,7 +44,7 @@
           "totalTimeWatched": 0,
           "averageTimeWatched": 0
         },
-        "metrics_at": "2026-12-13T17:40:59.776218+00:00"
+        "metrics_at": "2026-12-13T23:49:54.327224+00:00"
       },
       "instagram": {
         "post_id": "6b1e033ccc218f1d977c8a80",
@@ -53,7 +53,7 @@
         "due": "2026-12-13T04:15:00.000Z",
         "sent_at": "2026-12-13T02:41:13.961Z",
         "link": "https://www.instagram.com/reel/Dg30-JTpaKE/",
-        "metrics_at": "2026-12-13T17:40:59.776218+00:00"
+        "metrics_at": "2026-12-13T23:49:54.327224+00:00"
       }
     }
   },
@@ -101,7 +101,7 @@
           "totalTimeWatched": 0,
           "averageTimeWatched": 0
         },
-        "metrics_at": "2026-12-13T17:40:59.776218+00:00"
+        "metrics_at": "2026-12-13T23:49:54.327224+00:00"
       },
       "instagram": {
         "post_id": "6b1e034574fb13340928bd7f",
@@ -110,7 +110,7 @@
         "due": "2026-12-13T11:54:00.000Z",
         "sent_at": "2026-12-13T02:43:13.180Z",
         "link": "https://www.instagram.com/reel/Dg31C5kvq5T/",
-        "metrics_at": "2026-12-13T17:40:59.776218+00:00"
+        "metrics_at": "2026-12-13T23:49:54.327224+00:00"
       }
     }
   },
@@ -284,6 +284,49 @@
         "sent_at": null,
         "link": null,
         "metrics_at": "2026-12-13T21:01:22.945006+00:00"
+      }
+    }
+  },
+  "vod2954587085-30664": {
+    "meta": {
+      "clip_id": "vod2954587085-30664",
+      "clip_url": "https://www.twitch.tv/videos/2954587085?t=8h31m4s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2954587085-30664.mp4",
+      "hook": "Топсон повертається на мід і одразу гине",
+      "caption": "Топсон вирішив повернутися на центральну лінію, але суперники підготували жорсткий заміс. Чи варто було входити у цей бій?",
+      "seo_line": "Topson заміс на міді та швидка смерть Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "score": 6,
+      "what_happens": "Топсон повертається на мід, потрапляє у масовий заміс і миттєво гине.",
+      "reason": "Динамічний командний бій, у якому Топсона швидко зливають, хоча його реакція досить спокійна.",
+      "window": [
+        22.5,
+        38.5
+      ],
+      "length_s": 17.5,
+      "cover_ms": 750,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-14T00:12:30.142415+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b1f3470409ff957989f6db5",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-14T04:24:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b1f34705764005428abdfa3",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-14T04:02:00.000Z"
       }
     }
   }
