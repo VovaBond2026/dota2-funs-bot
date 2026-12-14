@@ -178,7 +178,8 @@ def score(store):
 def candidates(store):
     an = store.setdefault("analyses", {})
     vids = [(k, v) for k, v in store["videos"].items()
-            if v["short"] and v.get("ratio") is not None and k not in an]
+            if v["short"] and v.get("ratio") is not None and k not in an
+            and v.get("fails", 0) < 2]
     wins = sorted([(k, v) for k, v in vids if v["ratio"] >= WIN_RATIO and age_h(v) >= MIN_AGE_H],
                   key=lambda kv: -kv[1]["ratio"])
     flops = sorted([(k, v) for k, v in vids if v["ratio"] <= FLOP_RATIO and age_h(v) >= FLOP_MIN_AGE_H],
@@ -225,7 +226,9 @@ def deep_dive(kind, vid, v, median):
         f"This is a Dota 2 YouTube Short by the channel '{v['channel']}', title {v['title']!r}, "
         f"published {v['published'][:10]}. {verdict}\n"
         "Watch AND listen to the whole video carefully, frame by frame. Describe only what "
-        "you actually see and hear, with timestamps; do not guess. Fill every field. "
+        "you actually see and hear, with timestamps; do not guess (name a hero or player "
+        "only if it is clearly shown, said or in the title, else write 'unknown'). "
+        "Fill every field. "
         "In 'why', explain the real mechanics behind the result (retention in the first "
         "2 seconds, clarity without context, payoff timing, rewatch/loop, shareability, "
         "title), comparing with what a typical video of this channel is like. "
@@ -264,7 +267,8 @@ def analyse(store, medians, force=False):
         try:
             a = deep_dive(kind, vid, v, medians[v["channel_id"]])
         except Exception as e:  # noqa: BLE001 - try again on a later run
-            print(f"  {vid}: Gemini could not watch it ({str(e)[:120]})")
+            v["fails"] = v.get("fails", 0) + 1
+            print(f"  {vid}: Gemini could not watch it, try {v['fails']}/2 ({str(e)[:120]})")
             continue
         an[vid] = a
         n += 1
