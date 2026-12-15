@@ -1,13 +1,16 @@
-<!-- generated 2026-12-15 00:01 Kyiv from 9 videos -->
-* **Keep clip length strictly under 15 seconds**: *Strong evidence (N=5)* — The best performing clip (Topson, 3,655 views) was 12.5s long with a 90% completion rate (11.27s avg watch time). Clips longer than 25s (Dendi 26.5s, Ghostik 31.3s) capped out at 283–501 views with <50% retention.
-* **Prioritize high-skill gameplay over talk/donations**: *Moderate evidence (N=5)* — Sharp, fast-paced plays outranked chat interactions and viewer donates (Ghostik donate clip performed worst at 283 views).
-* **Prioritize global tier-1 pros (e.g., Topson)**: *Tentative evidence (N=1 top outlier)* — Topson's highlight generated 7x more views than Gorgc, Dendi, or Ghostik clips.
-* **Use action-and-result on-screen hooks**: Frame the outcome clearly to drive retention. Example: `"Топсон знищує ворога за декілька секунд"` worked best. Avoid passive titles like `"Ghostik оцінив новий донат"`.
-* **Use situational "Коли..." hooks for emotion/fail clips**: *Moderate evidence (N=5)* — Clips using situational hooks like `"Коли згорів у Доті але побачив котика"` or `"Коли санстрайк летить прямо в барак"` achieved the highest engagement rates on TikTok (2.5%–2.8%).
-* **Keep on-screen hook length under 6 words**: Ensure immediate readability within the first second to prevent scrolling.
-* **Focus optimization primarily on TikTok retention**: *Strong evidence (N=5)* — TikTok drives over 90% of total views (up to 3.4k vs ~165 on IG). Instagram reach is currently hard-capped around 110–120 views regardless of clip quality.
-* **Cut setup filler and start directly on the action**: Eliminate streamer intro dialogue; start within 0.5s of the main play or fail to maximize the 3-second hook rate.
-* **Always end captions with a direct, hero/play-specific question**: Prompt comments by asking viewer preference or experience. Example: `"Який ваш улюблений герой для швидких сольних вбивств?"` or `"А як ви справляєтеся з тілтом?"`.
-* **Use a fixed 4 to 6 hashtag stack**: Combine core tags (`#dota2`, `#дота2`), local tag (`#дота2українською`), streamer tag (`#topson`), and specific hero/category tag (`#hoodwink`, `#dota2memes`). Avoid over-tagging.
-* **Prefer early morning / early day Kyiv posting slots**: *Tentative evidence (N=5)* — The 04:40 Kyiv post yielded 3.6k views, while late-night slots (22:50–23:30 Kyiv) consistently performed poorly (283–544 views). Avoid late-night bulk posting.
-* **Avoid low-impact game fails**: *Tentative evidence (N=2)* — Minor early-game blunders (e.g., Watson level 1 skill fail) generated minimal interest (363 views, lowest reactions at 3). Select fails with higher comedic value.
+<!-- generated 2026-12-16 00:01 Kyiv from 15 videos -->
+* **Keep rules tentative due to sample size:** The playbook is based on a small sample of 9 active videos (6 recently posted videos have 0 data yet). Treat patterns as initial hypotheses to re-test at N=30.
+* **Cap video length at 12–18 seconds:** DO clip short, dense moments. All 4 top-performing videos (1.3k–3.7k views) were 12.5s–18.0s long. AVOID clips longer than 20 seconds—4 out of 5 low-performing videos were 24s–31s.
+* **Prioritize pro misplays and clean solo kills:** DO focus on high-skill outplays (Topson Hoodwink) or pro-level blunders (Watson Batrider mis-skill, Wisper sunstrike on rax). These themes account for 100% of the top 4 videos.
+* **Avoid pure streamer chatting and IRL reactions:** AVOID clips focused solely on stream chatter, Crownfall mini-games, or non-gameplay reactions (e.g., Dendi cat clip, Ghostik donate clip). All 3 instances stalled at ~350–500 views despite high share counts.
+* **Leverage new patch / new hero hype immediately:** DO clip gameplay testing of new heroes or updates (e.g., Topson testing Ringmaster reached 1.7k views despite a mediocre Gemini score of 6).
+* **Write factual, high-stakes on-screen hooks:** DO state the exact hero/player action or error in the hook (e.g., *"Топсон знищує ворога за декілька секунд"*, *"Помилка першого рівня від Watson"*).
+* **Avoid vague emotional hooks:** AVOID generic or ambiguous titles (e.g., *"Ghostik оцінив новий донат"*, *"Денді не витримав напруги"*). Precise context drives higher retention.
+* **Keep hooks under 6 words:** Write short hooks readable within 1.5 seconds to maximize immediate hook rate.
+* **End captions with a hero- or situation-specific question:** DO ask actionable questions in Ukrainian related to the clip to trigger comments (e.g., *"Який ваш улюблений герой для швидких сольних вбивств?"*, *"А ви часто прокачуєте не той скіл на 1 рівні?"*).
+* **Use a strict 4–6 hashtag structure:** Include `#dota2`, `#дота2`, `#дота2українською`, player tag (`#topson`), and hero tag (`#hoodwink`). Avoid cluttering with irrelevant tags.
+* **Post during off-peak night/early morning slots (Kyiv time):** Target late night (22:00–23:00) or early morning (04:00–05:00). Top video #1 was posted Sun 04:40 (3.7k views); #3 and #4 were posted Sun 22:50+ (1.3k–1.6k views). Midday posts (13:00–17:00) performed worse.
+* **Optimize metric targets for TikTok watch-time ratio:** Aim for >75% watch-time-to-length ratio on TikTok (Top video achieved 11.2s watched on a 12.5s video = ~90%). TikTok drives over 90% of total traffic across all clips.
+* **Treat Instagram Reels as a secondary cross-post platform:** Do not alter clip selection for Instagram. IG reach is consistently flat (100–225 views per video regardless of clip length or topic), meaning TikTok algorithm response dictates growth.
+* **Cut filler context at start/end of clips:** Start the clip maximum 1.5 seconds before the main action occurs to prevent drop-off in average watch time.
+* **Iterate weekly:** Re-evaluate top clips after every 15 newly published videos to validate these early patterns.
