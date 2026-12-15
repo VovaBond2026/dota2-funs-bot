@@ -22,12 +22,18 @@ PLAYBOOK = os.path.join(ROOT, "state", "playbook.md")              # written by 
 PLAYBOOK_MANUAL = os.path.join(ROOT, "config", "playbook_manual.md")  # written by people
 TRENDS = os.path.join(ROOT, "state", "trends.md")                    # written by trends.py
 COMPETITORS = os.path.join(ROOT, "state", "competitors.md")         # written by competitors.py
+NEW_HEROES = os.path.join(ROOT, "config", "new_heroes.json")         # heroes Gemini can't know
+HERO_SOURCES = ["title", "speech", "hud", "appearance", "unknown"]
+TRUSTED_HERO_SOURCES = {"title", "speech", "hud"}
 
 SCHEMA = {
     "type": "OBJECT",
     "properties": {
         "highlight_score": {"type": "INTEGER", "description": "1-10, how likely this goes viral as a TikTok"},
         "is_dota_gameplay": {"type": "BOOLEAN"},
+        "hero": {"type": "STRING", "description": "English name of the hero the streamer plays, or 'unknown'"},
+        "hero_source": {"type": "STRING", "enum": HERO_SOURCES,
+                        "description": "how you know the hero: title = clip/stream title names it, speech = said in the clip, hud = hero name readable on screen, appearance = only by how the model looks, unknown"},
         "what_happens": {"type": "STRING", "description": "Ukrainian, 1 sentence"},
         "reason": {"type": "STRING", "description": "Ukrainian, why this score"},
         "best_start": {"type": "NUMBER", "description": "seconds, where the moment starts"},
@@ -44,7 +50,8 @@ SCHEMA = {
                 "required": ["i", "text"]},
         },
     },
-    "required": ["highlight_score", "is_dota_gameplay", "what_happens", "reason",
+    "required": ["highlight_score", "is_dota_gameplay", "hero", "hero_source",
+                 "what_happens", "reason",
                  "best_start", "best_end", "peak_time", "hook", "seo_line", "caption",
                  "hashtags", "subtitles_uk"],
 }
@@ -86,15 +93,55 @@ Watch the video and listen to it. Then:
    (e.g. #dota2 #hoodwink #topson #дота2українською). No generic spam tags.
 6. subtitles_uk: for EVERY transcript segment, a natural, short Ukrainian translation
    (keep slang and emotion; if already Ukrainian, copy it with typos fixed). Never Russian.
+7. hero / hero_source: which hero the streamer plays. Your knowledge of Dota 2 heroes
+   is out of date: new heroes exist that you have never seen, and they look like
+   nothing you know - do NOT map them to an older look-alike (e.g. a new hero is not
+   Hoodwink just because it has similar colours). Trust, in this order: the clip /
+   stream title, what is said, the hero name readable on the HUD. If you only judge by
+   looks, set hero_source = "appearance"; if unsure, hero = "unknown".
+   Name a hero in hook / seo_line / caption / what_happens / hashtags ONLY when
+   hero_source is title, speech or hud. Otherwise write about the streamer and the
+   moment without naming any hero, and use no hero hashtag.
+{new_heroes}
 Write all Ukrainian text in natural modern Ukrainian.
 {playbook}"""
+
+
+def load_new_heroes():
+    if not os.path.exists(NEW_HEROES):
+        return []
+    with open(NEW_HEROES, encoding="utf-8") as f:
+        return json.load(f).get("heroes", [])
+
+
+def hero_in_title(title):
+    """A new hero named in the clip / stream title (e.g. 'Testing Bex & Bogg')."""
+    low = (title or "").lower()
+    for h in load_new_heroes():
+        if any(n.lower() in low for n in [h["name"], *h.get("aliases", [])]):
+            return h
+    return None
+
+
+def new_heroes_text(title):
+    heroes = load_new_heroes()
+    if not heroes:
+        return ""
+    lines = ["   Heroes released after your training (you will not recognise them by sight):"]
+    lines += [f"   - {h['name']} (released {h['released']}): {h['looks']}" for h in heroes]
+    hit = hero_in_title(title)
+    if hit:
+        lines.append(f"   The title names {hit['name']}: the streamer is most likely playing "
+                     f"{hit['name']} in this clip - use it (hero_source = title) unless the "
+                     "video clearly shows a different hero.")
+    return "\n".join(lines)
 
 
 def make_proxy(src, out):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     subprocess.run([
         find_ffmpeg(), "-y", "-loglevel", "error", "-i", src, "-t", "60",
-        "-vf", "scale=640:-2,fps=2", "-c:v", "libx264", "-crf", "32", "-preset", "veryfast",
+        "-vf", "scale=960:-2,fps=2", "-c:v", "libx264", "-crf", "32", "-preset", "veryfast",
         "-c:a", "aac", "-ac", "1", "-b:a", "48k", out,
     ], check=True)
     return out
@@ -156,7 +203,7 @@ def analyze_clip(src, streamer, lang, title, duration, segments):
 
     prompt = PROMPT.format(streamer=streamer, lang_name={"uk": "Ukrainian"}.get(lang, "English"),
                            title=title, duration=duration, transcript=transcript,
-                           playbook=playbook)
+                           playbook=playbook, new_heroes=new_heroes_text(title))
     body = {
         "contents": [{"parts": [
             {"inline_data": {"mime_type": "video/mp4", "data": video_b64}},

@@ -19,7 +19,7 @@ from twitch import load_dotenv  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(ROOT, ".env"))
 
-from ai import analyze_clip  # noqa: E402
+from ai import analyze_clip, hero_in_title  # noqa: E402
 from fetch_clips import collect, load_used, save_used  # noqa: E402
 from media import download_clip, render_vertical  # noqa: E402
 from subtitles import karaoke_ass, phrases_ass, shift, transcribe  # noqa: E402
@@ -76,6 +76,31 @@ def clip_window(a, duration):
     if peak is not None and not (start <= peak <= end):
         peak = None
     return start, end, peak
+
+
+def _norm(tag):
+    return "".join(ch for ch in tag.lower() if ch.isalnum())
+
+
+def safe_hashtags(a, c):
+    """Hashtags without a guessed hero: keep a hero tag only when Gemini read the hero
+    from the title, the speech or the HUD; add the tag of a new hero the title names."""
+    from ai import TRUSTED_HERO_SOURCES, hero_in_title
+    tags = ["#" + h.lstrip("#").replace(" ", "") for h in a["hashtags"]]
+    hero = a.get("hero") or ""
+    if hero and a.get("hero_source") not in TRUSTED_HERO_SOURCES:
+        bad = _norm(hero)
+        if bad and bad != "unknown":
+            dropped = [t for t in tags if _norm(t) == bad]
+            tags = [t for t in tags if _norm(t) != bad]
+            if dropped:
+                print(f"    dropped guessed hero tag {dropped} (hero_source={a.get('hero_source')})")
+    hit = hero_in_title(c.get("title"))
+    if hit:
+        for t in hit.get("tags", []):
+            if _norm(t) not in {_norm(x) for x in tags}:
+                tags.insert(2, "#" + t)
+    return tags
 
 
 def streamers_behind_share(streamers, window=10):
@@ -135,7 +160,9 @@ def make_posts(check=12, posts=1, min_score=7):
     scored = []
     for c in candidates:
         s = streamers[c["streamer"]]
-        if c["id"] in analyzed:
+        stale = (c["id"] in analyzed and "hero_source" not in analyzed[c["id"]]
+                 and hero_in_title(c["title"]))  # analysed before Gemini knew this hero
+        if c["id"] in analyzed and not stale:
             a = analyzed[c["id"]]
         else:
             print(f"- analysing [{c['streamer']}] {c['title'][:50]!r} ({c['views']} views)")
@@ -207,7 +234,8 @@ def make_posts(check=12, posts=1, min_score=7):
             "clip_id": c["id"], "clip_url": c["url"], "streamer": c["streamer"],
             "twitch": f"https://twitch.tv/{login}", "video": out,
             "hook": a["hook"], "caption": a["caption"], "seo_line": a.get("seo_line", ""),
-            "hashtags": ["#" + h.lstrip("#").replace(" ", "") for h in a["hashtags"]][:4],
+            "hashtags": safe_hashtags(a, c)[:4],
+            "hero": a.get("hero"), "hero_source": a.get("hero_source"),
             "score": a["highlight_score"], "what_happens": a["what_happens"],
             "reason": a["reason"], "window": [round(start, 1), round(end, 1)],
             "length_s": round(end - start + teaser_len, 1),

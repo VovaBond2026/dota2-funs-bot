@@ -1,0 +1,12 @@
+{
+ "_about": "Dota 2 heroes released after Gemini's training data. ai.py lists them in every clip-judging prompt so Gemini does not mistake them for an older look-alike, and trusts a clip / stream title that names one. Add each new hero here when it comes out. tags = hashtags to use (without #).",
+ "heroes": [
+  {
+   "name": "Bex & Bogg",
+   "released": "2026-12-09",
+   "aliases": ["Bex and Bogg", "Bex&Bogg", "Bex", "Bogg", "Бекс", "Бекс і Богг", "Бекс и Богг"],
+   "looks": "a duo controlled as ONE hero: Bex, a witch in purple robes, with Bogg, a green tentacled creature in a cauldron; ranged Intelligence hero; abilities Shriek of Shuggoth, Eldritch Grasp, Cosmic Horrors, The Howling Mass; enemies build up 'Madness'",
+   "tags": ["bexandbogg"]
+  }
+ ]
+}
