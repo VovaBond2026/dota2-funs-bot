@@ -2276,22 +2276,22 @@
   },
   "GoodPolishedTrayStoneLightning-ykEkOjMejsDpSqhU": {
     "highlight_score": 1,
-    "is_dota_gameplay": false,
+    "is_dota_gameplay": true,
     "hero": "unknown",
     "hero_source": "unknown",
-    "what_happens": "Топсон налаштовує категорії в меню налаштування героїв Dota 2.",
-    "reason": "Відео складається виключно з меню та налаштувань інтерфейсу без будь-якого ігрового процесу чи моментів, непридатне для коротких роликів.",
+    "what_happens": "Топсон налаштовує кастомні категорії героїв у меню Доти, а потім дивується інтерфейсу.",
+    "reason": "Це меню налаштування героїв, а не гральний процес чи яскравий хайлайт, тому кліп абсолютно не підходить для шортсів.",
     "best_start": 0.0,
-    "best_end": 2.0,
-    "peak_time": 1.0,
-    "hook": "Нудне меню замість гри",
+    "best_end": 5.0,
+    "peak_time": 2.0,
+    "hook": "Топсон у меню Доти",
     "seo_line": "Topson налаштовує героїв в меню Dota 2",
-    "caption": "Хтось ще налаштовує так категорії героїв? Що думаєте?",
+    "caption": "Як вам нове меню героїв у патчі? Що думаєте про такі зміни?",
     "hashtags": [
-      "dota2",
-      "дота2",
-      "topson",
-      "дота2українською"
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
     ],
     "subtitles_uk": [
       {
@@ -2305,45 +2305,9 @@
       {
         "i": 2,
         "text": "So how do I make a new thingy?"
-      },
-      {
-        "i": 3,
-        "text": "New category. Here."
-      },
-      {
-        "i": 4,
-        "text": "New category. We put this guy here."
-      },
-      {
-        "i": 5,
-        "text": "Everything else doesn't matter."
-      },
-      {
-        "i": 6,
-        "text": "You make them small."
-      },
-      {
-        "i": 7,
-        "text": "Then I have to put it close to the big hero thingy to make it big."
-      },
-      {
-        "i": 8,
-        "text": "So it's easier for me to click it."
-      },
-      {
-        "i": 9,
-        "text": "Does that work? It's too far. Wait."
-      },
-      {
-        "i": 10,
-        "text": "Okay, I'll test it there."
-      },
-      {
-        "i": 11,
-        "text": "Set bind in a button with control. How do we do that?"
       }
     ],
-    "_model": "gemini-flash-lite-latest",
+    "_model": "gemini-3.5-flash-lite",
     "segments": [
       {
         "start": 0.0,
@@ -2372,11 +2336,11 @@
           },
           {
             "start": 5.7,
-            "end": 6.3,
+            "end": 6.32,
             "word": "everything"
           },
           {
-            "start": 6.3,
+            "start": 6.32,
             "end": 8.14,
             "word": "away."
           },
@@ -2427,11 +2391,11 @@
           },
           {
             "start": 16.89,
-            "end": 17.03,
+            "end": 17.05,
             "word": "make"
           },
           {
-            "start": 17.03,
+            "start": 17.05,
             "end": 17.17,
             "word": "a"
           },
@@ -2468,7 +2432,7 @@
             "word": "Here."
           },
           {
-            "start": 22.57,
+            "start": 22.55,
             "end": 23.03,
             "word": "New"
           },
@@ -2531,11 +2495,11 @@
         "words": [
           {
             "start": 31.68,
-            "end": 32.36,
+            "end": 32.38,
             "word": "You"
           },
           {
-            "start": 32.36,
+            "start": 32.38,
             "end": 32.54,
             "word": "make"
           },
@@ -2576,11 +2540,11 @@
           },
           {
             "start": 36.1,
-            "end": 36.22,
+            "end": 36.24,
             "word": "it"
           },
           {
-            "start": 36.22,
+            "start": 36.24,
             "end": 36.82,
             "word": "close"
           },
@@ -2611,11 +2575,11 @@
           },
           {
             "start": 39.62,
-            "end": 40.32,
+            "end": 39.92,
             "word": "to"
           },
           {
-            "start": 40.32,
+            "start": 39.92,
             "end": 40.48,
             "word": "make"
           },
@@ -2632,17 +2596,17 @@
         ]
       },
       {
-        "start": 43.68,
+        "start": 43.66,
         "end": 55.4,
         "text": "So it's easier for me to click it. Does that work? It's too far. Wait. Okay, I'll test it there.",
         "words": [
           {
-            "start": 43.68,
-            "end": 44.12,
+            "start": 43.66,
+            "end": 44.14,
             "word": "So"
           },
           {
-            "start": 44.12,
+            "start": 44.14,
             "end": 44.32,
             "word": "it's"
           },
@@ -2677,7 +2641,7 @@
             "word": "it."
           },
           {
-            "start": 47.38,
+            "start": 47.4,
             "end": 47.54,
             "word": "Does"
           },
@@ -2739,12 +2703,12 @@
         ]
       },
       {
-        "start": 56.62,
+        "start": 56.58,
         "end": 59.28,
         "text": "Set bind in a button with control. How do we do that?",
         "words": [
           {
-            "start": 56.62,
+            "start": 56.58,
             "end": 57.06,
             "word": "Set"
           },
@@ -2817,7 +2781,7 @@
       "created_at": "2026-12-10T09:41:48Z",
       "url": "https://www.twitch.tv/topson/clip/GoodPolishedTrayStoneLightning-ykEkOjMejsDpSqhU",
       "language": "en",
-      "score": 1.8
+      "score": 1.67
     }
   },
   "SpicyEndearingGoatBrokeBack-RuZy8hgH-5PZbH86": {
@@ -16248,33 +16212,35 @@
     }
   },
   "CarefulArtsyClipsmomDatBoi-KsEH29XDbT4oxzq1": {
-    "highlight_score": 1,
-    "is_dota_gameplay": true,
-    "what_happens": "Топсон вибирає героя на драфті та міркує про його сильні та слабкі сторони.",
-    "reason": "Кліп складається виключно з фази драфту та роздумів стрімера в меню, тут немає жодної ігрової дії, кілів чи факапів.",
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон у головному меню розповідає про нового героя та ділиться своїми думками щодо його мобільності.",
+    "reason": "Це чисте обговорення в меню перед грою без жодного екшену, вбивств чи яскравих моментів. Ролик не підходить для шортсів через відсутність геймплею.",
     "best_start": 0.0,
-    "best_end": 7.5,
+    "best_end": 15.0,
     "peak_time": 1.0,
-    "hook": "Топсон обирає героя на драфті",
-    "seo_line": "Topson вибір героя та роздуми на драфті Dota 2",
-    "caption": "Що думаєте про цей вибір героя? Пишіть у коментарях!",
+    "hook": "Топсон про проблеми нового героя",
+    "seo_line": "Topson грає на новому герої та оцінює його здібності Dota 2",
+    "caption": "Як вам новий герой у патчі? Чи грали ви вже на ньому?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#topson",
-      "#дота2українською"
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Завжди граю якусь фігню"
+        "text": "Always end up playing some bullshit against we have a Chen, Alc, we have a good lineup for a dozen bit"
       },
       {
         "i": 1,
-        "text": "Герой прикольний, хочу грати ще"
+        "text": "The hero is fun though. I want to play it more after one game. I think I want to play it more"
       }
     ],
-    "_model": "gemini-3.5-flash-lite",
+    "_model": "gemini-flash-lite-latest",
     "segments": [
       {
         "start": 0.85,
@@ -16841,12 +16807,12 @@
       "streamer_lang": "en",
       "source": "last stream 2026-12-10",
       "title": "Back home! Testing Bex & Bogg",
-      "views": 129,
+      "views": 136,
       "duration": 60,
       "created_at": "2026-12-10T11:08:10Z",
       "url": "https://www.twitch.tv/topson/clip/CarefulArtsyClipsmomDatBoi-KsEH29XDbT4oxzq1",
       "language": "en",
-      "score": 0.61
+      "score": 0.48
     }
   },
   "BlushingTastyDiamondMVGame-jk6NF6c7VTtkJRTI": {
@@ -23860,6 +23826,440 @@
       "language": "en",
       "score": 28.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2959389154-1701.mp4"
+    }
+  },
+  "vod2959389154-5281": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер Dendi обурюється тим, що не зміг отримати четвертий рівень від одного кріпа.",
+    "reason": "Відео містить лише скарги стрімера на рівень та кріпів без будь-якого ефектного ігрового моменту чи дії.",
+    "best_start": 30.0,
+    "best_end": 40.0,
+    "peak_time": 33.5,
+    "hook": "Денді не зміг отримати 4 рівень",
+    "seo_line": "Dendi скаржиться на досвід та кріпів у Dota 2",
+    "caption": "Коли гра вирішує, що ти не заслуговуєш на рівень. Чи часто у вас багує досвід на лінії?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Перша кров."
+      },
+      {
+        "i": 1,
+        "text": "Перша кров."
+      },
+      {
+        "i": 2,
+        "text": "Готую свій зал."
+      },
+      {
+        "i": 3,
+        "text": "Темний місяць."
+      },
+      {
+        "i": 4,
+        "text": "Новий пул."
+      },
+      {
+        "i": 5,
+        "text": "Улов дня."
+      },
+      {
+        "i": 6,
+        "text": "Стежу за ботом з ТП."
+      },
+      {
+        "i": 7,
+        "text": "Як бажаєте."
+      },
+      {
+        "i": 8,
+        "text": "Ніколи."
+      },
+      {
+        "i": 9,
+        "text": "Окей."
+      },
+      {
+        "i": 10,
+        "text": "Мій чортовий 4 рівень з одного кріпа, і я не можу його отримати."
+      },
+      {
+        "i": 11,
+        "text": "Барра вже мабуть чарджить, так?"
+      },
+      {
+        "i": 12,
+        "text": "Я йду."
+      },
+      {
+        "i": 13,
+        "text": "Я йду."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.24,
+        "end": 0.98,
+        "text": "First blood.",
+        "words": [
+          {
+            "start": 0.24,
+            "end": 0.34,
+            "word": "First"
+          },
+          {
+            "start": 0.34,
+            "end": 0.98,
+            "word": "blood."
+          }
+        ]
+      },
+      {
+        "start": 1.58,
+        "end": 2.7,
+        "text": "First blood.",
+        "words": [
+          {
+            "start": 1.58,
+            "end": 2.24,
+            "word": "First"
+          },
+          {
+            "start": 2.24,
+            "end": 2.7,
+            "word": "blood."
+          }
+        ]
+      },
+      {
+        "start": 3.36,
+        "end": 4.42,
+        "text": "Set my gym.",
+        "words": [
+          {
+            "start": 3.36,
+            "end": 3.82,
+            "word": "Set"
+          },
+          {
+            "start": 3.82,
+            "end": 4.12,
+            "word": "my"
+          },
+          {
+            "start": 4.12,
+            "end": 4.42,
+            "word": "gym."
+          }
+        ]
+      },
+      {
+        "start": 4.84,
+        "end": 6.12,
+        "text": "Dark moon.",
+        "words": [
+          {
+            "start": 4.84,
+            "end": 5.26,
+            "word": "Dark"
+          },
+          {
+            "start": 5.26,
+            "end": 6.12,
+            "word": "moon."
+          }
+        ]
+      },
+      {
+        "start": 8.62,
+        "end": 9.48,
+        "text": "A new pool.",
+        "words": [
+          {
+            "start": 8.62,
+            "end": 8.92,
+            "word": "A"
+          },
+          {
+            "start": 8.92,
+            "end": 9.14,
+            "word": "new"
+          },
+          {
+            "start": 9.14,
+            "end": 9.48,
+            "word": "pool."
+          }
+        ]
+      },
+      {
+        "start": 14.5,
+        "end": 15.48,
+        "text": "Catch of the day.",
+        "words": [
+          {
+            "start": 14.5,
+            "end": 14.84,
+            "word": "Catch"
+          },
+          {
+            "start": 14.84,
+            "end": 15.04,
+            "word": "of"
+          },
+          {
+            "start": 15.04,
+            "end": 15.12,
+            "word": "the"
+          },
+          {
+            "start": 15.12,
+            "end": 15.48,
+            "word": "day."
+          }
+        ]
+      },
+      {
+        "start": 16.34,
+        "end": 18.72,
+        "text": "Minding to bot obvious with TP.",
+        "words": [
+          {
+            "start": 16.34,
+            "end": 17.0,
+            "word": "Minding"
+          },
+          {
+            "start": 17.0,
+            "end": 17.1,
+            "word": "to"
+          },
+          {
+            "start": 17.1,
+            "end": 17.28,
+            "word": "bot"
+          },
+          {
+            "start": 17.28,
+            "end": 17.64,
+            "word": "obvious"
+          },
+          {
+            "start": 17.64,
+            "end": 18.48,
+            "word": "with"
+          },
+          {
+            "start": 18.48,
+            "end": 18.72,
+            "word": "TP."
+          }
+        ]
+      },
+      {
+        "start": 22.15,
+        "end": 23.09,
+        "text": "As you wish.",
+        "words": [
+          {
+            "start": 22.15,
+            "end": 22.37,
+            "word": "As"
+          },
+          {
+            "start": 22.37,
+            "end": 22.67,
+            "word": "you"
+          },
+          {
+            "start": 22.67,
+            "end": 23.09,
+            "word": "wish."
+          }
+        ]
+      },
+      {
+        "start": 24.76,
+        "end": 25.09,
+        "text": "Never.",
+        "words": [
+          {
+            "start": 24.76,
+            "end": 25.09,
+            "word": "Never."
+          }
+        ]
+      },
+      {
+        "start": 30.74,
+        "end": 31.1,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 30.74,
+            "end": 31.1,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 33.02,
+        "end": 36.28,
+        "text": "My fucking level 4 from one creep and I cannot get it.",
+        "words": [
+          {
+            "start": 33.02,
+            "end": 33.68,
+            "word": "My"
+          },
+          {
+            "start": 33.68,
+            "end": 33.96,
+            "word": "fucking"
+          },
+          {
+            "start": 33.96,
+            "end": 34.24,
+            "word": "level"
+          },
+          {
+            "start": 34.24,
+            "end": 34.56,
+            "word": "4"
+          },
+          {
+            "start": 34.56,
+            "end": 34.8,
+            "word": "from"
+          },
+          {
+            "start": 34.8,
+            "end": 35.02,
+            "word": "one"
+          },
+          {
+            "start": 35.02,
+            "end": 35.3,
+            "word": "creep"
+          },
+          {
+            "start": 35.3,
+            "end": 35.6,
+            "word": "and"
+          },
+          {
+            "start": 35.6,
+            "end": 35.72,
+            "word": "I"
+          },
+          {
+            "start": 35.72,
+            "end": 35.9,
+            "word": "cannot"
+          },
+          {
+            "start": 35.9,
+            "end": 36.14,
+            "word": "get"
+          },
+          {
+            "start": 36.14,
+            "end": 36.28,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 36.36,
+        "end": 37.98,
+        "text": "Barra probably already charging, right?",
+        "words": [
+          {
+            "start": 36.36,
+            "end": 36.72,
+            "word": "Barra"
+          },
+          {
+            "start": 36.72,
+            "end": 37.0,
+            "word": "probably"
+          },
+          {
+            "start": 37.0,
+            "end": 37.24,
+            "word": "already"
+          },
+          {
+            "start": 37.24,
+            "end": 37.64,
+            "word": "charging,"
+          },
+          {
+            "start": 37.8,
+            "end": 37.98,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 38.98,
+        "end": 39.78,
+        "text": "I go.",
+        "words": [
+          {
+            "start": 38.98,
+            "end": 39.5,
+            "word": "I"
+          },
+          {
+            "start": 39.5,
+            "end": 39.78,
+            "word": "go."
+          }
+        ]
+      },
+      {
+        "start": 39.78,
+        "end": 39.84,
+        "text": "I go.",
+        "words": [
+          {
+            "start": 39.78,
+            "end": 39.78,
+            "word": "I"
+          },
+          {
+            "start": 39.78,
+            "end": 39.84,
+            "word": "go."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2959389154-5281",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "5:0 so far! can we make it 15:0??? lets see",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-15T12:08:10Z",
+      "url": "https://www.twitch.tv/videos/2959389154?t=1h28m1s",
+      "login": "dendi",
+      "language": "en",
+      "score": 32.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2959389154-5281.mp4"
     }
   }
 }
