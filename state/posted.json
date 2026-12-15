@@ -944,5 +944,38 @@
         "metrics_at": "2026-12-15T13:31:14.917012+00:00"
       }
     }
+  },
+  "guide-pudge-742a": {
+    "meta": {
+      "clip_id": "guide-pudge-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "out/pudge_guide.mp4",
+      "hook": "Пудж гайд Dota 2 патч 7.42a: роль, прокачка, закуп і комбо",
+      "caption": "4 фішки Пуджа з про-гайдів. Блінк чи Аганім першим — як збираєш ти?",
+      "seo_line": "Пудж гайд Dota 2 патч 7.42a: роль, прокачка, закуп і комбо",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#pudge",
+        "#пудж"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-15T15:35:23.769969+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b215e3c82bce36363b3f804",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "sending",
+        "due": "2026-12-15T15:35:24.188Z"
+      },
+      "instagram": {
+        "post_id": "6b215e46e20bdfa217c029d1",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "sending",
+        "due": "2026-12-15T15:35:34.597Z"
+      }
+    }
   }
 }
