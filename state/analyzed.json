@@ -22177,5 +22177,1269 @@
       "language": "en",
       "score": 0.29
     }
+  },
+  "vod2959389154-860": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "what_happens": "Денді приймає пошук матчу, читає жарти з чату та налаштовує звук на стрімі.",
+    "reason": "У кліпі відсутній ігровий процес, показано лише меню гри, пошук матчу та розмови зі глядачами.",
+    "best_start": 24.0,
+    "best_end": 35.0,
+    "peak_time": 28.0,
+    "hook": "Денді читає дивні повідомлення з чату",
+    "seo_line": "Dendi читає чат під час пошуку гри Dota 2",
+    "caption": "Денді спілкується з чатом під час пошуку матчу в Дота 2. Які найдивніші повідомлення ви бачили на стрімах?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хоч і є звук на YouTube, дайте я виправлю, дайте виправлю."
+      },
+      {
+        "i": 1,
+        "text": "Тепер є, добре, зачекайте, читаю чат."
+      },
+      {
+        "i": 2,
+        "text": "15 останніх ударів, контролюй свою швидкість."
+      },
+      {
+        "i": 3,
+        "text": "Моя дружина теж не дивиться, коли я стріляю швидко, га?"
+      },
+      {
+        "i": 4,
+        "text": "Що, бро, будь ласка."
+      },
+      {
+        "i": 5,
+        "text": "Я використовую X, що за X?"
+      },
+      {
+        "i": 6,
+        "text": "О, хлопці, ви божевільні, ви божевільні, йо."
+      },
+      {
+        "i": 7,
+        "text": "Що я хотів зробити."
+      },
+      {
+        "i": 8,
+        "text": "О, я хотів."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.08,
+        "text": "Although the sound on YouTube, let me fix it, let me fix it.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.12,
+            "word": "Although"
+          },
+          {
+            "start": 0.12,
+            "end": 0.24,
+            "word": "the"
+          },
+          {
+            "start": 0.24,
+            "end": 0.44,
+            "word": "sound"
+          },
+          {
+            "start": 0.44,
+            "end": 0.56,
+            "word": "on"
+          },
+          {
+            "start": 0.56,
+            "end": 0.72,
+            "word": "YouTube,"
+          },
+          {
+            "start": 0.9,
+            "end": 1.06,
+            "word": "let"
+          },
+          {
+            "start": 1.06,
+            "end": 1.24,
+            "word": "me"
+          },
+          {
+            "start": 1.24,
+            "end": 1.5,
+            "word": "fix"
+          },
+          {
+            "start": 1.5,
+            "end": 1.78,
+            "word": "it,"
+          },
+          {
+            "start": 1.82,
+            "end": 2.08,
+            "word": "let"
+          },
+          {
+            "start": 2.08,
+            "end": 2.26,
+            "word": "me"
+          },
+          {
+            "start": 2.26,
+            "end": 2.5,
+            "word": "fix"
+          },
+          {
+            "start": 2.5,
+            "end": 3.08,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 7.04,
+        "end": 12.31,
+        "text": "Now we have, okay, wait, reading shot.",
+        "words": [
+          {
+            "start": 7.04,
+            "end": 7.36,
+            "word": "Now"
+          },
+          {
+            "start": 7.36,
+            "end": 7.52,
+            "word": "we"
+          },
+          {
+            "start": 7.52,
+            "end": 7.74,
+            "word": "have,"
+          },
+          {
+            "start": 10.83,
+            "end": 11.35,
+            "word": "okay,"
+          },
+          {
+            "start": 11.59,
+            "end": 11.81,
+            "word": "wait,"
+          },
+          {
+            "start": 11.87,
+            "end": 12.03,
+            "word": "reading"
+          },
+          {
+            "start": 12.03,
+            "end": 12.31,
+            "word": "shot."
+          }
+        ]
+      },
+      {
+        "start": 14.96,
+        "end": 24.67,
+        "text": "15 last hits, control your speed.",
+        "words": [
+          {
+            "start": 14.96,
+            "end": 15.32,
+            "word": "15"
+          },
+          {
+            "start": 15.32,
+            "end": 15.58,
+            "word": "last"
+          },
+          {
+            "start": 15.58,
+            "end": 15.8,
+            "word": "hits,"
+          },
+          {
+            "start": 23.51,
+            "end": 24.11,
+            "word": "control"
+          },
+          {
+            "start": 24.11,
+            "end": 24.33,
+            "word": "your"
+          },
+          {
+            "start": 24.33,
+            "end": 24.67,
+            "word": "speed."
+          }
+        ]
+      },
+      {
+        "start": 27.0,
+        "end": 30.68,
+        "text": "My wife doesn't look when I shoot fast either, huh?",
+        "words": [
+          {
+            "start": 27.0,
+            "end": 27.18,
+            "word": "My"
+          },
+          {
+            "start": 27.18,
+            "end": 27.44,
+            "word": "wife"
+          },
+          {
+            "start": 27.44,
+            "end": 27.78,
+            "word": "doesn't"
+          },
+          {
+            "start": 27.78,
+            "end": 27.98,
+            "word": "look"
+          },
+          {
+            "start": 27.98,
+            "end": 28.12,
+            "word": "when"
+          },
+          {
+            "start": 28.12,
+            "end": 28.24,
+            "word": "I"
+          },
+          {
+            "start": 28.24,
+            "end": 28.44,
+            "word": "shoot"
+          },
+          {
+            "start": 28.44,
+            "end": 28.76,
+            "word": "fast"
+          },
+          {
+            "start": 28.76,
+            "end": 29.2,
+            "word": "either,"
+          },
+          {
+            "start": 30.36,
+            "end": 30.68,
+            "word": "huh?"
+          }
+        ]
+      },
+      {
+        "start": 32.88,
+        "end": 35.1,
+        "text": "What, bro, please.",
+        "words": [
+          {
+            "start": 32.88,
+            "end": 33.4,
+            "word": "What,"
+          },
+          {
+            "start": 33.92,
+            "end": 34.2,
+            "word": "bro,"
+          },
+          {
+            "start": 34.76,
+            "end": 35.1,
+            "word": "please."
+          }
+        ]
+      },
+      {
+        "start": 36.96,
+        "end": 39.18,
+        "text": "I use X, what X?",
+        "words": [
+          {
+            "start": 36.96,
+            "end": 37.48,
+            "word": "I"
+          },
+          {
+            "start": 37.48,
+            "end": 37.7,
+            "word": "use"
+          },
+          {
+            "start": 37.7,
+            "end": 38.06,
+            "word": "X,"
+          },
+          {
+            "start": 38.58,
+            "end": 38.84,
+            "word": "what"
+          },
+          {
+            "start": 38.84,
+            "end": 39.18,
+            "word": "X?"
+          }
+        ]
+      },
+      {
+        "start": 42.56,
+        "end": 45.12,
+        "text": "Ooh, guys, you crazy, you crazy, yo.",
+        "words": [
+          {
+            "start": 42.56,
+            "end": 42.84,
+            "word": "Ooh,"
+          },
+          {
+            "start": 42.94,
+            "end": 43.08,
+            "word": "guys,"
+          },
+          {
+            "start": 43.2,
+            "end": 43.26,
+            "word": "you"
+          },
+          {
+            "start": 43.26,
+            "end": 43.66,
+            "word": "crazy,"
+          },
+          {
+            "start": 43.82,
+            "end": 43.94,
+            "word": "you"
+          },
+          {
+            "start": 43.94,
+            "end": 44.5,
+            "word": "crazy,"
+          },
+          {
+            "start": 44.8,
+            "end": 45.12,
+            "word": "yo."
+          }
+        ]
+      },
+      {
+        "start": 47.06,
+        "end": 48.38,
+        "text": "What I wanted to do though.",
+        "words": [
+          {
+            "start": 47.06,
+            "end": 47.58,
+            "word": "What"
+          },
+          {
+            "start": 47.58,
+            "end": 47.68,
+            "word": "I"
+          },
+          {
+            "start": 47.68,
+            "end": 47.9,
+            "word": "wanted"
+          },
+          {
+            "start": 47.9,
+            "end": 48.08,
+            "word": "to"
+          },
+          {
+            "start": 48.08,
+            "end": 48.26,
+            "word": "do"
+          },
+          {
+            "start": 48.26,
+            "end": 48.38,
+            "word": "though."
+          }
+        ]
+      },
+      {
+        "start": 48.9,
+        "end": 49.92,
+        "text": "Oh, I wanted to.",
+        "words": [
+          {
+            "start": 48.9,
+            "end": 49.26,
+            "word": "Oh,"
+          },
+          {
+            "start": 49.34,
+            "end": 49.44,
+            "word": "I"
+          },
+          {
+            "start": 49.44,
+            "end": 49.62,
+            "word": "wanted"
+          },
+          {
+            "start": 49.62,
+            "end": 49.92,
+            "word": "to."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2959389154-860",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "5:0 so far! can we make it 15:0??? lets see",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-15T12:08:10Z",
+      "url": "https://www.twitch.tv/videos/2959389154?t=0h14m20s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2959389154-860.mp4"
+    }
+  },
+  "vod2959389154-1085": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "what_happens": "Денді на Queen of Pain стоїть на міді та коментує початковий блок крипів.",
+    "reason": "У відео відсутній яскравий момент, вбивство чи гучна реакція, лише звичайна рутина на початку матчу.",
+    "best_start": 25.0,
+    "best_end": 42.0,
+    "peak_time": 39.0,
+    "hook": "Денді коментує невдалий крип блок",
+    "seo_line": "Dendi Queen of Pain коментує блок крипів на міді Dota 2",
+    "caption": "Денді ділиться думками на початку матчу на Queen of Pain. А у вас завжди виходить ідеально заблокувати крипів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Hoodwink підійде, ти дальник, він може поставити сюди вард"
+      },
+      {
+        "i": 1,
+        "text": "Окей, так блок буде кращим"
+      },
+      {
+        "i": 2,
+        "text": "Він поставив"
+      },
+      {
+        "i": 3,
+        "text": "Окей, нас проігнорували, без варда для мого хлопця. Нормально."
+      },
+      {
+        "i": 4,
+        "text": "Окей, трохи не пощастило з блоком"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.67,
+        "end": 6.77,
+        "text": "Full hooding you can do it because you range you might put into here",
+        "words": [
+          {
+            "start": 2.67,
+            "end": 3.25,
+            "word": "Full"
+          },
+          {
+            "start": 3.25,
+            "end": 3.53,
+            "word": "hooding"
+          },
+          {
+            "start": 3.53,
+            "end": 3.73,
+            "word": "you"
+          },
+          {
+            "start": 3.73,
+            "end": 3.89,
+            "word": "can"
+          },
+          {
+            "start": 3.89,
+            "end": 4.05,
+            "word": "do"
+          },
+          {
+            "start": 4.05,
+            "end": 4.23,
+            "word": "it"
+          },
+          {
+            "start": 4.23,
+            "end": 4.51,
+            "word": "because"
+          },
+          {
+            "start": 4.51,
+            "end": 4.67,
+            "word": "you"
+          },
+          {
+            "start": 4.67,
+            "end": 4.93,
+            "word": "range"
+          },
+          {
+            "start": 4.93,
+            "end": 5.31,
+            "word": "you"
+          },
+          {
+            "start": 5.31,
+            "end": 5.47,
+            "word": "might"
+          },
+          {
+            "start": 5.47,
+            "end": 5.65,
+            "word": "put"
+          },
+          {
+            "start": 5.65,
+            "end": 5.91,
+            "word": "into"
+          },
+          {
+            "start": 5.91,
+            "end": 6.77,
+            "word": "here"
+          }
+        ]
+      },
+      {
+        "start": 12.87,
+        "end": 14.55,
+        "text": "Okay, it gets better block",
+        "words": [
+          {
+            "start": 12.87,
+            "end": 13.39,
+            "word": "Okay,"
+          },
+          {
+            "start": 13.45,
+            "end": 13.59,
+            "word": "it"
+          },
+          {
+            "start": 13.59,
+            "end": 13.71,
+            "word": "gets"
+          },
+          {
+            "start": 13.71,
+            "end": 14.17,
+            "word": "better"
+          },
+          {
+            "start": 14.17,
+            "end": 14.55,
+            "word": "block"
+          }
+        ]
+      },
+      {
+        "start": 26.19,
+        "end": 27.23,
+        "text": "He placed",
+        "words": [
+          {
+            "start": 26.19,
+            "end": 26.71,
+            "word": "He"
+          },
+          {
+            "start": 26.71,
+            "end": 27.23,
+            "word": "placed"
+          }
+        ]
+      },
+      {
+        "start": 29.35,
+        "end": 38.68,
+        "text": "Okay, we got ignored no 3d word for my boy. It's fine. Oh",
+        "words": [
+          {
+            "start": 29.35,
+            "end": 29.87,
+            "word": "Okay,"
+          },
+          {
+            "start": 29.87,
+            "end": 30.39,
+            "word": "we"
+          },
+          {
+            "start": 30.39,
+            "end": 30.57,
+            "word": "got"
+          },
+          {
+            "start": 30.57,
+            "end": 31.01,
+            "word": "ignored"
+          },
+          {
+            "start": 31.01,
+            "end": 31.93,
+            "word": "no"
+          },
+          {
+            "start": 31.93,
+            "end": 32.23,
+            "word": "3d"
+          },
+          {
+            "start": 32.23,
+            "end": 32.45,
+            "word": "word"
+          },
+          {
+            "start": 32.45,
+            "end": 32.71,
+            "word": "for"
+          },
+          {
+            "start": 32.71,
+            "end": 32.83,
+            "word": "my"
+          },
+          {
+            "start": 32.83,
+            "end": 33.09,
+            "word": "boy."
+          },
+          {
+            "start": 33.09,
+            "end": 33.61,
+            "word": "It's"
+          },
+          {
+            "start": 33.61,
+            "end": 33.79,
+            "word": "fine."
+          },
+          {
+            "start": 38.16,
+            "end": 38.68,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 38.68,
+        "end": 41.86,
+        "text": "Okay, I'm lucky bit with block",
+        "words": [
+          {
+            "start": 38.68,
+            "end": 39.46,
+            "word": "Okay,"
+          },
+          {
+            "start": 39.54,
+            "end": 40.34,
+            "word": "I'm"
+          },
+          {
+            "start": 40.34,
+            "end": 40.58,
+            "word": "lucky"
+          },
+          {
+            "start": 40.58,
+            "end": 40.92,
+            "word": "bit"
+          },
+          {
+            "start": 40.92,
+            "end": 41.62,
+            "word": "with"
+          },
+          {
+            "start": 41.62,
+            "end": 41.86,
+            "word": "block"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2959389154-1085",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "5:0 so far! can we make it 15:0??? lets see",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-15T12:08:10Z",
+      "url": "https://www.twitch.tv/videos/2959389154?t=0h18m5s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2959389154-1085.mp4"
+    }
+  },
+  "RudeNeighborlyPassionfruitBuddhaBar-ZTIuiIU044pRGJJ4": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "what_happens": "Gorgc оцінює сили суперників і гравців під час стадії піків.",
+    "reason": "Нічого цікавого не відбувається: звичайне обговорення суперників на стадії драфту без ігрового процесу чи яскравих реакцій.",
+    "best_start": 12.0,
+    "best_end": 26.0,
+    "peak_time": 14.0,
+    "hook": "Кого більше боїться Gorgc",
+    "seo_line": "Gorgc обговорює опонентів на стадії піку Dota 2",
+    "caption": "Gorgc ділиться думками про суперників у лобі. Чи вважаєте ви їх дійсно сильнішими?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Фантом Лансер, Фантом Прансер, Алхімік також, гра проти Алхіміка та Тіні."
+      },
+      {
+        "i": 1,
+        "text": "Боїшся Коллапса?"
+      },
+      {
+        "i": 2,
+        "text": "Я більше боюся команди Найтфола, чесно кажучи. Коллапс буде трохи"
+      },
+      {
+        "i": 3,
+        "text": "не в формі, він давно не грав. Він крутий, але ми не так боїмося."
+      },
+      {
+        "i": 4,
+        "text": "Команда Найтфола та ТоронтоТокіо — ось це може бути справді потна команда, ми"
+      },
+      {
+        "i": 5,
+        "text": "подивимось."
+      },
+      {
+        "i": 6,
+        "text": "Виграли їх минулого разу, це точно."
+      },
+      {
+        "i": 7,
+        "text": "Дякую за перегляд, до зустрічі."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 12.44,
+        "text": "Phantom plancer, Phantom prancer, alchemist too, yeah an alchemist game, a tiny game,",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "Phantom"
+          },
+          {
+            "start": 0.14,
+            "end": 0.72,
+            "word": "plancer,"
+          },
+          {
+            "start": 0.94,
+            "end": 1.76,
+            "word": "Phantom"
+          },
+          {
+            "start": 1.76,
+            "end": 2.54,
+            "word": "prancer,"
+          },
+          {
+            "start": 8.82,
+            "end": 10.9,
+            "word": "alchemist"
+          },
+          {
+            "start": 10.9,
+            "end": 11.06,
+            "word": "too,"
+          },
+          {
+            "start": 11.16,
+            "end": 11.26,
+            "word": "yeah"
+          },
+          {
+            "start": 11.26,
+            "end": 11.38,
+            "word": "an"
+          },
+          {
+            "start": 11.38,
+            "end": 11.74,
+            "word": "alchemist"
+          },
+          {
+            "start": 11.74,
+            "end": 11.94,
+            "word": "game,"
+          },
+          {
+            "start": 12.08,
+            "end": 12.08,
+            "word": "a"
+          },
+          {
+            "start": 12.08,
+            "end": 12.26,
+            "word": "tiny"
+          },
+          {
+            "start": 12.26,
+            "end": 12.44,
+            "word": "game,"
+          }
+        ]
+      },
+      {
+        "start": 12.5,
+        "end": 13.02,
+        "text": "are you scared of collapse?",
+        "words": [
+          {
+            "start": 12.5,
+            "end": 12.58,
+            "word": "are"
+          },
+          {
+            "start": 12.58,
+            "end": 12.62,
+            "word": "you"
+          },
+          {
+            "start": 12.62,
+            "end": 12.78,
+            "word": "scared"
+          },
+          {
+            "start": 12.78,
+            "end": 12.88,
+            "word": "of"
+          },
+          {
+            "start": 12.88,
+            "end": 13.02,
+            "word": "collapse?"
+          }
+        ]
+      },
+      {
+        "start": 13.2,
+        "end": 16.06,
+        "text": "I'm more scared of the Nightfall team to be honest, I mean collapse is gonna be a bit",
+        "words": [
+          {
+            "start": 13.2,
+            "end": 13.32,
+            "word": "I'm"
+          },
+          {
+            "start": 13.32,
+            "end": 13.48,
+            "word": "more"
+          },
+          {
+            "start": 13.48,
+            "end": 13.74,
+            "word": "scared"
+          },
+          {
+            "start": 13.74,
+            "end": 13.9,
+            "word": "of"
+          },
+          {
+            "start": 13.9,
+            "end": 14.0,
+            "word": "the"
+          },
+          {
+            "start": 14.0,
+            "end": 14.3,
+            "word": "Nightfall"
+          },
+          {
+            "start": 14.3,
+            "end": 14.52,
+            "word": "team"
+          },
+          {
+            "start": 14.52,
+            "end": 14.64,
+            "word": "to"
+          },
+          {
+            "start": 14.64,
+            "end": 14.74,
+            "word": "be"
+          },
+          {
+            "start": 14.74,
+            "end": 14.94,
+            "word": "honest,"
+          },
+          {
+            "start": 15.1,
+            "end": 15.1,
+            "word": "I"
+          },
+          {
+            "start": 15.1,
+            "end": 15.18,
+            "word": "mean"
+          },
+          {
+            "start": 15.18,
+            "end": 15.44,
+            "word": "collapse"
+          },
+          {
+            "start": 15.44,
+            "end": 15.64,
+            "word": "is"
+          },
+          {
+            "start": 15.64,
+            "end": 15.74,
+            "word": "gonna"
+          },
+          {
+            "start": 15.74,
+            "end": 15.9,
+            "word": "be"
+          },
+          {
+            "start": 15.9,
+            "end": 15.98,
+            "word": "a"
+          },
+          {
+            "start": 15.98,
+            "end": 16.06,
+            "word": "bit"
+          }
+        ]
+      },
+      {
+        "start": 16.06,
+        "end": 20.2,
+        "text": "rusty right, he hasn't played in a while, he's obviously good but we're not that scared.",
+        "words": [
+          {
+            "start": 16.06,
+            "end": 16.36,
+            "word": "rusty"
+          },
+          {
+            "start": 16.36,
+            "end": 16.62,
+            "word": "right,"
+          },
+          {
+            "start": 16.74,
+            "end": 16.78,
+            "word": "he"
+          },
+          {
+            "start": 16.78,
+            "end": 16.96,
+            "word": "hasn't"
+          },
+          {
+            "start": 16.96,
+            "end": 17.14,
+            "word": "played"
+          },
+          {
+            "start": 17.14,
+            "end": 17.28,
+            "word": "in"
+          },
+          {
+            "start": 17.28,
+            "end": 17.36,
+            "word": "a"
+          },
+          {
+            "start": 17.36,
+            "end": 17.56,
+            "word": "while,"
+          },
+          {
+            "start": 18.0,
+            "end": 18.4,
+            "word": "he's"
+          },
+          {
+            "start": 18.4,
+            "end": 18.6,
+            "word": "obviously"
+          },
+          {
+            "start": 18.6,
+            "end": 18.96,
+            "word": "good"
+          },
+          {
+            "start": 18.96,
+            "end": 19.22,
+            "word": "but"
+          },
+          {
+            "start": 19.22,
+            "end": 19.66,
+            "word": "we're"
+          },
+          {
+            "start": 19.66,
+            "end": 19.74,
+            "word": "not"
+          },
+          {
+            "start": 19.74,
+            "end": 19.92,
+            "word": "that"
+          },
+          {
+            "start": 19.92,
+            "end": 20.2,
+            "word": "scared."
+          }
+        ]
+      },
+      {
+        "start": 21.0,
+        "end": 25.54,
+        "text": "The Nightfall team of Toronto Tokyo though, that might be a very sweaty team, we'll",
+        "words": [
+          {
+            "start": 21.0,
+            "end": 21.14,
+            "word": "The"
+          },
+          {
+            "start": 21.14,
+            "end": 21.6,
+            "word": "Nightfall"
+          },
+          {
+            "start": 21.6,
+            "end": 21.9,
+            "word": "team"
+          },
+          {
+            "start": 21.9,
+            "end": 22.02,
+            "word": "of"
+          },
+          {
+            "start": 22.02,
+            "end": 22.2,
+            "word": "Toronto"
+          },
+          {
+            "start": 22.2,
+            "end": 22.62,
+            "word": "Tokyo"
+          },
+          {
+            "start": 22.62,
+            "end": 22.86,
+            "word": "though,"
+          },
+          {
+            "start": 22.96,
+            "end": 23.06,
+            "word": "that"
+          },
+          {
+            "start": 23.06,
+            "end": 23.34,
+            "word": "might"
+          },
+          {
+            "start": 23.34,
+            "end": 23.52,
+            "word": "be"
+          },
+          {
+            "start": 23.52,
+            "end": 23.6,
+            "word": "a"
+          },
+          {
+            "start": 23.6,
+            "end": 23.76,
+            "word": "very"
+          },
+          {
+            "start": 23.76,
+            "end": 24.04,
+            "word": "sweaty"
+          },
+          {
+            "start": 24.04,
+            "end": 24.44,
+            "word": "team,"
+          },
+          {
+            "start": 25.34,
+            "end": 25.54,
+            "word": "we'll"
+          }
+        ]
+      },
+      {
+        "start": 25.54,
+        "end": 25.74,
+        "text": "see.",
+        "words": [
+          {
+            "start": 25.54,
+            "end": 25.74,
+            "word": "see."
+          }
+        ]
+      },
+      {
+        "start": 33.42,
+        "end": 34.68,
+        "text": "Cooked them last time, hell yeah.",
+        "words": [
+          {
+            "start": 33.42,
+            "end": 33.78,
+            "word": "Cooked"
+          },
+          {
+            "start": 33.78,
+            "end": 33.88,
+            "word": "them"
+          },
+          {
+            "start": 33.88,
+            "end": 34.08,
+            "word": "last"
+          },
+          {
+            "start": 34.08,
+            "end": 34.34,
+            "word": "time,"
+          },
+          {
+            "start": 34.44,
+            "end": 34.56,
+            "word": "hell"
+          },
+          {
+            "start": 34.56,
+            "end": 34.68,
+            "word": "yeah."
+          }
+        ]
+      },
+      {
+        "start": 34.68,
+        "end": 34.84,
+        "text": "Thanks for watching, see you next time.",
+        "words": [
+          {
+            "start": 34.68,
+            "end": 34.68,
+            "word": "Thanks"
+          },
+          {
+            "start": 34.68,
+            "end": 34.68,
+            "word": "for"
+          },
+          {
+            "start": 34.68,
+            "end": 34.68,
+            "word": "watching,"
+          },
+          {
+            "start": 34.68,
+            "end": 34.68,
+            "word": "see"
+          },
+          {
+            "start": 34.68,
+            "end": 34.7,
+            "word": "you"
+          },
+          {
+            "start": 34.7,
+            "end": 34.84,
+            "word": "next"
+          },
+          {
+            "start": 34.84,
+            "end": 34.84,
+            "word": "time."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "RudeNeighborlyPassionfruitBuddhaBar-ZTIuiIU044pRGJJ4",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "TOURNAMENT PRATICE AND STUFF LOCK IN",
+      "views": 260,
+      "duration": 60,
+      "created_at": "2026-12-14T13:11:31Z",
+      "url": "https://www.twitch.tv/gorgc/clip/RudeNeighborlyPassionfruitBuddhaBar-ZTIuiIU044pRGJJ4",
+      "language": "en",
+      "score": 5.43
+    }
   }
 }
