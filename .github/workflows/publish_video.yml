@@ -1,0 +1,80 @@
+name: publish a ready video
+
+# Manual: publish a finished video (attached to a GitHub Release) to Instagram + TikTok
+# through Buffer, e.g. the hand-made hero guides.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag that holds the video"
+        required: true
+        default: "hero-guides"
+      asset:
+        description: "Video file name in that release"
+        required: true
+      id:
+        description: "Unique id for state/posted.json"
+        required: true
+      seo:
+        description: "SEO first line"
+        required: false
+      caption:
+        description: "Caption"
+        required: true
+      tags:
+        description: "Hashtags separated by spaces (max 4 used)"
+        required: false
+        default: "#dota2 #дота2"
+      now:
+        description: "Publish now (otherwise add to the Buffer queue)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      IG_TRIAL_REELS: ${{ vars.IG_TRIAL_REELS || '1' }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download the video from the release
+        run: gh release download "${{ inputs.tag }}" -p "${{ inputs.asset }}" -D out
+
+      - name: Publish through Buffer
+        env:
+          IN_ID: ${{ inputs.id }}
+          IN_SEO: ${{ inputs.seo }}
+          IN_CAPTION: ${{ inputs.caption }}
+          IN_TAGS: ${{ inputs.tags }}
+          IN_ASSET: ${{ inputs.asset }}
+        run: |
+          python bot/publish_file.py --video "out/$IN_ASSET" --id "$IN_ID" \
+            --seo "$IN_SEO" --caption "$IN_CAPTION" --tags "$IN_TAGS" \
+            ${{ inputs.now && '--now' || '' }}
+
+      - name: Save bot memory
+        if: always()
+        run: |
+          git config user.name "dota2-funs-bot"
+          git config user.email "dota2-funs-bot@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet && exit 0
+          git commit -q -m "bot: record published video [skip ci]"
+          git pull --rebase --autostash -q -X theirs || { git rebase --abort; git pull --no-rebase -q -X ours; }
+          git push -q
