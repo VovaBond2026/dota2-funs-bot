@@ -822,5 +822,48 @@
         "metrics_at": "2026-12-15T07:31:08.693765+00:00"
       }
     }
+  },
+  "ImpossibleColdbloodedGaurSuperVinlin-DYwR65SJuGVwPzJD": {
+    "meta": {
+      "clip_id": "ImpossibleColdbloodedGaurSuperVinlin-DYwR65SJuGVwPzJD",
+      "clip_url": "https://www.twitch.tv/topson/clip/ImpossibleColdbloodedGaurSuperVinlin-DYwR65SJuGVwPzJD",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/ImpossibleColdbloodedGaurSuperVinlin-DYwR65SJuGVwPzJD.mp4",
+      "hook": "Топсон зловив тіп після фатального комбо",
+      "caption": "Коли планів на бій було багато, але ворожий Invoker мав свої аргументи. А як часто вас тіпають у пабліку?",
+      "seo_line": "Topson Void Spirit помирає від Invoker та отримує тіп | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "score": 8,
+      "what_happens": "Topson грає на Void Spirit, потрапляє під соковите комбо ворожого Invoker, помирає, отримує тіп та кумедно хапається за голову.",
+      "reason": "Момент із жорстким фейлом топ-гравця, тіпом від суперника та яскравою емоційною реакцією Топсона ідеально підходить для шортсів.",
+      "window": [
+        6.5,
+        22.5
+      ],
+      "length_s": 17.5,
+      "cover_ms": 750,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-15T08:08:44.776216+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b20f58ec9b6d3500d93b73f",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-15T18:30:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b20f58e2c565a3e24d15d3e",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-15T13:48:00.000Z"
+      }
+    }
   }
 }
