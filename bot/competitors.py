@@ -253,9 +253,10 @@ def analyse(store, medians, force=False):
     wins, flops = candidates(store)
     flops_today = sum(1 for a in an.values()
                       if a.get("analysed_at", "")[:10] == today and a["kind"] == "flop")
-    queue = wins[:budget]
-    room = budget - len(queue)
-    queue += flops[:max(0, min(room, MAX_FLOPS_PER_DAY - flops_today))]
+    # reserve one slot for a flop (up to MAX_FLOPS_PER_DAY): without flops there is
+    # nothing to contrast the winners with
+    n_flops = min(len(flops), max(0, MAX_FLOPS_PER_DAY - flops_today), 1 if budget > 1 else 0)
+    queue = flops[:n_flops] + wins[:budget - n_flops]
     print(f"competitors: {len(wins)} unanalysed winners, {len(flops)} flops, "
           f"analysing {len(queue)} now")
     n = 0
@@ -303,7 +304,8 @@ def synthesise(store):
         "## Чого уникати\n3-6 bullets in the same format, from the flops.\n"
         "## Що зараз в тренді\nHeroes, streamers, memes, patch topics that appear in "
         "several recent winners (last 7 days), with URLs.\n"
-        "## Формули хуків\n5 hook-text templates in Ukrainian taken from winner patterns.\n"
+        "## Формули хуків\n5 hook-text templates taken from winner patterns, always in "
+        "Ukrainian (translate Russian / English examples), max 8 words.\n"
         "Only claims backed by the data; say 'слабкий доказ' when only 1-2 videos support "
         "it.\n\nDATA:\n" + json.dumps(slim, ensure_ascii=False))
     key = os.environ.get("GEMINI_API_KEY")
