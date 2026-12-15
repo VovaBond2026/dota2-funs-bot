@@ -23441,5 +23441,372 @@
       "language": "en",
       "score": 5.43
     }
+  },
+  "vod2959389154-1701": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "what_happens": "Денді несподівано помирає в бійці та реагує на свою смерть із здивуванням.",
+    "reason": "Звичайний ігровий момент зі спокійною реакцією стрімера, без гучного фейлу чи видовищного ультра-кіла.",
+    "best_start": 10.0,
+    "best_end": 24.0,
+    "peak_time": 13.0,
+    "hook": "Денді не очікував такого повороту",
+    "seo_line": "Dendi Sand King несподівано помирає у бійці Dota 2",
+    "caption": "Денді вважав, що повністю контролює ситуацію та ресурси, але вороги мали інші плани. Як часто ви помираєте в такій ж самій ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ого, це було трохи несподівано, чесно кажучи. Я почувався цілком нормально..."
+      },
+      {
+        "i": 1,
+        "text": "...і контролював свої ресурси. Але це хардлайн Undying, хлопці!"
+      },
+      {
+        "i": 2,
+        "text": "Він прилетив телепортом на руну! На про-сцені так роблять..."
+      },
+      {
+        "i": 3,
+        "text": "...але точно не в цих жахливих пабліках!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 12.29,
+        "end": 19.97,
+        "text": "oh wow that doesn't be unexpected to be honest like I was totally fine was",
+        "words": [
+          {
+            "start": 12.29,
+            "end": 12.93,
+            "word": "oh"
+          },
+          {
+            "start": 12.93,
+            "end": 13.57,
+            "word": "wow"
+          },
+          {
+            "start": 13.57,
+            "end": 14.75,
+            "word": "that"
+          },
+          {
+            "start": 16.19,
+            "end": 16.39,
+            "word": "doesn't"
+          },
+          {
+            "start": 16.39,
+            "end": 16.49,
+            "word": "be"
+          },
+          {
+            "start": 16.49,
+            "end": 16.89,
+            "word": "unexpected"
+          },
+          {
+            "start": 16.89,
+            "end": 17.21,
+            "word": "to"
+          },
+          {
+            "start": 17.21,
+            "end": 17.29,
+            "word": "be"
+          },
+          {
+            "start": 17.29,
+            "end": 17.53,
+            "word": "honest"
+          },
+          {
+            "start": 17.53,
+            "end": 17.89,
+            "word": "like"
+          },
+          {
+            "start": 17.89,
+            "end": 18.01,
+            "word": "I"
+          },
+          {
+            "start": 18.01,
+            "end": 18.17,
+            "word": "was"
+          },
+          {
+            "start": 18.17,
+            "end": 18.45,
+            "word": "totally"
+          },
+          {
+            "start": 18.45,
+            "end": 18.81,
+            "word": "fine"
+          },
+          {
+            "start": 18.81,
+            "end": 19.97,
+            "word": "was"
+          }
+        ]
+      },
+      {
+        "start": 19.97,
+        "end": 36.16,
+        "text": "controlling my resources for me though it's offline and dying guys it's fucking",
+        "words": [
+          {
+            "start": 19.97,
+            "end": 20.45,
+            "word": "controlling"
+          },
+          {
+            "start": 20.45,
+            "end": 20.83,
+            "word": "my"
+          },
+          {
+            "start": 20.83,
+            "end": 21.61,
+            "word": "resources"
+          },
+          {
+            "start": 21.61,
+            "end": 23.95,
+            "word": "for"
+          },
+          {
+            "start": 32.68,
+            "end": 33.86,
+            "word": "me"
+          },
+          {
+            "start": 33.86,
+            "end": 34.0,
+            "word": "though"
+          },
+          {
+            "start": 34.0,
+            "end": 34.48,
+            "word": "it's"
+          },
+          {
+            "start": 34.48,
+            "end": 34.82,
+            "word": "offline"
+          },
+          {
+            "start": 34.82,
+            "end": 35.06,
+            "word": "and"
+          },
+          {
+            "start": 35.06,
+            "end": 35.32,
+            "word": "dying"
+          },
+          {
+            "start": 35.32,
+            "end": 35.7,
+            "word": "guys"
+          },
+          {
+            "start": 35.7,
+            "end": 35.9,
+            "word": "it's"
+          },
+          {
+            "start": 35.9,
+            "end": 36.16,
+            "word": "fucking"
+          }
+        ]
+      },
+      {
+        "start": 36.16,
+        "end": 43.14,
+        "text": "offline and dying he tip it on the rule man people don't do it in the game",
+        "words": [
+          {
+            "start": 36.16,
+            "end": 36.54,
+            "word": "offline"
+          },
+          {
+            "start": 36.54,
+            "end": 36.8,
+            "word": "and"
+          },
+          {
+            "start": 36.8,
+            "end": 37.22,
+            "word": "dying"
+          },
+          {
+            "start": 37.22,
+            "end": 37.86,
+            "word": "he"
+          },
+          {
+            "start": 37.86,
+            "end": 38.1,
+            "word": "tip"
+          },
+          {
+            "start": 38.1,
+            "end": 38.24,
+            "word": "it"
+          },
+          {
+            "start": 38.24,
+            "end": 38.44,
+            "word": "on"
+          },
+          {
+            "start": 38.44,
+            "end": 38.54,
+            "word": "the"
+          },
+          {
+            "start": 38.54,
+            "end": 38.82,
+            "word": "rule"
+          },
+          {
+            "start": 38.82,
+            "end": 39.28,
+            "word": "man"
+          },
+          {
+            "start": 39.28,
+            "end": 40.66,
+            "word": "people"
+          },
+          {
+            "start": 40.66,
+            "end": 41.34,
+            "word": "don't"
+          },
+          {
+            "start": 41.34,
+            "end": 41.5,
+            "word": "do"
+          },
+          {
+            "start": 41.5,
+            "end": 41.64,
+            "word": "it"
+          },
+          {
+            "start": 41.64,
+            "end": 41.88,
+            "word": "in"
+          },
+          {
+            "start": 41.88,
+            "end": 42.2,
+            "word": "the"
+          },
+          {
+            "start": 42.2,
+            "end": 43.14,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 43.14,
+        "end": 46.18,
+        "text": "people do it in competitive but not in this shitty pups man",
+        "words": [
+          {
+            "start": 43.14,
+            "end": 43.48,
+            "word": "people"
+          },
+          {
+            "start": 43.48,
+            "end": 43.62,
+            "word": "do"
+          },
+          {
+            "start": 43.62,
+            "end": 43.7,
+            "word": "it"
+          },
+          {
+            "start": 43.7,
+            "end": 43.76,
+            "word": "in"
+          },
+          {
+            "start": 43.76,
+            "end": 44.12,
+            "word": "competitive"
+          },
+          {
+            "start": 44.12,
+            "end": 44.6,
+            "word": "but"
+          },
+          {
+            "start": 44.6,
+            "end": 45.0,
+            "word": "not"
+          },
+          {
+            "start": 45.0,
+            "end": 45.14,
+            "word": "in"
+          },
+          {
+            "start": 45.14,
+            "end": 45.28,
+            "word": "this"
+          },
+          {
+            "start": 45.28,
+            "end": 45.56,
+            "word": "shitty"
+          },
+          {
+            "start": 45.56,
+            "end": 45.94,
+            "word": "pups"
+          },
+          {
+            "start": 45.94,
+            "end": 46.18,
+            "word": "man"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2959389154-1701",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "5:0 so far! can we make it 15:0??? lets see",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-15T12:08:10Z",
+      "url": "https://www.twitch.tv/videos/2959389154?t=0h28m21s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2959389154-1701.mp4"
+    }
   }
 }

@@ -883,5 +883,48 @@
         "metrics_at": "2026-12-15T12:01:32.329937+00:00"
       }
     }
+  },
+  "vod2959389154-1701": {
+    "meta": {
+      "clip_id": "vod2959389154-1701",
+      "clip_url": "https://www.twitch.tv/videos/2959389154?t=0h28m21s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2959389154-1701.mp4",
+      "hook": "Денді не очікував такого повороту",
+      "caption": "Денді вважав, що повністю контролює ситуацію та ресурси, але вороги мали інші плани. Як часто ви помираєте в такій ж самій ситуації?",
+      "seo_line": "Dendi Sand King несподівано помирає у бійці Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "score": 5,
+      "what_happens": "Денді несподівано помирає в бійці та реагує на свою смерть із здивуванням.",
+      "reason": "Звичайний ігровий момент зі спокійною реакцією стрімера, без гучного фейлу чи видовищного ультра-кіла.",
+      "window": [
+        9.5,
+        24.5
+      ],
+      "length_s": 16.5,
+      "cover_ms": 750,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-15T13:11:31.026190+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b213c854cf9744b83bf6643",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-15T20:30:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b213c85ca9abb0f9aba6108",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-15T17:01:00.000Z"
+      }
+    }
   }
 }
