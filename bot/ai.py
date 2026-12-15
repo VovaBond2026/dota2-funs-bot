@@ -70,9 +70,10 @@ Watch the video and listen to it. Then:
 2. best_start / best_end: a SHORT window, 12-25 seconds (never more than 25). Start 1-2 s
    before the action begins, end right after the payoff and the streamer's reaction.
    Cut all waiting / walking / talking before it. Short clips get watched to the end.
-   peak_time: the single most striking second inside that window (the kill, the fail,
-   the loudest reaction) - it is shown as a 1.5 s teaser at the very start and used as
-   the cover.
+   peak_time: the exact second the payoff lands inside that window (the kill, the fail,
+   the punchline, the loudest reaction) - the video opens with a 2.5 s teaser of it
+   (1.5 s before peak_time to 1 s after), then plays the whole episode from best_start;
+   the peak frame is also the cover. Be precise: a wrong peak_time spoils the teaser.
 3. hook: the text on screen in the first second, in Ukrainian, max 8 words, no emoji.
    It must create curiosity or tension about THIS moment (not generic), e.g. a question,
    a bold claim or "дивись, що буде далі". Use the streamer's name when it helps.

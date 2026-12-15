@@ -53,7 +53,8 @@ def main():
 
 MAX_LEN_S = 25.0   # TikTok watch-through: short clips win (Topson's 13 s clip ~10x others)
 MIN_LEN_S = 10.0
-TEASER_S = 1.5
+TEASER_S = 2.5        # highlight shown first, then the whole episode from its start
+TEASER_LEAD_S = 1.5   # of it: lead-up before the peak (the rest is the payoff after it)
 
 
 def clip_window(a, duration):
@@ -170,10 +171,13 @@ def make_posts(check=12, posts=1, min_score=7):
         if not src or not os.path.exists(src):
             src = download_clip(c["url"], c["id"])
         start, end, peak = clip_window(a, float(c["duration"]))
-        # 1.5 s teaser of the most striking instant first: the first second of the
-        # video is the action itself, then the clip plays from the start
+        # 2.5 s teaser of the highlight first (1.5 s lead-up + the payoff), so the
+        # first seconds of the video are the action itself; then the whole episode
+        # plays from its start
         teaser_len = TEASER_S if peak is not None else 0.0
-        teaser = (max(0.0, peak - TEASER_S / 2), teaser_len) if teaser_len else None
+        teaser_start = (max(0.0, min(peak - TEASER_LEAD_S, float(c["duration"]) - TEASER_S))
+                        if teaser_len else 0.0)
+        teaser = (teaser_start, teaser_len) if teaser_len else None
 
         subs_path = os.path.join(ROOT, "out", "tmp", f"{c['id']}.ass")
         segs = a["segments"]
@@ -207,7 +211,8 @@ def make_posts(check=12, posts=1, min_score=7):
             "score": a["highlight_score"], "what_happens": a["what_happens"],
             "reason": a["reason"], "window": [round(start, 1), round(end, 1)],
             "length_s": round(end - start + teaser_len, 1),
-            "cover_ms": int(teaser_len * 500) if teaser_len else 1000,
+            # cover = the peak frame inside the teaser
+            "cover_ms": int((peak - teaser_start) * 1000) if teaser_len else 1000,
             "model": a.get("_model"), "created": datetime.now(timezone.utc).isoformat(),
         }
         meta_path = os.path.join(QUEUE, f"{c['id']}.json")
