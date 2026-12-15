@@ -34,7 +34,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: bot
+  group: publish-video
   cancel-in-progress: false
 
 jobs:
