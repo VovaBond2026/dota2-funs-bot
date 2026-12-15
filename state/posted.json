@@ -37,15 +37,15 @@
         "metrics": {
           "reactions": 8,
           "comments": 0,
-          "engagementRate": 2.79,
-          "views": 358,
+          "engagementRate": 2.75,
+          "views": 364,
           "shares": 2,
           "reach": 0,
-          "totalTimeWatched": 82.92,
-          "averageTimeWatched": 13.78
+          "totalTimeWatched": 84.58,
+          "averageTimeWatched": 13.72
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:33.028Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.638Z"
       },
       "instagram": {
         "post_id": "6b1e033ccc218f1d977c8a80",
@@ -54,7 +54,7 @@
         "due": "2026-12-13T04:15:00.000Z",
         "sent_at": "2026-12-13T02:41:13.961Z",
         "link": "https://www.instagram.com/reel/Dg30-JTpaKE/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
@@ -66,7 +66,7 @@
           "averageTimeWatched": 12.92,
           "reach": 119
         },
-        "metrics_src_at": "2026-12-14T00:31:43.780Z"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z"
       }
     }
   },
@@ -107,15 +107,15 @@
         "metrics": {
           "reactions": 15,
           "comments": 1,
-          "engagementRate": 0.54,
-          "views": 3490,
+          "engagementRate": 0.53,
+          "views": 3569,
           "shares": 3,
           "reach": 0,
-          "totalTimeWatched": 603.28,
-          "averageTimeWatched": 11.27
+          "totalTimeWatched": 625.4,
+          "averageTimeWatched": 11.21
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:33.028Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.638Z"
       },
       "instagram": {
         "post_id": "6b1e034574fb13340928bd7f",
@@ -124,7 +124,7 @@
         "due": "2026-12-13T11:54:00.000Z",
         "sent_at": "2026-12-13T02:43:13.180Z",
         "link": "https://www.instagram.com/reel/Dg31C5kvq5T/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
         "metrics": {
           "reactions": 2,
           "comments": 0,
@@ -136,7 +136,7 @@
           "averageTimeWatched": 8.85,
           "reach": 112
         },
-        "metrics_src_at": "2026-12-14T00:31:43.780Z"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z"
       }
     }
   },
@@ -176,17 +176,17 @@
         "sent_at": "2026-12-13T20:53:59.425Z",
         "link": "https://tiktok.com/@dota2_funs/video/7718894568900529429",
         "metrics": {
-          "reactions": 10,
+          "reactions": 15,
           "comments": 0,
-          "engagementRate": 2.47,
-          "views": 405,
+          "engagementRate": 1.28,
+          "views": 1175,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 39.6,
-          "averageTimeWatched": 9.9
+          "totalTimeWatched": 152.25,
+          "averageTimeWatched": 10.36
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:33.028Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.638Z"
       },
       "instagram": {
         "post_id": "6b1f05c74e5641fbcce53c2f",
@@ -195,19 +195,19 @@
         "due": "2026-12-13T20:53:27.241Z",
         "sent_at": "2026-12-13T20:54:24.983Z",
         "link": "https://www.instagram.com/reel/Dg5yEPzhs_z/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
-          "engagementRate": 0.85,
-          "views": 139,
+          "engagementRate": 0.82,
+          "views": 141,
           "shares": 0,
           "saves": 0,
-          "totalTimeWatched": 18.47,
-          "averageTimeWatched": 9.31,
-          "reach": 118
+          "totalTimeWatched": 19.01,
+          "averageTimeWatched": 9.43,
+          "reach": 122
         },
-        "metrics_src_at": "2026-12-14T00:31:43.780Z"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z"
       }
     }
   },
@@ -247,17 +247,17 @@
         "sent_at": "2026-12-13T20:54:23.029Z",
         "link": "https://tiktok.com/@dota2_funs/video/7718894672201911559",
         "metrics": {
-          "reactions": 2,
+          "reactions": 12,
           "comments": 0,
-          "engagementRate": 0.88,
-          "views": 227,
+          "engagementRate": 0.78,
+          "views": 1539,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 20.05,
-          "averageTimeWatched": 10.38
+          "totalTimeWatched": 289.9,
+          "averageTimeWatched": 11.32
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:33.028Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.637Z"
       },
       "instagram": {
         "post_id": "6b1f05df57640054289df9e4",
@@ -266,19 +266,19 @@
         "due": "2026-12-13T20:53:51.238Z",
         "sent_at": "2026-12-13T20:54:50.581Z",
         "link": "https://www.instagram.com/reel/Dg5yHLmzwQo/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
         "metrics": {
           "reactions": 1,
           "comments": 0,
-          "engagementRate": 0.88,
-          "views": 136,
+          "engagementRate": 0.86,
+          "views": 140,
           "shares": 0,
           "saves": 0,
-          "totalTimeWatched": 15.66,
-          "averageTimeWatched": 8.31,
-          "reach": 113
+          "totalTimeWatched": 16.29,
+          "averageTimeWatched": 8.43,
+          "reach": 116
         },
-        "metrics_src_at": "2026-12-14T00:31:43.780Z"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z"
       }
     }
   },
@@ -317,17 +317,17 @@
         "sent_at": "2026-12-13T21:31:08.838Z",
         "link": "https://tiktok.com/@dota2_funs/video/7718904079010893064",
         "metrics": {
-          "reactions": 7,
+          "reactions": 15,
           "comments": 0,
-          "engagementRate": 6.47,
-          "views": 139,
-          "shares": 2,
+          "engagementRate": 5.68,
+          "views": 352,
+          "shares": 5,
           "reach": 0,
-          "totalTimeWatched": 24.8,
-          "averageTimeWatched": 9.36
+          "totalTimeWatched": 65.9,
+          "averageTimeWatched": 11.73
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:33.028Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.637Z"
       },
       "instagram": {
         "post_id": "6b1f0748409ff9579891e34d",
@@ -336,19 +336,19 @@
         "due": "2026-12-13T21:50:00.000Z",
         "sent_at": "2026-12-13T21:30:57.646Z",
         "link": "https://www.instagram.com/reel/Dg52SwuRDi2/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
         "metrics": {
-          "reactions": 2,
+          "reactions": 3,
           "comments": 0,
-          "engagementRate": 1.67,
-          "views": 144,
+          "engagementRate": 2.44,
+          "views": 149,
           "shares": 0,
           "saves": 0,
-          "totalTimeWatched": 25.03,
-          "averageTimeWatched": 12.62,
-          "reach": 120
+          "totalTimeWatched": 25.6,
+          "averageTimeWatched": 12.59,
+          "reach": 123
         },
-        "metrics_src_at": "2026-12-14T00:31:43.780Z"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z"
       }
     }
   },
@@ -389,17 +389,17 @@
         "sent_at": "2026-12-14T07:48:44.899Z",
         "link": "https://tiktok.com/@dota2_funs/video/7719063065408392468",
         "metrics": {
-          "reactions": 0,
+          "reactions": 5,
           "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "engagementRate": 0.98,
+          "views": 510,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 42.37,
+          "averageTimeWatched": 11.82
         },
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:28.447Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:35:40.637Z"
       },
       "instagram": {
         "post_id": "6b1f39945f81751efe3b9aa4",
@@ -408,8 +408,19 @@
         "due": "2026-12-14T04:02:00.000Z",
         "sent_at": "2026-12-14T09:49:16.115Z",
         "link": "https://www.instagram.com/reel/Dg7KvS3PIlw/",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00",
-        "metrics_src_at": "2026-12-14T00:34:28.747Z"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics_src_at": "2026-12-14T23:31:53.677Z",
+        "metrics": {
+          "reactions": 2,
+          "comments": 0,
+          "engagementRate": 1.38,
+          "views": 222,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 35.88,
+          "averageTimeWatched": 15.06,
+          "reach": 145
+        }
       }
     }
   },
@@ -450,17 +461,17 @@
         "sent_at": "2026-12-14T11:54:45.315Z",
         "link": "https://tiktok.com/@dota2_funs/video/7719126491082001682",
         "metrics": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "reactions": 4,
+          "comments": 2,
+          "engagementRate": 0.37,
+          "views": 1607,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 369.62,
+          "averageTimeWatched": 12.35
         },
-        "metrics_src_at": "2026-12-14T04:36:49.138Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:35:40.637Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00"
       },
       "instagram": {
         "post_id": "6b1f72614e5641fbcc032168",
@@ -469,8 +480,19 @@
         "due": "2026-12-14T12:30:00.000Z",
         "sent_at": "2026-12-14T12:33:06.944Z",
         "link": "https://www.instagram.com/reel/Dg7daAxxiE_/",
-        "metrics_src_at": "2026-12-14T04:36:49.426Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:31:53.677Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.93,
+          "views": 157,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 23.82,
+          "averageTimeWatched": 13.36,
+          "reach": 107
+        }
       }
     }
   },
@@ -511,17 +533,17 @@
         "sent_at": "2026-12-14T15:03:55.386Z",
         "link": "https://tiktok.com/@dota2_funs/video/7719175377158950196",
         "metrics": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "reactions": 6,
+          "comments": 1,
+          "engagementRate": 1.52,
+          "views": 460,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 113.92,
+          "averageTimeWatched": 13.48
         },
-        "metrics_src_at": "2026-12-14T08:02:52.356Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:35:40.637Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00"
       },
       "instagram": {
         "post_id": "6b1fa2accc218f1d97f65231",
@@ -530,8 +552,19 @@
         "due": "2026-12-14T16:13:00.000Z",
         "sent_at": "2026-12-14T16:14:02.531Z",
         "link": "https://www.instagram.com/reel/Dg72xmCh5XG/",
-        "metrics_src_at": "2026-12-14T08:02:52.803Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:31:53.676Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 141,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 20.97,
+          "averageTimeWatched": 12.22,
+          "reach": 103
+        }
       }
     }
   },
@@ -572,17 +605,17 @@
         "sent_at": "2026-12-14T18:33:16.996Z",
         "link": "https://tiktok.com/@dota2_funs/video/7719229106226728198",
         "metrics": {
-          "reactions": 0,
-          "comments": 0,
-          "engagementRate": 0,
-          "views": 0,
+          "reactions": 1,
+          "comments": 1,
+          "engagementRate": 1.02,
+          "views": 196,
           "shares": 0,
           "reach": 0,
-          "totalTimeWatched": 0,
-          "averageTimeWatched": 0
+          "totalTimeWatched": 23.47,
+          "averageTimeWatched": 9.21
         },
-        "metrics_src_at": "2026-12-14T12:03:18.551Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:35:40.637Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00"
       },
       "instagram": {
         "post_id": "6b1fdb06412c7935f397a9c3",
@@ -591,8 +624,19 @@
         "due": "2026-12-14T19:55:00.000Z",
         "sent_at": "2026-12-14T19:58:02.153Z",
         "link": "https://www.instagram.com/reel/Dg8QSSMvLeY/",
-        "metrics_src_at": "2026-12-14T12:03:19.014Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_src_at": "2026-12-14T23:31:53.676Z",
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00",
+        "metrics": {
+          "reactions": 2,
+          "comments": 0,
+          "engagementRate": 3.6,
+          "views": 150,
+          "shares": 1,
+          "saves": 1,
+          "totalTimeWatched": 23.05,
+          "averageTimeWatched": 12.46,
+          "reach": 111
+        }
       }
     }
   },
@@ -643,7 +687,7 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-14T16:20:49.746Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00"
       },
       "instagram": {
         "post_id": "6b201762b8cec1aefa9df5c5",
@@ -653,7 +697,7 @@
         "sent_at": null,
         "link": null,
         "metrics_src_at": "2026-12-14T16:20:50.296Z",
-        "metrics_at": "2026-12-14T23:01:31.138190+00:00"
+        "metrics_at": "2026-12-15T00:01:31.965688+00:00"
       }
     }
   },

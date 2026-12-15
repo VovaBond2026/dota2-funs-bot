@@ -4129,6 +4129,207 @@
    ],
    "language": "English, Russian",
    "who": "Topson"
+  },
+  "f24bpXZ2xMk": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=f24bpXZ2xMk",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Как КОНТРИТЬ НОВОГО ГЕРОЯ БЕКС! Гайд #dota2 #дота2",
+   "published": "2026-12-11T16:43:32+00:00",
+   "views": 508776,
+   "ratio": 7.43,
+   "analysed_at": "2026-12-15T00:02:10+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 21,
+   "content_type": "meme edit",
+   "first_2s_visual": "Vex splash art crossed out with red text reading HOW TO COUNTER THE NEW HERO",
+   "first_2s_audio": "Voiceover: Kak legko kontrit novogo geroya Veks",
+   "hook_text": "КАК КОНТРИТЬ НОВОГО ГЕРОЯ",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Vex artwork with text hook asking how to counter the new hero."
+    },
+    {
+     "t": 2,
+     "what": "Gameplay of Shadow Fiend explaining Vex innate madness passive stacks."
+    },
+    {
+     "t": 10,
+     "what": "Screen blur transition text saying I found how to counter this."
+    },
+    {
+     "t": 12,
+     "what": "Shadow Fiend reaches 50 stacks, drops his own Bloodthorn item."
+    },
+    {
+     "t": 16,
+     "what": "SF attacks and destroys his own item to reduce his own damage and survive."
+    },
+    {
+     "t": 20,
+     "what": "SF survives as narrator sarcastically declares Vex completely useless."
+    }
+   ],
+   "payoff_at_s": 16,
+   "ending": "Cuts right after narrator concludes Vex is useless.",
+   "loops": false,
+   "layout": "9:16 portrait crop focusing on hero gameplay with top text graphic",
+   "editing": "Graphic overlays, text animations, screen blur transition, item tooltip popups",
+   "subtitles": "Animated white and yellow text centered on screen",
+   "sound": "Narrator voiceover with game audio effects",
+   "emotion": "laugh",
+   "context_needed": true,
+   "title_analysis": "Clickbait guide title promising a counter strategy for a new hero.",
+   "why": "Curiosity hook leads into a hilarious subversion of expectation (destroying your own items). High retention and comment engagement from the satirical punchline.",
+   "copy_for_us": "Frame clips around funny or counter-intuitive gameplay tips to drive comment section banter.",
+   "replicable": 4,
+   "heroes": [
+    "Shadow Fiend"
+   ],
+   "language": "Russian",
+   "who": "Travoman"
+  },
+  "0FJQCJn4iWI": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=0FJQCJn4iWI",
+   "channel": "Dota ClipStorm",
+   "title": "Why didn't Topson tip Kaori?",
+   "published": "2026-12-06T07:00:39+00:00",
+   "views": 82886,
+   "ratio": 4.89,
+   "analysed_at": "2026-12-15T00:02:26+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 29,
+   "content_type": "pro banter",
+   "first_2s_visual": "Split screen layout: caster webcam at the top, Dota 2 base teamfight at the bottom with yellow subtitle overlays 'HE DOESN'T DESERVE MY TIP'.",
+   "first_2s_audio": "Caster shouting: 'The damage is overwhelming and OG...'",
+   "hook_text": "HE DOESN'T DESERVE MY TIP",
+   "beats": [
+    {
+     "t": 0,
+     "what": "OG finishes game against opponent, GG calls appear on screen."
+    },
+    {
+     "t": 4,
+     "what": "OG players spam in-game tips to Kaori as victory screen appears."
+    },
+    {
+     "t": 9,
+     "what": "Caster laughs uncontrollably about the delayed revenge tips."
+    },
+    {
+     "t": 12,
+     "what": "Video transitions to OG team webcam room footage after the match."
+    },
+    {
+     "t": 19,
+     "what": "Ceb talks to the team about holding the tips until the end."
+    },
+    {
+     "t": 27,
+     "what": "Topson delivers the punchline: 'He doesn't deserve my tip'."
+    }
+   ],
+   "payoff_at_s": 27,
+   "ending": "Cuts immediately after Topson says his line while laughing.",
+   "loops": false,
+   "layout": "9:16 vertical stack with caster/player webcams on top, gameplay/vlog in middle, dynamic subtitles on bottom.",
+   "editing": "Clean clip transition from tournament stream footage to team behind-the-scenes room recording with timed text popups.",
+   "subtitles": "Yellow and white word-by-word dynamic captions centered at the bottom.",
+   "sound": "Official ESL tournament broadcast commentary transitioning into team room audio chat.",
+   "emotion": "laugh",
+   "context_needed": true,
+   "title_analysis": "Poses a curiosity question ('Why didn't Topson tip Kaori?') that forces the viewer to watch until the final seconds to hear Topson's explanation.",
+   "why": "The short performed well because of a strong setup-and-payoff structure. The first 10 seconds show intense caster hype and team tipping action, building curiosity set up by the title. The clip then shifts to team comms where Ceb sets up the punchline, keeping viewer retention high until Topson delivers the joke at second 27.",
+   "copy_for_us": "Use a question title that creates a mystery, show the high-energy match moment first, and save the streamer's funny verbal punchline for the final 3 seconds.",
+   "replicable": 4,
+   "heroes": [
+    "Rubick",
+    "Sniper"
+   ],
+   "language": "English",
+   "who": "Topson, Ceb"
+  },
+  "8b1Pq5gS4CI": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=8b1Pq5gS4CI",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg Unstoppable #dota2 #дота2",
+   "published": "2026-12-13T21:00:14+00:00",
+   "views": 27121,
+   "ratio": 4.89,
+   "analysed_at": "2026-12-15T00:03:44+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 36.6,
+   "content_type": "outplay",
+   "first_2s_visual": "Windranger in river steps channeling a long-range Powershot into a teamfight, custom vertical UI with score on top and skill bar on bottom.",
+   "first_2s_audio": "In-game sounds of Windranger charging Powershot, ambient river sounds, and combat audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Windranger charges Powershot in the river towards enemy heroes."
+    },
+    {
+     "t": 2.0,
+     "what": "Powershot connects, Windranger charges in with Windrun and activates Focus Fire."
+    },
+    {
+     "t": 4.0,
+     "what": "Secures Triple Kill during chaotic teamfight engagement."
+    },
+    {
+     "t": 9.0,
+     "what": "Focuses down another target with rapid physical attacks."
+    },
+    {
+     "t": 13.0,
+     "what": "Ultra Kill achieved as enemy core falls; team pushes forward."
+    },
+    {
+     "t": 18.0,
+     "what": "Brief chase through the river toward Dire jungle entrance."
+    },
+    {
+     "t": 21.0,
+     "what": "Re-engages fleeing enemy with Focus Fire and Windrun."
+    },
+    {
+     "t": 28.0,
+     "what": "Windranger tracks down the final surviving enemy in the trees."
+    },
+    {
+     "t": 32.0,
+     "what": "Channels Powershot into fog to finish off the last enemy."
+    },
+    {
+     "t": 33.0,
+     "what": "Rampage announcement triggers on screen and via announcer."
+    },
+    {
+     "t": 36.0,
+     "what": "Video cuts right as the Rampage banner is displayed."
+    }
+   ],
+   "payoff_at_s": 33.0,
+   "ending": "Abrupt cut right after the Rampage voice line triggers.",
+   "loops": false,
+   "layout": "Vertical 9:16 crop centered on hero movement, with top match score bar repositioned at the top and WR hero portrait/inventory bar fixed at the bottom.",
+   "editing": "Clean replay camera tracking, UI split to fit vertical format, no added meme edits or third-party music.",
+   "subtitles": "none",
+   "sound": "In-game combat sound effects, hero voice lines, and official announcer kill streaks.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Names the player profile ('Bex & Bogg') and creates curiosity/hype ('Unstoppable') alongside standard tags.",
+   "why": "It hooked viewers immediately in the first 2 seconds by throwing them into the heat of a teamfight with a Powershot, followed by an escalating kill streak (Double -> Triple -> Ultra -> Rampage). The anticipation of seeing whether the player secures the Rampage kept retention high throughout all 36 seconds.",
+   "copy_for_us": "Keep full Rampage sequences flowing continuously without jarring cuts; let the natural buildup of the announcer's multi-kill calls create the suspense and payoff.",
+   "replicable": 5,
+   "heroes": [
+    "Windranger"
+   ],
+   "language": "en",
+   "who": "Bex & Bogg"
   }
  },
  "synth_at": "2026-12-14T10:21:54+00:00",
