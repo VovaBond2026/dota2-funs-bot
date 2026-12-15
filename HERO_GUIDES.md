@@ -1,0 +1,25 @@
+# Відео-гайди по героях (патч 7.42a)
+
+Вертикальні відео 1080×1920 для TikTok / Instagram, українська озвучка (ElevenLabs, голос Oleg).
+Усі файли лежать у релізі: https://github.com/VovaBond2026/dota2-funs-bot/releases/tag/hero-guides
+
+| Герой | Тривалість | Статус | Скачати |
+|---|---|---|---|
+| Пудж | 58 с | опубліковано ботом 2026-12-15 (TikTok + Instagram) | [pudge_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/pudge_guide.mp4) |
+| Абаддон (поз. 3 і 5, по 3 збірки) | 85 с | готове, не опубліковане | [abaddon_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/abaddon_guide.mp4) |
+| Wraith King (поз. 3 і 1, по 3 збірки) | 75 с | готове, не опубліковане | [wraith_king_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/wraith_king_guide.mp4) |
+
+## Як опублікувати через бота
+GitHub → Actions → **publish a ready video** → Run workflow:
+tag `hero-guides`, asset — ім'я файлу, id — будь-який унікальний (напр. `guide-abaddon-742a`), caption українською.
+Або з терміналу:
+
+```
+gh workflow run publish_video.yml -f tag=hero-guides -f asset=abaddon_guide.mp4 -f id=guide-abaddon-742a -f "seo=Абаддон гайд Dota 2 патч 7.42a: позиції 3 і 5, збірки" -f "caption=Трійка чи п'ятірка — на якій позиції граєш Абаддона?" -f "tags=#dota2 #дота2 #abaddon #абаддон"
+```
+
+## Джерела
+- Дані героїв і патчу: dota2.com datafeed (7.42 / 7.42a), OpenDota API, DotaCoach (гайди Torte de Lini, MOUZ), esports.ru, Dota2ProTracker (сніпети пошуку).
+- Ігрові кадри: офіційні прев'ю скілів, рендери героїв та іконки з CDN Valve (dota2.com);
+  фрагменти геймплею з YouTube-каналу «Dota 2 Gameplay»: youtu.be/t9w60MqkTSI (Абаддон), youtu.be/AL6K0re85fQ (Wraith King).
+- Музика і звукові ефекти згенеровані програмно (власні), без чужих треків.
