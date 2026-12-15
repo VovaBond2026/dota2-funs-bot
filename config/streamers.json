@@ -9,7 +9,7 @@
     { "login": "masondota2",     "name": "masondota2",     "lang": "en", "cam": [0.00, 0.75, 0.135, 0.25] },
     { "login": "admiralbulldog", "name": "AdmiralBulldog", "lang": "en", "cam": [0.80, 0.33, 0.20, 0.27] },
     { "login": "topson",         "name": "Topson",         "lang": "en", "cam": [0.088, 0.83, 0.165, 0.17],
-      "share": 0.4, "pool_days": 30, "vod_max_age_days": 14, "_share_help": "target share of all posts (user: 40% Topson, 2026-12-14); he streams rarely, so his clips/recordings are taken from a longer window" }
+      "share": 0.6, "pool_days": 30, "vod_max_age_days": 14, "_share_help": "target share of all posts (user: more Topson, raised 40% -> 60% on 2026-12-15); he streams rarely, so his clips/recordings are taken from a longer window. Only clips that pass the score bar are posted, so a low share means no good Topson clips were found" }
   ],
   "selection": {
     "dota2_game_id": "29595",
