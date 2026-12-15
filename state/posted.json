@@ -761,5 +761,48 @@
         "metrics_at": "2026-12-15T03:31:08.411181+00:00"
       }
     }
+  },
+  "TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8": {
+    "meta": {
+      "clip_id": "TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8",
+      "clip_url": "https://www.twitch.tv/dendi/clip/TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TriangularLachrymoseKoalaHoneyBadger-CAgBLj1tluOoAsS8.mp4",
+      "hook": "Денді не витримав напруги в Дота 2",
+      "caption": "Коли гра затягнулася до найвищого градуса емоцій. А ви б витримали такий тиск?",
+      "seo_line": "Dendi грає в Dota 2 та захищає базу",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "score": 6,
+      "what_happens": "Денді грає на стримі, обговорює ситуацію в грі та намагається захистити базу на тлі напруженого моменту.",
+      "reason": "Момент містить розмову та очікування, без яскравого сольного хайлайту чи факапу, який міг би завіруситися серед широкої аудиторії.",
+      "window": [
+        31.5,
+        48.5
+      ],
+      "length_s": 18.5,
+      "cover_ms": 750,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-15T04:32:12.673122+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b20c2ce832793e4d41063ab",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-15T15:02:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b20c2ce08e878e28e71d4a0",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-15T12:30:00.000Z"
+      }
+    }
   }
 }
