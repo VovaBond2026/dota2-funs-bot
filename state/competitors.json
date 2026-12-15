@@ -4330,6 +4330,219 @@
    ],
    "language": "en",
    "who": "Bex & Bogg"
+  },
+  "HMB8WO43b_E": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=HMB8WO43b_E",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Хайлайт НА НОВОМ ГЕРОЕ БЕКС! Герой ИМБА #dota2 #дота2",
+   "published": "2026-12-10T00:30:20+00:00",
+   "views": 456642,
+   "ratio": 6.67,
+   "analysed_at": "2026-12-15T00:32:14+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 31,
+   "content_type": "outplay",
+   "first_2s_visual": "Top half: streamer Travoman in glasses and headphones staring intently. Bottom half: custom hero Bex dueling Queen of Pain, bright yellow text overlay in the center.",
+   "first_2s_audio": "In-game battle sound effects, streamer speaks calmly: 'Оно не блинкается...'",
+   "hook_text": "ХАЙЛАЙТ НА БЕКС!",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Streamer engages Queen of Pain as custom hero Bex; hook text 'ХАЙЛАЙТ НА БЕКС!' is displayed."
+    },
+    {
+     "t": 3,
+     "what": "QoP gets locked down under fear/disable effects, unable to blink away."
+    },
+    {
+     "t": 5,
+     "what": "QoP dies; streamer laughs excitedly shouting 'Не ублинкался!'"
+    },
+    {
+     "t": 8,
+     "what": "Enemy Lich and Rubick join the fight, countering Travoman."
+    },
+    {
+     "t": 12,
+     "what": "Travoman turns on them, rolling and spamming AoE burst abilities into both heroes."
+    },
+    {
+     "t": 17,
+     "what": "Both Lich and Rubick melt, granting Travoman a Triple Kill ('Убил троих подряд!')."
+    },
+    {
+     "t": 18,
+     "what": "Travoman bursts into hysterical screaming and laughter: 'А-а-а! Что я делаю вообще?!'"
+    },
+    {
+     "t": 23,
+     "what": "Streamer clutches his head in disbelief, laughing 'Что это за герой?! Вы это видели или нет?!'"
+    },
+    {
+     "t": 27,
+     "what": "Travoman continues laughing, saying everyone in the game is in shock because nobody knows how this hero works."
+    }
+   ],
+   "payoff_at_s": 18,
+   "ending": "cut right after streamer's reaction laughing about how nobody understands how the hero works",
+   "loops": false,
+   "layout": "Vertical split 9:16: top ~35% streamer facecam, bottom ~65% Dota gameplay showing hero portrait, cooldowns, and combat",
+   "editing": "Hook text banner overlay during 0-2s, raw continuous clip capturing the teamfight action and natural webcam reaction",
+   "subtitles": "none",
+   "sound": "Streamer microphone commentary escalating into euphoric screams and laughter, clear in-game combat audio effects, no background music",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Exploits curiosity and novelty by claiming a 'NEW HERO BEX' that is overpowered ('ИМБА'), attracting viewers intrigued by new Dota 2 content/custom heroes.",
+   "why": "Massive engagement driven by novelty factor (a custom/new hero showcased) paired with continuous high-stakes combat right from 0:00. The continuous 1v3 turnaround culminates at 18s in an explosive triple kill accompanied by authentic, contagious streamer euphoria, keeping retention high until the end.",
+   "copy_for_us": "Select teamfight clips where the streamer turns an underdog 1v2 or 1v3 situation into a multi-kill with an explosive, genuine reaction. Put a bold 3-word hook headline over the first 2 seconds indicating the hero/play.",
+   "replicable": 4,
+   "heroes": [
+    "Queen of Pain",
+    "Lich",
+    "Rubick"
+   ],
+   "language": "ru",
+   "who": "Travoman (Травоман)"
+  },
+  "6ls7AzfpugM": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=6ls7AzfpugM",
+   "channel": "Dota ClipStorm",
+   "title": "Topson Reunited With... ROSTIK?! 🥬 \"Kapustochka\" (Little Cabbage)",
+   "published": "2026-12-11T07:00:14+00:00",
+   "views": 79390,
+   "ratio": 4.69,
+   "analysed_at": "2026-12-15T00:33:23+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 39,
+   "content_type": "streamer interaction",
+   "first_2s_visual": "Topson on camera at the top; Dota 2 hero selection screen at the bottom with hook text overlay 'TOPSON REUNITED WITH...???'",
+   "first_2s_audio": "Rostik shouting hysterically over voice chat: 'TOPSON! KAPUSTOCHKA!'",
+   "hook_text": "TOPSON REUNITED WITH...???",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson in pre-game draft, Rostik starts singing over voice chat: 'TOPSON! KAPUSTOCHKA!'"
+    },
+    {
+     "t": 3,
+     "what": "Cabbage graphics and subtitles pop up as Rostik repeats his chant"
+    },
+    {
+     "t": 13,
+     "what": "Topson checks the player list and realizes it is Rostik, saying 'Yo bro... fucking Rostik'"
+    },
+    {
+     "t": 16,
+     "what": "'ROSTIK' text overlay pops up with sound effect"
+    },
+    {
+     "t": 18,
+     "what": "Spongebob 'A FEW MOMENTS LATER' transition screen"
+    },
+    {
+     "t": 20,
+     "what": "Gameplay clip begins, Topson playing Muerta in a teamfight"
+    },
+    {
+     "t": 28,
+     "what": "Topson gets a double kill and spree announcement"
+    },
+    {
+     "t": 30,
+     "what": "Rostik resumes singing 'TOPSON! KAPUSTOCHKA!' while Topson laughs"
+    }
+   ],
+   "payoff_at_s": 30,
+   "ending": "Cuts mid-clip while Rostik continues singing and Topson smiles",
+   "loops": false,
+   "layout": "Vertical 9:16 layout with webcam on top half and Dota 2 gameplay/lobby on bottom half",
+   "editing": "On-screen title text, animated cabbage image pop-ups, Spongebob transition, dynamic subtitles for spoken Russian/English voice chat",
+   "subtitles": "Dynamic colorful subtitles centered on screen with English translations in parentheses",
+   "sound": "Streamer voice, loud in-game voice chat singing, game sounds, Spongebob audio card",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "Creates suspense with ellipsis 'REUNITED WITH...???', name drops two famous streamers (Topson and Rostik), and includes Rostik's viral quote with emoji",
+   "why": "The video hooks viewers instantly in the first 2 seconds with Rostik's chaotic singing contrasting with Topson's calm face. The setup is quickly explained at t=16 ('fucking Rostik'), followed by a fast Spongebob transition at t=18 into actual gameplay where Topson plays well and Rostik celebrates by singing again at t=30. High rewatch and share value due to famous streamer chemistry.",
+   "copy_for_us": "Clip funny voice chat interactions between high-profile Dota personalities, adding animated pop-up graphics and English/Ukrainian translations for viral meme chants.",
+   "replicable": 5,
+   "heroes": [
+    "Muerta"
+   ],
+   "language": "English, Russian",
+   "who": "Topson, Rostik"
+  },
+  "thEIf7zHwbk": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=thEIf7zHwbk",
+   "channel": "Pirate (dota shorts)",
+   "title": "Support TPd just in time to die 😈 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-12T21:12:44+00:00",
+   "views": 31019,
+   "ratio": 3.57,
+   "analysed_at": "2026-12-15T00:34:35+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 23,
+   "content_type": "outplay",
+   "first_2s_visual": "Mid lane clash where Hoodwink catches enemy Drow Ranger with Bushwhack and begins channeling Sharpshooter.",
+   "first_2s_audio": "Dota 2 in-game ability audio of Bushwhack hitting and tree tethering.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Hoodwink traps Drow Ranger with Bushwhack in the mid lane."
+    },
+    {
+     "t": 2,
+     "what": "Hoodwink channels Sharpshooter while Drow is rooted."
+    },
+    {
+     "t": 5,
+     "what": "Sharpshooter fires, taking Drow to critical HP."
+    },
+    {
+     "t": 9,
+     "what": "Hoodwink finishes off Drow Ranger under tower; an enemy support TP animation finishes nearby."
+    },
+    {
+     "t": 10,
+     "what": "Enemy Ancient Apparition lands too late to save Drow, finding himself isolated against Hoodwink and an incoming Pangolier."
+    },
+    {
+     "t": 13,
+     "what": "Pangolier rolls in with Rolling Thunder, battering the fleeing AA."
+    },
+    {
+     "t": 18,
+     "what": "Hoodwink begins channeling Sharpshooter point-blank into the trapped AA."
+    },
+    {
+     "t": 22,
+     "what": "Hoodwink releases the blast, deleting AA and securing the double kill."
+    }
+   ],
+   "payoff_at_s": 22,
+   "ending": "Cuts abruptly immediately after the double kill pop-up notification appears.",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on mid lane action, game HUD elements overlaid at the bottom.",
+   "editing": "Clean replay capture without camera cuts, relying on smooth tracking and the in-game HUD overlay.",
+   "subtitles": "none",
+   "sound": "In-game ability sounds, hero responses, and announcer voice lines; no background music or voice commentary.",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "Irony and relatability ('Support TPd just in time to die 😈') sets up the exact humorous trap every Dota player has experienced.",
+   "why": "It outperformed because of a universally relatable trope: the late TP that turns into feeding. The action starts immediately at 0:00 with a kill, transitions seamlessly into the arrival of the doomed support at 0:10, and delivers a clean, satisfying payoff at 0:22 without any lull.",
+   "copy_for_us": "Clip moments where an enemy makes a fatal rotation mistake (late TP, desperate dive) and frame it in the title/hook around their blunder to trigger instant schadenfreude.",
+   "replicable": 4,
+   "heroes": [
+    "Hoodwink",
+    "Drow Ranger",
+    "Ancient Apparition",
+    "Pangolier"
+   ],
+   "language": "en",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-14T10:21:54+00:00",
