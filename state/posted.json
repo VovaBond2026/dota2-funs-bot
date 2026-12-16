@@ -1096,10 +1096,10 @@
       "tiktok": {
         "post_id": "6b22038515fab30c3c519e89",
         "channel_id": "6b1df6065ead0a865db3f789",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-16T04:10:00.000Z",
-        "sent_at": null,
-        "link": null,
+        "sent_at": "2026-12-16T04:11:44.917Z",
+        "link": "https://tiktok.com/@dota2_funs/video/7719749298618977588",
         "metrics": {
           "reactions": 0,
           "comments": 0,
@@ -1111,7 +1111,7 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-16T03:20:37.493Z",
-        "metrics_at": "2026-12-16T03:31:16.581028+00:00"
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       },
       "instagram": {
         "post_id": "6b22038511a78920f861d7b5",
@@ -1121,7 +1121,7 @@
         "sent_at": null,
         "link": null,
         "metrics_src_at": "2026-12-16T03:20:37.838Z",
-        "metrics_at": "2026-12-16T03:31:16.581028+00:00"
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       }
     }
   },
@@ -1174,7 +1174,7 @@
           "averageTimeWatched": 0
         },
         "metrics_src_at": "2026-12-16T03:36:11.152Z",
-        "metrics_at": "2026-12-16T04:01:26.565273+00:00"
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       },
       "instagram": {
         "post_id": "6b22072b3bd148c2c9a6e8fe",
@@ -1184,7 +1184,7 @@
         "sent_at": null,
         "link": null,
         "metrics_src_at": "2026-12-16T03:36:11.422Z",
-        "metrics_at": "2026-12-16T04:01:26.565273+00:00"
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       }
     }
   },
@@ -1223,13 +1223,31 @@
         "post_id": "6b221580ff6a6920646c8817",
         "channel_id": "6b1df6065ead0a865db3f789",
         "status": "scheduled",
-        "due": "2026-12-16T15:20:00.000Z"
+        "due": "2026-12-16T15:20:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "metrics_src_at": "2026-12-16T04:37:20.174Z",
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       },
       "instagram": {
         "post_id": "6b22158015fab30c3c56fc48",
         "channel_id": "6b1df5755ead0a865db3f31f",
         "status": "scheduled",
-        "due": "2026-12-16T11:40:00.000Z"
+        "due": "2026-12-16T11:40:00.000Z",
+        "sent_at": null,
+        "link": null,
+        "metrics_src_at": "2026-12-16T04:37:20.527Z",
+        "metrics_at": "2026-12-16T05:01:27.559457+00:00"
       }
     }
   }
