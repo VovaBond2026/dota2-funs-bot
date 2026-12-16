@@ -27,6 +27,7 @@ def main():
     ap.add_argument("--label", default="Гайд", help="goes into meta.streamer for learn.py")
     ap.add_argument("--cover-ms", type=int, default=1000)
     ap.add_argument("--now", action="store_true")
+    ap.add_argument("--due", default=None, help="ISO time (UTC) to publish at, e.g. 2026-12-17T07:00:00Z")
     ap.add_argument("--services", default="instagram,tiktok")
     a = ap.parse_args()
 
@@ -48,12 +49,13 @@ def main():
             "cover_ms": a.cover_ms, "created": datetime.now(timezone.utc).isoformat()}
     entry = posted.setdefault(a.id, {"meta": meta, "posts": {}})
     for c in chans:
-        post = b.create_post(c, text, asset, now=a.now, cover_ms=a.cover_ms)
+        post = b.create_post(c, text, asset, now=a.now, due_at=a.due, cover_ms=a.cover_ms)
         entry["posts"][c["service"].lower()] = {"post_id": post["id"], "channel_id": c["id"],
                                                 "status": post["status"], "due": post.get("dueAt")}
         print(f"{c['service']}: {post['status']} {post.get('dueAt') or ''} (post {post['id']})")
-    with open(POSTED, "w", encoding="utf-8") as f:
-        json.dump(posted, f, ensure_ascii=False, indent=2)
+        # save after every channel, so a failure on the next one never causes a repost
+        with open(POSTED, "w", encoding="utf-8") as f:
+            json.dump(posted, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":

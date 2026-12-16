@@ -40,6 +40,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Hand scheduled ready videos (state/scheduled_videos.json) to Buffer
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python bot/scheduled_videos.py
+
       - name: Learn from published videos (metrics -> weights -> playbook)
         continue-on-error: true
         run: python bot/learn.py
