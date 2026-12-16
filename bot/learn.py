@@ -32,12 +32,13 @@ LEARN_META = os.path.join(STATE, "learn_meta.json")
 LOG = os.path.join(STATE, "learning_log.md")
 KYIV = timezone(timedelta(hours=2))
 
-# Buffer refreshes metrics on its own, about once a day per channel, and the first
-# numbers can arrive ~20 h after posting. A long throttle here could read zeros just
-# before that refresh and then sit on them for hours, so re-read every hour (cheap:
-# one small query per post).
-REFRESH_HOURS = 1        # re-read metrics at most this often per post
-TRACK_DAYS = 30          # Buffer stops refreshing metrics after ~30 days
+# Buffer refreshes metrics on its own, once a day per channel (~00:30 UTC), and
+# querying does not trigger a refresh. The free API plan allows 600 requests a day
+# (150 per 15 min) shared with queue checks and publishing, so each sent post is read
+# once a day, after that refresh. (Hourly reads used up the whole daily quota.)
+BUFFER_REFRESH_UTC = 1   # read after this hour UTC, once Buffer has refreshed
+MAX_READS = 40           # per run, so one run never drains the 15-min bucket
+TRACK_DAYS = 14          # views mostly settle within two weeks
 MIN_POSTS = 3            # posts with views needed before writing a playbook
 
 Q_POST = """query($id: PostId!) { post(input: {id: $id}) {
@@ -61,6 +62,25 @@ def parse(ts):
     return datetime.fromisoformat(ts.replace("Z", "+00:00"))
 
 
+def last_buffer_refresh(now):
+    """Most recent moment by which Buffer's daily metrics refresh should be done."""
+    cut = now.replace(hour=BUFFER_REFRESH_UTC, minute=0, second=0, microsecond=0)
+    return cut if now >= cut else cut - timedelta(days=1)
+
+
+def needs_read(p, now):
+    last = p.get("metrics_at")
+    last = parse(last) if last else None
+    if p.get("status") == "sent":
+        # numbers only change at Buffer's daily refresh: one read per post per day
+        return last is None or last < last_buffer_refresh(now)
+    # not sent yet: nothing to learn until its time has come; then pick up the status
+    due = p.get("due")
+    if due and parse(due) > now:
+        return False
+    return last is None or now - last > timedelta(hours=1)
+
+
 def refresh_metrics(posted, now, force=False):
     b = Buffer(os.environ.get("BUFFER_API_KEY"))
     changed = 0
@@ -69,13 +89,18 @@ def refresh_metrics(posted, now, force=False):
             sent = p.get("sent_at")
             if sent and now - parse(sent) > timedelta(days=TRACK_DAYS):
                 continue
-            last = p.get("metrics_at")
-            if not force and last and now - parse(last) < timedelta(hours=REFRESH_HOURS):
+            if not force and not needs_read(p, now):
                 continue
+            if changed >= MAX_READS and not force:
+                print(f"  metrics: read cap {MAX_READS} reached, the rest next run")
+                return changed
             try:
                 post = b.gql(Q_POST, {"id": p["post_id"]})["post"]
             except RuntimeError as e:
                 print("  metrics error:", str(e)[:120])
+                if "HTTP 429" in str(e):
+                    print("  Buffer rate limit hit: stop reading metrics this run")
+                    return changed
                 continue
             p["status"] = post["status"]
             p["sent_at"] = post.get("sentAt") or sent
