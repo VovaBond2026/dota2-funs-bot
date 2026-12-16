@@ -28845,5 +28845,268 @@
       "language": "en",
       "score": 0.59
     }
+  },
+  "GleamingSlipperyEggnogAMPEnergy-lVYEP2x-ktQHMU0o": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон демонструє впевнений фарм та гру на Манкі Кінзі на початку матчу.",
+    "reason": "Чистий геймплей та коментарі від відомого про-стримера, гарний темп для короткого ролика.",
+    "best_start": 20.0,
+    "best_end": 35.0,
+    "peak_time": 28.5,
+    "hook": "Топсон показує клас на Манкі Кінзі",
+    "seo_line": "Topson Monkey King ранній фарм та тиск Dota 2",
+    "caption": "Як вам такий старт на Манкі Кінзі від Топсона? А як ви зазвичай починаєте гру?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#monkeyking",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Куди я йду?"
+      },
+      {
+        "i": 1,
+        "text": "Нуль проблем, жодних баунті, так боюсь соло."
+      },
+      {
+        "i": 2,
+        "text": "Гарний старт, чотири кіли та баунті!"
+      },
+      {
+        "i": 3,
+        "text": "Ваша верхня вежа під атакою!"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.39,
+        "end": 2.35,
+        "text": "Where I go",
+        "words": [
+          {
+            "start": 1.39,
+            "end": 1.89,
+            "word": "Where"
+          },
+          {
+            "start": 1.89,
+            "end": 2.11,
+            "word": "I"
+          },
+          {
+            "start": 2.11,
+            "end": 2.35,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 3.47,
+        "end": 12.68,
+        "text": "Zero rooms for what we don't take any bounties so scared of solo in what nice three kills and four bounties",
+        "words": [
+          {
+            "start": 3.47,
+            "end": 4.03,
+            "word": "Zero"
+          },
+          {
+            "start": 4.03,
+            "end": 4.43,
+            "word": "rooms"
+          },
+          {
+            "start": 4.43,
+            "end": 4.55,
+            "word": "for"
+          },
+          {
+            "start": 4.55,
+            "end": 4.75,
+            "word": "what"
+          },
+          {
+            "start": 4.75,
+            "end": 5.11,
+            "word": "we"
+          },
+          {
+            "start": 5.11,
+            "end": 5.35,
+            "word": "don't"
+          },
+          {
+            "start": 5.35,
+            "end": 5.45,
+            "word": "take"
+          },
+          {
+            "start": 5.45,
+            "end": 5.59,
+            "word": "any"
+          },
+          {
+            "start": 5.59,
+            "end": 6.05,
+            "word": "bounties"
+          },
+          {
+            "start": 6.05,
+            "end": 6.89,
+            "word": "so"
+          },
+          {
+            "start": 6.89,
+            "end": 7.17,
+            "word": "scared"
+          },
+          {
+            "start": 7.17,
+            "end": 7.33,
+            "word": "of"
+          },
+          {
+            "start": 7.33,
+            "end": 7.51,
+            "word": "solo"
+          },
+          {
+            "start": 7.51,
+            "end": 7.75,
+            "word": "in"
+          },
+          {
+            "start": 7.75,
+            "end": 7.87,
+            "word": "what"
+          },
+          {
+            "start": 9.5,
+            "end": 10.64,
+            "word": "nice"
+          },
+          {
+            "start": 10.64,
+            "end": 11.56,
+            "word": "three"
+          },
+          {
+            "start": 11.56,
+            "end": 11.8,
+            "word": "kills"
+          },
+          {
+            "start": 11.8,
+            "end": 11.96,
+            "word": "and"
+          },
+          {
+            "start": 11.96,
+            "end": 12.16,
+            "word": "four"
+          },
+          {
+            "start": 12.16,
+            "end": 12.68,
+            "word": "bounties"
+          }
+        ]
+      },
+      {
+        "start": 12.68,
+        "end": 19.59,
+        "text": "Good start or kills for bounties",
+        "words": [
+          {
+            "start": 12.68,
+            "end": 13.6,
+            "word": "Good"
+          },
+          {
+            "start": 13.6,
+            "end": 13.82,
+            "word": "start"
+          },
+          {
+            "start": 13.82,
+            "end": 14.8,
+            "word": "or"
+          },
+          {
+            "start": 18.13,
+            "end": 18.45,
+            "word": "kills"
+          },
+          {
+            "start": 18.45,
+            "end": 19.21,
+            "word": "for"
+          },
+          {
+            "start": 19.21,
+            "end": 19.59,
+            "word": "bounties"
+          }
+        ]
+      },
+      {
+        "start": 48.82,
+        "end": 50.62,
+        "text": "Your top tower is under attack",
+        "words": [
+          {
+            "start": 48.82,
+            "end": 49.08,
+            "word": "Your"
+          },
+          {
+            "start": 49.08,
+            "end": 49.4,
+            "word": "top"
+          },
+          {
+            "start": 49.4,
+            "end": 49.78,
+            "word": "tower"
+          },
+          {
+            "start": 49.78,
+            "end": 50.06,
+            "word": "is"
+          },
+          {
+            "start": 50.06,
+            "end": 50.26,
+            "word": "under"
+          },
+          {
+            "start": 50.26,
+            "end": 50.62,
+            "word": "attack"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GleamingSlipperyEggnogAMPEnergy-lVYEP2x-ktQHMU0o",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 67,
+      "duration": 60,
+      "created_at": "2026-12-10T12:24:04Z",
+      "url": "https://www.twitch.tv/topson/clip/GleamingSlipperyEggnogAMPEnergy-lVYEP2x-ktQHMU0o",
+      "language": "en",
+      "score": 0.24
+    }
   }
 }
