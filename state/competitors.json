@@ -6904,6 +6904,193 @@
    ],
    "language": "Russian",
    "who": "Travoman"
+  },
+  "npnHHPV9txs": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=npnHHPV9txs",
+   "channel": "Dota ClipStorm",
+   "title": "W33ha Hits a Rampage: \"I Killed Him On The Trap\"",
+   "published": "2026-12-05T13:11:46+00:00",
+   "views": 7044,
+   "ratio": 0.31,
+   "analysed_at": "2026-12-16T00:32:22+00:00",
+   "model": "gemini-flash-lite-latest",
+   "duration_s": 46.5,
+   "content_type": "outplay",
+   "first_2s_visual": "w33ha on camera in top half looking focused, gameplay in bottom half showing Templar Assassin preparing for a teamfight",
+   "first_2s_audio": "game sound effects and w33ha shouting in excitement as fight starts",
+   "hook_text": "TA WENT BERSERK",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Teamfight breaks out in the jungle with w33ha playing Templar Assassin"
+    },
+    {
+     "t": 10,
+     "what": "w33ha chases down enemies amidst chaotic spell effects"
+    },
+    {
+     "t": 20,
+     "what": "Score streak rises with multiple kills achieved"
+    },
+    {
+     "t": 33,
+     "what": "Rampage announced on screen"
+    },
+    {
+     "t": 35,
+     "what": "w33ha laughs and reacts to killing Chen on the trap"
+    },
+    {
+     "t": 43,
+     "what": "Gameplay continues post-rampage"
+    }
+   ],
+   "payoff_at_s": 33,
+   "ending": "cut right after the reaction and continued gameplay",
+   "loops": false,
+   "layout": "9:16 crop, top half webcam of w33ha with green overlay, bottom half standard Dota 2 gameplay",
+   "editing": "dynamic zooms during teamfight, on-screen dynamic captions matching voiceover, sound effects for multi-kills",
+   "subtitles": "bold yellow and white word-by-word animated captions centered on screen",
+   "sound": "streamer voice reacting loudly, intense in-game combat audio, upbeat reaction laughter",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop combined with a direct quote and curiosity about the funny kill",
+   "why": "The video flopped despite a Rampage because it is too long (over 46 seconds), leading to major drop-off after the 33-second payoff. Shorter clips ending immediately after the punchline or reaction retain viewers much better.",
+   "copy_for_us": "Keep clips under 30 seconds and cut off the video immediately after the streamer's reaction to the main payoff instead of letting gameplay continue.",
+   "replicable": 4,
+   "heroes": [
+    "Templar Assassin",
+    "Chen"
+   ],
+   "language": "English",
+   "who": "w33ha"
+  },
+  "BMksu6woc30": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=BMksu6woc30",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg 1 HP UNSTOPPABLE #dota2 #дота2",
+   "published": "2026-12-14T11:00:05+00:00",
+   "views": 42018,
+   "ratio": 7.79,
+   "analysed_at": "2026-12-16T00:33:29+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 35.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 map view showing Alchemist surrounded near the enemy tier 2 tower, initiating a chaotic team fight with low health.",
+   "first_2s_audio": "Dota announcer saying 'Infi is on a killing spree with a double kill!' alongside chaotic teamfight spell sounds.",
+   "hook_text": "BEX & ROGG",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Alchemist is surrounded by multiple enemies near the river ledge."
+    },
+    {
+     "t": 3.0,
+     "what": "Alchemist pops Unstable Concoction and jumps into the fray."
+    },
+    {
+     "t": 11.0,
+     "what": "Alchemist swallows an enemy using Aghanim's Scepter ability (Digest) and regenerates health."
+    },
+    {
+     "t": 20.0,
+     "what": "Triple kill announcement plays as Alchemist shreds through remaining enemies."
+    },
+    {
+     "t": 28.0,
+     "what": "Ultra kill and Rampage announcements trigger sequentially as Alchemist wipes out the team."
+    },
+    {
+     "t": 31.0,
+     "what": "Fight ends with Alchemist standing victorious at very low HP."
+    }
+   ],
+   "payoff_at_s": 30.0,
+   "ending": "cut right after the rampage celebration and cleanup",
+   "loops": false,
+   "layout": "9:16 vertical crop of professional caster or observer perspective with game HUD at the bottom and channel branding at the top.",
+   "editing": "Continuous gameplay clip with in-game kill streak sound effects and announcer audio playing out naturally without heavy meme inserts or zooming.",
+   "subtitles": "none",
+   "sound": "English in-game announcer voice, heavy casting and spell sound effects, no added background music track.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Includes player names and highlights the extreme clutch factor (1 HP UNSTOPPABLE), driving curiosity and engagement through sheer underdog survival.",
+   "why": "The video succeeded because it features a classic, high-stakes 1v5 clutch where Alchemist turns around a seemingly hopeless fight with massive sustain and a Rampage. The action starts immediately at 0:00 without boring intros, and the escalating kill streak announcements keep retention high all the way to the 30-second Rampage payoff.",
+   "copy_for_us": "Always look for high-intensity teamfight clips where a hero survives on minimal HP and secures a Rampage, as the escalating announcer streaks provide built-in pacing.",
+   "replicable": 4,
+   "heroes": [
+    "Alchemist"
+   ],
+   "language": "English",
+   "who": "Bex & Rogg"
+  },
+  "edH5KF-asRw": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=edH5KF-asRw",
+   "channel": "Pirate (dota shorts)",
+   "title": "Insane Aegis Snatch by Bez 🥹 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-12T21:14:38+00:00",
+   "views": 26995,
+   "ratio": 3.81,
+   "analysed_at": "2026-12-16T00:34:36+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 23,
+   "content_type": "outplay",
+   "first_2s_visual": "Overhead map view in Dota 2 forest at night, a hero named Clover is farming creeps while chat notification shows Smoke of Deceit activated",
+   "first_2s_audio": "Ambient jungle sounds and game music with in-game sound effects",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Clover farms creeps in the jungle under dark blue lighting"
+    },
+    {
+     "t": 2,
+     "what": "Sudden team fight initiation with Morphling rolling in and Chaos Knight spawning illusions"
+    },
+    {
+     "t": 4,
+     "what": "Chaos Knight and teammates dive into a chaotic chaotic melee brawl in the river area"
+    },
+    {
+     "t": 8,
+     "what": "Mars casts Arena of Blood encircling multiple heroes as spells fly everywhere"
+    },
+    {
+     "t": 12,
+     "what": "Massive spell effects, stuns, and black hole vortexes pull heroes in"
+    },
+    {
+     "t": 16,
+     "what": "Hexed and rooted heroes scatter while spell chaos continues across the lane"
+    },
+    {
+     "t": 21,
+     "what": "Charly gets a double kill announcement and the fight resolves with radiant victory"
+    }
+   ],
+   "payoff_at_s": 21,
+   "ending": "fades out as double kill message appears and team fight concludes",
+   "loops": false,
+   "layout": "vertical 9:16 gameplay crop with standard HUD overlay and bottom-left player avatar info",
+   "editing": "single continuous gameplay clip with high speed action, numerous spell visual particle effects, in-game kill notifications",
+   "subtitles": "none",
+   "sound": "original in-game sounds, announcers, and casting audio without voiceover",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "curiosity and name drop mentioning an insane Aegis snatch with an emoji",
+   "why": "The video succeeded because it plunges the viewer straight into an intense, high-stakes 5v5 team fight with non-stop visual spell effects from second zero, maintaining high engagement without requiring complex intro setups.",
+   "copy_for_us": "Always cut clips starting directly on a major spell cast or team fight initiation rather than walking to the lane.",
+   "replicable": 4,
+   "heroes": [
+    "Mars",
+    "Chaos Knight",
+    "Morphling"
+   ],
+   "language": "English",
+   "who": "Bez"
   }
  },
  "synth_at": "2026-12-15T07:01:46+00:00",
