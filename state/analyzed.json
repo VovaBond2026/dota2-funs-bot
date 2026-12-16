@@ -29108,5 +29108,41 @@
       "language": "en",
       "score": 0.24
     }
+  },
+  "EsteemedEnergeticFlamingoUnSane-RLmKxc7pPmnemBTL": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон просто закуповує стартові предмети на Monkey King під час стадії планування та дивиться екран завантаження матчу.",
+    "reason": "У кліпі немає ігрового процесу чи реакцій — це просто меню вибору, закуп предметів і екран очікування.",
+    "best_start": 45.0,
+    "best_end": 59.0,
+    "peak_time": 52.0,
+    "hook": "Topson пікає Monkey King",
+    "seo_line": "Topson Monkey King стадія драфту та закуп | Dota 2",
+    "caption": "Звичайний початок матчу від Topson на Monkey King. Який стартовий закуп ви берете на МК?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#monkeyking"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-flash-latest",
+    "segments": [],
+    "candidate": {
+      "id": "EsteemedEnergeticFlamingoUnSane-RLmKxc7pPmnemBTL",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 66,
+      "duration": 60,
+      "created_at": "2026-12-10T12:21:32Z",
+      "url": "https://www.twitch.tv/topson/clip/EsteemedEnergeticFlamingoUnSane-RLmKxc7pPmnemBTL",
+      "language": "en",
+      "score": 0.24
+    }
   }
 }

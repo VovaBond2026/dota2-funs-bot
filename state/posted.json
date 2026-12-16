@@ -1250,5 +1250,50 @@
         "metrics_at": "2026-12-16T08:01:27.709732+00:00"
       }
     }
+  },
+  "KawaiiAntsyPeafowlFloof-r3dKaQEzD4PtNpGM": {
+    "meta": {
+      "clip_id": "KawaiiAntsyPeafowlFloof-r3dKaQEzD4PtNpGM",
+      "clip_url": "https://www.twitch.tv/qojqva/clip/KawaiiAntsyPeafowlFloof-r3dKaQEzD4PtNpGM",
+      "streamer": "qojqva",
+      "twitch": "https://twitch.tv/qojqva",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/KawaiiAntsyPeafowlFloof-r3dKaQEzD4PtNpGM.mp4",
+      "hook": "Що це за новий герой у Доті?",
+      "caption": "Бек та Бог ламають звичне уявлення про героїв у Доті. А ви вже грали проти них?",
+      "seo_line": "qojqva тестує нового героя Bex & Bogg у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#bexandbogg",
+        "#дота2українською"
+      ],
+      "hero": "Bex & Bogg",
+      "hero_source": "speech",
+      "score": 9,
+      "what_happens": "Стрімер qojqva вперше бачить у грі нового унікального героя Bex & Bogg та шокований їхніми абсурдними здібностями.",
+      "reason": "Чудовий момент із демонстрацією нового героя пачу, чудова емоція та здивування стрімера, які ідеально підходять для коротких вірусних відео.",
+      "window": [
+        1.5,
+        15.5
+      ],
+      "length_s": 16.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-16T08:34:14.608324+00:00"
+    },
+    "posts": {
+      "tiktok": {
+        "post_id": "6b224d08dce9e2108cf358e6",
+        "channel_id": "6b1df6065ead0a865db3f789",
+        "status": "scheduled",
+        "due": "2026-12-16T18:30:00.000Z"
+      },
+      "instagram": {
+        "post_id": "6b224d087d5b780da2811272",
+        "channel_id": "6b1df5755ead0a865db3f31f",
+        "status": "scheduled",
+        "due": "2026-12-16T12:30:00.000Z"
+      }
+    }
   }
 }
