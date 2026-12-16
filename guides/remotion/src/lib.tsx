@@ -1,0 +1,163 @@
+import React from "react";
+import {
+  AbsoluteFill,
+  Img,
+  interpolate,
+  random,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import guide from "./guide.gen.json";
+
+export const G: any = guide;
+export const FPS = 30;
+export const C = {
+  bg: "#0c0718",
+  panel: "rgba(30,18,56,0.92)",
+  line: "rgba(166,120,245,0.35)",
+  text: "#f5f0ff",
+  dim: "#a99cc9",
+  acid: "#b7f22b",
+  teal: "#3fd6c0",
+  violet: "#a678f5",
+  gold: "#ffc94a",
+  red: "#ff4d5e",
+};
+export const HEAD = "Unbounded";
+export const BODY = "Montserrat";
+
+export const asset = (p: string) => staticFile(`${G.hero}/${p}`);
+export const hd = (id: string) => asset(`hd/${id}.png`);
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+
+/** Seconds since the video started (scenes are laid out in absolute time). */
+export const useT = () => useCurrentFrame() / FPS;
+
+/** Springy 0..1 that starts at an absolute second. */
+export const usePop = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (at: number, damping = 13, stiffness = 170) =>
+    spring({ frame: frame - at * FPS, fps, config: { damping, stiffness, mass: 0.7 } });
+};
+
+export const ramp = (t: number, a: number, b: number, from = 0, to = 1) =>
+  interpolate(t, [a, b], [from, to], clamp);
+export const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+
+export const Title: React.FC<{ text: string; from: number; color?: string; top?: number; size?: number }> = ({
+  text, from, color = C.text, top = 190, size = 84,
+}) => {
+  const pop = usePop();
+  const chars = [...text];
+  return (
+    <div style={{
+      position: "absolute", top, left: 0, right: 0, textAlign: "center", whiteSpace: "pre",
+      fontFamily: HEAD, fontWeight: 900, fontSize: size, color, letterSpacing: -1,
+      textShadow: "0 6px 0 rgba(0,0,0,.45), 0 0 44px rgba(0,0,0,.8)",
+    }}>
+      {chars.map((c, i) => {
+        const p = pop(from + i * 0.022, 12, 220);
+        return (
+          <span key={i} style={{ display: "inline-block", transform: `translateY(${(1 - p) * 70}px) scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.5) }}>
+            {c === " " ? " " : c}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Living tentacles that breathe at the bottom and sides: Bogg is always watching. */
+const Tentacle: React.FC<{ x: number; y: number; len: number; ang: number; w: number; seed: number; color: string }> = ({
+  x, y, len, ang, w, seed, color,
+}) => {
+  const t = useT();
+  const n = 16;
+  let px = x, py = y, a = ang;
+  const L: [number, number][] = [];
+  const R: [number, number][] = [];
+  const dots: React.ReactNode[] = [];
+  for (let i = 0; i <= n; i++) {
+    const k = i / n;
+    a += Math.sin(t * 1.5 + seed + k * 4.2) * 0.1 * (0.3 + k) + Math.sin(seed * 3) * 0.045;
+    const r = (w * Math.pow(1 - k, 0.8)) / 2 + 2;
+    L.push([px + Math.cos(a + Math.PI / 2) * r, py + Math.sin(a + Math.PI / 2) * r]);
+    R.push([px + Math.cos(a - Math.PI / 2) * r, py + Math.sin(a - Math.PI / 2) * r]);
+    if (i % 2 === 1 && i < n - 2)
+      dots.push(<circle key={i} cx={px + Math.cos(a + Math.PI / 2) * r * 0.45} cy={py + Math.sin(a + Math.PI / 2) * r * 0.45} r={r * 0.26} fill={C.acid} opacity={0.5} />);
+    px += Math.cos(a) * (len / n);
+    py += Math.sin(a) * (len / n);
+  }
+  const d = "M" + [...L, ...R.reverse()].map((p) => p.map((v) => v.toFixed(1)).join(" ")).join("L") + "Z";
+  return <g><path d={d} fill={color} stroke="rgba(183,242,43,.35)" strokeWidth={3} strokeLinejoin="round" />{dots}</g>;
+};
+
+export const Backdrop: React.FC = () => {
+  const t = useT();
+  return (
+    <AbsoluteFill style={{ background: `radial-gradient(900px 900px at ${50 + 8 * Math.sin(t * 0.5)}% 34%, #3a1c70 0%, #1d0f3d 45%, ${C.bg} 100%)` }}>
+      <svg width={1080} height={1920} style={{ position: "absolute" }}>
+        {Array.from({ length: 34 }, (_, i) => {
+          const sp = 40 + random(`s${i}`) * 90;
+          const y = 1960 - ((random(`y${i}`) * 2000 + t * sp) % 2000);
+          const x = random(`x${i}`) * 1080 + Math.sin(t * 1.1 + i) * 26;
+          const r = 2 + random(`r${i}`) * 7;
+          return <circle key={i} cx={x} cy={y} r={r} fill={i % 3 ? C.acid : C.violet} opacity={0.15 + 0.4 * random(`o${i}`) * (0.6 + 0.4 * Math.sin(t * 3 + i))} />;
+        })}
+        <Tentacle x={60} y={1990} len={620} ang={-1.75} w={150} seed={1} color="#2c5a56" />
+        <Tentacle x={300} y={2000} len={430} ang={-1.4} w={120} seed={2.4} color="#234a4c" />
+        <Tentacle x={1030} y={1990} len={640} ang={-1.35} w={150} seed={4} color="#2c5a56" />
+        <Tentacle x={800} y={2000} len={400} ang={-1.75} w={110} seed={5.3} color="#234a4c" />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
+/** Valve's animated render: 8 s loop stored as 15 fps webp frames. */
+export const Hero: React.FC<{ width: number; left: number; top: number; opacity?: number; flip?: boolean }> = ({ width, left, top, opacity = 1, flip }) => {
+  const f = Math.floor(useCurrentFrame() / 2) % 120;
+  return (
+    <Img src={asset(`render/f_${String(f + 1).padStart(3, "0")}.webp`)}
+      style={{ position: "absolute", width, left, top, opacity, transform: flip ? "scaleX(-1)" : undefined }} />
+  );
+};
+
+export const Icon: React.FC<{ id: string; size: number; h?: number; glow?: string; radius?: number; style?: React.CSSProperties }> = ({
+  id, size, h, glow = C.violet, radius = 26, style,
+}) => (
+  <div style={{
+    width: size, height: h ?? size, borderRadius: radius, overflow: "hidden", border: `5px solid ${glow}`,
+    boxShadow: `0 0 46px ${glow}88, 0 16px 34px rgba(0,0,0,.6)`, background: "#000", flexShrink: 0, boxSizing: "border-box", ...style,
+  }}>
+    <Img src={hd(id)} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+  </div>
+);
+
+export const Burst: React.FC<{ at: number; x: number; y: number; color: string; n?: number; reach?: number }> = ({ at, x, y, color, n = 16, reach = 420 }) => {
+  const t = useT() - at;
+  if (t < 0 || t > 0.7) return null;
+  const p = easeOut(t / 0.7);
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0 }}>
+      <circle cx={x} cy={y} r={reach * 0.8 * p} fill="none" stroke={color} strokeWidth={22 * (1 - p)} />
+      {Array.from({ length: n }, (_, i) => {
+        const a = (i / n) * Math.PI * 2 + random(`b${i}`) * 0.3;
+        const r = reach * (0.5 + 0.6 * random(`c${i}`)) * p;
+        return <circle key={i} cx={x + Math.cos(a) * r} cy={y + Math.sin(a) * r} r={14 * (1 - p) + 1} fill={color} />;
+      })}
+    </svg>
+  );
+};
+
+export const shake = (t: number, at: number, amp = 16) => {
+  const d = t - at;
+  if (d < 0 || d > 0.4) return "";
+  const k = amp * (1 - d / 0.4);
+  return `translate(${Math.sin(d * 90) * k}px, ${Math.cos(d * 77) * k}px)`;
+};
+
+export const fmt = (n: number) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+export const dec = (n: number) => n.toFixed(1).replace(".", ",");

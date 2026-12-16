@@ -8,6 +8,7 @@
 | Пудж | 58 с | опубліковано ботом 2026-12-15 (TikTok + Instagram) | [pudge_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/pudge_guide.mp4) |
 | Абаддон (поз. 3 і 5, по 3 збірки) | 85 с | готове, не опубліковане | [abaddon_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/abaddon_guide.mp4) |
 | Wraith King (поз. 3 і 1, по 3 збірки) | 75 с | готове, не опубліковане | [wraith_king_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/wraith_king_guide.mp4) |
+| Bex & Bogg (саппорт — 3 збірки, мід — 2; дерево талантів, комбо, прокачка) | 89 с | готове, не опубліковане | [bex_guide.mp4](https://github.com/VovaBond2026/dota2-funs-bot/releases/download/hero-guides/bex_guide.mp4) |
 
 ## Як опублікувати через бота
 GitHub → Actions → **publish a ready video** → Run workflow:
@@ -23,3 +24,7 @@ gh workflow run publish_video.yml -f tag=hero-guides -f asset=abaddon_guide.mp4 
 - Ігрові кадри: офіційні прев'ю скілів, рендери героїв та іконки з CDN Valve (dota2.com);
   фрагменти геймплею з YouTube-каналу «Dota 2 Gameplay»: youtu.be/t9w60MqkTSI (Абаддон), youtu.be/AL6K0re85fQ (Wraith King).
 - Музика і звукові ефекти згенеровані програмно (власні), без чужих треків.
+- Bex & Bogg (зріз 16.12.2026): таланти, позиції, контрпіки й збірки — dotacoach.gg (MOUZ Guides, 7.42a); частка матчів і вінрейт по днях — OpenDota; таймінги предметів — spectral.gg (Immortal).
+
+## Як зробити новий гайд
+Пайплайн з анімованою інфографікою лежить у `guides/`, інструкція — `guides/README.md`.

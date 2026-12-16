@@ -1,0 +1,12 @@
+{
+  "items": ["arcane_boots", "essence_distiller", "blink", "aghanims_shard", "rod_of_atos", "gungir", "ultimate_scepter", "glimmer_cape", "force_staff", "lotus_orb", "bottle", "null_talisman", "kaya_and_sange", "shivas_guard", "black_king_bar"],
+  "heroes": ["abaddon", "riki", "grimstroke", "lone_druid", "terrorblade"],
+  "clips": {
+    "howl":    {"src": "bex_howling_mass.webm", "ss": 3.2, "t": 8, "cx": 0.52, "cy": 0.5, "w": 900},
+    "mad":     {"src": "bex_madness.webm", "ss": 0.5, "t": 6.4, "cx": 0.47, "cy": 0.5, "w": 900},
+    "horrors": {"src": "bex_cosmic_horrors.webm", "ss": 0.8, "t": 5, "cx": 0.5, "cy": 0.42, "w": 900, "h": 900},
+    "grasp":   {"src": "bex_eldritch_grasp.webm", "ss": 4.0, "t": 4.2, "cx": 0.55, "cy": 0.45, "w": 900, "h": 900},
+    "shriek":  {"src": "bex_shriek.webm", "ss": 0.6, "t": 5, "cx": 0.52, "cy": 0.48, "w": 900, "h": 900},
+    "engorge": {"src": "bex_engorge.webm", "ss": 1.0, "t": 5.4, "cx": 0.46, "cy": 0.5, "w": 900}
+  }
+}
