@@ -6715,6 +6715,195 @@
    ],
    "language": "en",
    "who": "unknown"
+  },
+  "4_cZ9VzSZ6g": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=4_cZ9VzSZ6g",
+   "channel": "Dota ClipStorm",
+   "title": "Gorgc turned into Crazy Frog mid-game 🐸",
+   "published": "2026-12-09T07:00:04+00:00",
+   "views": 5975,
+   "ratio": 0.26,
+   "analysed_at": "2026-12-16T00:02:32+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 31,
+   "content_type": "meme edit",
+   "first_2s_visual": "Gorgc webcam on top half, Dota 2 Tiny gameplay on bottom half with yellow/white subtitles 'I FORGOT I NEVER PLAYED WITH OUR POOL'",
+   "first_2s_audio": "Gorgc saying 'pool, I forgot. I never played with our pool, that's the thing.'",
+   "hook_text": "I FORGOT I NEVER",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Gorgc walks around on Tiny and talks to his team about not forcing without BKB."
+    },
+    {
+     "t": 5,
+     "what": "Teamfight erupts in the Dire jungle."
+    },
+    {
+     "t": 12,
+     "what": "Gorgc gets silenced, takes heavy damage, and panics."
+    },
+    {
+     "t": 17,
+     "what": "Gorgc dies, facepalms, and sighs 'this is so bad'."
+    },
+    {
+     "t": 19,
+     "what": "Crazy Frog beatbox audio plays over Gorgc facepalming with 'GORGC.EXE HAS BECOME CRAZY FROG' text and frog icon on screen."
+    },
+    {
+     "t": 26,
+     "what": "Audio transitions to funny circus accordion music as gameplay continues."
+    },
+    {
+     "t": 31,
+     "what": "Clip cuts out abruptly."
+    }
+   ],
+   "payoff_at_s": 19,
+   "ending": "cut right after music edit",
+   "loops": false,
+   "layout": "split screen 9:16 (top 45% Gorgc webcam, bottom 55% game action)",
+   "editing": "subtitles added during speech, meme sound overlay (Crazy Frog audio at 19s, accordion at 27s), pop-up text with frog emoji.",
+   "subtitles": "yellow and white bold centered subtitles word-by-word during speech",
+   "sound": "streamer voice and game sounds, replaced at 19s with loud Crazy Frog sound effect and goofy music",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "Promises a funny audio edit moment ('turned into Crazy Frog') to draw curiosity.",
+   "why": "The video takes 17 seconds of slow setup and standard teamfight gameplay before reaching the actual punchline/meme edit at 19s. Viewers drop off during the initial 15 seconds of unexciting banter before the joke even starts.",
+   "copy_for_us": "Trim setup time aggressively—start the video right as the teamfight or death happens so the viewer reaches the punchline within 5-7 seconds.",
+   "replicable": 4,
+   "heroes": [
+    "Tiny"
+   ],
+   "language": "English",
+   "who": "Gorgc"
+  },
+  "R0L5BWDxTog": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=R0L5BWDxTog",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg 1 HP WTF Moment #dota2 #дота2",
+   "published": "2026-12-14T16:00:24+00:00",
+   "views": 340116,
+   "ratio": 63.07,
+   "analysed_at": "2026-12-16T00:03:06+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 28.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down view of a team fight in Dota 2, with multiple heroes casting spells and fighting near the enemy base.",
+   "first_2s_audio": "Game sound effects of spells and explosions, with an announcer speaking in-game.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Team fight starts near the dire side with spells flying."
+    },
+    {
+     "t": 6,
+     "what": "Ogre Magi spawns and joins the fight."
+    },
+    {
+     "t": 11,
+     "what": "Ogre Magi gets swallowed/digested by a teammate Lifestealer."
+    },
+    {
+     "t": 16,
+     "what": "Triple kill announcement pops up in the top center."
+    },
+    {
+     "t": 20,
+     "what": "Ultra kill announcement appears."
+    },
+    {
+     "t": 25,
+     "what": "Rampage announcement and celebration on screen."
+    }
+   ],
+   "payoff_at_s": 25.0,
+   "ending": "cut right after the rampage and tippings",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the team fight action, with channel watermark at the top and player panel at the bottom.",
+   "editing": "Single continuous gameplay clip, standard Dota observer interface, kill announcements and sound effects built into the game.",
+   "subtitles": "none",
+   "sound": "In-game announcer voice, spell sound effects, and background music from Dota 2.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop and curiosity, highlighting the streamer/player names and the insane 1 HP clutch moment",
+   "why": "The clip performs exceptionally well because it features an uninterrupted, chaotic late-game team fight ending in a clean Rampage with high-stakes health bars, making it thrilling to watch from start to finish without needing extra edits.",
+   "copy_for_us": "Keep full unedited high-action sequences of team fights that naturally lead to a Rampage instead of over-editing.",
+   "replicable": 5,
+   "heroes": [
+    "Ogre Magi",
+    "Lifestealer"
+   ],
+   "language": "English",
+   "who": "Bex & Bogg"
+  },
+  "bbkshL2FTgE": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=bbkshL2FTgE",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "НАЙС ГЕРОЙ! Бекс Сломана! #dota2 #дота2",
+   "published": "2026-12-10T01:30:51+00:00",
+   "views": 326231,
+   "ratio": 4.94,
+   "analysed_at": "2026-12-16T00:03:51+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 22.2,
+   "content_type": "streamer rage",
+   "first_2s_visual": "Streamer Travoman looking focused in facecam at the top, gameplay below showing Marci fighting multiple enemies",
+   "first_2s_audio": "Intense Dota 2 teamfight sound effects with game casting audio",
+   "hook_text": "НАЙС ГЕРОЙ",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Fight breaks out in the jungle with Marci and teammates"
+    },
+    {
+     "t": 4.1,
+     "what": "Marci uses ability and gets transformed into a green sludge/blob creature"
+    },
+    {
+     "t": 8.0,
+     "what": "Marci as a slime continues fighting and gets a kill"
+    },
+    {
+     "t": 12.0,
+     "what": "Marci secures more kills while stuck in the weird slime form"
+    },
+    {
+     "t": 15.5,
+     "what": "Streamer starts talking, laughing and typing in chat"
+    },
+    {
+     "t": 18.2,
+     "what": "Chat message shown saying 'Nice hero'"
+    },
+    {
+     "t": 20.0,
+     "what": "Camera pans away as the match continues"
+    }
+   ],
+   "payoff_at_s": 18.2,
+   "ending": "fades out as the streamer reads the chat message",
+   "loops": false,
+   "layout": "9:16 vertical crop with Travoman's facecam at the top and gameplay at the bottom",
+   "editing": "Clean gameplay capture with facecam overlay, large bold centered text overlay in the first second, in-game chat highlighted",
+   "subtitles": "none",
+   "sound": "Game SFX, spell casting sounds, streamer speaking in Russian",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "uses all-caps ironic exclamation with hero name and hashtag to trigger curiosity",
+   "why": "The clip performs exceptionally well because of the bizarre visual bug where Marci turns into a green blob and still manages to get kills, creating an absurd and funny moment that is instantly clear to any gamer without needing deep Dota knowledge.",
+   "copy_for_us": "Always include big bold on-screen text highlighting ironic chat comments or funny bugs right at the start.",
+   "replicable": 5,
+   "heroes": [
+    "Marci"
+   ],
+   "language": "Russian",
+   "who": "Travoman"
   }
  },
  "synth_at": "2026-12-15T07:01:46+00:00",
