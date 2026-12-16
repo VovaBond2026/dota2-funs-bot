@@ -1,13 +1,20 @@
-<!-- generated 2026-12-16 00:41 Kyiv from 15 videos -->
-* **Prioritize Topson and Gorgc for high view potential; limit generic Dendi clips.** Focus on Topson for high-skill/patch content and Gorgc for pro-scene fails. *Evidence (moderate, 13 clips):* Topson holds the top 2 spots (3.7k and 2.4k views), while 4 out of 5 Dendi clips capped under 800 views unless paired with high-action misplays.
-* **Select clips with immediate gameplay action, patch novelties, or clear blunders.** Pick moments like instant solo kills, new hero testing, or game-losing mistakes (e.g., Batrider wrong skill at level 1). Avoid vague talking-head reactions or chat/donate interactions, which averaged under 550 views.
-* **Keep video duration strictly between 12 and 18 seconds.** *Evidence (strong, 13 clips):* The top 4 performing videos are all 12.5s–18.0s long. Videos over 24s (e.g., Ghostik 31s at 513 views, Dendi 26.5s at 512 views) consistently failed to trigger algorithm reach on TikTok.
-* **Formulate hooks using the structure: [Streamer Name] + [Specific Hero/Action].** Direct, factual hooks outperforemd subjective ones. Example: `"Topson тестує скіли Ringmaster"` or `"Помилка першого рівня від Watson"`.
-* **Avoid generic emotional hooks without context.** Do not use hooks like `"Денді не витримав напруги в Дота 2"` or `"Горг не витримав цієї гри"`. Clips with vague emotional claims stuck at the bottom (<600 views).
-* **Keep the on-screen text hook under 7 words.** Place it prominently in the upper third during the first 1.5 seconds to maximize completion rates (top clip achieved 11.2s average watch time on a 12.5s video).
-* **End captions with a specific, personal habit question.** Prompt comment section engagement by asking viewers about their own gameplay blunders or preferences. Example: `"А ви часто прокачуєте не той скіл на 1 рівні?"` instead of general questions like `"А ви б витримали такий тиск?"`.
-* **Use a fixed structure of 4–5 targeted hashtags.** Combine core audience tags with specific streamer and hero tags. Standard template: `#dota2 #дота2 #дота2українською #[streamer] #[hero]` (e.g., `#topson #hoodwink`). Avoid generic tag spam.
-* **Treat TikTok as the main growth engine.** TikTok accounts for over 90% of total views (up to 3,585 views per video), whereas Instagram Reels views are currently hard-capped between 140–225 views regardless of video quality. Optimize editing pacing primarily for TikTok watch time.
-* **Target Instagram Reels for engagement rate (ER), not reach.** Use relatable meme/fail clips (e.g., getting tipped or funny donates) if aiming for IG interaction, where ER reached 2.5%–3.5% despite low total reach (110–150 views).
-* **Schedule posts late Sunday night / early Monday morning (22:00 – 05:00 Kyiv) or Monday midday (13:00–14:00 Kyiv).** *Evidence (tentative, 13 clips):* Top performant clips were published in these windows (`Sun 04:40`, `Sun 22:54`, `Mon 13:54`), allowing the algorithm time to index them before peak weekly usage.
-* **Treat all rules as tentative and re-evaluate at 50 published videos.** Current sample size is small (13 active clips); continuous testing is required to confirm streamer and timing correlations.
+<!-- generated 2026-12-17 00:01 Kyiv from 18 videos -->
+* **Filter by Clip Score (N=15)**: Only publish clips with a Gemini score of 7 or higher. Clips scored 4–5 consistently underperformed (average <450 views, e.g., Topson Ability Draft with 0 views or Dendi Crownfall with 389 views).
+* **Target High-Performing Streamers (N=15, tentative)**: Prioritize **Topson** (top 2 videos with 3.7k and 2.4k views) and **Gorgc clips featuring pro player moments** (Watson, Wisper both >1.5k views). Limit generic **Dendi** clips, as 4 out of 5 Dendi clips stayed under 800 views.
+* **Select Actionable & Pro-Level Moments (N=5 top videos)**: Pick high-skill solo combos, new hero/patch content (e.g., Ringmaster release), pro player misplays (e.g., taking wrong level 1 skill), or pro memes.
+* **Avoid Vague Streamer Reactions (N=4 bottom videos)**: Avoid clips of streamers simply tilting, complaining, or dying passively without a clear skill or visual punchline (e.g., "Gorgc sad about team" got only 504 views).
+* **Test Educational/Guide Formats (N=1)**: Produce mini-guides (e.g., "4 фішки Пуджа"). The Pudge guide achieved the highest TikTok engagement rate (3.91%) and longest average watch time (17.15s).
+* **Optimize Video Length for Completion (N=15)**: Keep video length strictly between **12 and 17 seconds**. Shorter clips maintain high watch-completion ratios (e.g., 11.21s watched on a 12.5s Topson clip = 90% retention, yielding 3,750 total views).
+* **Use Specific On-Screen Hooks (N=4 top videos)**: Mention the **Streamer + Hero/Action + Concrete detail** in the first frame. 
+  * *Do*: "Topson знищує ворога за декілька секунд" or "Помилка першого рівня від Watson".
+* **Ban Generic/Clickbait Hooks (N=4 bottom videos)**: Avoid vague emotional statements. 
+  * *Avoid*: "Денді не витримав напруги в Дота 2" or "Горг не витримав цієї гри".
+* **Keep Hook Length Short**: Keep on-screen hooks under **6–8 words** so viewers process the premise within 1.5 seconds without pausing.
+* **Write Engaging Caption Questions**: Prompt direct opinion or habit-based answers in captions to drive comment section activity. 
+  * *Example*: "Який ваш улюблений герой для швидких сольних вбивств?" or "А ви часто прокачуєте не той скіл на 1 рівні?".
+* **Standardize Hashtag Sets (4–5 tags max)**: Include core tags, streamer name, hero name, and region tag. 
+  * *Structure*: `#dota2 #дота2 #[streamer] #[hero] #дота2українською`. Avoid irrelevant random tags (e.g., `#bexandbogg`).
+* **Prioritize TikTok Algorithm over Instagram**: Focus hook design, pacing, and captions for TikTok. TikTok delivers >90% of total reach (Instagram views strictly plateaued between 110–225 views per post regardless of video quality).
+* **Leverage Instagram for Saves/Shares**: Format guide and high-relatability meme videos specifically to encourage Instagram saves/shares, as standard clips receive near-zero engagement on Reels.
+* **Trim Dead Air Aggressively**: Cut 1–2 seconds of pre-action setup and post-action reaction so the video loops smoothly, pushing average watch time closer to total video duration.
+* **Post Timing Strategy (N=15, tentative)**: Post key highlights during late-night / early-morning weekend slots (Sun 04:40, Sun 22:50 Kyiv time), which showed strong baseline views over a 70–90 hour window.
