@@ -132,7 +132,7 @@
  },
  "2959298304": {
   "streamer": "AdmiralBulldog",
-  "scanned": 18298,
+  "scanned": 20930,
   "cut": []
  },
  "2959389154": {
@@ -152,8 +152,11 @@
  },
  "2959408645": {
   "streamer": "Gorgc",
-  "scanned": 8745,
-  "cut": [],
+  "scanned": 27470,
+  "cut": [
+   21065,
+   21237
+  ],
   "title": "SUPER CLIMB DAY + SCRIMS LATER? (CRAZY)"
  },
  "2959311405": {
