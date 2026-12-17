@@ -33970,107 +33970,18 @@
     }
   },
   "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn": {
-    "highlight_score": 1,
+    "highlight_score": 2,
     "is_dota_gameplay": false,
     "hero": "unknown",
     "hero_source": "unknown",
-    "what_happens": "Стрімер qojqva обирає героїв у лобі під час драфту.",
-    "reason": "Це просто меню драфту та вибору героїв на початку гри, жодних яскравих моментів чи геймплею.",
-    "best_start": 0,
-    "best_end": 10,
-    "peak_time": 8,
-    "hook": "Вибір героїв у прямому ефірі",
-    "seo_line": "qojqva драфт героїв у Dota 2",
-    "caption": "Класичний початок гри та стадія вибору героїв від qojqva. Хто ваш улюблений герой для драфту?",
-    "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#qojqva",
-      "#дота2українською"
-    ],
-    "subtitles_uk": [
-      {
-        "i": 0,
-        "text": "Вороги обирають. Ваша черга обирати."
-      }
-    ],
-    "_model": "gemini-3.5-flash-lite",
-    "segments": [
-      {
-        "start": 7.44,
-        "end": 10.28,
-        "text": "Enemies turn to pick. Your turn to pick.",
-        "words": [
-          {
-            "start": 7.44,
-            "end": 8.24,
-            "word": "Enemies"
-          },
-          {
-            "start": 8.24,
-            "end": 8.54,
-            "word": "turn"
-          },
-          {
-            "start": 8.54,
-            "end": 8.86,
-            "word": "to"
-          },
-          {
-            "start": 8.86,
-            "end": 9.06,
-            "word": "pick."
-          },
-          {
-            "start": 9.24,
-            "end": 9.38,
-            "word": "Your"
-          },
-          {
-            "start": 9.38,
-            "end": 9.78,
-            "word": "turn"
-          },
-          {
-            "start": 9.78,
-            "end": 10.08,
-            "word": "to"
-          },
-          {
-            "start": 10.08,
-            "end": 10.28,
-            "word": "pick."
-          }
-        ]
-      }
-    ],
-    "candidate": {
-      "id": "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
-      "streamer": "qojqva",
-      "streamer_lang": "en",
-      "source": "this week",
-      "title": "BACK FROM FLORIDA; PUBS ALL DAY LIL RUSTY !YOUTUBE !IG",
-      "views": 120,
-      "duration": 30,
-      "created_at": "2026-12-16T14:01:51Z",
-      "url": "https://www.twitch.tv/qojqva/clip/InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
-      "language": "en",
-      "score": 2.1
-    }
-  },
-  "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE": {
-    "highlight_score": 3,
-    "is_dota_gameplay": true,
-    "hero": "Kunkka",
-    "hero_source": "hud",
-    "what_happens": "Dendi стоїть на міді за Kunkka та розмінюється ударами з ворожою Lina на перших хвилинах матчу.",
-    "reason": "Звичайний рутинний лайнінг без убивств, небезпечних моментів чи яскравих емоцій від стримера.",
-    "best_start": 24.0,
-    "best_end": 42.0,
-    "peak_time": 33.0,
-    "hook": "Dendi показує дефолтний розмін на міді",
-    "seo_line": "Dendi Kunkka стоїть мід проти Lina Dota 2",
-    "caption": "Звичайні будні на центральній лінії від Dendi. Чи подобається вам грати цей матчап?",
+    "what_happens": "Стример qojqva перебуває на стадії драфту та вибору героїв у меню Dota 2.",
+    "reason": "У відео відсутній геймплей, яскраві моменти чи емоції, це лише стадія піку у меню гри.",
+    "best_start": 7.0,
+    "best_end": 22.0,
+    "peak_time": 10.0,
+    "hook": "Стадія драфту на стрімі qojqva",
+    "seo_line": "qojqva стадія драфту та вибору героїв Dota 2",
+    "caption": "Стадія піків на стрімі qojqva. Кого ви зазвичай баните першим у драфті?",
     "hashtags": [
       "#dota2",
       "#дота2",
@@ -34682,6 +34593,1401 @@
           },
           {
             "start": 21.3,
+            "end": 21.46,
+            "word": "we"
+          },
+          {
+            "start": 21.46,
+            "end": 21.66,
+            "word": "shouldnt"
+          },
+          {
+            "start": 21.66,
+            "end": 21.96,
+            "word": "die"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "123",
+      "views": 63,
+      "duration": 30,
+      "created_at": "2026-12-10T10:58:42Z",
+      "url": "https://www.twitch.tv/topson/clip/TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "language": "en",
+      "score": 0.14
+    }
+  },
+  "vod2960314818-12212": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Anti-Mage",
+    "hero_source": "hud",
+    "what_happens": "Gorgc на Anti-Mage вмирає на першій хвилині через заховані у деревах рути нейтралів та емоційно обурюється.",
+    "reason": "Смішний фейл відомого стримера, який віддав першу кров через нейтральних кріпів у деревах.",
+    "best_start": 21.0,
+    "best_end": 37.0,
+    "peak_time": 27.5,
+    "hook": "Gorgc не помітив нейтралів за деревом",
+    "seo_line": "Gorgc на Anti-Mage вмирає від нейтральних корчів | Dota 2",
+    "caption": "Gorgc не помітив захованих у деревах нейтралів і безглуздо віддав першу кров. А ви часто помираєте від нейтральних кріпів на 1 рівні?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#antimage",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я обіцяв руїну... О боже, я вбіг у бісове коріння! Я не бачив..."
+      },
+      {
+        "i": 1,
+        "text": "...це коріння за деревом! Замість цього я міг забирати першу кров..."
+      },
+      {
+        "i": 2,
+        "text": "Я не бачив бісове коріння за деревом! Задум був хороший, але я не був..."
+      },
+      {
+        "i": 3,
+        "text": "...готовий."
+      },
+      {
+        "i": 4,
+        "text": "Чорт, там коріння ховалося в дереві! Воно буквально було ідеально..."
+      },
+      {
+        "i": 5,
+        "text": "...приховане. Повний відстій, не знаю."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.81,
+        "end": 29.76,
+        "text": "I vowed I ruin true path I go oh my god I ran into the fucking roots I didn't see",
+        "words": [
+          {
+            "start": 1.81,
+            "end": 2.23,
+            "word": "I"
+          },
+          {
+            "start": 2.23,
+            "end": 2.91,
+            "word": "vowed"
+          },
+          {
+            "start": 2.91,
+            "end": 3.03,
+            "word": "I"
+          },
+          {
+            "start": 3.03,
+            "end": 3.35,
+            "word": "ruin"
+          },
+          {
+            "start": 3.35,
+            "end": 4.17,
+            "word": "true"
+          },
+          {
+            "start": 8.2,
+            "end": 8.64,
+            "word": "path"
+          },
+          {
+            "start": 18.78,
+            "end": 19.58,
+            "word": "I"
+          },
+          {
+            "start": 19.58,
+            "end": 19.86,
+            "word": "go"
+          },
+          {
+            "start": 19.86,
+            "end": 21.0,
+            "word": "oh"
+          },
+          {
+            "start": 27.34,
+            "end": 27.52,
+            "word": "my"
+          },
+          {
+            "start": 27.52,
+            "end": 27.7,
+            "word": "god"
+          },
+          {
+            "start": 27.7,
+            "end": 27.82,
+            "word": "I"
+          },
+          {
+            "start": 27.82,
+            "end": 27.96,
+            "word": "ran"
+          },
+          {
+            "start": 27.96,
+            "end": 28.18,
+            "word": "into"
+          },
+          {
+            "start": 28.18,
+            "end": 28.3,
+            "word": "the"
+          },
+          {
+            "start": 28.3,
+            "end": 28.56,
+            "word": "fucking"
+          },
+          {
+            "start": 28.56,
+            "end": 28.98,
+            "word": "roots"
+          },
+          {
+            "start": 28.98,
+            "end": 29.44,
+            "word": "I"
+          },
+          {
+            "start": 29.44,
+            "end": 29.6,
+            "word": "didn't"
+          },
+          {
+            "start": 29.6,
+            "end": 29.76,
+            "word": "see"
+          }
+        ]
+      },
+      {
+        "start": 29.76,
+        "end": 33.82,
+        "text": "the fucking root behind the tree I could have died for that first blood instead",
+        "words": [
+          {
+            "start": 29.76,
+            "end": 29.94,
+            "word": "the"
+          },
+          {
+            "start": 29.94,
+            "end": 30.16,
+            "word": "fucking"
+          },
+          {
+            "start": 30.16,
+            "end": 30.38,
+            "word": "root"
+          },
+          {
+            "start": 30.38,
+            "end": 30.68,
+            "word": "behind"
+          },
+          {
+            "start": 30.68,
+            "end": 30.84,
+            "word": "the"
+          },
+          {
+            "start": 30.84,
+            "end": 31.14,
+            "word": "tree"
+          },
+          {
+            "start": 31.14,
+            "end": 32.48,
+            "word": "I"
+          },
+          {
+            "start": 32.48,
+            "end": 32.54,
+            "word": "could"
+          },
+          {
+            "start": 32.54,
+            "end": 32.62,
+            "word": "have"
+          },
+          {
+            "start": 32.62,
+            "end": 32.8,
+            "word": "died"
+          },
+          {
+            "start": 32.8,
+            "end": 32.98,
+            "word": "for"
+          },
+          {
+            "start": 32.98,
+            "end": 33.12,
+            "word": "that"
+          },
+          {
+            "start": 33.12,
+            "end": 33.32,
+            "word": "first"
+          },
+          {
+            "start": 33.32,
+            "end": 33.54,
+            "word": "blood"
+          },
+          {
+            "start": 33.54,
+            "end": 33.82,
+            "word": "instead"
+          }
+        ]
+      },
+      {
+        "start": 33.82,
+        "end": 37.02,
+        "text": "I didn't see the fucking roots behind the tree it was a good go but I wasn't",
+        "words": [
+          {
+            "start": 33.82,
+            "end": 34.36,
+            "word": "I"
+          },
+          {
+            "start": 34.36,
+            "end": 34.7,
+            "word": "didn't"
+          },
+          {
+            "start": 34.7,
+            "end": 34.8,
+            "word": "see"
+          },
+          {
+            "start": 34.8,
+            "end": 34.92,
+            "word": "the"
+          },
+          {
+            "start": 34.92,
+            "end": 35.18,
+            "word": "fucking"
+          },
+          {
+            "start": 35.18,
+            "end": 35.46,
+            "word": "roots"
+          },
+          {
+            "start": 35.46,
+            "end": 35.68,
+            "word": "behind"
+          },
+          {
+            "start": 35.68,
+            "end": 35.8,
+            "word": "the"
+          },
+          {
+            "start": 35.8,
+            "end": 35.94,
+            "word": "tree"
+          },
+          {
+            "start": 35.94,
+            "end": 36.02,
+            "word": "it"
+          },
+          {
+            "start": 36.02,
+            "end": 36.12,
+            "word": "was"
+          },
+          {
+            "start": 36.12,
+            "end": 36.24,
+            "word": "a"
+          },
+          {
+            "start": 36.24,
+            "end": 36.36,
+            "word": "good"
+          },
+          {
+            "start": 36.36,
+            "end": 36.56,
+            "word": "go"
+          },
+          {
+            "start": 36.56,
+            "end": 36.72,
+            "word": "but"
+          },
+          {
+            "start": 36.72,
+            "end": 36.82,
+            "word": "I"
+          },
+          {
+            "start": 36.82,
+            "end": 37.02,
+            "word": "wasn't"
+          }
+        ]
+      },
+      {
+        "start": 37.02,
+        "end": 37.22,
+        "text": "ready",
+        "words": [
+          {
+            "start": 37.02,
+            "end": 37.22,
+            "word": "ready"
+          }
+        ]
+      },
+      {
+        "start": 39.64,
+        "end": 45.98,
+        "text": "ah fucking there was a root hiding in the tree it's literally like perfectly",
+        "words": [
+          {
+            "start": 39.64,
+            "end": 40.04,
+            "word": "ah"
+          },
+          {
+            "start": 40.04,
+            "end": 40.44,
+            "word": "fucking"
+          },
+          {
+            "start": 40.44,
+            "end": 40.82,
+            "word": "there"
+          },
+          {
+            "start": 40.82,
+            "end": 40.94,
+            "word": "was"
+          },
+          {
+            "start": 40.94,
+            "end": 41.06,
+            "word": "a"
+          },
+          {
+            "start": 41.06,
+            "end": 41.24,
+            "word": "root"
+          },
+          {
+            "start": 41.24,
+            "end": 41.5,
+            "word": "hiding"
+          },
+          {
+            "start": 41.5,
+            "end": 41.68,
+            "word": "in"
+          },
+          {
+            "start": 41.68,
+            "end": 41.84,
+            "word": "the"
+          },
+          {
+            "start": 41.84,
+            "end": 42.36,
+            "word": "tree"
+          },
+          {
+            "start": 42.36,
+            "end": 44.92,
+            "word": "it's"
+          },
+          {
+            "start": 44.92,
+            "end": 45.16,
+            "word": "literally"
+          },
+          {
+            "start": 45.16,
+            "end": 45.48,
+            "word": "like"
+          },
+          {
+            "start": 45.48,
+            "end": 45.98,
+            "word": "perfectly"
+          }
+        ]
+      },
+      {
+        "start": 45.98,
+        "end": 49.98,
+        "text": "it's so ass I don't know say next time",
+        "words": [
+          {
+            "start": 45.98,
+            "end": 47.12,
+            "word": "it's"
+          },
+          {
+            "start": 47.12,
+            "end": 47.28,
+            "word": "so"
+          },
+          {
+            "start": 47.28,
+            "end": 47.74,
+            "word": "ass"
+          },
+          {
+            "start": 47.74,
+            "end": 48.18,
+            "word": "I"
+          },
+          {
+            "start": 48.18,
+            "end": 48.48,
+            "word": "don't"
+          },
+          {
+            "start": 48.48,
+            "end": 48.54,
+            "word": "know"
+          },
+          {
+            "start": 48.54,
+            "end": 49.4,
+            "word": "say"
+          },
+          {
+            "start": 49.4,
+            "end": 49.7,
+            "word": "next"
+          },
+          {
+            "start": 49.7,
+            "end": 49.98,
+            "word": "time"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2960314818-12212",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "LAST PRACTICE DAY PLAYING TOMORROW!",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-16T13:00:08Z",
+      "url": "https://www.twitch.tv/videos/2960314818?t=3h23m32s",
+      "login": "gorgc",
+      "language": "en",
+      "score": 19.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2960314818-12212.mp4"
+    }
+  },
+  "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді стоїть на лінії на початку матчу та розмірковує про назву стриму.",
+    "reason": "Це просто початок гри, нудна розминка перед дією, немає жодних вбивств, епічних файтів чи яскравих моментів.",
+    "best_start": 0,
+    "best_end": 3,
+    "peak_time": 1,
+    "hook": "Нудний початок стриму",
+    "seo_line": "Денді початок гри Dota 2",
+    "caption": "Як настрій на початку гри? А ви змінюєте назви стрімів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "could make sense if he's, you know, it could be my girlfriend playing."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.3,
+        "text": "could make sense if he's, you know, it could be my girlfriend playing.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.36,
+            "word": "could"
+          },
+          {
+            "start": 0.36,
+            "end": 0.58,
+            "word": "make"
+          },
+          {
+            "start": 0.58,
+            "end": 0.84,
+            "word": "sense"
+          },
+          {
+            "start": 0.84,
+            "end": 1.08,
+            "word": "if"
+          },
+          {
+            "start": 1.08,
+            "end": 1.62,
+            "word": "he's,"
+          },
+          {
+            "start": 1.92,
+            "end": 2.1,
+            "word": "you"
+          },
+          {
+            "start": 2.1,
+            "end": 2.22,
+            "word": "know,"
+          },
+          {
+            "start": 2.28,
+            "end": 2.34,
+            "word": "it"
+          },
+          {
+            "start": 2.34,
+            "end": 2.48,
+            "word": "could"
+          },
+          {
+            "start": 2.48,
+            "end": 2.62,
+            "word": "be"
+          },
+          {
+            "start": 2.62,
+            "end": 2.8,
+            "word": "my"
+          },
+          {
+            "start": 2.8,
+            "end": 3.0,
+            "word": "girlfriend"
+          },
+          {
+            "start": 3.0,
+            "end": 3.3,
+            "word": "playing."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-17",
+      "title": "quick CLIMB",
+      "views": 27,
+      "duration": 60,
+      "created_at": "2026-12-17T14:50:35Z",
+      "url": "https://www.twitch.tv/dendi/clip/DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
+      "language": "en",
+      "score": 2.46
+    }
+  },
+  "ThankfulFunnySnakeDxAbomb-T8S1zt1APZIa4Byf": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді в меню розповідає про фундаментальні основи гри та ідеологію знищення ворогів на карті.",
+    "reason": "Це меню гри та розмова у лобі під час драфту, відсутній будь-який геймплейний екшен чи момент для TikTok.",
+    "best_start": 11.5,
+    "best_end": 26.1,
+    "peak_time": 15.0,
+    "hook": "Фундаментальні основи Доти від Денді",
+    "seo_line": "Денді розповідає про фундаментальні основи та перемоги в Dota 2",
+    "caption": "А ви згодні з такими основами від Денді? Напишіть у коментарях!",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "These guys are waiting for"
+      },
+      {
+        "i": 1,
+        "text": "So about fundamentals"
+      },
+      {
+        "i": 2,
+        "text": "Yo power, why you not playing Dota? We check you with art computers yesterday"
+      },
+      {
+        "i": 3,
+        "text": "So kapal you're listening. Yes. So think about it this way"
+      },
+      {
+        "i": 4,
+        "text": "Imagine you have a lead in the game. Yes"
+      },
+      {
+        "i": 5,
+        "text": "Enemy suffering"
+      },
+      {
+        "i": 6,
+        "text": "You're killing them with free spells at any place on map with baratrum, right?"
+      },
+      {
+        "i": 7,
+        "text": "That's already simple explanation of what you want to do and what you don't want to do. Yeah"
+      },
+      {
+        "i": 8,
+        "text": "So if you can keep killing them by participating in those actions, it's good for your team. No"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 3.95,
+        "end": 5.47,
+        "text": "These guys are waiting for",
+        "words": [
+          {
+            "start": 3.95,
+            "end": 4.63,
+            "word": "These"
+          },
+          {
+            "start": 4.63,
+            "end": 4.89,
+            "word": "guys"
+          },
+          {
+            "start": 4.89,
+            "end": 5.05,
+            "word": "are"
+          },
+          {
+            "start": 5.05,
+            "end": 5.17,
+            "word": "waiting"
+          },
+          {
+            "start": 5.17,
+            "end": 5.47,
+            "word": "for"
+          }
+        ]
+      },
+      {
+        "start": 11.49,
+        "end": 13.19,
+        "text": "So about fundamentals",
+        "words": [
+          {
+            "start": 11.49,
+            "end": 12.01,
+            "word": "So"
+          },
+          {
+            "start": 12.01,
+            "end": 12.53,
+            "word": "about"
+          },
+          {
+            "start": 12.53,
+            "end": 13.19,
+            "word": "fundamentals"
+          }
+        ]
+      },
+      {
+        "start": 14.77,
+        "end": 19.27,
+        "text": "Yo power, why you not playing Dota? We check you with art computers yesterday",
+        "words": [
+          {
+            "start": 14.77,
+            "end": 15.29,
+            "word": "Yo"
+          },
+          {
+            "start": 15.29,
+            "end": 15.59,
+            "word": "power,"
+          },
+          {
+            "start": 15.69,
+            "end": 15.81,
+            "word": "why"
+          },
+          {
+            "start": 15.81,
+            "end": 15.97,
+            "word": "you"
+          },
+          {
+            "start": 15.97,
+            "end": 16.19,
+            "word": "not"
+          },
+          {
+            "start": 16.19,
+            "end": 16.67,
+            "word": "playing"
+          },
+          {
+            "start": 16.67,
+            "end": 16.93,
+            "word": "Dota?"
+          },
+          {
+            "start": 17.09,
+            "end": 17.17,
+            "word": "We"
+          },
+          {
+            "start": 17.17,
+            "end": 17.55,
+            "word": "check"
+          },
+          {
+            "start": 17.55,
+            "end": 17.79,
+            "word": "you"
+          },
+          {
+            "start": 17.79,
+            "end": 17.97,
+            "word": "with"
+          },
+          {
+            "start": 17.97,
+            "end": 18.49,
+            "word": "art"
+          },
+          {
+            "start": 18.49,
+            "end": 18.67,
+            "word": "computers"
+          },
+          {
+            "start": 18.67,
+            "end": 19.27,
+            "word": "yesterday"
+          }
+        ]
+      },
+      {
+        "start": 22.36,
+        "end": 26.06,
+        "text": "So kapal you're listening. Yes. So think about it this way",
+        "words": [
+          {
+            "start": 22.36,
+            "end": 22.88,
+            "word": "So"
+          },
+          {
+            "start": 22.88,
+            "end": 23.22,
+            "word": "kapal"
+          },
+          {
+            "start": 23.22,
+            "end": 23.38,
+            "word": "you're"
+          },
+          {
+            "start": 23.38,
+            "end": 23.66,
+            "word": "listening."
+          },
+          {
+            "start": 23.8,
+            "end": 23.96,
+            "word": "Yes."
+          },
+          {
+            "start": 24.28,
+            "end": 24.8,
+            "word": "So"
+          },
+          {
+            "start": 24.8,
+            "end": 25.0,
+            "word": "think"
+          },
+          {
+            "start": 25.0,
+            "end": 25.26,
+            "word": "about"
+          },
+          {
+            "start": 25.26,
+            "end": 25.46,
+            "word": "it"
+          },
+          {
+            "start": 25.46,
+            "end": 25.66,
+            "word": "this"
+          },
+          {
+            "start": 25.66,
+            "end": 26.06,
+            "word": "way"
+          }
+        ]
+      },
+      {
+        "start": 27.1,
+        "end": 30.28,
+        "text": "Imagine you have a lead in the game. Yes",
+        "words": [
+          {
+            "start": 27.1,
+            "end": 27.62,
+            "word": "Imagine"
+          },
+          {
+            "start": 27.62,
+            "end": 28.14,
+            "word": "you"
+          },
+          {
+            "start": 28.14,
+            "end": 28.38,
+            "word": "have"
+          },
+          {
+            "start": 28.38,
+            "end": 28.5,
+            "word": "a"
+          },
+          {
+            "start": 28.5,
+            "end": 28.66,
+            "word": "lead"
+          },
+          {
+            "start": 28.66,
+            "end": 28.8,
+            "word": "in"
+          },
+          {
+            "start": 28.8,
+            "end": 28.9,
+            "word": "the"
+          },
+          {
+            "start": 28.9,
+            "end": 29.14,
+            "word": "game."
+          },
+          {
+            "start": 29.76,
+            "end": 30.28,
+            "word": "Yes"
+          }
+        ]
+      },
+      {
+        "start": 31.86,
+        "end": 32.9,
+        "text": "Enemy suffering",
+        "words": [
+          {
+            "start": 31.86,
+            "end": 32.38,
+            "word": "Enemy"
+          },
+          {
+            "start": 32.38,
+            "end": 32.9,
+            "word": "suffering"
+          }
+        ]
+      },
+      {
+        "start": 33.98,
+        "end": 39.28,
+        "text": "You're killing them with free spells at any place on map with baratrum, right?",
+        "words": [
+          {
+            "start": 33.98,
+            "end": 34.5,
+            "word": "You're"
+          },
+          {
+            "start": 34.5,
+            "end": 34.76,
+            "word": "killing"
+          },
+          {
+            "start": 34.76,
+            "end": 35.1,
+            "word": "them"
+          },
+          {
+            "start": 35.1,
+            "end": 35.32,
+            "word": "with"
+          },
+          {
+            "start": 35.32,
+            "end": 35.62,
+            "word": "free"
+          },
+          {
+            "start": 35.62,
+            "end": 36.04,
+            "word": "spells"
+          },
+          {
+            "start": 36.04,
+            "end": 36.42,
+            "word": "at"
+          },
+          {
+            "start": 36.42,
+            "end": 36.7,
+            "word": "any"
+          },
+          {
+            "start": 36.7,
+            "end": 36.92,
+            "word": "place"
+          },
+          {
+            "start": 36.92,
+            "end": 37.18,
+            "word": "on"
+          },
+          {
+            "start": 37.18,
+            "end": 37.4,
+            "word": "map"
+          },
+          {
+            "start": 37.4,
+            "end": 37.66,
+            "word": "with"
+          },
+          {
+            "start": 37.66,
+            "end": 38.16,
+            "word": "baratrum,"
+          },
+          {
+            "start": 38.26,
+            "end": 39.28,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 43.79,
+        "end": 49.09,
+        "text": "That's already simple explanation of what you want to do and what you don't want to do. Yeah",
+        "words": [
+          {
+            "start": 43.79,
+            "end": 44.25,
+            "word": "That's"
+          },
+          {
+            "start": 44.25,
+            "end": 44.49,
+            "word": "already"
+          },
+          {
+            "start": 44.49,
+            "end": 44.85,
+            "word": "simple"
+          },
+          {
+            "start": 44.85,
+            "end": 45.37,
+            "word": "explanation"
+          },
+          {
+            "start": 45.37,
+            "end": 45.81,
+            "word": "of"
+          },
+          {
+            "start": 45.81,
+            "end": 46.75,
+            "word": "what"
+          },
+          {
+            "start": 46.75,
+            "end": 46.97,
+            "word": "you"
+          },
+          {
+            "start": 46.97,
+            "end": 47.15,
+            "word": "want"
+          },
+          {
+            "start": 47.15,
+            "end": 47.25,
+            "word": "to"
+          },
+          {
+            "start": 47.25,
+            "end": 47.41,
+            "word": "do"
+          },
+          {
+            "start": 47.41,
+            "end": 47.47,
+            "word": "and"
+          },
+          {
+            "start": 47.47,
+            "end": 47.65,
+            "word": "what"
+          },
+          {
+            "start": 47.65,
+            "end": 47.75,
+            "word": "you"
+          },
+          {
+            "start": 47.75,
+            "end": 47.95,
+            "word": "don't"
+          },
+          {
+            "start": 47.95,
+            "end": 48.07,
+            "word": "want"
+          },
+          {
+            "start": 48.07,
+            "end": 48.17,
+            "word": "to"
+          },
+          {
+            "start": 48.17,
+            "end": 48.51,
+            "word": "do."
+          },
+          {
+            "start": 48.69,
+            "end": 49.09,
+            "word": "Yeah"
+          }
+        ]
+      },
+      {
+        "start": 50.61,
+        "end": 58.95,
+        "text": "So if you can keep killing them by participating in those actions, it's good for your team. No",
+        "words": [
+          {
+            "start": 50.61,
+            "end": 51.07,
+            "word": "So"
+          },
+          {
+            "start": 51.07,
+            "end": 51.53,
+            "word": "if"
+          },
+          {
+            "start": 51.53,
+            "end": 51.67,
+            "word": "you"
+          },
+          {
+            "start": 51.67,
+            "end": 51.87,
+            "word": "can"
+          },
+          {
+            "start": 51.87,
+            "end": 52.13,
+            "word": "keep"
+          },
+          {
+            "start": 52.13,
+            "end": 52.43,
+            "word": "killing"
+          },
+          {
+            "start": 52.43,
+            "end": 52.75,
+            "word": "them"
+          },
+          {
+            "start": 54.03,
+            "end": 55.09,
+            "word": "by"
+          },
+          {
+            "start": 55.09,
+            "end": 55.73,
+            "word": "participating"
+          },
+          {
+            "start": 55.73,
+            "end": 56.25,
+            "word": "in"
+          },
+          {
+            "start": 56.25,
+            "end": 56.41,
+            "word": "those"
+          },
+          {
+            "start": 56.41,
+            "end": 56.83,
+            "word": "actions,"
+          },
+          {
+            "start": 56.83,
+            "end": 58.07,
+            "word": "it's"
+          },
+          {
+            "start": 58.07,
+            "end": 58.17,
+            "word": "good"
+          },
+          {
+            "start": 58.17,
+            "end": 58.37,
+            "word": "for"
+          },
+          {
+            "start": 58.37,
+            "end": 58.49,
+            "word": "your"
+          },
+          {
+            "start": 58.49,
+            "end": 58.73,
+            "word": "team."
+          },
+          {
+            "start": 58.83,
+            "end": 58.95,
+            "word": "No"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ThankfulFunnySnakeDxAbomb-T8S1zt1APZIa4Byf",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-17",
+      "title": "quick CLIMB",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2026-12-17T12:39:18Z",
+      "url": "https://www.twitch.tv/dendi/clip/ThankfulFunnySnakeDxAbomb-T8S1zt1APZIa4Byf",
+      "language": "en",
+      "score": 0.37
+    }
+  },
+  "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "appearance",
+    "what_happens": "Топсон блискуче реалізує агресивний момент у бійці на новому герої.",
+    "reason": "Чудовий момент зі стримером Topson на новому персонажі з чистим фокусом на командний файт і екшен у першій секунді.",
+    "best_start": 3.0,
+    "best_end": 20.0,
+    "peak_time": 17.2,
+    "hook": "Топсон розриває ворогів на новому герої",
+    "seo_line": "Topson Bex & Bogg соло кіл та файт у Dota 2",
+    "caption": "Топсон показує клас на новому герої у Dota 2! Як вам такий геймплей?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "Можемо вбити його!"
+      },
+      {
+        "i": 2,
+        "text": "Дивіться на це."
+      },
+      {
+        "i": 3,
+        "text": "Він використав це."
+      },
+      {
+        "i": 4,
+        "text": "Головне не померти."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.28,
+        "text": "Maybe we can kill him once and after he's dead",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.1,
+            "word": "Maybe"
+          },
+          {
+            "start": 0.1,
+            "end": 0.22,
+            "word": "we"
+          },
+          {
+            "start": 0.22,
+            "end": 0.36,
+            "word": "can"
+          },
+          {
+            "start": 0.36,
+            "end": 0.64,
+            "word": "kill"
+          },
+          {
+            "start": 0.64,
+            "end": 0.82,
+            "word": "him"
+          },
+          {
+            "start": 0.82,
+            "end": 1.14,
+            "word": "once"
+          },
+          {
+            "start": 1.14,
+            "end": 1.32,
+            "word": "and"
+          },
+          {
+            "start": 1.32,
+            "end": 1.76,
+            "word": "after"
+          },
+          {
+            "start": 1.76,
+            "end": 2.08,
+            "word": "he's"
+          },
+          {
+            "start": 2.08,
+            "end": 2.28,
+            "word": "dead"
+          }
+        ]
+      },
+      {
+        "start": 5.69,
+        "end": 6.73,
+        "text": "Look at that",
+        "words": [
+          {
+            "start": 5.69,
+            "end": 6.09,
+            "word": "Look"
+          },
+          {
+            "start": 6.09,
+            "end": 6.21,
+            "word": "at"
+          },
+          {
+            "start": 6.21,
+            "end": 6.73,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 12.6,
+        "text": "He used us already",
+        "words": [
+          {
+            "start": 11.5,
+            "end": 12.0,
+            "word": "He"
+          },
+          {
+            "start": 12.0,
+            "end": 12.14,
+            "word": "used"
+          },
+          {
+            "start": 12.14,
+            "end": 12.28,
+            "word": "us"
+          },
+          {
+            "start": 12.28,
+            "end": 12.6,
+            "word": "already"
+          }
+        ]
+      },
+      {
+        "start": 21.14,
+        "end": 21.96,
+        "text": "And we shouldnt die",
+        "words": [
+          {
+            "start": 21.14,
+            "end": 21.34,
+            "word": "And"
+          },
+          {
+            "start": 21.34,
             "end": 21.46,
             "word": "we"
           },

@@ -223,13 +223,7 @@
  },
  "2961248677": {
   "streamer": "Gorgc",
-  "scanned": 11406,
-  "cut": [],
-  "title": "Gorgc Team vs GPK team - Streamer tour delay 90s !team"
- },
- "2960314818": {
-  "streamer": "Gorgc",
-  "scanned": 22500,
+  "scanned": 12890,
   "cut": [
    61
   ],
@@ -240,5 +234,14 @@
   "scanned": 33890,
   "cut": [],
   "title": "SHADOW/ASSASSIN ENDGAME - > I THINK I FOUND A HEADHUNTER TOO?  !MAGEBLOOD"
+ },
+ "2960314818": {
+  "streamer": "Gorgc",
+  "scanned": 22500,
+  "cut": [
+   12247,
+   12051
+  ],
+  "title": "LAST PRACTICE DAY PLAYING TOMORROW!"
  }
 }
