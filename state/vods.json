@@ -190,9 +190,11 @@
  },
  "2961162730": {
   "streamer": "Dendi",
-  "scanned": 9834,
+  "scanned": 12133,
   "cut": [
-   5539
+   5548,
+   11175,
+   12131
   ],
   "title": "quick CLIMB"
  },
@@ -221,17 +223,10 @@
  },
  "2961248677": {
   "streamer": "Gorgc",
-  "scanned": 208,
-  "cut": [],
-  "title": "Gorgc Team vs GPK team - Streamer tour delay 90s !team"
- },
- "2960314818": {
-  "streamer": "Gorgc",
-  "scanned": 22500,
+  "scanned": 2570,
   "cut": [
-   12247,
-   12051
+   61
   ],
-  "title": "LAST PRACTICE DAY PLAYING TOMORROW!"
+  "title": "Gorgc Team vs GPK team - Streamer tour delay 90s !team"
  }
 }
