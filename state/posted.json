@@ -1789,5 +1789,52 @@
         "due": "2026-12-18T08:00:00.000Z"
       }
     }
+  },
+  "AgileMoldyEelKappaRoss-7GAsrf7QiZV9Su7o": {
+    "meta": {
+      "clip_id": "AgileMoldyEelKappaRoss-7GAsrf7QiZV9Su7o",
+      "clip_url": "https://www.twitch.tv/ghostik/clip/AgileMoldyEelKappaRoss-7GAsrf7QiZV9Su7o",
+      "streamer": "Ghostik",
+      "twitch": "https://twitch.tv/ghostik",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/AgileMoldyEelKappaRoss-7GAsrf7QiZV9Su7o.mp4",
+      "hook": "Ghostik випробовує нового героя в доті",
+      "caption": "Як вам новий персонаж у патчі? Діліться думками в коментарях!",
+      "seo_line": "Ghostik на новому герої епічно грає в Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#ghostik",
+        "#дота2українською"
+      ],
+      "hero": "unknown",
+      "hero_source": "unknown",
+      "score": 8,
+      "what_happens": "Ghostik грає за нового героя Bex & Bogg у надскладному матчі на карті Короля Маріонеток.",
+      "reason": "Емоційний коментар колишнього професійного гравця на новому унікальному герої у фінальній стадії гри затягує глядача.",
+      "window": [
+        0.0,
+        13.9
+      ],
+      "length_s": 16.4,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-17T23:57:05.794771+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2476d488d1fb0380b8144a",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-18T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2476d5efb19291203d6b6b",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-18T08:00:00.000Z"
+      }
+    }
   }
 }

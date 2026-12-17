@@ -38088,43 +38088,35 @@
     }
   },
   "MoistFilthyClipsmomSmoocherZ-K2olvGmSZg364n1V": {
-    "highlight_score": 1,
-    "is_dota_gameplay": true,
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
     "hero": "Void Spirit",
     "hero_source": "speech",
-    "what_happens": "Горг обирає героя на стадії драфту та спілкується з чатом на початку гри.",
-    "reason": "Це стандартний момент вибору героя у лобі без жодних хайлайтів, бійок чи смішних реакцій, абсолютно непридатний для вірусного ролика.",
-    "best_start": 43.0,
-    "best_end": 50.0,
-    "peak_time": 44.5,
-    "hook": "Горг обирає героя в лобі",
+    "what_happens": "Gorgc вибирає Void Spirit на стадії піків, відмовляючись від Dragon Knight через його нудність.",
+    "reason": "Це звичайний фрагмент стадії вибору героя без ігрового геймплею чи яскравих моментів.",
+    "best_start": 34.0,
+    "best_end": 49.0,
+    "peak_time": 44.0,
+    "hook": "Gorgc обирає Void Spirit замість DK",
     "seo_line": "Gorgc Void Spirit вибір героя на драфті Dota 2",
-    "caption": "Коли довго обираєш персонажа перед початком гри. А ви швидко закриваєте пік?",
+    "caption": "Gorgc вважає DK нудним і обирає Void Spirit. На кому вам цікавіше грати в цьому патчі?",
     "hashtags": [
-      "dota2",
-      "дота2",
-      "gorgc",
-      "дота2українською"
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#voidspirit"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Окей, у нас є гра, хлопці. Погнали!"
+        "text": "Так, є гра, хлопці. Погнали. Сподіваюся, зараз... 10 секунд. ДК чи Войд Спіріт, хлопці?"
       },
       {
         "i": 1,
-        "text": "Надіюся, зараз 10 секунд або Войд Спіріт."
-      },
-      {
-        "i": 2,
-        "text": "Він набридає, залишається 5 секунд."
-      },
-      {
-        "i": 3,
-        "text": "Велика ймовірність, зіграю за Войд Спіріта сьогодні."
+        "text": "ДК нудний. 5 секунд залишилося. Високий шанс, що зіграю на Войд Спіріт сьогодні. Давайте просто пікнемо."
       }
     ],
-    "_model": "gemini-3.5-flash-lite",
+    "_model": "gemini-3.5-flash",
     "segments": [
       {
         "start": 4.94,
@@ -38148,11 +38140,11 @@
           },
           {
             "start": 5.56,
-            "end": 5.66,
+            "end": 5.64,
             "word": "a"
           },
           {
-            "start": 5.66,
+            "start": 5.64,
             "end": 5.78,
             "word": "game"
           },
@@ -38178,16 +38170,16 @@
           },
           {
             "start": 12.5,
-            "end": 12.8,
+            "end": 12.9,
             "word": "now"
           },
           {
-            "start": 33.56,
-            "end": 34.52,
+            "start": 33.66,
+            "end": 34.5,
             "word": "10"
           },
           {
-            "start": 34.52,
+            "start": 34.5,
             "end": 35.1,
             "word": "seconds"
           },
@@ -38219,17 +38211,17 @@
         ]
       },
       {
-        "start": 37.74,
+        "start": 37.76,
         "end": 44.87,
         "text": "He gets boring five seconds remaining high chance. I'll play voice for today. Let's just pick",
         "words": [
           {
-            "start": 37.74,
-            "end": 38.1,
+            "start": 37.76,
+            "end": 38.12,
             "word": "He"
           },
           {
-            "start": 38.1,
+            "start": 38.12,
             "end": 38.28,
             "word": "gets"
           },
@@ -38250,11 +38242,11 @@
           },
           {
             "start": 40.2,
-            "end": 40.72,
+            "end": 40.74,
             "word": "remaining"
           },
           {
-            "start": 40.72,
+            "start": 40.74,
             "end": 41.82,
             "word": "high"
           },
@@ -38312,12 +38304,12 @@
       "streamer_lang": "en",
       "source": "last stream 2026-12-17",
       "title": "Gorgc Team vs GPK team - Streamer tour delay 90s !team",
-      "views": 108,
+      "views": 120,
       "duration": 60,
       "created_at": "2026-12-17T14:49:48Z",
       "url": "https://www.twitch.tv/gorgc/clip/MoistFilthyClipsmomSmoocherZ-K2olvGmSZg364n1V",
       "language": "en",
-      "score": 7.99
+      "score": 8.55
     }
   },
   "ToughShinyMacaroniAliens-WXB0h5rp-o0psimM": {
@@ -38325,27 +38317,26 @@
     "is_dota_gameplay": false,
     "hero": "unknown",
     "hero_source": "unknown",
-    "what_happens": "Під час стадії драфту Shadow Demon блокується через дабл-пік обох команд.",
-    "reason": "Це звичайний екран вибору героїв без вебки, коментарів стрімера та самого геймплею.",
-    "best_start": 15.0,
-    "best_end": 28.0,
+    "what_happens": "На стрімі qojqva проходить стадія вибору героїв, де Shadow Demon отримує бан через подвійний пік.",
+    "reason": "На відео лише стадія драфту без ігрового процесу, хайлайтів чи яскравих емоцій.",
+    "best_start": 0.0,
+    "best_end": 15.0,
     "peak_time": 25.0,
-    "hook": "Коли обидва пікнули одного героя",
-    "seo_line": "qojqva дабл пік та бан героя на драфті Dota 2",
-    "caption": "Класичний дабл-пік на драфті в рейтингу. Як часто у вас банять героя через однаковий вибір?",
+    "hook": "Стадія драфту в Дота 2",
+    "seo_line": "qojqva стадія драфту та вибір героїв | Dota 2",
+    "caption": "Звичайна стадія вибору героїв у матчі Dota 2. Яких героїв ви найчастіше баните в пабліку?",
     "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#qojqva",
-      "#дота2українською"
+      "dota2",
+      "дота2",
+      "qojqva"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Вибір команди Radiant. Час вибору суперників."
+        "text": "Пік команди Radiant. Черга вибору суперників."
       }
     ],
-    "_model": "gemini-flash-latest",
+    "_model": "gemini-3.5-flash",
     "segments": [
       {
         "start": 0.08,
@@ -38359,16 +38350,16 @@
           },
           {
             "start": 1.0,
-            "end": 1.34,
+            "end": 1.32,
             "word": "Team"
           },
           {
-            "start": 1.34,
+            "start": 1.32,
             "end": 1.74,
             "word": "Pick."
           },
           {
-            "start": 5.37,
+            "start": 5.49,
             "end": 6.17,
             "word": "Radiant"
           },
@@ -38406,27 +38397,27 @@
       "streamer_lang": "en",
       "source": "last stream 2026-12-17",
       "title": "!alienware BACK TO PUBS ROAD RANK 100 GOGOGOGO !YOUTUBE !IG#ad",
-      "views": 22,
+      "views": 24,
       "duration": 30,
       "created_at": "2026-12-17T15:04:40Z",
       "url": "https://www.twitch.tv/qojqva/clip/ToughShinyMacaroniAliens-WXB0h5rp-o0psimM",
       "language": "en",
-      "score": 1.34
+      "score": 1.41
     }
   },
   "AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7": {
-    "highlight_score": 8,
+    "highlight_score": 7,
     "is_dota_gameplay": true,
-    "hero": "Kez",
+    "hero": "Magnus",
     "hero_source": "hud",
-    "what_happens": "Денді саркастично координує команду біля трону, після чого тіммейт жорстко зривається на нього у голосовому чаті.",
-    "reason": "Епічний конфлікт у войс-чаті: тіммейт криє матом легенду Доті Денді, доки той сидить у повному шоці. Такий контент генерує тонни шерів і суперечок у коментарях.",
-    "best_start": 27.0,
-    "best_end": 49.0,
-    "peak_time": 42.0,
-    "hook": "Тіммейт жорстко згорів на Денді",
-    "seo_line": "Dendi Kez тіммейт згорів у войсі Dota 2",
-    "caption": "Денді намагався скоординувати команду, але в голосовому чаті йому швидко все пояснили. Часто потрапляєте на таких тіммейтів у пабліку?",
+    "what_happens": "Денді саркастично змушує свою команду піти померти, поки він чекає на відродження.",
+    "reason": "Кумедна та іронічна координація від Денді, який кличе тіммейтів швидше померти та піти в таверну.",
+    "best_start": 23.5,
+    "best_end": 40.0,
+    "peak_time": 34.5,
+    "hook": "Денді геніально координує команду",
+    "seo_line": "Dendi на Magnus роздає саркастичні колли | Dota 2",
+    "caption": "Коли попросив тіммейтів задефати базу, а вони вирішили піти по одному. Як часто у вас такі колли в пабліку? 😂",
     "hashtags": [
       "#dota2",
       "#дота2",
@@ -38436,104 +38427,116 @@
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Відійдіть на фонтан, встаньте на фонтан, щоб ніхто не вмер за 50 секунд."
+        "text": "Відійдіть на фонтан, постійте, щоб ніхто не помер за 50 секунд."
       },
       {
         "i": 1,
-        "text": "Вони не встигнуть трон зламати і нічого не зможуть."
+        "text": "Вони не встигнуть трон зламати."
       },
       {
         "i": 2,
-        "text": "За Рошана зараз будемо грати."
+        "text": "Вони нічого не зможуть зробити."
       },
       {
         "i": 3,
-        "text": "Бек, бек, зачекайте ульти. Бек, бек."
+        "text": "Зараз будемо грати за Рошана."
       },
       {
         "i": 4,
-        "text": "Або просто здохніть без байбеку, теж варіант хороший."
+        "text": "Назад, назад, назад, почекайте ультимейту."
       },
       {
         "i": 5,
-        "text": "Молодці, хлопці, розумнички."
+        "text": "Назад, назад."
       },
       {
         "i": 6,
-        "text": "Вперед, вперед."
+        "text": "Або просто здохніть без байбека."
       },
       {
         "i": 7,
-        "text": "Нападай, нападай!"
+        "text": "Теж непоганий варіант."
       },
       {
         "i": 8,
-        "text": "Не стійте на фонтані."
+        "text": "Молодці, хлопці, розумнички."
       },
       {
         "i": 9,
-        "text": "Виходьте."
+        "text": "Вперед, вперед!"
       },
       {
         "i": 10,
-        "text": "Виходьте, довбограї."
+        "text": "Нападай, нападай!"
       },
       {
         "i": 11,
-        "text": "Треба піти померти."
+        "text": "Не стійте на фонтані."
       },
       {
         "i": 12,
-        "text": "Швидше, швидше."
+        "text": "Виходьте!"
       },
       {
         "i": 13,
-        "text": "20 секунд до мене."
+        "text": "Виходьте, телепні."
       },
       {
         "i": 14,
-        "text": "Швидше, вмирайте."
+        "text": "Треба піти померти."
       },
       {
         "i": 15,
-        "text": "Всі вмираємо."
+        "text": "Швидше, швидше!"
       },
       {
         "i": 16,
-        "text": "Швидко, швидко, швидко."
+        "text": "20 секунд до мого респавну."
       },
       {
         "i": 17,
-        "text": "Всі в таверну."
+        "text": "Швидше помирайте!"
       },
       {
         "i": 18,
-        "text": "Давай, давай."
+        "text": "Всі помираємо!"
       },
       {
         "i": 19,
-        "text": "О, молодець, Рінґмастере."
+        "text": "Швидше, швидше, швидше!"
+      },
+      {
+        "i": 20,
+        "text": "Всі в таверну!"
+      },
+      {
+        "i": 21,
+        "text": "Давай, давай!"
+      },
+      {
+        "i": 22,
+        "text": "О, молодець, Рінгмастер!"
       }
     ],
     "_model": "gemini-flash-latest",
     "segments": [
       {
-        "start": 0.62,
+        "start": 0.42,
         "end": 4.7,
-        "text": "Let's go to the fountain, stand on the fountain, so that no one dies in 50 seconds.",
+        "text": "Go back to the fountain, stand there, so no one dies in 50 seconds.",
         "words": [
           {
-            "start": 0.62,
-            "end": 1.02,
-            "word": "Let's"
+            "start": 0.42,
+            "end": 0.82,
+            "word": "Go"
           },
           {
-            "start": 1.02,
-            "end": 1.02,
-            "word": "go"
+            "start": 0.82,
+            "end": 1.08,
+            "word": "back"
           },
           {
-            "start": 1.02,
+            "start": 1.08,
             "end": 1.08,
             "word": "to"
           },
@@ -38544,51 +38547,36 @@
           },
           {
             "start": 1.26,
-            "end": 1.38,
+            "end": 1.88,
             "word": "fountain,"
           },
           {
-            "start": 2.02,
+            "start": 2.04,
             "end": 2.14,
             "word": "stand"
           },
           {
             "start": 2.14,
-            "end": 2.38,
-            "word": "on"
+            "end": 2.44,
+            "word": "there,"
           },
           {
-            "start": 2.38,
-            "end": 2.38,
-            "word": "the"
-          },
-          {
-            "start": 2.38,
-            "end": 2.38,
-            "word": "fountain,"
-          },
-          {
-            "start": 2.38,
+            "start": 2.54,
             "end": 3.3,
             "word": "so"
           },
           {
             "start": 3.3,
-            "end": 3.38,
-            "word": "that"
-          },
-          {
-            "start": 3.38,
             "end": 3.46,
             "word": "no"
           },
           {
             "start": 3.46,
-            "end": 3.62,
+            "end": 3.56,
             "word": "one"
           },
           {
-            "start": 3.62,
+            "start": 3.56,
             "end": 3.94,
             "word": "dies"
           },
@@ -38599,23 +38587,23 @@
           },
           {
             "start": 4.06,
-            "end": 4.34,
+            "end": 4.32,
             "word": "50"
           },
           {
-            "start": 4.34,
+            "start": 4.32,
             "end": 4.7,
             "word": "seconds."
           }
         ]
       },
       {
-        "start": 5.22,
-        "end": 7.94,
-        "text": "They won't have time to break the throne, and they won't be able to do anything.",
+        "start": 5.34,
+        "end": 6.26,
+        "text": "They won't have time to break the throne.",
         "words": [
           {
-            "start": 5.22,
+            "start": 5.34,
             "end": 5.62,
             "word": "They"
           },
@@ -38636,62 +38624,49 @@
           },
           {
             "start": 5.94,
-            "end": 6.16,
+            "end": 6.08,
             "word": "to"
           },
           {
-            "start": 6.16,
-            "end": 6.52,
+            "start": 6.08,
+            "end": 6.08,
             "word": "break"
           },
           {
-            "start": 6.52,
-            "end": 6.52,
+            "start": 6.08,
+            "end": 6.16,
             "word": "the"
           },
           {
-            "start": 6.52,
-            "end": 6.52,
-            "word": "throne,"
+            "start": 6.16,
+            "end": 6.26,
+            "word": "throne."
+          }
+        ]
+      },
+      {
+        "start": 7.14,
+        "end": 7.82,
+        "text": "They can't do anything.",
+        "words": [
+          {
+            "start": 7.14,
+            "end": 7.4,
+            "word": "They"
           },
           {
-            "start": 6.9,
-            "end": 7.36,
-            "word": "and"
+            "start": 7.4,
+            "end": 7.74,
+            "word": "can't"
           },
           {
-            "start": 7.36,
-            "end": 7.48,
-            "word": "they"
-          },
-          {
-            "start": 7.48,
-            "end": 7.58,
-            "word": "won't"
-          },
-          {
-            "start": 7.58,
-            "end": 7.94,
-            "word": "be"
-          },
-          {
-            "start": 7.94,
-            "end": 7.94,
-            "word": "able"
-          },
-          {
-            "start": 7.94,
-            "end": 7.94,
-            "word": "to"
-          },
-          {
-            "start": 7.94,
-            "end": 7.94,
+            "start": 7.74,
+            "end": 7.82,
             "word": "do"
           },
           {
-            "start": 7.94,
-            "end": 7.94,
+            "start": 7.82,
+            "end": 7.82,
             "word": "anything."
           }
         ]
@@ -38699,12 +38674,17 @@
       {
         "start": 10.77,
         "end": 12.47,
-        "text": "We'll play Zoroshan now.",
+        "text": "We're gonna play Zoroshan now.",
         "words": [
           {
             "start": 10.77,
             "end": 11.17,
-            "word": "We'll"
+            "word": "We're"
+          },
+          {
+            "start": 11.17,
+            "end": 11.17,
+            "word": "gonna"
           },
           {
             "start": 11.17,
@@ -38724,12 +38704,12 @@
         ]
       },
       {
-        "start": 16.34,
-        "end": 18.92,
-        "text": "Back, back, back, wait for the ult. Back, back.",
+        "start": 16.32,
+        "end": 17.88,
+        "text": "Back, back, back, wait for the ult.",
         "words": [
           {
-            "start": 16.34,
+            "start": 16.32,
             "end": 16.72,
             "word": "Back,"
           },
@@ -38760,12 +38740,19 @@
           },
           {
             "start": 17.68,
-            "end": 17.86,
+            "end": 17.88,
             "word": "ult."
-          },
+          }
+        ]
+      },
+      {
+        "start": 18.3,
+        "end": 18.92,
+        "text": "Back, back.",
+        "words": [
           {
             "start": 18.3,
-            "end": 18.48,
+            "end": 18.5,
             "word": "Back,"
           },
           {
@@ -38777,8 +38764,8 @@
       },
       {
         "start": 20.44,
-        "end": 23.94,
-        "text": "Or just die without a fight back, Varya is good too.",
+        "end": 22.82,
+        "text": "Or just die without a fight back.",
         "words": [
           {
             "start": 20.44,
@@ -38797,11 +38784,11 @@
           },
           {
             "start": 21.18,
-            "end": 22.34,
+            "end": 22.32,
             "word": "without"
           },
           {
-            "start": 22.34,
+            "start": 22.32,
             "end": 22.54,
             "word": "a"
           },
@@ -38812,35 +38799,42 @@
           },
           {
             "start": 22.54,
-            "end": 22.8,
-            "word": "back,"
+            "end": 22.82,
+            "word": "back."
+          }
+        ]
+      },
+      {
+        "start": 23.14,
+        "end": 24.0,
+        "text": "Warrick is good too.",
+        "words": [
+          {
+            "start": 23.14,
+            "end": 23.54,
+            "word": "Warrick"
           },
           {
-            "start": 22.9,
-            "end": 23.44,
-            "word": "Varya"
-          },
-          {
-            "start": 23.44,
-            "end": 23.6,
+            "start": 23.54,
+            "end": 23.64,
             "word": "is"
           },
           {
-            "start": 23.6,
-            "end": 23.74,
+            "start": 23.64,
+            "end": 23.7,
             "word": "good"
           },
           {
-            "start": 23.74,
-            "end": 23.94,
+            "start": 23.7,
+            "end": 24.0,
             "word": "too."
           }
         ]
       },
       {
         "start": 24.0,
-        "end": 25.16,
-        "text": "Well done guys, smart guys.",
+        "end": 24.9,
+        "text": "Well done, guys, you're smart.",
         "words": [
           {
             "start": 24.0,
@@ -38850,86 +38844,86 @@
           {
             "start": 24.12,
             "end": 24.28,
-            "word": "done"
+            "word": "done,"
           },
           {
-            "start": 24.28,
-            "end": 24.58,
+            "start": 24.56,
+            "end": 24.56,
             "word": "guys,"
           },
           {
-            "start": 24.74,
-            "end": 24.88,
-            "word": "smart"
+            "start": 24.78,
+            "end": 24.9,
+            "word": "you're"
           },
           {
-            "start": 24.88,
-            "end": 25.16,
-            "word": "guys."
+            "start": 24.9,
+            "end": 24.9,
+            "word": "smart."
           }
         ]
       },
       {
-        "start": 25.42,
-        "end": 26.22,
+        "start": 25.32,
+        "end": 25.96,
         "text": "Forward, forward.",
         "words": [
           {
-            "start": 25.42,
-            "end": 25.64,
+            "start": 25.32,
+            "end": 25.66,
             "word": "Forward,"
           },
           {
-            "start": 26.22,
-            "end": 26.22,
+            "start": 25.74,
+            "end": 25.96,
             "word": "forward."
           }
         ]
       },
       {
         "start": 26.42,
-        "end": 27.0,
+        "end": 26.98,
         "text": "Attack, attack.",
         "words": [
           {
             "start": 26.42,
-            "end": 26.6,
+            "end": 26.58,
             "word": "Attack,"
           },
           {
-            "start": 26.8,
-            "end": 27.0,
+            "start": 26.78,
+            "end": 26.98,
             "word": "attack."
           }
         ]
       },
       {
-        "start": 27.52,
+        "start": 27.48,
         "end": 28.2,
-        "text": "Don't stand on the fountain.",
+        "text": "Don't stay in the fountain.",
         "words": [
           {
-            "start": 27.52,
+            "start": 27.48,
             "end": 27.6,
             "word": "Don't"
           },
           {
             "start": 27.6,
             "end": 27.86,
-            "word": "stand"
+            "word": "stay"
           },
           {
             "start": 27.86,
             "end": 27.98,
-            "word": "on"
+            "word": "in"
           },
           {
             "start": 27.98,
-            "end": 28.02,
+            "end": 28.04,
             "word": "the"
           },
           {
-            "start": 28.02,
+            "start": 28.04,
             "end": 28.2,
             "word": "fountain."
           }
@@ -38937,24 +38931,24 @@
       },
       {
         "start": 28.44,
-        "end": 28.76,
+        "end": 28.72,
         "text": "Get out.",
         "words": [
           {
             "start": 28.44,
-            "end": 28.56,
+            "end": 28.62,
             "word": "Get"
           },
           {
-            "start": 28.56,
-            "end": 28.76,
+            "start": 28.62,
+            "end": 28.72,
             "word": "out."
           }
         ]
       },
       {
         "start": 29.32,
-        "end": 30.22,
+        "end": 30.08,
         "text": "Get out, you fools.",
         "words": [
           {
@@ -38964,24 +38958,24 @@
           },
           {
             "start": 29.62,
-            "end": 29.82,
+            "end": 29.8,
             "word": "out,"
           },
           {
-            "start": 29.98,
-            "end": 29.98,
+            "start": 30.0,
+            "end": 30.0,
             "word": "you"
           },
           {
-            "start": 29.98,
-            "end": 30.22,
+            "start": 30.0,
+            "end": 30.08,
             "word": "fools."
           }
         ]
       },
       {
         "start": 32.28,
-        "end": 32.76,
+        "end": 32.9,
         "text": "You have to die.",
         "words": [
           {
@@ -39001,18 +38995,18 @@
           },
           {
             "start": 32.76,
-            "end": 32.76,
+            "end": 32.9,
             "word": "die."
           }
         ]
       },
       {
-        "start": 33.38,
+        "start": 33.4,
         "end": 33.98,
         "text": "Faster, faster.",
         "words": [
           {
-            "start": 33.38,
+            "start": 33.4,
             "end": 33.58,
             "word": "Faster,"
           },
@@ -39030,11 +39024,11 @@
         "words": [
           {
             "start": 33.98,
-            "end": 34.34,
+            "end": 34.36,
             "word": "20"
           },
           {
-            "start": 34.34,
+            "start": 34.36,
             "end": 34.62,
             "word": "seconds"
           },
@@ -39068,35 +39062,35 @@
         ]
       },
       {
-        "start": 35.78,
-        "end": 36.14,
-        "text": "We all die.",
+        "start": 35.76,
+        "end": 36.18,
+        "text": "We're all dying.",
         "words": [
           {
-            "start": 35.78,
-            "end": 35.9,
-            "word": "We"
+            "start": 35.76,
+            "end": 35.92,
+            "word": "We're"
           },
           {
-            "start": 35.9,
+            "start": 35.92,
             "end": 35.92,
             "word": "all"
           },
           {
             "start": 35.92,
-            "end": 36.14,
-            "word": "die."
+            "end": 36.18,
+            "word": "dying."
           }
         ]
       },
       {
-        "start": 36.36,
+        "start": 36.38,
         "end": 37.12,
         "text": "Faster, faster, faster.",
         "words": [
           {
-            "start": 36.36,
-            "end": 36.6,
+            "start": 36.38,
+            "end": 36.58,
             "word": "Faster,"
           },
           {
@@ -39113,33 +39107,28 @@
       },
       {
         "start": 37.3,
-        "end": 37.74,
-        "text": "Everyone is right.",
+        "end": 37.54,
+        "text": "Everyone's dead.",
         "words": [
           {
             "start": 37.3,
-            "end": 37.44,
-            "word": "Everyone"
-          },
-          {
-            "start": 37.44,
             "end": 37.46,
-            "word": "is"
+            "word": "Everyone's"
           },
           {
             "start": 37.46,
-            "end": 37.74,
-            "word": "right."
+            "end": 37.54,
+            "word": "dead."
           }
         ]
       },
       {
-        "start": 37.92,
+        "start": 37.94,
         "end": 38.86,
         "text": "Come on, come on.",
         "words": [
           {
-            "start": 37.92,
+            "start": 37.94,
             "end": 38.1,
             "word": "Come"
           },
@@ -39162,8 +39151,8 @@
       },
       {
         "start": 38.86,
-        "end": 39.98,
-        "text": "Well done, ringmaster.",
+        "end": 39.96,
+        "text": "Well done, Ringmaster.",
         "words": [
           {
             "start": 38.86,
@@ -39177,8 +39166,8 @@
           },
           {
             "start": 39.64,
-            "end": 39.98,
-            "word": "ringmaster."
+            "end": 39.96,
+            "word": "Ringmaster."
           }
         ]
       }
@@ -39194,22 +39183,22 @@
       "created_at": "2026-12-16T13:40:51Z",
       "url": "https://www.twitch.tv/dendi/clip/AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7",
       "language": "en",
-      "score": 0.3
+      "score": 0.29
     }
   },
   "FlaccidPiercingLyrebirdPeteZaroll-kLRBK2xlNqnlVKQ8": {
-    "highlight_score": 2,
-    "is_dota_gameplay": false,
-    "hero": "Bex & Bogg",
-    "hero_source": "hud",
-    "what_happens": "Топсон розмірковує про збірку предметів для Bex & Bogg під час стадії стратегії перед початком матчу.",
-    "reason": "У ролик потрапила лише стадія вибору предметів та роздуми про білд без жодного геймплею чи бійок.",
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон у меню вибирає героїв та роздумує над початковим за закупом перед грою.",
+    "reason": "Це нудна стадія вибору героїв та меню без жодного екшену, геймплею чи яскравої реакції.",
     "best_start": 0.0,
-    "best_end": 15.0,
-    "peak_time": 5.0,
-    "hook": "Топсон обирає білд на Bex Bogg",
-    "seo_line": "Topson Bex and Bogg розбір білду Dota 2",
-    "caption": "Топсон розмірковує над оптимальними предметами для Bex & Bogg перед початком гри. А через які предмети ви граєте на цьому герої?",
+    "best_end": 10.0,
+    "peak_time": 3.0,
+    "hook": "Вибір героїв перед початком гри",
+    "seo_line": "Topson вибір героїв у меню Dota 2",
+    "caption": "Як готуєтесь до драфту ви? Пишіть у коментарях!",
     "hashtags": [
       "#dota2",
       "#дота2",
@@ -39219,14 +39208,18 @@
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "хочеться використати ульту. Не впевнений. Нормально. Думаю, знову зроблю 8os. Подивимось. У нас є"
+        "text": "Хочу використати ультимейт. Не впевнений. Це нормально. Думаю, знову візьму 8 секунд. Подивимося. У нас є"
       },
       {
         "i": 1,
-        "text": "непоганий контроль. Можливо, краще піду в RAPs. Так, спробую RAPs у цій грі. RAPs, Shiva."
+        "text": "непоганий клейм. Може, краще візьму RAPs. Так, мабуть, спробую RAPs у цій грі."
+      },
+      {
+        "i": 2,
+        "text": "Може, спробувати Аганім?"
       }
     ],
-    "_model": "gemini-3.6-flash",
+    "_model": "gemini-3.5-flash-lite",
     "segments": [
       {
         "start": 0.0,
@@ -39255,11 +39248,11 @@
           },
           {
             "start": 0.5,
-            "end": 0.98,
+            "end": 1.08,
             "word": "ulti."
           },
           {
-            "start": 2.72,
+            "start": 2.66,
             "end": 2.9,
             "word": "Not"
           },
@@ -39269,7 +39262,7 @@
             "word": "sure."
           },
           {
-            "start": 15.77,
+            "start": 15.75,
             "end": 15.99,
             "word": "It's"
           },
@@ -39279,7 +39272,7 @@
             "word": "okay."
           },
           {
-            "start": 17.67,
+            "start": 17.65,
             "end": 18.09,
             "word": "I"
           },
@@ -39309,7 +39302,7 @@
             "word": "again."
           },
           {
-            "start": 19.63,
+            "start": 19.65,
             "end": 19.79,
             "word": "Let's"
           },
@@ -39332,7 +39325,7 @@
       },
       {
         "start": 24.64,
-        "end": 53.72,
+        "end": 40.52,
         "text": "decent catch. Maybe I can go RAPs instead. Yeah, maybe I'll try to RAPs this game. RAPs",
         "words": [
           {
@@ -39342,7 +39335,7 @@
           },
           {
             "start": 24.86,
-            "end": 25.16,
+            "end": 25.14,
             "word": "catch."
           },
           {
@@ -39416,9 +39409,36 @@
             "word": "game."
           },
           {
-            "start": 53.3,
-            "end": 53.72,
+            "start": 40.08,
+            "end": 40.52,
             "word": "RAPs"
+          }
+        ]
+      },
+      {
+        "start": 40.52,
+        "end": 53.22,
+        "text": "maybe. Maybe try Aghanim's.",
+        "words": [
+          {
+            "start": 40.52,
+            "end": 40.88,
+            "word": "maybe."
+          },
+          {
+            "start": 51.58,
+            "end": 52.26,
+            "word": "Maybe"
+          },
+          {
+            "start": 52.26,
+            "end": 52.48,
+            "word": "try"
+          },
+          {
+            "start": 52.48,
+            "end": 53.22,
+            "word": "Aghanim's."
           }
         ]
       }
@@ -39440,38 +39460,38 @@
   "AgileMoldyEelKappaRoss-7GAsrf7QiZV9Su7o": {
     "highlight_score": 8,
     "is_dota_gameplay": true,
-    "hero": "Bex & Bogg",
-    "hero_source": "title",
-    "what_happens": "Ghostik грає на новому герої Bex & Bogg та обговорює ситуацію у матчі.",
-    "reason": "Чудовий момент зі стриму Ghostik із новим героєм, що викликає інтерес у глядачів завдяки актуальності.",
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Ghostik грає за нового героя Bex & Bogg у надскладному матчі на карті Короля Маріонеток.",
+    "reason": "Емоційний коментар колишнього професійного гравця на новому унікальному герої у фінальній стадії гри затягує глядача.",
     "best_start": 0.0,
     "best_end": 14.0,
-    "peak_time": 1.5,
-    "hook": "ГОСТІК ГРАЄ НА НОВОМУ ГЕРОЇ",
-    "seo_line": "Ghostik Bex & Bogg грає на новому герої в Dota 2",
-    "caption": "Як вам новий герой у патчі? Діліться думками в коментарях!",
+    "peak_time": 5.0,
+    "hook": "Ghostik випробовує нового героя в доті",
+    "seo_line": "Ghostik на новому герої епічно грає в Dota 2",
+    "caption": "Як вам новий персонаж у патчі? Діліться думками в коментарях!",
     "hashtags": [
-      "dota2",
-      "дота2",
-      "ghostik",
-      "дота2українською"
+      "#dota2",
+      "#дота2",
+      "#ghostik",
+      "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Я тут повідрігенрувався одразу."
+        "text": "я тут повідрігенрувався одразу"
       },
       {
         "i": 1,
-        "text": "Я стаю, я навіть колгосто станчу цією історією."
+        "text": "Я стаю, я навіть колись отанчю цією історією"
       },
       {
         "i": 2,
-        "text": "Забіць вигляд, що ви сьогодні почали."
+        "text": "Забіць вигляд, що ви сьогодні бачили"
       },
       {
         "i": 3,
-        "text": "Забіць вигляд, що ви сьогодні..."
+        "text": "Забіць вигляд, що ви сьогодні бачили"
       }
     ],
     "_model": "gemini-3.5-flash-lite",
@@ -39479,15 +39499,15 @@
       {
         "start": 0.0,
         "end": 1.56,
-        "text": "Я тут повідрігенрувався одразу.",
+        "text": "я тут повідрігенрувався одразу",
         "words": [
           {
             "start": 0.0,
-            "end": 0.44,
-            "word": "Я"
+            "end": 0.42,
+            "word": "я"
           },
           {
-            "start": 0.44,
+            "start": 0.42,
             "end": 0.46,
             "word": "тут"
           },
@@ -39499,17 +39519,17 @@
           {
             "start": 1.26,
             "end": 1.56,
-            "word": "одразу."
+            "word": "одразу"
           }
         ]
       },
       {
-        "start": 2.02,
-        "end": 5.08,
-        "text": "Я стаю, я навіть колгосто станчу цією історією.",
+        "start": 1.56,
+        "end": 5.42,
+        "text": "Я стаю, я навіть колись отанчю цією історією",
         "words": [
           {
-            "start": 2.02,
+            "start": 1.56,
             "end": 2.24,
             "word": "Я"
           },
@@ -39530,48 +39550,48 @@
           },
           {
             "start": 2.84,
-            "end": 3.2,
-            "word": "колгосто"
+            "end": 3.1,
+            "word": "колись"
           },
           {
-            "start": 3.2,
+            "start": 3.1,
             "end": 3.6,
-            "word": "станчу"
+            "word": "отанчю"
           },
           {
             "start": 3.6,
-            "end": 4.14,
+            "end": 4.16,
             "word": "цією"
           },
           {
-            "start": 4.14,
-            "end": 5.08,
-            "word": "історією."
+            "start": 4.16,
+            "end": 5.42,
+            "word": "історією"
           }
         ]
       },
       {
-        "start": 10.14,
+        "start": 10.28,
         "end": 11.7,
-        "text": "Забіць вигляд, що ви сьогодні почали.",
+        "text": "Забіць вигляд, що ви сьогодні бачили",
         "words": [
           {
-            "start": 10.14,
+            "start": 10.28,
             "end": 10.64,
             "word": "Забіць"
           },
           {
             "start": 10.64,
-            "end": 10.84,
+            "end": 10.86,
             "word": "вигляд,"
           },
           {
-            "start": 10.88,
-            "end": 10.98,
+            "start": 10.86,
+            "end": 10.96,
             "word": "що"
           },
           {
-            "start": 10.98,
+            "start": 10.96,
             "end": 11.06,
             "word": "ви"
           },
@@ -39583,17 +39603,17 @@
           {
             "start": 11.32,
             "end": 11.7,
-            "word": "почали."
+            "word": "бачили"
           }
         ]
       },
       {
-        "start": 12.7,
+        "start": 12.68,
         "end": 13.86,
-        "text": "Забіць вигляд, що ви сьогодні...",
+        "text": "Забіць вигляд, що ви сьогодні бачили",
         "words": [
           {
-            "start": 12.7,
+            "start": 12.68,
             "end": 13.2,
             "word": "Забіць"
           },
@@ -39614,8 +39634,13 @@
           },
           {
             "start": 13.68,
+            "end": 13.84,
+            "word": "сьогодні"
+          },
+          {
+            "start": 13.84,
             "end": 13.86,
-            "word": "сьогодні..."
+            "word": "бачили"
           }
         ]
       }
