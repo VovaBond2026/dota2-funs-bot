@@ -1479,50 +1479,50 @@
       }
     }
   },
-  "NaiveCautiousGoatKreygasm-70o-hliMq2JjXsRD": {
+  "TenuousPlayfulCobblerCeilingCat-iOSP5Lsqh4t-EhVw": {
     "meta": {
-      "clip_id": "NaiveCautiousGoatKreygasm-70o-hliMq2JjXsRD",
-      "clip_url": "https://www.twitch.tv/dendi/clip/NaiveCautiousGoatKreygasm-70o-hliMq2JjXsRD",
+      "clip_id": "TenuousPlayfulCobblerCeilingCat-iOSP5Lsqh4t-EhVw",
+      "clip_url": "https://www.twitch.tv/dendi/clip/TenuousPlayfulCobblerCeilingCat-iOSP5Lsqh4t-EhVw",
       "streamer": "Dendi",
       "twitch": "https://twitch.tv/dendi",
-      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/NaiveCautiousGoatKreygasm-70o-hliMq2JjXsRD.mp4",
-      "hook": "Денді показує хто тут тато",
-      "caption": "Денді знову нагадує ворогам у Dota 2, хто господар на карті. А ви часто так флексите після вдалого файту?",
-      "seo_line": "Dendi Slardar знищує ворога та жорстко флексить | Dota 2",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TenuousPlayfulCobblerCeilingCat-iOSP5Lsqh4t-EhVw.mp4",
+      "hook": "Денді не витримав такої гри",
+      "caption": "Коли тіммейти забули натиснути важливі кнопки у файті. А у вас часто таке буває на 2к MMR?",
+      "seo_line": "Dendi емоційно реагує на команду в Dota 2",
       "hashtags": [
         "#dota2",
         "#дота2",
         "#dendi",
         "#дота2українською"
       ],
-      "hero": "Slardar",
-      "hero_source": "hud",
-      "score": 7,
-      "what_happens": "Денді на Slardar на останніх хвилинах здоров'я вибиває кіл та емоційно святкує перемогу у файті.",
-      "reason": "Гучний та емоційний вигук Денді з першої секунди, чіткий кіл на 8-й секунді та кумедна фраза 'Papa is here'. Короткий і динамічний момент.",
+      "hero": "Bex & Bogg",
+      "hero_source": "speech",
+      "score": 8,
+      "what_happens": "Streamer Dendi емоційно вимагає дизейблу від команди в матчі Dota 2.",
+      "reason": "Емоційна та смішна реакція Денді на низький MMR та відсутність дизейблу розвеселить кожного гравця.",
       "window": [
-        0.5,
-        20.5
+        4.0,
+        15.0
       ],
-      "length_s": 22.5,
+      "length_s": 13.5,
       "cover_ms": 1500,
-      "model": "gemini-3.5-flash",
-      "created": "2026-12-17T16:52:26.148246+00:00"
+      "model": "gemini-flash-lite-latest",
+      "created": "2026-12-17T17:29:18.453775+00:00"
     },
     "posts": {
       "instagram": {
         "via": "zernio",
-        "post_id": "6b24134cb63bfa9a2f846f83",
+        "post_id": "6b241bf11ed26d3b32c42c25",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-17T20:30:00.000Z"
+        "due": "2026-12-17T18:00:00.000Z"
       },
       "tiktok": {
         "via": "zernio",
-        "post_id": "6b24134d5c13bf93a4978ef6",
+        "post_id": "6b241bf2df1f4a2b57966996",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-17T20:30:00.000Z"
+        "due": "2026-12-17T18:00:00.000Z"
       }
     }
   }

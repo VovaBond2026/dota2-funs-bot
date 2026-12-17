@@ -33167,31 +33167,67 @@
     }
   },
   "DreamyDifficultAniseKappa-v7MLGOF51YJsWW0f": {
-    "highlight_score": 1,
+    "highlight_score": 2,
     "is_dota_gameplay": true,
     "hero": "Void Spirit",
     "hero_source": "hud",
-    "what_happens": "Горг вибирає героя перед матчем та обговорює ігри.",
-    "reason": "Це просто меню драфту та розмови без жодного геймплею, файту чи яскравого моменту.",
-    "best_start": 0.0,
-    "best_end": 10.0,
-    "peak_time": 4.0,
-    "hook": "Горг у меню гри",
-    "seo_line": "Gorgc Void Spirit вибір героя у меню Dota 2",
-    "caption": "Горг розбирає героїв у лобі. А ви кого пікаєте першим?",
+    "what_happens": "Горг обговорює піки героїв та чекає на початок матчу.",
+    "reason": "У кліпі немає ігрового екшену або яскравих моментів, це лише розмови під час стадії вибору героїв.",
+    "best_start": 16.0,
+    "best_end": 31.0,
+    "peak_time": 20.0,
+    "hook": "Горг вибирає героїв перед грою",
+    "seo_line": "Gorgc Void Spirit обговорення піків Dota 2",
+    "caption": "Горг розмірковує про вибір героїв та розмовляє з чатом під час піків. На кому зараз найпростіше піднімати ммр?",
     "hashtags": [
-      "dota2",
-      "дота2",
-      "gorgc",
-      "voidspirit"
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Спосіб через це справді дуже зламаний."
+        "text": "Насправді це справді дуже зламано. Без оверлеїв піку. Я поставлю це зараз."
+      },
+      {
+        "i": 1,
+        "text": "Зіграти на Беті задля фейк-флексу? Не думаю, що хтось у моїй команді грає на Беті, а Тайні був би найціннішим героєм для практики сьогодні."
+      },
+      {
+        "i": 2,
+        "text": "Щоб я міг флексити його з Ґаннером, я гадаю."
+      },
+      {
+        "i": 3,
+        "text": "Чув, до речі, що Дюна та та інша гра... Ой, вибачте, я чув про Судний день."
+      },
+      {
+        "i": 4,
+        "text": "Маю на увазі, це досить жахливо."
+      },
+      {
+        "i": 5,
+        "text": "Хтось це вже дивився? Воно ще не вийшло?"
+      },
+      {
+        "i": 6,
+        "text": "Судний день, без спойлерів звісно, але..."
+      },
+      {
+        "i": 7,
+        "text": "Чув у..."
+      },
+      {
+        "i": 8,
+        "text": "Якщо мої джерела правильні, 18 грудня. Гаразд, виходить через два дні."
+      },
+      {
+        "i": 9,
+        "text": "Воно ще не вийшло. Це так жахливо, але звідки ви знаєте, ви ж не дивилися..."
       }
     ],
-    "_model": "gemini-3.5-flash-lite",
+    "_model": "gemini-3.6-flash",
     "segments": [
       {
         "start": 3.86,
@@ -33200,11 +33236,11 @@
         "words": [
           {
             "start": 3.86,
-            "end": 4.44,
+            "end": 4.42,
             "word": "Way"
           },
           {
-            "start": 4.44,
+            "start": 4.42,
             "end": 4.6,
             "word": "through"
           },
@@ -33239,7 +33275,7 @@
             "word": "though."
           },
           {
-            "start": 9.05,
+            "start": 9.15,
             "end": 9.49,
             "word": "No"
           },
@@ -33281,22 +33317,22 @@
         ]
       },
       {
-        "start": 15.97,
-        "end": 21.65,
+        "start": 16.21,
+        "end": 21.67,
         "text": "Play bet for the fake flex. I don't think anybody my team plays battle tiny would be the most valuable hero to practice today",
         "words": [
           {
-            "start": 15.97,
-            "end": 16.41,
+            "start": 16.21,
+            "end": 16.65,
             "word": "Play"
           },
           {
-            "start": 16.41,
-            "end": 16.85,
+            "start": 16.65,
+            "end": 16.87,
             "word": "bet"
           },
           {
-            "start": 16.85,
+            "start": 16.87,
             "end": 17.03,
             "word": "for"
           },
@@ -33312,7 +33348,7 @@
           },
           {
             "start": 17.27,
-            "end": 17.53,
+            "end": 17.51,
             "word": "flex."
           },
           {
@@ -33387,11 +33423,11 @@
           },
           {
             "start": 20.53,
-            "end": 20.81,
+            "end": 20.83,
             "word": "hero"
           },
           {
-            "start": 20.81,
+            "start": 20.83,
             "end": 21.03,
             "word": "to"
           },
@@ -33402,18 +33438,18 @@
           },
           {
             "start": 21.39,
-            "end": 21.65,
+            "end": 21.67,
             "word": "today"
           }
         ]
       },
       {
-        "start": 21.65,
+        "start": 21.67,
         "end": 23.69,
         "text": "So I can flex it with gunner. I think I",
         "words": [
           {
-            "start": 21.65,
+            "start": 21.67,
             "end": 22.01,
             "word": "So"
           },
@@ -33466,8 +33502,8 @@
       },
       {
         "start": 30.82,
-        "end": 37.56,
-        "text": "Heard about I heard by the way that like Dune and that other game is pretty off. Sorry. I heard doomsday. I mean it's pretty awful",
+        "end": 36.4,
+        "text": "Heard about I heard by the way that like Dune and that other game is pretty off. Sorry. I heard doomsday",
         "words": [
           {
             "start": 30.82,
@@ -33511,11 +33547,11 @@
           },
           {
             "start": 32.42,
-            "end": 32.78,
+            "end": 32.8,
             "word": "like"
           },
           {
-            "start": 32.78,
+            "start": 32.8,
             "end": 33.42,
             "word": "Dune"
           },
@@ -33556,7 +33592,7 @@
           },
           {
             "start": 34.94,
-            "end": 35.32,
+            "end": 35.3,
             "word": "Sorry."
           },
           {
@@ -33571,21 +33607,28 @@
           },
           {
             "start": 35.8,
-            "end": 36.42,
-            "word": "doomsday."
-          },
+            "end": 36.4,
+            "word": "doomsday"
+          }
+        ]
+      },
+      {
+        "start": 36.4,
+        "end": 37.56,
+        "text": "I mean it's pretty awful",
+        "words": [
           {
-            "start": 36.46,
-            "end": 36.56,
+            "start": 36.4,
+            "end": 36.58,
             "word": "I"
           },
           {
-            "start": 36.56,
-            "end": 36.68,
+            "start": 36.58,
+            "end": 36.7,
             "word": "mean"
           },
           {
-            "start": 36.68,
+            "start": 36.7,
             "end": 37.1,
             "word": "it's"
           },
@@ -33603,13 +33646,13 @@
       },
       {
         "start": 38.44,
-        "end": 40.56,
-        "text": "And anybody watch it yet. Is it not out yet?",
+        "end": 40.58,
+        "text": "Can anybody watch it yet? Is it not out yet?",
         "words": [
           {
             "start": 38.44,
             "end": 38.88,
-            "word": "And"
+            "word": "Can"
           },
           {
             "start": 38.88,
@@ -33628,11 +33671,11 @@
           },
           {
             "start": 39.5,
-            "end": 39.7,
-            "word": "yet."
+            "end": 39.68,
+            "word": "yet?"
           },
           {
-            "start": 39.82,
+            "start": 39.88,
             "end": 39.88,
             "word": "Is"
           },
@@ -33653,7 +33696,7 @@
           },
           {
             "start": 40.36,
-            "end": 40.56,
+            "end": 40.58,
             "word": "yet?"
           }
         ]
@@ -33689,7 +33732,7 @@
             "word": "course,"
           },
           {
-            "start": 43.34,
+            "start": 43.3,
             "end": 43.62,
             "word": "but"
           }
@@ -33774,11 +33817,11 @@
           },
           {
             "start": 50.26,
-            "end": 50.48,
+            "end": 50.46,
             "word": "on"
           },
           {
-            "start": 50.48,
+            "start": 50.46,
             "end": 50.68,
             "word": "two"
           },
@@ -33812,7 +33855,7 @@
       {
         "start": 53.4,
         "end": 59.98,
-        "text": "It's not out yet. It's not out. It's so fucking bad. But how do you guys know you haven't?",
+        "text": "It's not out yet. It's not out. It's so fucking bad. But how do you guys know you haven't",
         "words": [
           {
             "start": 53.4,
@@ -33907,7 +33950,7 @@
           {
             "start": 59.8,
             "end": 59.98,
-            "word": "haven't?"
+            "word": "haven't"
           }
         ]
       }
@@ -33918,313 +33961,101 @@
       "streamer_lang": "en",
       "source": "this week",
       "title": "LAST PRACTICE DAY PLAYING TOMORROW! LOCKED IN MODE ROBOT (GHOUL)",
-      "views": 480,
+      "views": 486,
       "duration": 60,
       "created_at": "2026-12-16T13:23:41Z",
       "url": "https://www.twitch.tv/gorgc/clip/DreamyDifficultAniseKappa-v7MLGOF51YJsWW0f",
       "language": "en",
-      "score": 10.43
+      "score": 10.38
     }
   },
-  "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE": {
-    "highlight_score": 3,
-    "is_dota_gameplay": true,
-    "hero": "Kunkka",
-    "hero_source": "title",
-    "what_happens": "Dendi стоїть на міду за Kunkka та розмінюється ударами з ворожою Lina на першому рівні без особливих подій.",
-    "reason": "Звичайний початок матчу та базова стадія лайнінгу без убивств, небезпечних моментів чи яскравих емоцій стримера.",
-    "best_start": 24.0,
-    "best_end": 42.0,
-    "peak_time": 32.0,
-    "hook": "Dendi розпочинає матч на Kunkka",
-    "seo_line": "Dendi Kunkka лайнінг проти Lina Dota 2",
-    "caption": "Dendi на Kunkka відстоює перші пачки кріпів проти Lina. Як вам цей матчап на міду?",
+  "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер qojqva обирає героїв у лобі під час драфту.",
+    "reason": "Це просто меню драфту та вибору героїв на початку гри, жодних яскравих моментів чи геймплею.",
+    "best_start": 0,
+    "best_end": 10,
+    "peak_time": 8,
+    "hook": "Вибір героїв у прямому ефірі",
+    "seo_line": "qojqva драфт героїв у Dota 2",
+    "caption": "Класичний початок гри та стадія вибору героїв від qojqva. Хто ваш улюблений герой для драфту?",
     "hashtags": [
       "#dota2",
       "#дота2",
-      "#dendi",
-      "#kunkka"
-    ],
-    "subtitles_uk": [
-      {
-        "i": 0,
-        "text": "Має сенс, якщо він... знаєте, це могла б грати моя дівчина."
-      }
-    ],
-    "_model": "gemini-flash-latest",
-    "segments": [
-      {
-        "start": 0.0,
-        "end": 3.3,
-        "text": "could make sense if he's, you know, it could be my girlfriend playing.",
-        "words": [
-          {
-            "start": 0.0,
-            "end": 0.36,
-            "word": "could"
-          },
-          {
-            "start": 0.36,
-            "end": 0.58,
-            "word": "make"
-          },
-          {
-            "start": 0.58,
-            "end": 0.84,
-            "word": "sense"
-          },
-          {
-            "start": 0.84,
-            "end": 1.08,
-            "word": "if"
-          },
-          {
-            "start": 1.08,
-            "end": 1.62,
-            "word": "he's,"
-          },
-          {
-            "start": 1.78,
-            "end": 2.1,
-            "word": "you"
-          },
-          {
-            "start": 2.1,
-            "end": 2.22,
-            "word": "know,"
-          },
-          {
-            "start": 2.28,
-            "end": 2.34,
-            "word": "it"
-          },
-          {
-            "start": 2.34,
-            "end": 2.48,
-            "word": "could"
-          },
-          {
-            "start": 2.48,
-            "end": 2.62,
-            "word": "be"
-          },
-          {
-            "start": 2.62,
-            "end": 2.8,
-            "word": "my"
-          },
-          {
-            "start": 2.8,
-            "end": 3.02,
-            "word": "girlfriend"
-          },
-          {
-            "start": 3.02,
-            "end": 3.3,
-            "word": "playing."
-          }
-        ]
-      }
-    ],
-    "candidate": {
-      "id": "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
-      "streamer": "Dendi",
-      "streamer_lang": "en",
-      "source": "last stream 2026-12-17",
-      "title": "quick CLIMB",
-      "views": 12,
-      "duration": 60,
-      "created_at": "2026-12-17T14:50:35Z",
-      "url": "https://www.twitch.tv/dendi/clip/DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
-      "language": "en",
-      "score": 1.68
-    }
-  },
-  "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23": {
-    "highlight_score": 5,
-    "is_dota_gameplay": true,
-    "hero": "Bex & Bogg",
-    "hero_source": "hud",
-    "what_happens": "Topson бере участь у хаотичній командній бійці на Bex & Bogg та гине під фокусом ворогів.",
-    "reason": "Звичайна бійка 5на5 без видовищного аутплею чи епічного моменту, Topson просто помирає під кінцем файту.",
-    "best_start": 12.0,
-    "best_end": 28.0,
-    "peak_time": 27.0,
-    "hook": "Topson у хаотичній бійці",
-    "seo_line": "Topson Bex & Bogg командний файт у Dota 2",
-    "caption": "Topson опинився в самому центрі масової бійки, але не зміг вижити. Як вам ігровий процес на новому герої?",
-    "hashtags": [
-      "#dota2",
-      "#дота2",
-      "#topson",
+      "#qojqva",
       "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Можливо, ми зможемо вбити його один раз, а після того, як він помре..."
-      },
-      {
-        "i": 1,
-        "text": "Глянь на це"
-      },
-      {
-        "i": 2,
-        "text": "Він уже використав це проти нас"
-      },
-      {
-        "i": 3,
-        "text": "І ми не повинні померти"
+        "text": "Вороги обирають. Ваша черга обирати."
       }
     ],
-    "_model": "gemini-3.5-flash",
+    "_model": "gemini-3.5-flash-lite",
     "segments": [
       {
-        "start": 0.0,
-        "end": 2.28,
-        "text": "Maybe we can kill him once and after he's dead",
+        "start": 7.44,
+        "end": 10.28,
+        "text": "Enemies turn to pick. Your turn to pick.",
         "words": [
           {
-            "start": 0.0,
-            "end": 0.1,
-            "word": "Maybe"
+            "start": 7.44,
+            "end": 8.24,
+            "word": "Enemies"
           },
           {
-            "start": 0.1,
-            "end": 0.22,
-            "word": "we"
+            "start": 8.24,
+            "end": 8.54,
+            "word": "turn"
           },
           {
-            "start": 0.22,
-            "end": 0.36,
-            "word": "can"
+            "start": 8.54,
+            "end": 8.86,
+            "word": "to"
           },
           {
-            "start": 0.36,
-            "end": 0.64,
-            "word": "kill"
+            "start": 8.86,
+            "end": 9.06,
+            "word": "pick."
           },
           {
-            "start": 0.64,
-            "end": 0.82,
-            "word": "him"
+            "start": 9.24,
+            "end": 9.38,
+            "word": "Your"
           },
           {
-            "start": 0.82,
-            "end": 1.12,
-            "word": "once"
+            "start": 9.38,
+            "end": 9.78,
+            "word": "turn"
           },
           {
-            "start": 1.12,
-            "end": 1.34,
-            "word": "and"
+            "start": 9.78,
+            "end": 10.08,
+            "word": "to"
           },
           {
-            "start": 1.34,
-            "end": 1.76,
-            "word": "after"
-          },
-          {
-            "start": 1.76,
-            "end": 2.08,
-            "word": "he's"
-          },
-          {
-            "start": 2.08,
-            "end": 2.28,
-            "word": "dead"
-          }
-        ]
-      },
-      {
-        "start": 5.69,
-        "end": 6.39,
-        "text": "Look at that",
-        "words": [
-          {
-            "start": 5.69,
-            "end": 6.09,
-            "word": "Look"
-          },
-          {
-            "start": 6.09,
-            "end": 6.21,
-            "word": "at"
-          },
-          {
-            "start": 6.21,
-            "end": 6.39,
-            "word": "that"
-          }
-        ]
-      },
-      {
-        "start": 11.6,
-        "end": 12.6,
-        "text": "He used us already",
-        "words": [
-          {
-            "start": 11.6,
-            "end": 12.0,
-            "word": "He"
-          },
-          {
-            "start": 12.0,
-            "end": 12.14,
-            "word": "used"
-          },
-          {
-            "start": 12.14,
-            "end": 12.28,
-            "word": "us"
-          },
-          {
-            "start": 12.28,
-            "end": 12.6,
-            "word": "already"
-          }
-        ]
-      },
-      {
-        "start": 21.14,
-        "end": 21.96,
-        "text": "And we shouldn't die",
-        "words": [
-          {
-            "start": 21.14,
-            "end": 21.34,
-            "word": "And"
-          },
-          {
-            "start": 21.34,
-            "end": 21.46,
-            "word": "we"
-          },
-          {
-            "start": 21.46,
-            "end": 21.64,
-            "word": "shouldn't"
-          },
-          {
-            "start": 21.64,
-            "end": 21.96,
-            "word": "die"
+            "start": 10.08,
+            "end": 10.28,
+            "word": "pick."
           }
         ]
       }
     ],
     "candidate": {
-      "id": "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
-      "streamer": "Topson",
+      "id": "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
+      "streamer": "qojqva",
       "streamer_lang": "en",
-      "source": "last stream 2026-12-10",
-      "title": "123",
-      "views": 63,
+      "source": "this week",
+      "title": "BACK FROM FLORIDA; PUBS ALL DAY LIL RUSTY !YOUTUBE !IG",
+      "views": 120,
       "duration": 30,
-      "created_at": "2026-12-10T10:58:42Z",
-      "url": "https://www.twitch.tv/topson/clip/TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "created_at": "2026-12-16T14:01:51Z",
+      "url": "https://www.twitch.tv/qojqva/clip/InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
       "language": "en",
-      "score": 0.14
+      "score": 2.1
     }
   }
 }
