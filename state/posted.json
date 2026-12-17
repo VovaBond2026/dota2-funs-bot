@@ -1525,5 +1525,52 @@
         "due": "2026-12-17T18:00:00.000Z"
       }
     }
+  },
+  "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23": {
+    "meta": {
+      "clip_id": "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "clip_url": "https://www.twitch.tv/topson/clip/TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23.mp4",
+      "hook": "ТОПСОН ЗЛАМАВ НОВОГО ГЕРОЯ 😳",
+      "caption": "Як вам нова споруда та герой у патчі? А ви вже встигли протестити?",
+      "seo_line": "Topson Bex & Bogg епічний файт та кіли у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Bex & Bogg",
+      "hero_source": "speech",
+      "score": 9,
+      "what_happens": "Топсон на новому герої епічно розносить ворогів у командному файті та забирає серію кілів.",
+      "reason": "Чудовий хайлайт із Topson на новому герої з чітким та видовищним файтом, висока динаміка ідеально підходить для TikTok.",
+      "window": [
+        2.5,
+        20.5
+      ],
+      "length_s": 20.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-17T18:09:22.800545+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b24255584324edb228a760d",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-17T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b242558773ef7a897e73583",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-17T20:30:00.000Z"
+      }
+    }
   }
 }

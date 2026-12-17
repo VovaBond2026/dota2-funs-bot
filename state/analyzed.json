@@ -34058,123 +34058,147 @@
       "score": 2.1
     }
   },
-  "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn": {
-    "highlight_score": 2,
-    "is_dota_gameplay": false,
-    "hero": "unknown",
-    "hero_source": "unknown",
-    "what_happens": "Стример qojqva перебуває на стадії драфту та вибору героїв у меню Dota 2.",
-    "reason": "У відео відсутній геймплей, яскраві моменти чи емоції, це лише стадія піку у меню гри.",
-    "best_start": 7.0,
-    "best_end": 22.0,
-    "peak_time": 10.0,
-    "hook": "Стадія драфту на стрімі qojqva",
-    "seo_line": "qojqva стадія драфту та вибору героїв Dota 2",
-    "caption": "Стадія піків на стрімі qojqva. Кого ви зазвичай баните першим у драфті?",
+  "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Dendi стоїть на міді за Kunkka та розмінюється ударами з ворожою Lina на перших хвилинах матчу.",
+    "reason": "Звичайний рутинний лайнінг без убивств, небезпечних моментів чи яскравих емоцій від стримера.",
+    "best_start": 24.0,
+    "best_end": 42.0,
+    "peak_time": 33.0,
+    "hook": "Dendi показує дефолтний розмін на міді",
+    "seo_line": "Dendi Kunkka стоїть мід проти Lina Dota 2",
+    "caption": "Звичайні будні на центральній лінії від Dendi. Чи подобається вам грати цей матчап?",
     "hashtags": [
       "#dota2",
       "#дота2",
-      "#qojqva",
-      "#дота2українською"
+      "#dendi",
+      "#kunkka"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Черга ворогів обирати. Ваша черга обирати."
+        "text": "мало б сенс, якби це грала, знаєте, моя дівчина."
       }
     ],
-    "_model": "gemini-3.5-flash",
+    "_model": "gemini-flash-latest",
     "segments": [
       {
-        "start": 7.44,
-        "end": 10.28,
-        "text": "Enemies turn to pick. Your turn to pick.",
+        "start": 0.0,
+        "end": 3.3,
+        "text": "could make sense if he's, you know, it could be my girlfriend playing.",
         "words": [
           {
-            "start": 7.44,
-            "end": 8.24,
-            "word": "Enemies"
+            "start": 0.0,
+            "end": 0.36,
+            "word": "could"
           },
           {
-            "start": 8.24,
-            "end": 8.54,
-            "word": "turn"
+            "start": 0.36,
+            "end": 0.58,
+            "word": "make"
           },
           {
-            "start": 8.54,
-            "end": 8.86,
-            "word": "to"
+            "start": 0.58,
+            "end": 0.84,
+            "word": "sense"
           },
           {
-            "start": 8.86,
-            "end": 9.06,
-            "word": "pick."
+            "start": 0.84,
+            "end": 1.08,
+            "word": "if"
           },
           {
-            "start": 9.24,
-            "end": 9.38,
-            "word": "Your"
+            "start": 1.08,
+            "end": 1.62,
+            "word": "he's,"
           },
           {
-            "start": 9.38,
-            "end": 9.78,
-            "word": "turn"
+            "start": 1.92,
+            "end": 2.1,
+            "word": "you"
           },
           {
-            "start": 9.78,
-            "end": 10.08,
-            "word": "to"
+            "start": 2.1,
+            "end": 2.22,
+            "word": "know,"
           },
           {
-            "start": 10.08,
-            "end": 10.28,
-            "word": "pick."
+            "start": 2.28,
+            "end": 2.34,
+            "word": "it"
+          },
+          {
+            "start": 2.34,
+            "end": 2.48,
+            "word": "could"
+          },
+          {
+            "start": 2.48,
+            "end": 2.62,
+            "word": "be"
+          },
+          {
+            "start": 2.62,
+            "end": 2.8,
+            "word": "my"
+          },
+          {
+            "start": 2.8,
+            "end": 3.0,
+            "word": "girlfriend"
+          },
+          {
+            "start": 3.0,
+            "end": 3.3,
+            "word": "playing."
           }
         ]
       }
     ],
     "candidate": {
-      "id": "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
-      "streamer": "qojqva",
+      "id": "DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
+      "streamer": "Dendi",
       "streamer_lang": "en",
-      "source": "this week",
-      "title": "BACK FROM FLORIDA; PUBS ALL DAY LIL RUSTY !YOUTUBE !IG",
-      "views": 122,
-      "duration": 30,
-      "created_at": "2026-12-16T14:01:51Z",
-      "url": "https://www.twitch.tv/qojqva/clip/InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
+      "source": "last stream 2026-12-17",
+      "title": "quick CLIMB",
+      "views": 23,
+      "duration": 60,
+      "created_at": "2026-12-17T14:50:35Z",
+      "url": "https://www.twitch.tv/dendi/clip/DistinctUglyOxDAESuppy-WUVuJucCLdN5yIhE",
       "language": "en",
-      "score": 2.09
+      "score": 2.27
     }
   },
   "BoredLightLampDuDudu-3D_uF5JRFlVV7GYy": {
-    "highlight_score": 3,
+    "highlight_score": 4,
     "is_dota_gameplay": true,
-    "hero": "Timbersaw",
-    "hero_source": "hud",
-    "what_happens": "Денді іронічно скаржиться на програну гру та жартує про власне его.",
-    "reason": "Звичайний фрагмент з роздумами стримера без яскравого геймплейного моменту, вбивства чи кумедного фейлу.",
-    "best_start": 12.0,
-    "best_end": 24.0,
-    "peak_time": 18.0,
-    "hook": "Денді визнає свою помилку",
-    "seo_line": "Dendi Timbersaw скаржиться на програну гру в Dota 2",
-    "caption": "Денді іронізує над програним матчем і визнає, що его заважає визнати поразку. А ви вмієте вчасно здаватися?",
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді скаржиться на свій егоїзм та важку гру в Dota 2 після невдалого моменту.",
+    "reason": "Кліп складається з розмов та скарг стримера без яскравого геймплейного екшену чи смішного панчлайну, що робить його непридатним для вірусного поширення.",
+    "best_start": 0.0,
+    "best_end": 23.5,
+    "peak_time": 17.5,
+    "hook": "Денді не витримав напруги в грі",
+    "seo_line": "Денді скаржиться на складну гру в Dota 2",
+    "caption": "А ви часто гніваєтесь через програні матчі в Dota 2?",
     "hashtags": [
       "#dota2",
       "#дота2",
       "#dendi",
-      "#timbersaw",
       "#дота2українською"
     ],
     "subtitles_uk": [
       {
         "i": 0,
-        "text": "Як вам ця гра, хлопці? Від 1 до 10."
+        "text": "Як вам ця гра, хлопці, від одного до десяти?"
       },
       {
         "i": 1,
-        "text": "Манкі Кінг — один із найактивніших кері в грі, із міцними станами, який може прилетіти будь-коли, а Тімберсоу з третьої лінії..."
+        "text": "Monkey King — один із найактивніших керрі у грі з потужними станами."
       },
       {
         "i": 2,
@@ -34186,15 +34210,15 @@
       },
       {
         "i": 4,
-        "text": "Вибачте, хлопці, я знову скаржуся. Моє его не дає мені побачити, що це програна гра, моя провина."
+        "text": "Вибачте, хлопці, я знову скаржуся. Моє его не дозволяє мені бачити, що це програна гра. Моя провина."
       }
     ],
-    "_model": "gemini-3.5-flash",
+    "_model": "gemini-3.5-flash-lite",
     "segments": [
       {
         "start": 0.0,
-        "end": 3.24,
-        "text": "How do you like this game guys from 1 to 10?",
+        "end": 3.22,
+        "text": "How do you like this game guys from one to ten?",
         "words": [
           {
             "start": 0.0,
@@ -34208,11 +34232,11 @@
           },
           {
             "start": 0.64,
-            "end": 0.74,
+            "end": 0.72,
             "word": "you"
           },
           {
-            "start": 0.74,
+            "start": 0.72,
             "end": 0.92,
             "word": "like"
           },
@@ -34239,7 +34263,7 @@
           {
             "start": 2.54,
             "end": 2.8,
-            "word": "1"
+            "word": "one"
           },
           {
             "start": 2.8,
@@ -34248,23 +34272,23 @@
           },
           {
             "start": 2.96,
-            "end": 3.24,
-            "word": "10?"
+            "end": 3.22,
+            "word": "ten?"
           }
         ]
       },
       {
         "start": 4.04,
-        "end": 10.96,
-        "text": "Monkey King one of the most active carry in the game beefy stuns we can TP anytime timbersaw from 3 lane",
+        "end": 10.98,
+        "text": "Monkey King one of the most active carry in the game beefy stuns we can TP anytime timbersaw from three lane",
         "words": [
           {
             "start": 4.04,
-            "end": 4.4,
+            "end": 4.38,
             "word": "Monkey"
           },
           {
-            "start": 4.4,
+            "start": 4.38,
             "end": 4.82,
             "word": "King"
           },
@@ -34300,11 +34324,11 @@
           },
           {
             "start": 6.88,
-            "end": 7.14,
+            "end": 7.12,
             "word": "in"
           },
           {
-            "start": 7.14,
+            "start": 7.12,
             "end": 7.26,
             "word": "the"
           },
@@ -34325,11 +34349,11 @@
           },
           {
             "start": 8.34,
-            "end": 8.44,
+            "end": 8.42,
             "word": "we"
           },
           {
-            "start": 8.44,
+            "start": 8.42,
             "end": 8.58,
             "word": "can"
           },
@@ -34340,11 +34364,11 @@
           },
           {
             "start": 8.82,
-            "end": 9.44,
+            "end": 9.42,
             "word": "anytime"
           },
           {
-            "start": 9.44,
+            "start": 9.42,
             "end": 10.3,
             "word": "timbersaw"
           },
@@ -34355,54 +34379,54 @@
           },
           {
             "start": 10.54,
-            "end": 10.76,
-            "word": "3"
+            "end": 10.74,
+            "word": "three"
           },
           {
-            "start": 10.76,
-            "end": 10.96,
+            "start": 10.74,
+            "end": 10.98,
             "word": "lane"
           }
         ]
       },
       {
-        "start": 12.04,
+        "start": 12.0,
         "end": 12.64,
-        "text": "Surprise",
+        "text": "surprise",
         "words": [
           {
-            "start": 12.04,
+            "start": 12.0,
             "end": 12.64,
-            "word": "Surprise"
+            "word": "surprise"
           }
         ]
       },
       {
-        "start": 14.38,
-        "end": 14.98,
+        "start": 14.26,
+        "end": 14.9,
         "text": "Surprise",
         "words": [
           {
-            "start": 14.38,
-            "end": 14.98,
+            "start": 14.26,
+            "end": 14.9,
             "word": "Surprise"
           }
         ]
       },
       {
-        "start": 16.6,
-        "end": 23.52,
-        "text": "Sorry guys. I'm complaining again. My ego is not letting me see that it's lose game my bad",
+        "start": 16.56,
+        "end": 23.54,
+        "text": "Sorry guys, I'm complaining again. My ego is not letting me see that it's lose game my bad",
         "words": [
           {
-            "start": 16.6,
+            "start": 16.56,
             "end": 17.2,
             "word": "Sorry"
           },
           {
             "start": 17.2,
             "end": 17.54,
-            "word": "guys."
+            "word": "guys,"
           },
           {
             "start": 17.66,
@@ -34416,21 +34440,21 @@
           },
           {
             "start": 18.42,
-            "end": 18.96,
+            "end": 18.98,
             "word": "again."
           },
           {
-            "start": 19.38,
+            "start": 19.36,
             "end": 19.68,
             "word": "My"
           },
           {
             "start": 19.68,
-            "end": 20.0,
+            "end": 20.02,
             "word": "ego"
           },
           {
-            "start": 20.0,
+            "start": 20.02,
             "end": 20.18,
             "word": "is"
           },
@@ -34471,17 +34495,17 @@
           },
           {
             "start": 22.14,
-            "end": 22.5,
+            "end": 22.52,
             "word": "game"
           },
           {
-            "start": 22.5,
-            "end": 23.1,
+            "start": 22.52,
+            "end": 23.12,
             "word": "my"
           },
           {
-            "start": 23.1,
-            "end": 23.52,
+            "start": 23.12,
+            "end": 23.54,
             "word": "bad"
           }
         ]
@@ -34498,7 +34522,194 @@
       "created_at": "2026-12-17T14:14:00Z",
       "url": "https://www.twitch.tv/dendi/clip/BoredLightLampDuDudu-3D_uF5JRFlVV7GYy",
       "language": "en",
-      "score": 0.55
+      "score": 0.52
+    }
+  },
+  "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23": {
+    "highlight_score": 9,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "speech",
+    "what_happens": "Топсон на новому герої епічно розносить ворогів у командному файті та забирає серію кілів.",
+    "reason": "Чудовий хайлайт із Topson на новому герої з чітким та видовищним файтом, висока динаміка ідеально підходить для TikTok.",
+    "best_start": 3.0,
+    "best_end": 20.0,
+    "peak_time": 17.5,
+    "hook": "ТОПСОН ЗЛАМАВ НОВОГО ГЕРОЯ 😳",
+    "seo_line": "Topson Bex & Bogg епічний файт та кіли у Dota 2",
+    "caption": "Як вам нова споруда та герой у патчі? А ви вже встигли протестити?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Можемо вбити його!"
+      },
+      {
+        "i": 1,
+        "text": "Дивіться на це!"
+      },
+      {
+        "i": 2,
+        "text": "Ти використав цей меч!"
+      },
+      {
+        "i": 3,
+        "text": "І ми не повинні вмерти!"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.3,
+        "text": "Maybe we can kill him once and after this there",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.1,
+            "word": "Maybe"
+          },
+          {
+            "start": 0.1,
+            "end": 0.22,
+            "word": "we"
+          },
+          {
+            "start": 0.22,
+            "end": 0.36,
+            "word": "can"
+          },
+          {
+            "start": 0.36,
+            "end": 0.64,
+            "word": "kill"
+          },
+          {
+            "start": 0.64,
+            "end": 0.82,
+            "word": "him"
+          },
+          {
+            "start": 0.82,
+            "end": 1.14,
+            "word": "once"
+          },
+          {
+            "start": 1.14,
+            "end": 1.32,
+            "word": "and"
+          },
+          {
+            "start": 1.32,
+            "end": 1.76,
+            "word": "after"
+          },
+          {
+            "start": 1.76,
+            "end": 2.04,
+            "word": "this"
+          },
+          {
+            "start": 2.04,
+            "end": 2.3,
+            "word": "there"
+          }
+        ]
+      },
+      {
+        "start": 5.65,
+        "end": 6.73,
+        "text": "Look at that",
+        "words": [
+          {
+            "start": 5.65,
+            "end": 6.09,
+            "word": "Look"
+          },
+          {
+            "start": 6.09,
+            "end": 6.21,
+            "word": "at"
+          },
+          {
+            "start": 6.21,
+            "end": 6.73,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 11.5,
+        "end": 12.48,
+        "text": "You used that sword",
+        "words": [
+          {
+            "start": 11.5,
+            "end": 12.0,
+            "word": "You"
+          },
+          {
+            "start": 12.0,
+            "end": 12.16,
+            "word": "used"
+          },
+          {
+            "start": 12.16,
+            "end": 12.26,
+            "word": "that"
+          },
+          {
+            "start": 12.26,
+            "end": 12.48,
+            "word": "sword"
+          }
+        ]
+      },
+      {
+        "start": 21.08,
+        "end": 21.96,
+        "text": "And we shouldnt die",
+        "words": [
+          {
+            "start": 21.08,
+            "end": 21.3,
+            "word": "And"
+          },
+          {
+            "start": 21.3,
+            "end": 21.46,
+            "word": "we"
+          },
+          {
+            "start": 21.46,
+            "end": 21.66,
+            "word": "shouldnt"
+          },
+          {
+            "start": 21.66,
+            "end": 21.96,
+            "word": "die"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-10",
+      "title": "123",
+      "views": 63,
+      "duration": 30,
+      "created_at": "2026-12-10T10:58:42Z",
+      "url": "https://www.twitch.tv/topson/clip/TenderLivelyLegVoHiYo-nfOWJiw8TYUgoT23",
+      "language": "en",
+      "score": 0.14
     }
   }
 }
