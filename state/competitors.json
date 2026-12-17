@@ -2016,7 +2016,8 @@
      1823
     ]
    ],
-   "ratio": 0.06
+   "ratio": 0.06,
+   "fails": 1
   },
   "kbE8rkB37qU": {
    "channel": "Dendi (official)",
@@ -9211,6 +9212,127 @@
    ],
    "language": "English",
    "who": "Bez"
+  },
+  "vJOczpeqoSo": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=vJOczpeqoSo",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg UNSTOPPABLE NEW HERO #dota2 #дота2",
+   "published": "2026-12-15T21:00:12+00:00",
+   "views": 22153,
+   "ratio": 4.03,
+   "analysed_at": "2026-12-17T00:05:22+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 21,
+   "content_type": "outplay",
+   "first_2s_visual": "Vertical Dota 2 view showing a green rolling hero rolling into an enemy creep wave and initiating against multiple heroes in lane.",
+   "first_2s_audio": "Dota 2 in-game sound effects of spell casting and rolling abilities.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Hero rolls down lane into enemy creeps and heroes."
+    },
+    {
+     "t": 3,
+     "what": "Hero enters the middle of five enemy heroes and starts casting spells."
+    },
+    {
+     "t": 7,
+     "what": "Hero channels a massive green AOE energy spell hitting all enemies."
+    },
+    {
+     "t": 9,
+     "what": "Rapid multi-kills pop up on screen: Double Kill, Triple Kill, Ultra Kill."
+    },
+    {
+     "t": 13,
+     "what": "Hero rolls after the last fleeing enemy hero into the trees."
+    },
+    {
+     "t": 18,
+     "what": "Final hero is killed, triggering the RAMPAGE screen banner and audio."
+    },
+    {
+     "t": 21,
+     "what": "Clip cuts off right after the Rampage voice line finishes."
+    }
+   ],
+   "payoff_at_s": 18,
+   "ending": "cut right after the Rampage announcement",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on action with black bars top and bottom containing channel logo and custom HUD overlay",
+   "editing": "Vertical camera tracking follow on hero, UI overlay on bottom showing ability status, faint channel logo watermark in center",
+   "subtitles": "none",
+   "sound": "In-game spell sounds and official killstreak announcer voice",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Uses hype capital letters and intriguing keywords 'UNSTOPPABLE NEW HERO' to generate curiosity about new custom content or hero updates",
+   "why": "The video hooks immediately with rapid initiation in the first 2 seconds, followed by high visual clarity of a massive 1v5 AOE teamwipe that builds momentum directly to the Rampage payoff at 18s. Viewers stay to see if the hero completes the 5-man wipe.",
+   "copy_for_us": "Select high-intensity 1v5 teamfight clips from streamer streams where an ex-pro lands a satisfying multi-kill combo and center the camera closely on the hero action.",
+   "replicable": 4,
+   "heroes": [
+    "unknown"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "MPQNdQZxMu8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=MPQNdQZxMu8",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Why are these dogs so annoying? 💀 #dota2 #shorts",
+   "published": "2026-12-13T22:30:08+00:00",
+   "views": 36178,
+   "ratio": 4.01,
+   "analysed_at": "2026-12-17T00:07:13+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 17,
+   "content_type": "outplay",
+   "first_2s_visual": "Lycan walking through the river area with camera framed in a center 16:9 box surrounded by top and bottom channel banners.",
+   "first_2s_audio": "Upbeat acoustic whistling background music with faint in-game ambient sound.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Lycan moves through the river area towards enemy side with summoned units."
+    },
+    {
+     "t": 4,
+     "what": "Lycan approaches enemy creeps and heroes near mid lane."
+    },
+    {
+     "t": 8,
+     "what": "Lycan and his wolves jump onto Grimstroke, rapidly shredding his health."
+    },
+    {
+     "t": 12,
+     "what": "Grimstroke attempts to flee, but Lycan's units relentlessly attack."
+    },
+    {
+     "t": 15,
+     "what": "Grimstroke dies and 'Killing Spree' banner triggers."
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Cuts immediately after Grimstroke dies and the killing spree notification appears.",
+   "loops": false,
+   "layout": "Vertical 9:16 frame containing uncropped 16:9 gameplay in the middle, top channel logo banner, and bottom subscribe CTA banner.",
+   "editing": "Single continuous shot, added background music, top and bottom static channel graphics.",
+   "subtitles": "none",
+   "sound": "Upbeat cheerful background music combined with standard Dota 2 gameplay sound effects and announcer.",
+   "emotion": "amusement",
+   "context_needed": false,
+   "title_analysis": "Asks a relatable rhetorical question about Lycan's wolves paired with a skull emoji to frame the gameplay as humorous and annoying for opponents.",
+   "why": "The video succeeded because the lighthearted soundtrack contrasts humorously with the relentless, aggressive Lycan wolf chase from 00:08 to 00:15, creating a satisfying and clear payoff when the enemy is eliminated.",
+   "copy_for_us": "Pair upbeat comedic music with clips of relentless hero summons chasing down helpless enemies for high engagement.",
+   "replicable": 4,
+   "heroes": [
+    "Lycan",
+    "Grimstroke"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-16T03:31:26+00:00",
