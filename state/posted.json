@@ -1416,7 +1416,7 @@
           "averageTimeWatched": 18029,
           "totalTimeWatched": 2019278
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1439,7 +1439,7 @@
           "totalTimeWatched": 4484000,
           "completionRate": 0.0173
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       }
     }
   },
@@ -1494,7 +1494,7 @@
           "averageTimeWatched": 14191,
           "totalTimeWatched": 1632028
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1517,7 +1517,7 @@
           "totalTimeWatched": 169045000,
           "completionRate": 0.3604
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       }
     }
   },
@@ -1572,7 +1572,7 @@
           "averageTimeWatched": 10464,
           "totalTimeWatched": 1391763
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1595,7 +1595,7 @@
           "totalTimeWatched": 3855000,
           "completionRate": 0.3464
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       }
     }
   },
@@ -1650,7 +1650,7 @@
           "averageTimeWatched": 9699,
           "totalTimeWatched": 1086385
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1673,7 +1673,7 @@
           "totalTimeWatched": 280000,
           "completionRate": 0.2759
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       }
     }
   },
@@ -1716,7 +1716,7 @@
           "averageTimeWatched": 10772,
           "totalTimeWatched": 1184944
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1739,7 +1739,54 @@
           "totalTimeWatched": 2536000,
           "completionRate": 0.0049
         },
-        "metrics_src_at": "2026-12-17T22:41:40.806421+00:00"
+        "metrics_src_at": "2026-12-17T23:21:59.580719+00:00"
+      }
+    }
+  },
+  "AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7": {
+    "meta": {
+      "clip_id": "AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7",
+      "clip_url": "https://www.twitch.tv/dendi/clip/AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/AlluringCourteousDonutBlargNaut-6-XIlNM2xHPlBwF7.mp4",
+      "hook": "Тіммейт жорстко згорів на Денді",
+      "caption": "Денді намагався скоординувати команду, але в голосовому чаті йому швидко все пояснили. Часто потрапляєте на таких тіммейтів у пабліку?",
+      "seo_line": "Dendi Kez тіммейт згорів у войсі Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Kez",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді саркастично координує команду біля трону, після чого тіммейт жорстко зривається на нього у голосовому чаті.",
+      "reason": "Епічний конфлікт у войс-чаті: тіммейт криє матом легенду Доті Денді, доки той сидить у повному шоці. Такий контент генерує тонни шерів і суперечок у коментарях.",
+      "window": [
+        26.5,
+        49.5
+      ],
+      "length_s": 25.5,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-17T23:42:12.537977+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b24735723e8d191459998bd",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-18T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2473583e3404f8957c8346",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-18T08:00:00.000Z"
       }
     }
   }
