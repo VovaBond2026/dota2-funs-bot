@@ -1,20 +1,14 @@
-<!-- generated 2026-12-17 00:01 Kyiv from 18 videos -->
-* **Filter by Clip Score (N=15)**: Only publish clips with a Gemini score of 7 or higher. Clips scored 4–5 consistently underperformed (average <450 views, e.g., Topson Ability Draft with 0 views or Dendi Crownfall with 389 views).
-* **Target High-Performing Streamers (N=15, tentative)**: Prioritize **Topson** (top 2 videos with 3.7k and 2.4k views) and **Gorgc clips featuring pro player moments** (Watson, Wisper both >1.5k views). Limit generic **Dendi** clips, as 4 out of 5 Dendi clips stayed under 800 views.
-* **Select Actionable & Pro-Level Moments (N=5 top videos)**: Pick high-skill solo combos, new hero/patch content (e.g., Ringmaster release), pro player misplays (e.g., taking wrong level 1 skill), or pro memes.
-* **Avoid Vague Streamer Reactions (N=4 bottom videos)**: Avoid clips of streamers simply tilting, complaining, or dying passively without a clear skill or visual punchline (e.g., "Gorgc sad about team" got only 504 views).
-* **Test Educational/Guide Formats (N=1)**: Produce mini-guides (e.g., "4 фішки Пуджа"). The Pudge guide achieved the highest TikTok engagement rate (3.91%) and longest average watch time (17.15s).
-* **Optimize Video Length for Completion (N=15)**: Keep video length strictly between **12 and 17 seconds**. Shorter clips maintain high watch-completion ratios (e.g., 11.21s watched on a 12.5s Topson clip = 90% retention, yielding 3,750 total views).
-* **Use Specific On-Screen Hooks (N=4 top videos)**: Mention the **Streamer + Hero/Action + Concrete detail** in the first frame. 
-  * *Do*: "Topson знищує ворога за декілька секунд" or "Помилка першого рівня від Watson".
-* **Ban Generic/Clickbait Hooks (N=4 bottom videos)**: Avoid vague emotional statements. 
-  * *Avoid*: "Денді не витримав напруги в Дота 2" or "Горг не витримав цієї гри".
-* **Keep Hook Length Short**: Keep on-screen hooks under **6–8 words** so viewers process the premise within 1.5 seconds without pausing.
-* **Write Engaging Caption Questions**: Prompt direct opinion or habit-based answers in captions to drive comment section activity. 
-  * *Example*: "Який ваш улюблений герой для швидких сольних вбивств?" or "А ви часто прокачуєте не той скіл на 1 рівні?".
-* **Standardize Hashtag Sets (4–5 tags max)**: Include core tags, streamer name, hero name, and region tag. 
-  * *Structure*: `#dota2 #дота2 #[streamer] #[hero] #дота2українською`. Avoid irrelevant random tags (e.g., `#bexandbogg`).
-* **Prioritize TikTok Algorithm over Instagram**: Focus hook design, pacing, and captions for TikTok. TikTok delivers >90% of total reach (Instagram views strictly plateaued between 110–225 views per post regardless of video quality).
-* **Leverage Instagram for Saves/Shares**: Format guide and high-relatability meme videos specifically to encourage Instagram saves/shares, as standard clips receive near-zero engagement on Reels.
-* **Trim Dead Air Aggressively**: Cut 1–2 seconds of pre-action setup and post-action reaction so the video loops smoothly, pushing average watch time closer to total video duration.
-* **Post Timing Strategy (N=15, tentative)**: Post key highlights during late-night / early-morning weekend slots (Sun 04:40, Sun 22:50 Kyiv time), which showed strong baseline views over a 70–90 hour window.
+<!-- generated 2026-12-18 00:01 Kyiv from 23 videos -->
+* **Data limitation note:** We only have 22 published videos (and 6 with 0 views currently, likely due to recent posting), so treat these patterns as tentative hypotheses to test further.
+
+* **Streamer & Moment Selection:** Prioritize high-emotion moments over clean mechanical plays. Dendi rage/tilt clips (e.g., `VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049`) generated the highest engagement and shares (36 reactions, 26 shares), whereas clinical pro plays by Topson (e.g., `GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w`) get views (3.7k) but very low shares and comments.
+* **Hook Style (Emotion & Relatability):** Use emotional, high-stakes, or failure-based hooks rather than descriptive ones. The top-performing Dendi clip used an emotional hook ("Денді не витримав гри союзників"), driving 26 shares, while neutral test hooks underperformed.
+* **Hook Wording & Length:** Keep hooks punchy (under 6 words) and localized in Ukrainian. Avoid dry technical titles—use dramatic framing like "Коли згорів у Доті але побачив котика" or "ТОПСОН ЗЛАМАВ НОВОГО ГЕРОЯ 😳".
+* **Video Length:** Stick to the 15–20 second sweet spot. Videos under 15s (like Topson Hoodwink at 12.5s) get decent views, but 17–26s clips with a clear narrative arc (build-up $\rightarrow$ fail/rage $\rightarrow$ funny reaction) hold attention better (average watch time stays ~11-14s).
+* **Caption Style:** End every caption with an engaging, low-friction question directed at the viewer's personal experience (e.g., *"А ви часто прокачуєте не той скіл на 1 рівні?"* or *"А як ви справляєтеся з тілтом?"*).
+* **Hashtag Strategy:** Mix broad global tags with niche Ukrainian tags. Always include `#dota2`, `#дота2`, and `#дота2українською`. Limit to 4–6 relevant tags to avoid clutter.
+* **Posting Times & Freshness:** Early data shows morning/afternoon posts (04:00–17:00 Kyiv time) accumulate organic traction over 40–100 hours. Avoid posting late evening windows that stall at 0 views.
+* **Platform Split — TikTok:** TikTok is your primary growth engine for volume and viral distribution. It drives 90%+ of total views (e.g., 3,585 vs 165 on IG for Topson) and rewards high completion/share rates on dramatic clips.
+* **Platform Split — Instagram Reels:** IG yields drastically lower view counts (typically 120–200 views per clip) but shows pockets of high engagement rate on specific saves/shares. Repost the exact same file, but do not expect equal algorithmic push without native IG audio trends.
+* **Format Experimentation (Guides):** Educational/guide carousels or quick tips (e.g., `guide-pudge-742a`) achieve high TikTok engagement rates (3.91%), proving that short meta-patches or "4 tips" work well alongside streamer clips. Double down on patch 7.42a content.
+* **Avoid Silent/Abrupt Cuts:** Never publish clips that cut off mid-action without a resolution or punchline (e.g., the 0-view `WimpyTubularMeerkatImGlitch` or broken drafts), as they completely tank viewer retention and algorithm trust.

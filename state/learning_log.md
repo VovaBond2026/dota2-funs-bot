@@ -83,3 +83,19 @@
 * **Leverage Instagram for Saves/Shares**: Format guide and high-relatability meme videos specifically to encourage Instagram saves/shares, as standard clips receive near-zero engagement on Reels.
 * **Trim Dead Air Aggressively**: Cut 1–2 seconds of pre-action setup and post-action reaction so the video loops smoothly, pushing average watch time closer to total video duration.
 * **Post Timing Strategy (N=15, tentative)**: Post key highlights during late-night / early-morning weekend slots (Sun 04:40, Sun 22:50 Kyiv time), which showed strong baseline views over a 70–90 hour window.
+
+## 2026-12-18 00:01 — 23 videos
+
+* **Data limitation note:** We only have 22 published videos (and 6 with 0 views currently, likely due to recent posting), so treat these patterns as tentative hypotheses to test further.
+
+* **Streamer & Moment Selection:** Prioritize high-emotion moments over clean mechanical plays. Dendi rage/tilt clips (e.g., `VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049`) generated the highest engagement and shares (36 reactions, 26 shares), whereas clinical pro plays by Topson (e.g., `GorgeousOutstandingSmoothieOhMyDog-pmURY4yIZ-ZBFm1w`) get views (3.7k) but very low shares and comments.
+* **Hook Style (Emotion & Relatability):** Use emotional, high-stakes, or failure-based hooks rather than descriptive ones. The top-performing Dendi clip used an emotional hook ("Денді не витримав гри союзників"), driving 26 shares, while neutral test hooks underperformed.
+* **Hook Wording & Length:** Keep hooks punchy (under 6 words) and localized in Ukrainian. Avoid dry technical titles—use dramatic framing like "Коли згорів у Доті але побачив котика" or "ТОПСОН ЗЛАМАВ НОВОГО ГЕРОЯ 😳".
+* **Video Length:** Stick to the 15–20 second sweet spot. Videos under 15s (like Topson Hoodwink at 12.5s) get decent views, but 17–26s clips with a clear narrative arc (build-up $\rightarrow$ fail/rage $\rightarrow$ funny reaction) hold attention better (average watch time stays ~11-14s).
+* **Caption Style:** End every caption with an engaging, low-friction question directed at the viewer's personal experience (e.g., *"А ви часто прокачуєте не той скіл на 1 рівні?"* or *"А як ви справляєтеся з тілтом?"*).
+* **Hashtag Strategy:** Mix broad global tags with niche Ukrainian tags. Always include `#dota2`, `#дота2`, and `#дота2українською`. Limit to 4–6 relevant tags to avoid clutter.
+* **Posting Times & Freshness:** Early data shows morning/afternoon posts (04:00–17:00 Kyiv time) accumulate organic traction over 40–100 hours. Avoid posting late evening windows that stall at 0 views.
+* **Platform Split — TikTok:** TikTok is your primary growth engine for volume and viral distribution. It drives 90%+ of total views (e.g., 3,585 vs 165 on IG for Topson) and rewards high completion/share rates on dramatic clips.
+* **Platform Split — Instagram Reels:** IG yields drastically lower view counts (typically 120–200 views per clip) but shows pockets of high engagement rate on specific saves/shares. Repost the exact same file, but do not expect equal algorithmic push without native IG audio trends.
+* **Format Experimentation (Guides):** Educational/guide carousels or quick tips (e.g., `guide-pudge-742a`) achieve high TikTok engagement rates (3.91%), proving that short meta-patches or "4 tips" work well alongside streamer clips. Double down on patch 7.42a content.
+* **Avoid Silent/Abrupt Cuts:** Never publish clips that cut off mid-action without a resolution or punchline (e.g., the 0-view `WimpyTubularMeerkatImGlitch` or broken drafts), as they completely tank viewer retention and algorithm trust.
