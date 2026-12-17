@@ -1402,11 +1402,11 @@
         "channel_id": "6b23ec18091548e817d40353",
         "status": "sent",
         "due": "2026-12-17T14:08:37.163Z",
-        "metrics_at": "2026-12-17T15:15:37.926949+00:00",
+        "metrics_at": "2026-12-17T15:47:14.116429+00:00",
         "sent_at": "2026-12-17T14:10:53.351Z",
         "link": "https://www.instagram.com/reel/DhDXCk2BIro/",
         "metrics": {},
-        "metrics_src_at": "2026-12-17T15:15:37.926949+00:00"
+        "metrics_src_at": "2026-12-17T15:47:14.116429+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1414,11 +1414,11 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "sent",
         "due": "2026-12-17T14:08:42.202Z",
-        "metrics_at": "2026-12-17T15:15:37.926949+00:00",
+        "metrics_at": "2026-12-17T15:47:14.116429+00:00",
         "sent_at": "2026-12-17T14:09:48.251Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7720274909045329170",
         "metrics": {},
-        "metrics_src_at": "2026-12-17T15:15:37.926949+00:00"
+        "metrics_src_at": "2026-12-17T15:47:14.116429+00:00"
       }
     }
   },
@@ -1461,9 +1461,9 @@
         "due": "2026-12-17T15:00:00.000Z",
         "sent_at": "2026-12-17T15:06:45.670Z",
         "link": "https://www.instagram.com/reel/DhDdFOkAze_/",
-        "metrics_at": "2026-12-17T15:15:37.926949+00:00",
+        "metrics_at": "2026-12-17T15:47:14.116429+00:00",
         "metrics": {},
-        "metrics_src_at": "2026-12-17T15:15:37.926949+00:00"
+        "metrics_src_at": "2026-12-17T15:47:14.116429+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1473,56 +1473,9 @@
         "due": "2026-12-17T15:00:00.000Z",
         "sent_at": "2026-12-17T15:02:38.356Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7720288530622188808",
-        "metrics_at": "2026-12-17T15:15:37.926949+00:00",
+        "metrics_at": "2026-12-17T15:47:14.116429+00:00",
         "metrics": {},
-        "metrics_src_at": "2026-12-17T15:15:37.926949+00:00"
-      }
-    }
-  },
-  "vod2961248677-26": {
-    "meta": {
-      "clip_id": "vod2961248677-26",
-      "clip_url": "https://www.twitch.tv/videos/2961248677?t=0h0m26s",
-      "streamer": "Gorgc",
-      "twitch": "https://twitch.tv/gorgc",
-      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2961248677-26.mp4",
-      "hook": "Горг не очікував такої сили вовків",
-      "caption": "Новий герой реально дивує в кожній битві. А як вам ці вовки у грі?",
-      "seo_line": "Gorgc Bex & Bogg дивовижний бій у лісі Dota 2",
-      "hashtags": [
-        "#dota2",
-        "#дота2",
-        "#gorgc",
-        "#дота2українською"
-      ],
-      "hero": "Bex & Bogg",
-      "hero_source": "hud",
-      "score": 8,
-      "what_happens": "Горг грає на новому герої Bex & Bogg, емоційно реагує на те, що вовки дають палкого і напад ворогів у лісі.",
-      "reason": "Емоційна реакція топового стримера на нового унікального героя створює чудовий динамічний ролик для TikTok.",
-      "window": [
-        34.5,
-        48.5
-      ],
-      "length_s": 16.5,
-      "cover_ms": 1500,
-      "model": "gemini-flash-lite-latest",
-      "created": "2026-12-17T15:46:57.447685+00:00"
-    },
-    "posts": {
-      "instagram": {
-        "via": "zernio",
-        "post_id": "6b2403f4ce7c9d4bc410d8f9",
-        "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-17T18:00:00.000Z"
-      },
-      "tiktok": {
-        "via": "zernio",
-        "post_id": "6b2403f509cb2668309b8d13",
-        "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-17T18:00:00.000Z"
+        "metrics_src_at": "2026-12-17T15:47:14.116429+00:00"
       }
     }
   }

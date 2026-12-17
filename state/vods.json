@@ -192,7 +192,7 @@
   "streamer": "Dendi",
   "scanned": 12133,
   "cut": [
-   5548,
+   5539,
    11175,
    12131
   ],
@@ -223,7 +223,13 @@
  },
  "2961248677": {
   "streamer": "Gorgc",
-  "scanned": 2570,
+  "scanned": 4364,
+  "cut": [],
+  "title": "Gorgc Team vs GPK team - Streamer tour delay 90s !team"
+ },
+ "2960314818": {
+  "streamer": "Gorgc",
+  "scanned": 22500,
   "cut": [
    61
   ],
