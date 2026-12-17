@@ -19,7 +19,7 @@ from twitch import load_dotenv  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(ROOT, ".env"))
 
-from buffer import POSTED, Buffer, publish  # noqa: E402
+from publisher import NAME as PUBLISHER, POSTED, publish, scheduled_counts  # noqa: E402
 from make_post import make_posts  # noqa: E402
 
 KYIV = timezone(timedelta(hours=2))
@@ -111,12 +111,14 @@ def need_new_video(auto):
     if done >= daily_max:
         print("Daily limit reached.")
         return False
+    key = "BUFFER_API_KEY" if PUBLISHER == "buffer" else "ZERNIO_API_KEY"
+    if auto and not os.environ.get(key):
+        print(f"{key} is not set: nothing can be published, skip making videos.")
+        return False
     if auto:
-        b = Buffer(os.environ.get("BUFFER_API_KEY"))
-        counts = {c["service"]: b.scheduled_count(c["id"]) for c in b.channels()
-                  if not c["isDisconnected"]}
-        print("queue:", counts)
-        if counts and min(counts.values()) >= target:
+        counts = scheduled_counts()
+        print(f"queue ({PUBLISHER}):", counts)
+        if len(counts) >= 2 and min(counts.values()) >= target:
             print("Queue is full enough, nothing to do.")
             return False
     return True

@@ -1,0 +1,6 @@
+{
+  "_comment": "Posting times, Kyiv time (UTC+2). zernio.py puts each new video into the next free slot per platform. Edit freely.",
+  "default": ["10:00", "13:30", "17:00", "20:00", "22:30"],
+  "tiktok": ["10:00", "13:30", "17:00", "20:00", "22:30"],
+  "instagram": ["10:00", "13:30", "17:00", "20:00", "22:30"]
+}

@@ -13,7 +13,7 @@ from twitch import load_dotenv  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(ROOT, ".env"))
 
-from buffer import publish  # noqa: E402
+from publisher import publish  # noqa: E402
 from make_post import make_posts  # noqa: E402
 
 

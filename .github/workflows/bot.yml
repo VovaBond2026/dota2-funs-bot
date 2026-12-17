@@ -22,6 +22,8 @@ jobs:
       TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      PUBLISHER: ${{ vars.PUBLISHER || 'zernio' }}
       AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH || '0' }}
       DAILY_MAX: ${{ vars.DAILY_MAX || '5' }}
       QUEUE_TARGET: ${{ vars.QUEUE_TARGET || '2' }}

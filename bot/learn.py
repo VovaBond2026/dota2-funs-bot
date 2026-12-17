@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(ROOT, ".env"))
 
 from ai import PLAYBOOK, generate_text  # noqa: E402
-from buffer import POSTED, Buffer  # noqa: E402
+from buffer import POSTED, Buffer  # noqa: E402  (Buffer: old posts / backup publisher)
 
 STATE = os.path.join(ROOT, "state")
 WEIGHTS = os.path.join(STATE, "streamer_weights.json")
@@ -81,11 +81,64 @@ def needs_read(p, now):
     return last is None or now - last > timedelta(hours=1)
 
 
-def refresh_metrics(posted, now, force=False):
-    b = Buffer(os.environ.get("BUFFER_API_KEY"))
+ZERNIO_EVERY_H = 3       # one batched metrics request for all Zernio posts this often
+
+# Zernio metric names -> the names the rest of learn.py (and old Buffer rows) use
+ZERNIO_MAP = {"views": "views", "likes": "reactions", "comments": "comments",
+              "shares": "shares", "saves": "saves", "reach": "reach",
+              "averageWatchTime": "averageTimeWatched", "totalWatchTime": "totalTimeWatched",
+              "completionRate": "completionRate", "engagementRate": "engagementRate"}
+
+
+def refresh_zernio(posted, now, force=False):
+    from zernio import Zernio, post_state
+    mine = [p for e in posted.values() for p in e["posts"].values() if p.get("via") == "zernio"]
+    if not mine:
+        return 0
+    z = Zernio(os.environ.get("ZERNIO_API_KEY"))
     changed = 0
+    # 1) posts whose time has come: pick up status, publish time and link (1 call each)
+    for p in mine:
+        if p.get("status") == "sent" or not (force or needs_read(p, now)):
+            continue
+        try:
+            st = post_state(z.get_post(p["post_id"]))
+        except RuntimeError as e:
+            print("  zernio status error:", str(e)[:160])
+            continue
+        p.update({k: v for k, v in st.items() if v})
+        p["metrics_at"] = now.isoformat()
+        changed += 1
+    # 2) metrics of every recent sent post in one request
+    live = [p for p in mine if p.get("status") == "sent" and p.get("sent_at")
+            and now - parse(p["sent_at"]) <= timedelta(days=TRACK_DAYS)]
+    last = max((parse(p["metrics_src_at"]) for p in live if p.get("metrics_src_at")), default=None)
+    if live and (force or last is None or now - last >= timedelta(hours=ZERNIO_EVERY_H)):
+        try:
+            got = z.post_metrics([p["post_id"] for p in live])
+        except RuntimeError as e:
+            print("  zernio metrics error:", str(e)[:160])
+            got = {}
+        for p in live:
+            m = got.get(p["post_id"])
+            if m is not None:
+                p["metrics"] = {ZERNIO_MAP.get(k, k): v for k, v in m.items() if v is not None}
+            p["metrics_src_at"] = now.isoformat()
+            changed += 1
+    return changed
+
+
+def refresh_metrics(posted, now, force=False):
+    changed = refresh_zernio(posted, now, force)
+    # Old Buffer posts: Buffer's free API allows only ~66 calls a day (2000 / 30 days),
+    # kept for publishing; read their metrics only when asked (BUFFER_METRICS=1).
+    if os.environ.get("BUFFER_METRICS") != "1" and os.environ.get("PUBLISHER") != "buffer":
+        return changed
+    b = Buffer(os.environ.get("BUFFER_API_KEY"))
     for entry in posted.values():
         for p in entry["posts"].values():
+            if p.get("via", "buffer") != "buffer":
+                continue
             sent = p.get("sent_at")
             if sent and now - parse(sent) > timedelta(days=TRACK_DAYS):
                 continue

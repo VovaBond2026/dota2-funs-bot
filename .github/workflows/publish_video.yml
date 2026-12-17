@@ -1,7 +1,7 @@
 name: publish a ready video
 
 # Manual: publish a finished video (attached to a GitHub Release) to Instagram + TikTok
-# through Buffer, e.g. the hand-made hero guides.
+# through Zernio (or Buffer), e.g. the hand-made hero guides.
 on:
   workflow_dispatch:
     inputs:
@@ -24,7 +24,7 @@ on:
       tags:
         description: "Hashtags separated by spaces (max 4 used)"
         required: false
-        default: "#dota2 #дота2"
+        default: "#dota2 #РґРѕС‚Р°2"
       now:
         description: "Publish now (otherwise add to the Buffer queue)"
         type: boolean
@@ -43,6 +43,8 @@ jobs:
     timeout-minutes: 15
     env:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+      PUBLISHER: ${{ vars.PUBLISHER || 'zernio' }}
       IG_TRIAL_REELS: ${{ vars.IG_TRIAL_REELS || '1' }}
       GH_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: "1"
@@ -56,7 +58,7 @@ jobs:
       - name: Download the video from the release
         run: gh release download "${{ inputs.tag }}" -p "${{ inputs.asset }}" -D out
 
-      - name: Publish through Buffer
+      - name: Publish (Zernio, or Buffer if PUBLISHER=buffer)
         env:
           IN_ID: ${{ inputs.id }}
           IN_SEO: ${{ inputs.seo }}
