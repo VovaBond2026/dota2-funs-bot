@@ -1578,5 +1578,40 @@
         "due": "2026-12-17T20:30:00.000Z"
       }
     }
+  },
+  "guide-bex-bogg-742a": {
+    "meta": {
+      "clip_id": "guide-bex-bogg-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "out/bex_guide.mp4",
+      "hook": "Bex & Bogg гайд Dota 2 патч 7.42a: таланти, збірки, саппорт і мід",
+      "caption": "Саппорт чи мід — на якій позиції граєш Bex & Bogg?",
+      "seo_line": "Bex & Bogg гайд Dota 2 патч 7.42a: таланти, збірки, саппорт і мід",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#bexandbogg",
+        "#гайддота2"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-17T18:35:54.122450+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b242b8f62d5da00022d7bde",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-17T18:35:59.948Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b242b92e4062b54fec1b421",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-17T18:36:02.430Z"
+      }
+    }
   }
 }
