@@ -1376,5 +1376,89 @@
         "metrics_at": "2026-12-16T12:31:09.893301+00:00"
       }
     }
+  },
+  "guide-abaddon-742a": {
+    "meta": {
+      "clip_id": "guide-abaddon-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/abaddon_guide.mp4",
+      "hook": "Абаддон гайд Dota 2 патч 7.42a: позиції 3 і 5, збірки",
+      "caption": "Трійка чи п'ятірка — на якій позиції граєш Абаддона?",
+      "seo_line": "Абаддон гайд Dota 2 патч 7.42a: позиції 3 і 5, збірки",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#abaddon",
+        "#абаддон"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-17T14:08:32.230121+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b23ece582aac3993adabae6",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-17T14:08:37.163Z",
+        "metrics_at": "2026-12-17T14:08:44.590652+00:00"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b23ecea46e73c61fb6b723d",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-17T14:08:42.202Z",
+        "metrics_at": "2026-12-17T14:08:44.590652+00:00"
+      }
+    }
+  },
+  "VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049": {
+    "meta": {
+      "clip_id": "VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049",
+      "clip_url": "https://www.twitch.tv/dendi/clip/VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049.mp4",
+      "hook": "Денді не витримав гри союзників",
+      "caption": "Dendi не стримав емоцій через гру своєї команди в пабліку. А як ви реагуєте на подібних тиммейтів?",
+      "seo_line": "Dendi на Puck жорстко горить з тиммейтів | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Puck",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Dendi жорстко згоряє на своїх союзників у пабліку після замісу.",
+      "reason": "Рідкісна та емоційна рейдж-реакція Dendi на гру союзників, яка чудово заходить у формат коротких відео.",
+      "window": [
+        19.5,
+        39.0
+      ],
+      "length_s": 22.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.6-flash",
+      "created": "2026-12-17T14:34:52.683097+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b23f30f9d63ea4a645cca65",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-17T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b23f31006f8d5c3b8b4b45b",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-17T15:00:00.000Z"
+      }
+    }
   }
 }
