@@ -34057,5 +34057,448 @@
       "language": "en",
       "score": 2.1
     }
+  },
+  "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стример qojqva перебуває на стадії драфту та вибору героїв у меню Dota 2.",
+    "reason": "У відео відсутній геймплей, яскраві моменти чи емоції, це лише стадія піку у меню гри.",
+    "best_start": 7.0,
+    "best_end": 22.0,
+    "peak_time": 10.0,
+    "hook": "Стадія драфту на стрімі qojqva",
+    "seo_line": "qojqva стадія драфту та вибору героїв Dota 2",
+    "caption": "Стадія піків на стрімі qojqva. Кого ви зазвичай баните першим у драфті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Черга ворогів обирати. Ваша черга обирати."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.44,
+        "end": 10.28,
+        "text": "Enemies turn to pick. Your turn to pick.",
+        "words": [
+          {
+            "start": 7.44,
+            "end": 8.24,
+            "word": "Enemies"
+          },
+          {
+            "start": 8.24,
+            "end": 8.54,
+            "word": "turn"
+          },
+          {
+            "start": 8.54,
+            "end": 8.86,
+            "word": "to"
+          },
+          {
+            "start": 8.86,
+            "end": 9.06,
+            "word": "pick."
+          },
+          {
+            "start": 9.24,
+            "end": 9.38,
+            "word": "Your"
+          },
+          {
+            "start": 9.38,
+            "end": 9.78,
+            "word": "turn"
+          },
+          {
+            "start": 9.78,
+            "end": 10.08,
+            "word": "to"
+          },
+          {
+            "start": 10.08,
+            "end": 10.28,
+            "word": "pick."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "BACK FROM FLORIDA; PUBS ALL DAY LIL RUSTY !YOUTUBE !IG",
+      "views": 122,
+      "duration": 30,
+      "created_at": "2026-12-16T14:01:51Z",
+      "url": "https://www.twitch.tv/qojqva/clip/InnocentHeadstrongRadicchioOSfrog-XanCSh3Ujv9IXTjn",
+      "language": "en",
+      "score": 2.09
+    }
+  },
+  "BoredLightLampDuDudu-3D_uF5JRFlVV7GYy": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Timbersaw",
+    "hero_source": "hud",
+    "what_happens": "Денді іронічно скаржиться на програну гру та жартує про власне его.",
+    "reason": "Звичайний фрагмент з роздумами стримера без яскравого геймплейного моменту, вбивства чи кумедного фейлу.",
+    "best_start": 12.0,
+    "best_end": 24.0,
+    "peak_time": 18.0,
+    "hook": "Денді визнає свою помилку",
+    "seo_line": "Dendi Timbersaw скаржиться на програну гру в Dota 2",
+    "caption": "Денді іронізує над програним матчем і визнає, що его заважає визнати поразку. А ви вмієте вчасно здаватися?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#timbersaw",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Як вам ця гра, хлопці? Від 1 до 10."
+      },
+      {
+        "i": 1,
+        "text": "Манкі Кінг — один із найактивніших кері в грі, із міцними станами, який може прилетіти будь-коли, а Тімберсоу з третьої лінії..."
+      },
+      {
+        "i": 2,
+        "text": "Сюрприз!"
+      },
+      {
+        "i": 3,
+        "text": "Сюрприз!"
+      },
+      {
+        "i": 4,
+        "text": "Вибачте, хлопці, я знову скаржуся. Моє его не дає мені побачити, що це програна гра, моя провина."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.24,
+        "text": "How do you like this game guys from 1 to 10?",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.52,
+            "word": "How"
+          },
+          {
+            "start": 0.52,
+            "end": 0.64,
+            "word": "do"
+          },
+          {
+            "start": 0.64,
+            "end": 0.74,
+            "word": "you"
+          },
+          {
+            "start": 0.74,
+            "end": 0.92,
+            "word": "like"
+          },
+          {
+            "start": 0.92,
+            "end": 1.08,
+            "word": "this"
+          },
+          {
+            "start": 1.08,
+            "end": 1.24,
+            "word": "game"
+          },
+          {
+            "start": 1.24,
+            "end": 1.56,
+            "word": "guys"
+          },
+          {
+            "start": 1.56,
+            "end": 2.54,
+            "word": "from"
+          },
+          {
+            "start": 2.54,
+            "end": 2.8,
+            "word": "1"
+          },
+          {
+            "start": 2.8,
+            "end": 2.96,
+            "word": "to"
+          },
+          {
+            "start": 2.96,
+            "end": 3.24,
+            "word": "10?"
+          }
+        ]
+      },
+      {
+        "start": 4.04,
+        "end": 10.96,
+        "text": "Monkey King one of the most active carry in the game beefy stuns we can TP anytime timbersaw from 3 lane",
+        "words": [
+          {
+            "start": 4.04,
+            "end": 4.4,
+            "word": "Monkey"
+          },
+          {
+            "start": 4.4,
+            "end": 4.82,
+            "word": "King"
+          },
+          {
+            "start": 4.82,
+            "end": 5.48,
+            "word": "one"
+          },
+          {
+            "start": 5.48,
+            "end": 5.64,
+            "word": "of"
+          },
+          {
+            "start": 5.64,
+            "end": 5.76,
+            "word": "the"
+          },
+          {
+            "start": 5.76,
+            "end": 5.98,
+            "word": "most"
+          },
+          {
+            "start": 5.98,
+            "end": 6.46,
+            "word": "active"
+          },
+          {
+            "start": 6.46,
+            "end": 6.88,
+            "word": "carry"
+          },
+          {
+            "start": 6.88,
+            "end": 7.14,
+            "word": "in"
+          },
+          {
+            "start": 7.14,
+            "end": 7.26,
+            "word": "the"
+          },
+          {
+            "start": 7.26,
+            "end": 7.54,
+            "word": "game"
+          },
+          {
+            "start": 7.54,
+            "end": 7.92,
+            "word": "beefy"
+          },
+          {
+            "start": 7.92,
+            "end": 8.34,
+            "word": "stuns"
+          },
+          {
+            "start": 8.34,
+            "end": 8.44,
+            "word": "we"
+          },
+          {
+            "start": 8.44,
+            "end": 8.58,
+            "word": "can"
+          },
+          {
+            "start": 8.58,
+            "end": 8.82,
+            "word": "TP"
+          },
+          {
+            "start": 8.82,
+            "end": 9.44,
+            "word": "anytime"
+          },
+          {
+            "start": 9.44,
+            "end": 10.3,
+            "word": "timbersaw"
+          },
+          {
+            "start": 10.3,
+            "end": 10.54,
+            "word": "from"
+          },
+          {
+            "start": 10.54,
+            "end": 10.76,
+            "word": "3"
+          },
+          {
+            "start": 10.76,
+            "end": 10.96,
+            "word": "lane"
+          }
+        ]
+      },
+      {
+        "start": 12.04,
+        "end": 12.64,
+        "text": "Surprise",
+        "words": [
+          {
+            "start": 12.04,
+            "end": 12.64,
+            "word": "Surprise"
+          }
+        ]
+      },
+      {
+        "start": 14.38,
+        "end": 14.98,
+        "text": "Surprise",
+        "words": [
+          {
+            "start": 14.38,
+            "end": 14.98,
+            "word": "Surprise"
+          }
+        ]
+      },
+      {
+        "start": 16.6,
+        "end": 23.52,
+        "text": "Sorry guys. I'm complaining again. My ego is not letting me see that it's lose game my bad",
+        "words": [
+          {
+            "start": 16.6,
+            "end": 17.2,
+            "word": "Sorry"
+          },
+          {
+            "start": 17.2,
+            "end": 17.54,
+            "word": "guys."
+          },
+          {
+            "start": 17.66,
+            "end": 17.9,
+            "word": "I'm"
+          },
+          {
+            "start": 17.9,
+            "end": 18.42,
+            "word": "complaining"
+          },
+          {
+            "start": 18.42,
+            "end": 18.96,
+            "word": "again."
+          },
+          {
+            "start": 19.38,
+            "end": 19.68,
+            "word": "My"
+          },
+          {
+            "start": 19.68,
+            "end": 20.0,
+            "word": "ego"
+          },
+          {
+            "start": 20.0,
+            "end": 20.18,
+            "word": "is"
+          },
+          {
+            "start": 20.18,
+            "end": 20.34,
+            "word": "not"
+          },
+          {
+            "start": 20.34,
+            "end": 20.66,
+            "word": "letting"
+          },
+          {
+            "start": 20.66,
+            "end": 20.82,
+            "word": "me"
+          },
+          {
+            "start": 20.82,
+            "end": 21.12,
+            "word": "see"
+          },
+          {
+            "start": 21.12,
+            "end": 21.34,
+            "word": "that"
+          },
+          {
+            "start": 21.34,
+            "end": 21.74,
+            "word": "it's"
+          },
+          {
+            "start": 21.74,
+            "end": 22.14,
+            "word": "lose"
+          },
+          {
+            "start": 22.14,
+            "end": 22.5,
+            "word": "game"
+          },
+          {
+            "start": 22.5,
+            "end": 23.1,
+            "word": "my"
+          },
+          {
+            "start": 23.1,
+            "end": 23.52,
+            "word": "bad"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "BoredLightLampDuDudu-3D_uF5JRFlVV7GYy",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-17",
+      "title": "menino ta puto",
+      "views": 6,
+      "duration": 24.7,
+      "created_at": "2026-12-17T14:14:00Z",
+      "url": "https://www.twitch.tv/dendi/clip/BoredLightLampDuDudu-3D_uF5JRFlVV7GYy",
+      "language": "en",
+      "score": 0.55
+    }
   }
 }
