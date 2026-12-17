@@ -9333,8 +9333,198 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "00oeTdtpCgc": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=00oeTdtpCgc",
+   "channel": "Dendi (official)",
+   "title": "Any questions",
+   "published": "2026-12-12T10:05:48+00:00",
+   "views": 1823,
+   "ratio": 0.06,
+   "analysed_at": "2026-12-17T00:34:49+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 22,
+   "content_type": "pro outplay / meme edit",
+   "first_2s_visual": "Webcam of Dendi at top; Dota 2 gameplay showing Witch Doctor positioning near bottom jungle.",
+   "first_2s_audio": "Dendi speaking Russian with game audio effects in background.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Dendi speaks on webcam while preparing hero movement."
+    },
+    {
+     "t": 4,
+     "what": "Teamfight initiates near Radiant mid lane."
+    },
+    {
+     "t": 7,
+     "what": "Triple kill announcement pops up during chaotic fight."
+    },
+    {
+     "t": 13,
+     "what": "Dendi reacts verbally to the play."
+    },
+    {
+     "t": 18,
+     "what": "Dancing troll face meme edit overlays the gameplay."
+    },
+    {
+     "t": 22,
+     "what": "Clip cuts out."
+    }
+   ],
+   "payoff_at_s": 7,
+   "ending": "Abrupt cut following the meme overlay",
+   "loops": false,
+   "layout": "Vertical split format: webcam on top, gameplay on bottom.",
+   "editing": "Top/bottom split format with English translation subtitles and a late meme overlay.",
+   "subtitles": "English text captions placed in lower left over game chat.",
+   "sound": "Streamer voice, in-game audio, and added meme sound effect at the end.",
+   "emotion": "Amusement",
+   "context_needed": true,
+   "title_analysis": "Generic phrase offering low visual curiosity or context.",
+   "why": "The clip flopped because of high visual clutter in the teamfight, a vague title, and an abrupt meme overlay that distracted from the gameplay payoff.",
+   "copy_for_us": "Avoid full-screen meme graphics that block the final visual payoff of a play.",
+   "replicable": 3,
+   "heroes": [
+    "Witch Doctor",
+    "Magnus",
+    "Kunkka",
+    "Rubick"
+   ],
+   "language": "Russian, English",
+   "who": "Dendi"
+  },
+  "e4FXRs4HMfw": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=e4FXRs4HMfw",
+   "channel": "Mr. ABC Dota 2",
+   "title": "This New Hero Counters TA HARD #dota2 #shorts",
+   "published": "2026-12-13T06:00:34+00:00",
+   "views": 34823,
+   "ratio": 3.86,
+   "analysed_at": "2026-12-17T00:35:31+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 24,
+   "content_type": "hero counter showcase",
+   "first_2s_visual": "Hoodwink traps Templar Assassin with Bushwhack near the bottom tower.",
+   "first_2s_audio": "In-game attack sounds combined with a dramatic choir sound effect.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Hoodwink traps Templar Assassin under tower using Bushwhack."
+    },
+    {
+     "t": 7,
+     "what": "Hoodwink channels Sharpshooter as dramatic choir audio swells."
+    },
+    {
+     "t": 10,
+     "what": "Sharpshooter fires, killing Templar Assassin for a killing spree."
+    },
+    {
+     "t": 12,
+     "what": "Second clip begins: Hoodwink finds Templar Assassin near the river."
+    },
+    {
+     "t": 15,
+     "what": "Hoodwink catches TA with Bushwhack again."
+    },
+    {
+     "t": 20,
+     "what": "Hoodwink channels Sharpshooter with dramatic sound effect building up."
+    },
+    {
+     "t": 23,
+     "what": "Sharpshooter blasts TA, securing another kill and Godlike streak."
+    }
+   ],
+   "payoff_at_s": 10,
+   "ending": "Cuts right after the second Sharpshooter kill.",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the hero action with top and bottom channel branding bars.",
+   "editing": "Clean cut between two kill clips with added dramatic choir audio effect during ult channels.",
+   "subtitles": "none",
+   "sound": "In-game combat audio, announcer lines, and added operatic choir sound effect during ultimate channel.",
+   "emotion": "satisfaction",
+   "context_needed": true,
+   "title_analysis": "Uses curiosity and educational framing by claiming a new hard counter to Templar Assassin.",
+   "why": "The video delivers clear gameplay satisfaction showing Hoodwink completely lock down and burst Templar Assassin twice. The added dramatic choir sound effect during the ultimate channel creates tension that resolves at 10s and 23s.",
+   "copy_for_us": "Add dramatic tension audio effects whenever a streamer channels a massive ultimate (like Hoodwink, SF, or Enigma) to build anticipation before the kill.",
+   "replicable": 4,
+   "heroes": [
+    "Hoodwink",
+    "Templar Assassin"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "F5EHpz3vG_k": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=F5EHpz3vG_k",
+   "channel": "Pirate (dota shorts)",
+   "title": "BRO GOT SO HUMBLED IT'S INSANE 🫵😂 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-13T21:23:47+00:00",
+   "views": 22613,
+   "ratio": 3.68,
+   "analysed_at": "2026-12-17T00:37:08+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 51,
+   "content_type": "outplay",
+   "first_2s_visual": "Dota 2 teamfight happening near Radiant base with hero health bars and spell effects active",
+   "first_2s_audio": "In-game combat sound effects and spell audio",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Teamfight breaks out near Radiant base."
+    },
+    {
+     "t": 12,
+     "what": "Enemy Magnus pauses the game in the middle of combat."
+    },
+    {
+     "t": 14,
+     "what": "Camera zooms in on the paused screen showing toxic chat flaming 'WHAT ARE YOU DOUING IDIOTR'."
+    },
+    {
+     "t": 20,
+     "what": "Game unpauses and teamfight continues."
+    },
+    {
+     "t": 31,
+     "what": "The fight turns around into a double kill and monster kill streak."
+    },
+    {
+     "t": 47,
+     "what": "Cut to Ancient exploding with chat BM 'ez mag'."
+    }
+   ],
+   "payoff_at_s": 31,
+   "ending": "Cuts right as the Ancient explodes and victory chat appears.",
+   "loops": false,
+   "layout": "9:16 vertical crop with mid-video zoom on in-game chat box during pause",
+   "editing": "Extreme zoom-in on in-game chat during pause, screen shake/countdown overlay, fast transition to throne destruction",
+   "subtitles": "None (uses in-game chat text)",
+   "sound": "Game sounds, combat audio, pause/unpause chimes",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "Employs clickbait and curiosity by claiming a toxic player was humbled, enticing viewers to watch the full fight outcome.",
+   "why": "The clip hooks viewers around second 14 when an enemy player pauses to flame in all-chat ('WHAT ARE YOU DOUING IDIOTR'). This creates immediate emotional investment as viewers want to see the flamer lose. The subsequent turn-around and victory deliver a satisfying schadenfreude payoff.",
+   "copy_for_us": "Zoom in on toxic or funny all-chat messages during game pauses to build drama and viewer attachment before the play payoff.",
+   "replicable": 4,
+   "heroes": [
+    "Primal Beast",
+    "Magnus",
+    "Abaddon"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
- "synth_at": "2026-12-16T03:31:26+00:00",
- "synth_count": 18
+ "synth_at": "2026-12-17T00:34:02+00:00",
+ "synth_count": 20
 }
