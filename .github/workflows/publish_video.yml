@@ -29,6 +29,9 @@ on:
         description: "Publish now (otherwise add to the Buffer queue)"
         type: boolean
         default: true
+      due:
+        description: "Publish at this UTC time, e.g. 2026-12-19T11:00:00Z (needs now = false; empty = next free slot)"
+        required: false
 
 permissions:
   contents: write
@@ -69,10 +72,11 @@ jobs:
           IN_CAPTION: ${{ inputs.caption }}
           IN_TAGS: ${{ inputs.tags }}
           IN_ASSET: ${{ inputs.asset }}
+          IN_DUE: ${{ inputs.due }}
         run: |
           python bot/publish_file.py --video "out/$IN_ASSET" --id "$IN_ID" \
             --seo "$IN_SEO" --caption "$IN_CAPTION" --tags "$IN_TAGS" \
-            ${{ inputs.now && '--now' || '' }}
+            ${{ inputs.now && '--now' || '' }} ${IN_DUE:+--due "$IN_DUE"}
 
       - name: Save bot memory
         if: always()
