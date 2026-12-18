@@ -11989,6 +11989,174 @@
    ],
    "language": "English",
    "who": "Gorgc"
+  },
+  "QD2P2vXvsGo": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=QD2P2vXvsGo",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Who let this Venge cook so hard? #shorts #dota2",
+   "published": "2026-12-12T22:30:05+00:00",
+   "views": 1998,
+   "ratio": 0.23,
+   "analysed_at": "2026-12-18T00:32:16+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 15.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Dota 2 gameplay near the radiant base showing Vengeful Spirit attacking an enemy near barracks, with channel branding 'ABC GAMING' at the top and bottom.",
+   "first_2s_audio": "In-game sounds of attacks and announcer saying 'Radiant's middle barracks just fell'.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Vengeful Spirit attacks near the middle barracks."
+    },
+    {
+     "t": 3.0,
+     "what": "Enemies engage near the shrine."
+    },
+    {
+     "t": 7.0,
+     "what": "Teamfight erupts with spells flying."
+    },
+    {
+     "t": 10.0,
+     "what": "Announcer calls double kill and triple kill."
+    },
+    {
+     "t": 13.0,
+     "what": "Fight concludes near the tier 4 towers."
+    }
+   ],
+   "payoff_at_s": 10.0,
+   "ending": "fades out as the fight wraps up.",
+   "loops": false,
+   "layout": "9:16 vertical crop of standard Dota 2 game interface with added green branded header and footer bars.",
+   "editing": "standard gameplay recording with no zoom-ins, fast cuts, or meme sound effects.",
+   "subtitles": "none",
+   "sound": "original in-game sounds and announcer voice, no added music or streamer reaction.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "uses a question and internet slang ('who let him cook') to drive curiosity and engagement",
+   "why": "The video flopped because it lacks any hook text in the first 2 seconds, features no recognizable streamer facecam or voice, and relies on generic gameplay footage without strong framing or immediate visual payoff. Viewers scrolling shorts swipe away instantly when greeted by cluttered gameplay without context.",
+   "copy_for_us": "Always add big bold hook text in the first second and feature streamer facecams with audio reactions instead of silent gameplay clips.",
+   "replicable": 2,
+   "heroes": [
+    "Vengeful Spirit"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "qc_M05xmR3k": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=qc_M05xmR3k",
+   "channel": "Pirate (dota shorts)",
+   "title": "Dota 2 Illusions can sell items (again) 🫤 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-16T09:19:07+00:00",
+   "views": 92475,
+   "ratio": 13.04,
+   "analysed_at": "2026-12-18T00:33:20+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 15.6,
+   "content_type": "bug",
+   "first_2s_visual": "Terrorblade on the radiant base area near the fountain, summoning illusions while gold counter on screen rapidly changes with big numbers.",
+   "first_2s_audio": "game sound effects of spell casting and a voice saying 'in the bag'",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Terrorblade casting spells near fountain with gold numbers popping up."
+    },
+    {
+     "t": 4.0,
+     "what": "Gold numbers increase drastically into thousands on screen."
+    },
+    {
+     "t": 7.0,
+     "what": "Transition to a fight in the dire jungle."
+    },
+    {
+     "t": 11.0,
+     "what": "Terrorblade fighting enemy heroes with illusion army."
+    }
+   ],
+   "payoff_at_s": 6.0,
+   "ending": "fades out after the teamfight action continues",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on game action",
+   "editing": "fast gameplay clips stitched together with sound effects and on-screen gold counter popups",
+   "subtitles": "none",
+   "sound": "original in-game audio and announcer voice lines",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and bug highlight mentioning illusions selling items",
+   "why": "The video took off because it immediately shows an insane game bug involving massive gold generation within the first 3 seconds, triggering immediate curiosity and high retention. Viewers stay to see how such an impossible amount of gold is utilized in the subsequent teamfight.",
+   "copy_for_us": "Always feature extreme gold jumps or game-breaking bugs in the first 2 seconds to instantly hook viewers before showing the full clip.",
+   "replicable": 4,
+   "heroes": [
+    "Terrorblade"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "EFtqKSdzjEo": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=EFtqKSdzjEo",
+   "channel": "Dota ClipStorm",
+   "title": "ATF Was Asked \"If You Were Gorgc\"… 😂 #dota2 #shorts",
+   "published": "2026-12-12T15:00:32+00:00",
+   "views": 71777,
+   "ratio": 5.28,
+   "analysed_at": "2026-12-18T00:34:25+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 32,
+   "content_type": "streamer reaction",
+   "first_2s_visual": "Split-screen video showing an interviewer with suspenders in the bottom half and a streamer wearing a headset in the top half against a white wall.",
+   "first_2s_audio": "Interviewer speaking: 'If you were... if you were a streamer...'",
+   "hook_text": "ATF WAS ASKED: \"IF YOU WERE GORGC...\"",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Interviewer introduces the hypothetical question about Gorgc."
+    },
+    {
+     "t": 14,
+     "what": "Streamer laughs and starts responding to Gorgc's hero pool."
+    },
+    {
+     "t": 16,
+     "what": "Graphic appears showing ATF's top 3 offlaners (Brewmaster, Enigma, Magnus) alongside other heroes."
+    },
+    {
+     "t": 18,
+     "what": "Streamer leans back, puts hands behind head, and analyzes the heroes."
+    },
+    {
+     "t": 31,
+     "what": "Streamer concludes his take on the hero pool."
+    }
+   ],
+   "payoff_at_s": 16,
+   "ending": "cuts right after the streamer finishes his explanation",
+   "loops": false,
+   "layout": "9:16 vertical crop with split screen; interviewer at the bottom with hook text overlay, streamer at the top, and hero icons appearing in the middle.",
+   "editing": "split screen layout, text overlays for the hook, hero graphic insert with title 'ATF'S TOP 3 OFFLANERS'",
+   "subtitles": "white uppercase captions with yellow highlights for key words, positioned near the bottom of each speaker's frame",
+   "sound": "clean speech audio from both the interviewer and the streamer, slight room echo",
+   "emotion": "amusement and analytical curiosity",
+   "context_needed": false,
+   "title_analysis": "curiosity and name dropping of known Dota personalities (ATF and Gorgc)",
+   "why": "The video performs well because it creates an immediate bridge between an interview question involving a popular community figure (Gorgc) and a top pro player's (ATF) live reaction, keeping the viewer engaged with a clear visual graphic of the heroes being discussed right at the payoff mark.",
+   "copy_for_us": "Always include a clear hero icon graphic or list on screen when pro players discuss hero tier lists to retain viewer attention.",
+   "replicable": 5,
+   "heroes": [
+    "Brewmaster",
+    "Enigma",
+    "Magnus",
+    "Bristleback",
+    "Mars"
+   ],
+   "language": "English",
+   "who": "ATF"
   }
  },
  "synth_at": "2026-12-17T21:02:29+00:00",
