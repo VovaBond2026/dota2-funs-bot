@@ -39658,5 +39658,171 @@
       "language": "uk",
       "score": 0.09
     }
+  },
+  "GiftedGlamorousPieFeelsBadMan-2xrRImzayt7u8ly7": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Ghostik додає друга у лобі в меню Dota 2.",
+    "reason": "Це просто меню та додавання друга, немає жодного геймплею, бійок чи емоційних моментів, абсолютно не цікаво для шортсів.",
+    "best_start": 0.0,
+    "best_end": 8.0,
+    "peak_time": 3.5,
+    "hook": "Ghostik додає друга в лобі",
+    "seo_line": "Ghostik меню лобі Dota 2",
+    "caption": "Хто б міг подумати, що додавання в друзі може бути таким цікавим? А як ви збираєте стак?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#ghostik",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Драгоман, ну наспамав, Драгоман."
+      },
+      {
+        "i": 1,
+        "text": "Ансап, Ансап Аберем чи ні?"
+      },
+      {
+        "i": 2,
+        "text": "Сідаю, гільда, макафон. Ладно, за те ж занікни, я візьму."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.69,
+        "end": 2.59,
+        "text": "Драгоман, ну наспамав, Драгоман.",
+        "words": [
+          {
+            "start": 0.69,
+            "end": 1.53,
+            "word": "Драгоман,"
+          },
+          {
+            "start": 1.61,
+            "end": 1.69,
+            "word": "ну"
+          },
+          {
+            "start": 1.69,
+            "end": 2.09,
+            "word": "наспамав,"
+          },
+          {
+            "start": 2.13,
+            "end": 2.59,
+            "word": "Драгоман."
+          }
+        ]
+      },
+      {
+        "start": 3.45,
+        "end": 5.07,
+        "text": "Ансап, Ансап Аберем чи ні?",
+        "words": [
+          {
+            "start": 3.45,
+            "end": 3.91,
+            "word": "Ансап,"
+          },
+          {
+            "start": 3.91,
+            "end": 4.37,
+            "word": "Ансап"
+          },
+          {
+            "start": 4.37,
+            "end": 4.71,
+            "word": "Аберем"
+          },
+          {
+            "start": 4.71,
+            "end": 4.89,
+            "word": "чи"
+          },
+          {
+            "start": 4.89,
+            "end": 5.07,
+            "word": "ні?"
+          }
+        ]
+      },
+      {
+        "start": 6.45,
+        "end": 9.59,
+        "text": "Сідаю, гільда, макафон. Ладно, за те ж занікни, я візьму.",
+        "words": [
+          {
+            "start": 6.45,
+            "end": 6.91,
+            "word": "Сідаю,"
+          },
+          {
+            "start": 6.99,
+            "end": 7.25,
+            "word": "гільда,"
+          },
+          {
+            "start": 7.35,
+            "end": 7.81,
+            "word": "макафон."
+          },
+          {
+            "start": 8.05,
+            "end": 8.25,
+            "word": "Ладно,"
+          },
+          {
+            "start": 8.37,
+            "end": 8.47,
+            "word": "за"
+          },
+          {
+            "start": 8.47,
+            "end": 8.57,
+            "word": "те"
+          },
+          {
+            "start": 8.57,
+            "end": 8.67,
+            "word": "ж"
+          },
+          {
+            "start": 8.67,
+            "end": 9.11,
+            "word": "занікни,"
+          },
+          {
+            "start": 9.15,
+            "end": 9.29,
+            "word": "я"
+          },
+          {
+            "start": 9.29,
+            "end": 9.59,
+            "word": "візьму."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GiftedGlamorousPieFeelsBadMan-2xrRImzayt7u8ly7",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "last stream 2026-12-11",
+      "title": "Макафон",
+      "views": 30,
+      "duration": 11.1,
+      "created_at": "2026-12-11T17:31:16Z",
+      "url": "https://www.twitch.tv/ghostik/clip/GiftedGlamorousPieFeelsBadMan-2xrRImzayt7u8ly7",
+      "language": "uk",
+      "score": 0.06
+    }
   }
 }

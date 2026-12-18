@@ -11808,6 +11808,187 @@
    ],
    "language": "English",
    "who": "Gorgc, Ammar, Malr1ne"
+  },
+  "G-R1liiycWg": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=G-R1liiycWg",
+   "channel": "Dota Labyrinth",
+   "title": "When Topson Literally Got Deleted from Dota 2 in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-13T17:29:37+00:00",
+   "views": 330,
+   "ratio": 0.04,
+   "analysed_at": "2026-12-18T00:02:58+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 17.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson in facecam at top; game view showing Juggernaut near a tower fighting a Slark.",
+   "first_2s_audio": "Dota 2 in-game fighting sounds and attack effects.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Topson plays Juggernaut, getting attacked near the radiant shrine."
+    },
+    {
+     "t": 4.0,
+     "what": "Slark and other heroes initiate on Juggernaut with heavy abilities."
+    },
+    {
+     "t": 7.0,
+     "what": "Ad banner popup for a lootbox website covers the gameplay."
+    },
+    {
+     "t": 11.0,
+     "what": "Juggernaut gets killed instantly (deleted)."
+    },
+    {
+     "t": 14.0,
+     "what": "Camera pans away while Topson reacts deadpan in webcam."
+    }
+   ],
+   "payoff_at_s": 11.0,
+   "ending": "cut right after the death and camera pan",
+   "loops": false,
+   "layout": "9:16 crop with Topson facecam in a red bordered box at the top, gameplay below.",
+   "editing": "standard cuts, game sound, annoying mid-roll ad overlay blocking vision around second 7-11, sound effects like high punch.",
+   "subtitles": "none",
+   "sound": "game sounds, no Ukrainian voiceover, original streamer audio",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "name drop of Topson and curiosity/hyperbole 'Literally Got Deleted'",
+   "why": "It flopped because a massive sponsored ad banner blocks the screen precisely during the most important part of the clip (the kill/payoff), completely ruining the viewer experience and breaking retention.",
+   "copy_for_us": "Never place sponsored ad overlays or graphics over the core gameplay action, especially during the main payoff moment.",
+   "replicable": 5,
+   "heroes": [
+    "Juggernaut",
+    "Slark"
+   ],
+   "language": "English",
+   "who": "Topson"
+  },
+  "oDbq0cB0cyE": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=oDbq0cB0cyE",
+   "channel": "Pirate (dota shorts)",
+   "title": "We got Major Bug for every Major Patch xd 🥴 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-16T08:58:45+00:00",
+   "views": 245129,
+   "ratio": 34.57,
+   "analysed_at": "2026-12-18T00:04:05+00:00",
+   "model": "gemini-flash-lite-latest",
+   "duration_s": 17.5,
+   "content_type": "bug",
+   "first_2s_visual": "Game starting in the fountain area, Naga Siren and other heroes standing with a rising gold counter in the center of the screen.",
+   "first_2s_audio": "Voiceover says 'Was decided...' with dramatic background music.",
+   "hook_text": "Was decided...",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Heroes in base, gold counter starts rapidly ticking up from 135 gold."
+    },
+    {
+     "t": 3,
+     "what": "Gold counter accelerates, reaching 1750 gold."
+    },
+    {
+     "t": 7,
+     "what": "Gold counter climbs past 2325 and surges into tens of thousands."
+    },
+    {
+     "t": 10,
+     "what": "Cut to gameplay in the jungle, Naga Siren farming creeps with massive net worth."
+    },
+    {
+     "t": 13,
+     "what": "Teamfight breaks out in the dire jungle, spells flying."
+    },
+    {
+     "t": 15,
+     "what": "Announcer says 'got a double kill!' as Naga secures kills."
+    },
+    {
+     "t": 17,
+     "what": "Video cuts abruptly right after the double kill."
+    }
+   ],
+   "payoff_at_s": 10,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 crop, top-down Dota 2 spectator perspective with prominent gold counter overlay in the center.",
+   "editing": "Rapid number counter animation in the beginning, fast cut at 10s to jungle action, in-game sound effects and announcer voice.",
+   "subtitles": "none",
+   "sound": "Dramatic introductory music, gold ticking sound effect, game caster announcing double kill, standard Dota 2 sound effects.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and humor pointing out game bugs after a major patch",
+   "why": "The video hooks viewers instantly with the bizarre, rapidly escalating gold counter in the first 2 seconds, which creates intense curiosity. The payoff at 10 seconds shows the absurd result of this bug in a real match, satisfying the viewer's curiosity without requiring deep knowledge of professional players.",
+   "copy_for_us": "Use centralized on-screen counters or visual anomalies in the first 2 seconds to immediately hook viewers before showing the match footage.",
+   "replicable": 4,
+   "heroes": [
+    "Naga Siren"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "BfsPT_DpbS0": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=BfsPT_DpbS0",
+   "channel": "Dota ClipStorm",
+   "title": "Did Wisper just sunstrike the rax? 😂",
+   "published": "2026-12-14T09:45:36+00:00",
+   "views": 74036,
+   "ratio": 5.45,
+   "analysed_at": "2026-12-18T00:05:11+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 40.5,
+   "content_type": "funny voice line",
+   "first_2s_visual": "Gorgc in facecam at the top, Dota 2 gameplay at the bottom with big white hook text saying WISPER SUN STRIKED THE RAX?!",
+   "first_2s_audio": "Gorgc shouting 'Bro, this Megas! Watson, wake up!'",
+   "hook_text": "WISPER SUN STRIKED THE RAX?!",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Gorgc shouting in facecam while gameplay shows mega creeps attacking barracks."
+    },
+    {
+     "t": 6.5,
+     "what": "Minimap ping spam and chaotic teamfight around barracks."
+    },
+    {
+     "t": 17.5,
+     "what": "Super siege creep attacking rax while Invoker Sunstrike lands on it."
+    },
+    {
+     "t": 25.0,
+     "what": "Gorgc laughing hysterically at the absurd play."
+    },
+    {
+     "t": 32.0,
+     "what": "Cut to webcam of Malr1ne laughing in player booth."
+    },
+    {
+     "t": 37.0,
+     "what": "End game stats and scoreboard summary."
+    }
+   ],
+   "payoff_at_s": 25.5,
+   "ending": "cut right after showing the post-game scoreboard and Gorgc reacting",
+   "loops": false,
+   "layout": "9:16 crop, Gorgc facecam in the upper third, Dota 2 gameplay filling the lower two thirds",
+   "editing": "frequent cuts between Gorgc reacting, gameplay action, and pro player webcam, dynamic zooms on the creeps and sunstrike, word-by-word yellow subtitles, sound effects",
+   "subtitles": "word-by-word centered yellow captions with black outline",
+   "sound": "loud streamer voice commentary, game casting audio, in-game sound effects, laughter",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "creates instant curiosity and disbelief with a question about a pro player doing something absurd",
+   "why": "The video performs well because the hook is instantly clear and absurd (Invoker Sunstriking his own barracks), leading to an immediate comedic payoff at 25s with genuine pro player laughter caught on camera. It doesn't require deep Dota knowledge to find it funny.",
+   "copy_for_us": "Always include facecam reactions of pro players laughing at their own mistakes when cutting clips into Ukrainian shorts.",
+   "replicable": 5,
+   "heroes": [
+    "Invoker"
+   ],
+   "language": "English",
+   "who": "Gorgc"
   }
  },
  "synth_at": "2026-12-17T21:02:29+00:00",
