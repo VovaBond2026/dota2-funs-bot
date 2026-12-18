@@ -1416,7 +1416,7 @@
           "averageTimeWatched": 18029,
           "totalTimeWatched": 2019278
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1439,7 +1439,7 @@
           "totalTimeWatched": 6806000,
           "completionRate": 0.0167
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1494,7 +1494,7 @@
           "averageTimeWatched": 14191,
           "totalTimeWatched": 1632028
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1517,7 +1517,7 @@
           "totalTimeWatched": 336182000,
           "completionRate": 0.3793
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1572,7 +1572,7 @@
           "averageTimeWatched": 10464,
           "totalTimeWatched": 1391763
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1595,7 +1595,7 @@
           "totalTimeWatched": 5976000,
           "completionRate": 0.3612
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1650,7 +1650,7 @@
           "averageTimeWatched": 9450,
           "totalTimeWatched": 1115133
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1673,7 +1673,7 @@
           "totalTimeWatched": 7425000,
           "completionRate": 0.3673
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1716,7 +1716,7 @@
           "averageTimeWatched": 10765,
           "totalTimeWatched": 1194980
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1739,7 +1739,7 @@
           "totalTimeWatched": 3111000,
           "completionRate": 0.0037
         },
-        "metrics_src_at": "2026-12-18T06:01:27.134259+00:00"
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1778,17 +1778,25 @@
         "via": "zernio",
         "post_id": "6b24735723e8d191459998bd",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-18T08:00:00.000Z",
-        "metrics_at": "2026-12-18T08:01:29.774979+00:00"
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "sent_at": "2026-12-18T08:03:18.389Z",
+        "link": "https://www.instagram.com/reel/DhFR0H1ITdt/",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2473583e3404f8957c8346",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-18T08:00:00.000Z",
-        "metrics_at": "2026-12-18T08:01:29.774979+00:00"
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "sent_at": "2026-12-18T08:02:41.546Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7720551397200039189",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1827,17 +1835,25 @@
         "via": "zernio",
         "post_id": "6b2476d488d1fb0380b8144a",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-18T08:00:00.000Z",
-        "metrics_at": "2026-12-18T08:01:29.774979+00:00"
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "sent_at": "2026-12-18T08:03:01.535Z",
+        "link": "https://www.instagram.com/reel/DhFR0PdhZR4/",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2476d5efb19291203d6b6b",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-18T08:00:00.000Z",
-        "metrics_at": "2026-12-18T08:01:29.774979+00:00"
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "sent_at": "2026-12-18T08:02:43.298Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7720551348030262529",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   },
@@ -1911,15 +1927,25 @@
         "via": "zernio",
         "post_id": "6b24f10bc894b6c1c2dcaab1",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-18T08:38:35.861Z"
+        "status": "sent",
+        "due": "2026-12-18T08:38:35.861Z",
+        "sent_at": "2026-12-18T08:40:55.019Z",
+        "link": "https://www.instagram.com/reel/DhFWFvPIAMK/",
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b24f10e9c96af7c98094e7e",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-18T08:38:38.360Z"
+        "status": "sent",
+        "due": "2026-12-18T08:38:38.360Z",
+        "sent_at": "2026-12-18T08:39:49.020Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7720560949177912628",
+        "metrics_at": "2026-12-18T09:01:31.111223+00:00",
+        "metrics": {},
+        "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
   }
