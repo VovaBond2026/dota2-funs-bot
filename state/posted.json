@@ -1948,5 +1948,40 @@
         "metrics_src_at": "2026-12-18T09:01:31.111223+00:00"
       }
     }
+  },
+  "guide-windranger-742a": {
+    "meta": {
+      "clip_id": "guide-windranger-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "out/windranger_guide.mp4",
+      "hook": "Віндрейнджер гайд Dota 2 патч 7.42a: позиції 4 і мід, таланти, збірки",
+      "caption": "Четвірка чи мід — де граєш Віндрейнджер? Пиши в коментарях і збережи відео.",
+      "seo_line": "Віндрейнджер гайд Dota 2 патч 7.42a: позиції 4 і мід, таланти, збірки",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#windranger",
+        "#віндрейнджер"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-18T10:08:35.822500+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b250627d59ddd718b09ea5d",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-19T11:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b250629e4b582b22def57c6",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-19T11:00:00.000Z"
+      }
+    }
   }
 }
