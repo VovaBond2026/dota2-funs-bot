@@ -49,7 +49,11 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: "1"
     steps:
+      # Check out the branch tip when the job starts, not the commit at dispatch time:
+      # a run that waited in the queue must see the state/ (taken slots) of the run before it.
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
