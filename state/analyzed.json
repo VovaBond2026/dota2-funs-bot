@@ -40831,5 +40831,342 @@
       "language": "en",
       "score": 0.17
     }
+  },
+  "AthleticMiniatureNigiriRickroll-UignujtwB9813DWX": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Топсон у демо-режимі демонструє комбінацію здібностей на новому герої Bex & Bogg та рахує шкоду.",
+    "reason": "Звичайний тест у лобі без реальних суперників, небезпеки чи вибухових емоцій, що не зацікавить масового глядача в TikTok.",
+    "best_start": 0.0,
+    "best_end": 13.5,
+    "peak_time": 10.5,
+    "hook": "Топсон тестує нового героя",
+    "seo_line": "Topson Bex and Bogg розбір комбо нового героя | Dota 2",
+    "caption": "Топсон розбирає механіку та шкоду нового героя Bex & Bogg. Як вам цей персонаж?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ось що в результаті вийде: це дві з половиною"
+      },
+      {
+        "i": 1,
+        "text": "секунди стану, плюс вони б'ють самі себе, десь чотири"
+      },
+      {
+        "i": 2,
+        "text": "удари на цій стадії з ПТ, а це мінімум 400 шкоди. Максити"
+      },
+      {
+        "i": 3,
+        "text": "третю — найкращий варіант, купа легкого демеджу."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.48,
+        "end": 15.72,
+        "text": "That's basically what's gonna happen basically this one is two and a half",
+        "words": [
+          {
+            "start": 0.48,
+            "end": 0.88,
+            "word": "That's"
+          },
+          {
+            "start": 0.88,
+            "end": 1.24,
+            "word": "basically"
+          },
+          {
+            "start": 1.24,
+            "end": 1.52,
+            "word": "what's"
+          },
+          {
+            "start": 1.52,
+            "end": 1.66,
+            "word": "gonna"
+          },
+          {
+            "start": 1.66,
+            "end": 1.98,
+            "word": "happen"
+          },
+          {
+            "start": 13.14,
+            "end": 14.56,
+            "word": "basically"
+          },
+          {
+            "start": 14.56,
+            "end": 14.84,
+            "word": "this"
+          },
+          {
+            "start": 14.84,
+            "end": 14.98,
+            "word": "one"
+          },
+          {
+            "start": 14.98,
+            "end": 15.1,
+            "word": "is"
+          },
+          {
+            "start": 15.1,
+            "end": 15.3,
+            "word": "two"
+          },
+          {
+            "start": 15.3,
+            "end": 15.44,
+            "word": "and"
+          },
+          {
+            "start": 15.44,
+            "end": 15.54,
+            "word": "a"
+          },
+          {
+            "start": 15.54,
+            "end": 15.72,
+            "word": "half"
+          }
+        ]
+      },
+      {
+        "start": 15.72,
+        "end": 20.1,
+        "text": "seconds stun plus they end up hitting themselves which ends up being like four",
+        "words": [
+          {
+            "start": 15.72,
+            "end": 15.9,
+            "word": "seconds"
+          },
+          {
+            "start": 15.9,
+            "end": 16.42,
+            "word": "stun"
+          },
+          {
+            "start": 16.42,
+            "end": 16.88,
+            "word": "plus"
+          },
+          {
+            "start": 16.88,
+            "end": 17.74,
+            "word": "they"
+          },
+          {
+            "start": 17.74,
+            "end": 17.84,
+            "word": "end"
+          },
+          {
+            "start": 17.84,
+            "end": 18.04,
+            "word": "up"
+          },
+          {
+            "start": 18.04,
+            "end": 18.4,
+            "word": "hitting"
+          },
+          {
+            "start": 18.4,
+            "end": 18.86,
+            "word": "themselves"
+          },
+          {
+            "start": 18.86,
+            "end": 19.12,
+            "word": "which"
+          },
+          {
+            "start": 19.12,
+            "end": 19.28,
+            "word": "ends"
+          },
+          {
+            "start": 19.28,
+            "end": 19.46,
+            "word": "up"
+          },
+          {
+            "start": 19.46,
+            "end": 19.62,
+            "word": "being"
+          },
+          {
+            "start": 19.62,
+            "end": 19.78,
+            "word": "like"
+          },
+          {
+            "start": 19.78,
+            "end": 20.1,
+            "word": "four"
+          }
+        ]
+      },
+      {
+        "start": 20.1,
+        "end": 27.76,
+        "text": "hits at this stage with threads which is like 400 damage at least Max and",
+        "words": [
+          {
+            "start": 20.1,
+            "end": 20.4,
+            "word": "hits"
+          },
+          {
+            "start": 20.4,
+            "end": 20.6,
+            "word": "at"
+          },
+          {
+            "start": 20.6,
+            "end": 20.76,
+            "word": "this"
+          },
+          {
+            "start": 20.76,
+            "end": 20.98,
+            "word": "stage"
+          },
+          {
+            "start": 20.98,
+            "end": 21.18,
+            "word": "with"
+          },
+          {
+            "start": 21.18,
+            "end": 21.44,
+            "word": "threads"
+          },
+          {
+            "start": 21.44,
+            "end": 21.78,
+            "word": "which"
+          },
+          {
+            "start": 21.78,
+            "end": 21.9,
+            "word": "is"
+          },
+          {
+            "start": 21.9,
+            "end": 22.08,
+            "word": "like"
+          },
+          {
+            "start": 22.08,
+            "end": 22.44,
+            "word": "400"
+          },
+          {
+            "start": 22.44,
+            "end": 22.8,
+            "word": "damage"
+          },
+          {
+            "start": 22.8,
+            "end": 23.0,
+            "word": "at"
+          },
+          {
+            "start": 23.0,
+            "end": 23.36,
+            "word": "least"
+          },
+          {
+            "start": 26.82,
+            "end": 27.64,
+            "word": "Max"
+          },
+          {
+            "start": 27.64,
+            "end": 27.76,
+            "word": "and"
+          }
+        ]
+      },
+      {
+        "start": 27.76,
+        "end": 29.88,
+        "text": "dirt is the best option her lots of easy",
+        "words": [
+          {
+            "start": 27.76,
+            "end": 27.88,
+            "word": "dirt"
+          },
+          {
+            "start": 27.88,
+            "end": 28.02,
+            "word": "is"
+          },
+          {
+            "start": 28.02,
+            "end": 28.1,
+            "word": "the"
+          },
+          {
+            "start": 28.1,
+            "end": 28.24,
+            "word": "best"
+          },
+          {
+            "start": 28.24,
+            "end": 28.54,
+            "word": "option"
+          },
+          {
+            "start": 28.54,
+            "end": 28.82,
+            "word": "her"
+          },
+          {
+            "start": 28.82,
+            "end": 29.48,
+            "word": "lots"
+          },
+          {
+            "start": 29.48,
+            "end": 29.66,
+            "word": "of"
+          },
+          {
+            "start": 29.66,
+            "end": 29.88,
+            "word": "easy"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "AthleticMiniatureNigiriRickroll-UignujtwB9813DWX",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 63,
+      "duration": 30,
+      "created_at": "2026-12-12T20:06:21Z",
+      "url": "https://www.twitch.tv/topson/clip/AthleticMiniatureNigiriRickroll-UignujtwB9813DWX",
+      "language": "en",
+      "score": 0.2
+    }
   }
 }
