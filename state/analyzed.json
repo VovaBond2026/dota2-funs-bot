@@ -41168,5 +41168,1164 @@
       "language": "en",
       "score": 0.2
     }
+  },
+  "vod2962114707-9339": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Invoker",
+    "hero_source": "hud",
+    "what_happens": "qojqva обирає Інвокера та жартує з союзниками під час показу команд перед матчем.",
+    "reason": "Кліп містить лише процес стадії піків та представлення команд без ігрових моментів чи якравих екшн-подій.",
+    "best_start": 30.0,
+    "best_end": 48.0,
+    "peak_time": 35.0,
+    "hook": "qojqva проводить тест для союзників",
+    "seo_line": "qojqva Invoker жартує з тиммейтами перед матчем Dota 2",
+    "caption": "qojqva вирішив перевірити своїх тиммейтів ще до початку матчу. А ви часто спілкуєтеся в чаті перед стартом гри?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#invoker",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я забаню фейкового."
+      },
+      {
+        "i": 1,
+        "text": "Два wearwire? Скажи щось, що сказав би тільки справжній wearwire."
+      },
+      {
+        "i": 2,
+        "text": "Фінальний тест."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 30.03,
+        "end": 31.19,
+        "text": "I'm going to ban the fake one.",
+        "words": [
+          {
+            "start": 30.03,
+            "end": 30.19,
+            "word": "I'm"
+          },
+          {
+            "start": 30.19,
+            "end": 30.27,
+            "word": "going"
+          },
+          {
+            "start": 30.27,
+            "end": 30.33,
+            "word": "to"
+          },
+          {
+            "start": 30.33,
+            "end": 30.57,
+            "word": "ban"
+          },
+          {
+            "start": 30.57,
+            "end": 30.73,
+            "word": "the"
+          },
+          {
+            "start": 30.73,
+            "end": 30.95,
+            "word": "fake"
+          },
+          {
+            "start": 30.95,
+            "end": 31.19,
+            "word": "one."
+          }
+        ]
+      },
+      {
+        "start": 33.74,
+        "end": 37.84,
+        "text": "Two wire wires say something that only the real wire wire would say.",
+        "words": [
+          {
+            "start": 33.74,
+            "end": 33.9,
+            "word": "Two"
+          },
+          {
+            "start": 33.9,
+            "end": 34.14,
+            "word": "wire"
+          },
+          {
+            "start": 34.14,
+            "end": 34.62,
+            "word": "wires"
+          },
+          {
+            "start": 34.62,
+            "end": 35.64,
+            "word": "say"
+          },
+          {
+            "start": 35.64,
+            "end": 35.98,
+            "word": "something"
+          },
+          {
+            "start": 35.98,
+            "end": 36.2,
+            "word": "that"
+          },
+          {
+            "start": 36.2,
+            "end": 36.4,
+            "word": "only"
+          },
+          {
+            "start": 36.4,
+            "end": 36.54,
+            "word": "the"
+          },
+          {
+            "start": 36.54,
+            "end": 36.8,
+            "word": "real"
+          },
+          {
+            "start": 36.8,
+            "end": 37.1,
+            "word": "wire"
+          },
+          {
+            "start": 37.1,
+            "end": 37.36,
+            "word": "wire"
+          },
+          {
+            "start": 37.36,
+            "end": 37.56,
+            "word": "would"
+          },
+          {
+            "start": 37.56,
+            "end": 37.84,
+            "word": "say."
+          }
+        ]
+      },
+      {
+        "start": 43.31,
+        "end": 44.17,
+        "text": "Final test.",
+        "words": [
+          {
+            "start": 43.31,
+            "end": 43.79,
+            "word": "Final"
+          },
+          {
+            "start": 43.79,
+            "end": 44.17,
+            "word": "test."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962114707-9339",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "!alienware BACK TO PUBS ROAD RANK 100 GOGOGOGO !YOUTUBE !IG#ad",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-18T14:16:48Z",
+      "url": "https://www.twitch.tv/videos/2962114707?t=2h35m39s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 28.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962114707-9339.mp4"
+    }
+  },
+  "vod2962114707-11022": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Shadow Demon",
+    "hero_source": "hud",
+    "what_happens": "qojqva сидить на екрані вибору героя і розмірковує про те, що попередній івент був кращим за різдвяний.",
+    "reason": "У відео повністю відсутній геймплей чи яскраві емоції, це звичайна розмова стрімера в меню гри.",
+    "best_start": 34.0,
+    "best_end": 44.0,
+    "peak_time": 41.5,
+    "hook": "qojqva оцінює івенти в доті",
+    "seo_line": "qojqva Shadow Demon роздуми про івенти в Dota 2",
+    "caption": "qojqva вважає, що попередній івент мав набагато кращу атмосферу. А який ваш улюблений івент у Доті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Якщо чесно, попередній івент мені подобався більше за різдвяний."
+      },
+      {
+        "i": 1,
+        "text": "У ньому була якась особлива аура."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 34.1,
+        "end": 40.3,
+        "text": "I like the the O the last O better than the Christmas one to be honest the last one had",
+        "words": [
+          {
+            "start": 34.1,
+            "end": 34.6,
+            "word": "I"
+          },
+          {
+            "start": 34.6,
+            "end": 34.84,
+            "word": "like"
+          },
+          {
+            "start": 34.84,
+            "end": 35.16,
+            "word": "the"
+          },
+          {
+            "start": 35.16,
+            "end": 35.34,
+            "word": "the"
+          },
+          {
+            "start": 35.34,
+            "end": 35.6,
+            "word": "O"
+          },
+          {
+            "start": 35.6,
+            "end": 35.82,
+            "word": "the"
+          },
+          {
+            "start": 35.82,
+            "end": 36.12,
+            "word": "last"
+          },
+          {
+            "start": 36.12,
+            "end": 36.38,
+            "word": "O"
+          },
+          {
+            "start": 36.38,
+            "end": 36.68,
+            "word": "better"
+          },
+          {
+            "start": 36.68,
+            "end": 36.9,
+            "word": "than"
+          },
+          {
+            "start": 36.9,
+            "end": 37.02,
+            "word": "the"
+          },
+          {
+            "start": 37.02,
+            "end": 37.28,
+            "word": "Christmas"
+          },
+          {
+            "start": 37.28,
+            "end": 37.62,
+            "word": "one"
+          },
+          {
+            "start": 37.62,
+            "end": 37.78,
+            "word": "to"
+          },
+          {
+            "start": 37.78,
+            "end": 37.86,
+            "word": "be"
+          },
+          {
+            "start": 37.86,
+            "end": 38.18,
+            "word": "honest"
+          },
+          {
+            "start": 38.18,
+            "end": 39.6,
+            "word": "the"
+          },
+          {
+            "start": 39.6,
+            "end": 39.84,
+            "word": "last"
+          },
+          {
+            "start": 39.84,
+            "end": 40.02,
+            "word": "one"
+          },
+          {
+            "start": 40.02,
+            "end": 40.3,
+            "word": "had"
+          }
+        ]
+      },
+      {
+        "start": 41.42,
+        "end": 42.44,
+        "text": "Kind of had aura",
+        "words": [
+          {
+            "start": 41.42,
+            "end": 41.94,
+            "word": "Kind"
+          },
+          {
+            "start": 41.94,
+            "end": 42.06,
+            "word": "of"
+          },
+          {
+            "start": 42.06,
+            "end": 42.16,
+            "word": "had"
+          },
+          {
+            "start": 42.16,
+            "end": 42.44,
+            "word": "aura"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962114707-11022",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "!alienware BACK TO PUBS ROAD RANK 100 GOGOGOGO !YOUTUBE !IG#ad",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-18T14:16:48Z",
+      "url": "https://www.twitch.tv/videos/2962114707?t=3h3m42s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 28.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962114707-11022.mp4"
+    }
+  },
+  "vod2962016112-18236": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Dark Seer",
+    "hero_source": "hud",
+    "what_happens": "Gorgc проходить етап івенту на Dark Seer та обговорює купівлю предметів у магазині.",
+    "reason": "Звичайний фрагмент проходження івенту та закупівлі в магазині без яскравих моментів чи емоційних реакцій.",
+    "best_start": 16.0,
+    "best_end": 27.0,
+    "peak_time": 23.0,
+    "hook": "Gorgc закриває складний етап івенту",
+    "seo_line": "Gorgc Dark Seer проходить етап івенту | Dota 2",
+    "caption": "Gorgc успішно завершує черговий раунд у спеціальному режимі. А ви вже пройшли цей етап?",
+    "hashtags": [
+      "#dota2",
+      "#darkseer",
+      "#gorgc",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Убитий мною"
+      },
+      {
+        "i": 1,
+        "text": "Що це за Рошан блін? О боже, допоможіть. Він точно помирає. Назустріч долі."
+      },
+      {
+        "i": 2,
+        "text": "О, велике місце? Маленьке місце. Хороша спроба."
+      },
+      {
+        "i": 3,
+        "text": "Добре, відпочиваємо. Сувенір стіни нормальний? Не знаю, схоже він нічого не робить."
+      },
+      {
+        "i": 4,
+        "text": "Пайп, Ей-Сі Спортс. Мабуть, беремо його."
+      },
+      {
+        "i": 5,
+        "text": "Ні, не можу. Мені ж не треба блокувати рецепт, чат? Октарін був прямо там."
+      },
+      {
+        "i": 6,
+        "text": "Може треба було його першим взяти. Ну гаразд, і так нормально. Все одно не вистачало."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.82,
+        "text": "Killed by me",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.22,
+            "word": "Killed"
+          },
+          {
+            "start": 0.22,
+            "end": 0.46,
+            "word": "by"
+          },
+          {
+            "start": 0.46,
+            "end": 0.82,
+            "word": "me"
+          }
+        ]
+      },
+      {
+        "start": 2.08,
+        "end": 13.81,
+        "text": "What fuck is that Roche? Oh my god. Help. He's dying for sure. Step to this fate.",
+        "words": [
+          {
+            "start": 2.08,
+            "end": 2.48,
+            "word": "What"
+          },
+          {
+            "start": 2.48,
+            "end": 2.6,
+            "word": "fuck"
+          },
+          {
+            "start": 2.6,
+            "end": 2.72,
+            "word": "is"
+          },
+          {
+            "start": 2.72,
+            "end": 2.8,
+            "word": "that"
+          },
+          {
+            "start": 2.8,
+            "end": 3.14,
+            "word": "Roche?"
+          },
+          {
+            "start": 3.58,
+            "end": 3.98,
+            "word": "Oh"
+          },
+          {
+            "start": 3.98,
+            "end": 4.08,
+            "word": "my"
+          },
+          {
+            "start": 4.08,
+            "end": 4.22,
+            "word": "god."
+          },
+          {
+            "start": 4.32,
+            "end": 4.46,
+            "word": "Help."
+          },
+          {
+            "start": 11.41,
+            "end": 11.81,
+            "word": "He's"
+          },
+          {
+            "start": 11.81,
+            "end": 12.07,
+            "word": "dying"
+          },
+          {
+            "start": 12.07,
+            "end": 12.27,
+            "word": "for"
+          },
+          {
+            "start": 12.27,
+            "end": 12.49,
+            "word": "sure."
+          },
+          {
+            "start": 12.93,
+            "end": 13.33,
+            "word": "Step"
+          },
+          {
+            "start": 13.33,
+            "end": 13.49,
+            "word": "to"
+          },
+          {
+            "start": 13.49,
+            "end": 13.61,
+            "word": "this"
+          },
+          {
+            "start": 13.61,
+            "end": 13.81,
+            "word": "fate."
+          }
+        ]
+      },
+      {
+        "start": 18.2,
+        "end": 26.2,
+        "text": "Oh, big place? Small place. Nice try.",
+        "words": [
+          {
+            "start": 18.2,
+            "end": 18.6,
+            "word": "Oh,"
+          },
+          {
+            "start": 18.74,
+            "end": 18.88,
+            "word": "big"
+          },
+          {
+            "start": 18.88,
+            "end": 19.18,
+            "word": "place?"
+          },
+          {
+            "start": 19.58,
+            "end": 19.84,
+            "word": "Small"
+          },
+          {
+            "start": 19.84,
+            "end": 20.16,
+            "word": "place."
+          },
+          {
+            "start": 25.54,
+            "end": 25.94,
+            "word": "Nice"
+          },
+          {
+            "start": 25.94,
+            "end": 26.2,
+            "word": "try."
+          }
+        ]
+      },
+      {
+        "start": 28.2,
+        "end": 32.44,
+        "text": "All right, we're chilling. Is the wall souvenir good? I don't know. I don't think it's doing anything.",
+        "words": [
+          {
+            "start": 28.2,
+            "end": 28.6,
+            "word": "All"
+          },
+          {
+            "start": 28.6,
+            "end": 29.0,
+            "word": "right,"
+          },
+          {
+            "start": 29.06,
+            "end": 29.14,
+            "word": "we're"
+          },
+          {
+            "start": 29.14,
+            "end": 29.32,
+            "word": "chilling."
+          },
+          {
+            "start": 29.62,
+            "end": 29.78,
+            "word": "Is"
+          },
+          {
+            "start": 29.78,
+            "end": 29.92,
+            "word": "the"
+          },
+          {
+            "start": 29.92,
+            "end": 30.08,
+            "word": "wall"
+          },
+          {
+            "start": 30.08,
+            "end": 30.34,
+            "word": "souvenir"
+          },
+          {
+            "start": 30.34,
+            "end": 30.76,
+            "word": "good?"
+          },
+          {
+            "start": 30.96,
+            "end": 31.12,
+            "word": "I"
+          },
+          {
+            "start": 31.12,
+            "end": 31.24,
+            "word": "don't"
+          },
+          {
+            "start": 31.24,
+            "end": 31.42,
+            "word": "know."
+          },
+          {
+            "start": 31.52,
+            "end": 31.6,
+            "word": "I"
+          },
+          {
+            "start": 31.6,
+            "end": 31.74,
+            "word": "don't"
+          },
+          {
+            "start": 31.74,
+            "end": 31.9,
+            "word": "think"
+          },
+          {
+            "start": 31.9,
+            "end": 32.02,
+            "word": "it's"
+          },
+          {
+            "start": 32.02,
+            "end": 32.18,
+            "word": "doing"
+          },
+          {
+            "start": 32.18,
+            "end": 32.44,
+            "word": "anything."
+          }
+        ]
+      },
+      {
+        "start": 34.14,
+        "end": 36.9,
+        "text": "Pipe, AC Sports. I guess we take it.",
+        "words": [
+          {
+            "start": 34.14,
+            "end": 34.54,
+            "word": "Pipe,"
+          },
+          {
+            "start": 34.82,
+            "end": 35.14,
+            "word": "AC"
+          },
+          {
+            "start": 35.14,
+            "end": 35.48,
+            "word": "Sports."
+          },
+          {
+            "start": 35.88,
+            "end": 36.28,
+            "word": "I"
+          },
+          {
+            "start": 36.28,
+            "end": 36.4,
+            "word": "guess"
+          },
+          {
+            "start": 36.4,
+            "end": 36.56,
+            "word": "we"
+          },
+          {
+            "start": 36.56,
+            "end": 36.72,
+            "word": "take"
+          },
+          {
+            "start": 36.72,
+            "end": 36.9,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 39.22,
+        "end": 43.54,
+        "text": "No, I can't. I don't have to lock the recipe, right, chat? Like, Octorine was right there.",
+        "words": [
+          {
+            "start": 39.22,
+            "end": 39.62,
+            "word": "No,"
+          },
+          {
+            "start": 40.12,
+            "end": 40.18,
+            "word": "I"
+          },
+          {
+            "start": 40.18,
+            "end": 40.34,
+            "word": "can't."
+          },
+          {
+            "start": 40.34,
+            "end": 40.46,
+            "word": "I"
+          },
+          {
+            "start": 40.46,
+            "end": 40.6,
+            "word": "don't"
+          },
+          {
+            "start": 40.6,
+            "end": 40.74,
+            "word": "have"
+          },
+          {
+            "start": 40.74,
+            "end": 40.84,
+            "word": "to"
+          },
+          {
+            "start": 40.84,
+            "end": 41.04,
+            "word": "lock"
+          },
+          {
+            "start": 41.04,
+            "end": 41.2,
+            "word": "the"
+          },
+          {
+            "start": 41.2,
+            "end": 41.46,
+            "word": "recipe,"
+          },
+          {
+            "start": 41.6,
+            "end": 41.74,
+            "word": "right,"
+          },
+          {
+            "start": 41.84,
+            "end": 41.92,
+            "word": "chat?"
+          },
+          {
+            "start": 42.24,
+            "end": 42.28,
+            "word": "Like,"
+          },
+          {
+            "start": 42.46,
+            "end": 42.9,
+            "word": "Octorine"
+          },
+          {
+            "start": 42.9,
+            "end": 43.08,
+            "word": "was"
+          },
+          {
+            "start": 43.08,
+            "end": 43.28,
+            "word": "right"
+          },
+          {
+            "start": 43.28,
+            "end": 43.54,
+            "word": "there."
+          }
+        ]
+      },
+      {
+        "start": 43.66,
+        "end": 47.08,
+        "text": "Maybe I could have gone that first. Okay, it's fine though. I couldn't afford it anyway.",
+        "words": [
+          {
+            "start": 43.66,
+            "end": 44.0,
+            "word": "Maybe"
+          },
+          {
+            "start": 44.0,
+            "end": 44.12,
+            "word": "I"
+          },
+          {
+            "start": 44.12,
+            "end": 44.2,
+            "word": "could"
+          },
+          {
+            "start": 44.2,
+            "end": 44.26,
+            "word": "have"
+          },
+          {
+            "start": 44.26,
+            "end": 44.38,
+            "word": "gone"
+          },
+          {
+            "start": 44.38,
+            "end": 44.58,
+            "word": "that"
+          },
+          {
+            "start": 44.58,
+            "end": 44.78,
+            "word": "first."
+          },
+          {
+            "start": 45.02,
+            "end": 45.22,
+            "word": "Okay,"
+          },
+          {
+            "start": 45.34,
+            "end": 45.42,
+            "word": "it's"
+          },
+          {
+            "start": 45.42,
+            "end": 45.54,
+            "word": "fine"
+          },
+          {
+            "start": 45.54,
+            "end": 45.84,
+            "word": "though."
+          },
+          {
+            "start": 46.22,
+            "end": 46.42,
+            "word": "I"
+          },
+          {
+            "start": 46.42,
+            "end": 46.64,
+            "word": "couldn't"
+          },
+          {
+            "start": 46.64,
+            "end": 46.74,
+            "word": "afford"
+          },
+          {
+            "start": 46.74,
+            "end": 46.98,
+            "word": "it"
+          },
+          {
+            "start": 46.98,
+            "end": 47.08,
+            "word": "anyway."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962016112-18236",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Gorgc Team vs Nightfall team - LB COMEBACK? Streamer tour delay 90s !team",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-18T11:07:04Z",
+      "url": "https://www.twitch.tv/videos/2962016112?t=5h3m56s",
+      "login": "gorgc",
+      "language": "en",
+      "score": 15.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962016112-18236.mp4"
+    }
+  },
+  "SpookyHonorableSlothWOOP-MIbkjhwIkueLemDq": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Void Spirit",
+    "hero_source": "hud",
+    "what_happens": "Gorgc грає за Void Spirit і пояснює макро-переміщення по карті та контроль рун.",
+    "reason": "Звичайне переміщення та коментарі без бійок, вбивств чи яскравих емоцій.",
+    "best_start": 0.0,
+    "best_end": 13.8,
+    "peak_time": 10.0,
+    "hook": "Gorgc пояснює контроль рун у міді",
+    "seo_line": "Gorgc Void Spirit пояснює контроль рун у Dota 2",
+    "caption": "Gorgc ділиться думками щодо позиціонування на міді та контролю рун. А як ви контролюєте руни у своїх іграх?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#voidspirit"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Нам варто бути тут, ми тиснемо мід і руни завжди. Я навіть зміщуся до нижньої руни."
+      },
+      {
+        "i": 1,
+        "text": "Але Рубік вкрав Astral Step."
+      },
+      {
+        "i": 2,
+        "text": "У мене теж уже 6 рівень."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.94,
+        "text": "We should be here now, and we threaten mid and the runes always. I'll stray for Batrune even",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.54,
+            "word": "We"
+          },
+          {
+            "start": 0.54,
+            "end": 0.56,
+            "word": "should"
+          },
+          {
+            "start": 0.56,
+            "end": 0.66,
+            "word": "be"
+          },
+          {
+            "start": 0.66,
+            "end": 1.02,
+            "word": "here"
+          },
+          {
+            "start": 1.02,
+            "end": 1.3,
+            "word": "now,"
+          },
+          {
+            "start": 1.52,
+            "end": 1.56,
+            "word": "and"
+          },
+          {
+            "start": 1.56,
+            "end": 1.66,
+            "word": "we"
+          },
+          {
+            "start": 1.66,
+            "end": 1.92,
+            "word": "threaten"
+          },
+          {
+            "start": 1.92,
+            "end": 2.2,
+            "word": "mid"
+          },
+          {
+            "start": 2.2,
+            "end": 2.62,
+            "word": "and"
+          },
+          {
+            "start": 2.62,
+            "end": 2.74,
+            "word": "the"
+          },
+          {
+            "start": 2.74,
+            "end": 3.1,
+            "word": "runes"
+          },
+          {
+            "start": 3.1,
+            "end": 3.46,
+            "word": "always."
+          },
+          {
+            "start": 3.8,
+            "end": 3.98,
+            "word": "I'll"
+          },
+          {
+            "start": 3.98,
+            "end": 4.16,
+            "word": "stray"
+          },
+          {
+            "start": 4.16,
+            "end": 4.34,
+            "word": "for"
+          },
+          {
+            "start": 4.34,
+            "end": 4.72,
+            "word": "Batrune"
+          },
+          {
+            "start": 4.72,
+            "end": 4.94,
+            "word": "even"
+          }
+        ]
+      },
+      {
+        "start": 9.11,
+        "end": 10.91,
+        "text": "And Rubik got Astralstepped though",
+        "words": [
+          {
+            "start": 9.11,
+            "end": 9.55,
+            "word": "And"
+          },
+          {
+            "start": 9.55,
+            "end": 9.99,
+            "word": "Rubik"
+          },
+          {
+            "start": 9.99,
+            "end": 10.11,
+            "word": "got"
+          },
+          {
+            "start": 10.11,
+            "end": 10.77,
+            "word": "Astralstepped"
+          },
+          {
+            "start": 10.77,
+            "end": 10.91,
+            "word": "though"
+          }
+        ]
+      },
+      {
+        "start": 12.75,
+        "end": 13.79,
+        "text": "I'm 6 as well now",
+        "words": [
+          {
+            "start": 12.75,
+            "end": 13.19,
+            "word": "I'm"
+          },
+          {
+            "start": 13.19,
+            "end": 13.35,
+            "word": "6"
+          },
+          {
+            "start": 13.35,
+            "end": 13.49,
+            "word": "as"
+          },
+          {
+            "start": 13.49,
+            "end": 13.63,
+            "word": "well"
+          },
+          {
+            "start": 13.63,
+            "end": 13.79,
+            "word": "now"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SpookyHonorableSlothWOOP-MIbkjhwIkueLemDq",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-18",
+      "title": "u cant blink irl bro",
+      "views": 192,
+      "duration": 14,
+      "created_at": "2026-12-18T12:43:12Z",
+      "url": "https://www.twitch.tv/gorgc/clip/SpookyHonorableSlothWOOP-MIbkjhwIkueLemDq",
+      "language": "en",
+      "score": 7.68
+    }
+  },
+  "FamousExquisiteKimchiDxAbomb-VDdtgILGdVHbveBz": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Sand King",
+    "hero_source": "hud",
+    "what_happens": "Стрімер обирає початкові предмети та оглядає косметичні скіни для Sand King у меню гри.",
+    "reason": "Кліп містить лише перебування в меню закупівлі та налаштування предметів без жодного геймплею чи емоційної розв'язки.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 5.0,
+    "hook": "Закуп перед грою",
+    "seo_line": "qojqva Sand King закуп в меню Dota 2",
+    "caption": "Звичайний закуп предметів у меню перед початком матчу. А ви завжди встигаєте закупитися до старту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#sandking",
+      "#qojqva"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "FamousExquisiteKimchiDxAbomb-VDdtgILGdVHbveBz",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-18",
+      "title": "!alienware BACK TO PUBS ROAD RANK 100 GOGOGOGO !YOUTUBE !IG#ad",
+      "views": 22,
+      "duration": 60,
+      "created_at": "2026-12-18T14:19:35Z",
+      "url": "https://www.twitch.tv/qojqva/clip/FamousExquisiteKimchiDxAbomb-VDdtgILGdVHbveBz",
+      "language": "en",
+      "score": 1.4
+    }
   }
 }
