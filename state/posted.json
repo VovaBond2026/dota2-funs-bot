@@ -1887,5 +1887,40 @@
         "due": "2026-12-18T11:30:00.000Z"
       }
     }
+  },
+  "guide-wraith-king-742a": {
+    "meta": {
+      "clip_id": "guide-wraith-king-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "out/wraith_king_guide.mp4",
+      "hook": "Врейт Кінг гайд Dota 2 патч 7.42a: позиції 3 і 1, збірки",
+      "caption": "Трійка чи керрі — на якій позиції граєш Врейт Кінга? Пиши в коментарях і збережи відео.",
+      "seo_line": "Врейт Кінг гайд Dota 2 патч 7.42a: позиції 3 і 1, збірки",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#wraithking",
+        "#врейткінг"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-18T08:38:31.879268+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b24f10bc894b6c1c2dcaab1",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-18T08:38:35.861Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b24f10e9c96af7c98094e7e",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-18T08:38:38.360Z"
+      }
+    }
   }
 }
