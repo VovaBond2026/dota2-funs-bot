@@ -1836,5 +1836,52 @@
         "due": "2026-12-18T08:00:00.000Z"
       }
     }
+  },
+  "StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2": {
+    "meta": {
+      "clip_id": "StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2",
+      "clip_url": "https://www.twitch.tv/dendi/clip/StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2.mp4",
+      "hook": "Денді не витримав такої гри",
+      "caption": "А як би ви реагували на таких тіммейтів? Напишіть у коментарях!",
+      "seo_line": "Денді та дивний командний бій у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "unknown",
+      "hero_source": "unknown",
+      "score": 8,
+      "what_happens": "Денді емоційно реагує на поєдинок у лісі та дивну поведінку союзників під час командного бою в Dota 2.",
+      "reason": "Чудова емоційна реакція та живий діалог стримера, хоча герой явно невідомий з інтерфейсу чи титрів.",
+      "window": [
+        0.0,
+        18.5
+      ],
+      "length_s": 21.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-18T05:37:10.736057+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b24c688d36584981a9e73b0",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-18T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b24c68a2a527727a042df1a",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-18T11:30:00.000Z"
+      }
+    }
   }
 }

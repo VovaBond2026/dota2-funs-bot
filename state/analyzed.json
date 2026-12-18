@@ -40442,5 +40442,394 @@
       "language": "en",
       "score": 0.21
     }
+  },
+  "StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді емоційно реагує на поєдинок у лісі та дивну поведінку союзників під час командного бою в Dota 2.",
+    "reason": "Чудова емоційна реакція та живий діалог стримера, хоча герой явно невідомий з інтерфейсу чи титрів.",
+    "best_start": 0,
+    "best_end": 18,
+    "peak_time": 5,
+    "hook": "Денді не витримав такої гри",
+    "seo_line": "Денді та дивний командний бій у Dota 2",
+    "caption": "А як би ви реагували на таких тіммейтів? Напишіть у коментарях!",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Найс, і блана вбили."
+      },
+      {
+        "i": 1,
+        "text": "Погнали, погнали, погнали!"
+      },
+      {
+        "i": 2,
+        "text": "Я міх, блять."
+      },
+      {
+        "i": 3,
+        "text": "Допоможіть, допоможіть."
+      },
+      {
+        "i": 4,
+        "text": "Ой, блять! Що ти доджиш, мен? Що це таке?"
+      },
+      {
+        "i": 5,
+        "text": "У тебе глімс."
+      },
+      {
+        "i": 6,
+        "text": "Окей, це файт. Я мертвий."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.18,
+        "end": 2.0,
+        "text": "Nice, Iblana is dead.",
+        "words": [
+          {
+            "start": 0.18,
+            "end": 1.02,
+            "word": "Nice,"
+          },
+          {
+            "start": 1.22,
+            "end": 1.6,
+            "word": "Iblana"
+          },
+          {
+            "start": 1.6,
+            "end": 1.78,
+            "word": "is"
+          },
+          {
+            "start": 1.78,
+            "end": 2.0,
+            "word": "dead."
+          }
+        ]
+      },
+      {
+        "start": 4.98,
+        "end": 6.7,
+        "text": "Let's go, let's go, let's go, let's go!",
+        "words": [
+          {
+            "start": 4.98,
+            "end": 5.42,
+            "word": "Let's"
+          },
+          {
+            "start": 5.42,
+            "end": 5.56,
+            "word": "go,"
+          },
+          {
+            "start": 5.66,
+            "end": 5.98,
+            "word": "let's"
+          },
+          {
+            "start": 5.98,
+            "end": 6.14,
+            "word": "go,"
+          },
+          {
+            "start": 6.18,
+            "end": 6.26,
+            "word": "let's"
+          },
+          {
+            "start": 6.26,
+            "end": 6.4,
+            "word": "go,"
+          },
+          {
+            "start": 6.4,
+            "end": 6.48,
+            "word": "let's"
+          },
+          {
+            "start": 6.48,
+            "end": 6.7,
+            "word": "go!"
+          }
+        ]
+      },
+      {
+        "start": 8.69,
+        "end": 9.79,
+        "text": "I miss, blyat.",
+        "words": [
+          {
+            "start": 8.69,
+            "end": 9.13,
+            "word": "I"
+          },
+          {
+            "start": 9.13,
+            "end": 9.41,
+            "word": "miss,"
+          },
+          {
+            "start": 9.67,
+            "end": 9.79,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 12.59,
+        "end": 19.95,
+        "text": "Help, help.",
+        "words": [
+          {
+            "start": 12.59,
+            "end": 13.03,
+            "word": "Help,"
+          },
+          {
+            "start": 19.79,
+            "end": 19.95,
+            "word": "help."
+          }
+        ]
+      },
+      {
+        "start": 22.69,
+        "end": 30.28,
+        "text": "Oh, blyat! What are you dodging, man? What is that?",
+        "words": [
+          {
+            "start": 22.69,
+            "end": 23.13,
+            "word": "Oh,"
+          },
+          {
+            "start": 27.46,
+            "end": 27.72,
+            "word": "blyat!"
+          },
+          {
+            "start": 28.0,
+            "end": 28.16,
+            "word": "What"
+          },
+          {
+            "start": 28.16,
+            "end": 28.28,
+            "word": "are"
+          },
+          {
+            "start": 28.28,
+            "end": 28.4,
+            "word": "you"
+          },
+          {
+            "start": 28.4,
+            "end": 28.86,
+            "word": "dodging,"
+          },
+          {
+            "start": 28.94,
+            "end": 29.14,
+            "word": "man?"
+          },
+          {
+            "start": 29.34,
+            "end": 29.54,
+            "word": "What"
+          },
+          {
+            "start": 29.54,
+            "end": 30.0,
+            "word": "is"
+          },
+          {
+            "start": 30.0,
+            "end": 30.28,
+            "word": "that?"
+          }
+        ]
+      },
+      {
+        "start": 32.88,
+        "end": 33.48,
+        "text": "You have gleams.",
+        "words": [
+          {
+            "start": 32.88,
+            "end": 33.04,
+            "word": "You"
+          },
+          {
+            "start": 33.04,
+            "end": 33.18,
+            "word": "have"
+          },
+          {
+            "start": 33.18,
+            "end": 33.48,
+            "word": "gleams."
+          }
+        ]
+      },
+      {
+        "start": 34.72,
+        "end": 38.85,
+        "text": "Okay, it's fight. I'm dead.",
+        "words": [
+          {
+            "start": 34.72,
+            "end": 35.14,
+            "word": "Okay,"
+          },
+          {
+            "start": 35.24,
+            "end": 35.42,
+            "word": "it's"
+          },
+          {
+            "start": 35.42,
+            "end": 35.62,
+            "word": "fight."
+          },
+          {
+            "start": 38.45,
+            "end": 38.65,
+            "word": "I'm"
+          },
+          {
+            "start": 38.65,
+            "end": 38.85,
+            "word": "dead."
+          }
+        ]
+      },
+      {
+        "start": 47.35,
+        "end": 48.23,
+        "text": "He'll be faster.",
+        "words": [
+          {
+            "start": 47.35,
+            "end": 47.77,
+            "word": "He'll"
+          },
+          {
+            "start": 47.77,
+            "end": 47.87,
+            "word": "be"
+          },
+          {
+            "start": 47.87,
+            "end": 48.23,
+            "word": "faster."
+          }
+        ]
+      },
+      {
+        "start": 49.49,
+        "end": 54.57,
+        "text": "He's on killing spree, so we're gonna take a lot of shit from him.",
+        "words": [
+          {
+            "start": 49.49,
+            "end": 49.91,
+            "word": "He's"
+          },
+          {
+            "start": 49.91,
+            "end": 50.01,
+            "word": "on"
+          },
+          {
+            "start": 50.01,
+            "end": 50.21,
+            "word": "killing"
+          },
+          {
+            "start": 50.21,
+            "end": 50.53,
+            "word": "spree,"
+          },
+          {
+            "start": 50.89,
+            "end": 51.07,
+            "word": "so"
+          },
+          {
+            "start": 51.07,
+            "end": 51.23,
+            "word": "we're"
+          },
+          {
+            "start": 51.23,
+            "end": 51.33,
+            "word": "gonna"
+          },
+          {
+            "start": 51.33,
+            "end": 51.63,
+            "word": "take"
+          },
+          {
+            "start": 51.63,
+            "end": 51.83,
+            "word": "a"
+          },
+          {
+            "start": 51.83,
+            "end": 51.99,
+            "word": "lot"
+          },
+          {
+            "start": 51.99,
+            "end": 52.29,
+            "word": "of"
+          },
+          {
+            "start": 52.29,
+            "end": 54.15,
+            "word": "shit"
+          },
+          {
+            "start": 54.15,
+            "end": 54.35,
+            "word": "from"
+          },
+          {
+            "start": 54.35,
+            "end": 54.57,
+            "word": "him."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "KEEP UP THE RECORD? Or fall short (POE LATER TONIGHT?)",
+      "views": 19,
+      "duration": 60,
+      "created_at": "2026-12-16T17:02:52Z",
+      "url": "https://www.twitch.tv/dendi/clip/StrangePrettiestFlamingoMVGame-7QiTKRgplPpKuyf2",
+      "language": "en",
+      "score": 0.17
+    }
   }
 }
