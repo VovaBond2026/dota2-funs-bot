@@ -1,0 +1,12 @@
+{
+  "items": ["magic_wand", "urn_of_shadows", "essence_distiller", "blink", "arcane_boots", "force_staff", "aghanims_shard", "glimmer_cape", "solar_crest", "lotus_orb", "bottle", "power_treads", "maelstrom", "black_king_bar", "greater_crit", "gungir"],
+  "heroes": ["ember_spirit", "centaur", "jakiro", "viper", "kez", "tusk"],
+  "clips": {
+    "shackle":  {"src": "windrunner_shackleshot.webm", "ss": 1.2, "t": 3.8, "cx": 0.55, "cy": 0.36, "w": 900, "h": 900},
+    "power":    {"src": "windrunner_powershot.webm", "ss": 1.4, "t": 4.6, "cx": 0.58, "cy": 0.42, "w": 900, "h": 900},
+    "focus":    {"src": "windrunner_focusfire.webm", "ss": 1.2, "t": 6.0, "cx": 0.52, "cy": 0.47, "w": 900},
+    "windrun":  {"src": "windrunner_windrun.webm", "ss": 0.4, "t": 6.2, "cx": 0.5, "cy": 0.45, "w": 900},
+    "gale":     {"src": "windrunner_aghanims_shard.webm", "ss": 0.8, "t": 4.8, "cx": 0.6, "cy": 0.45, "w": 900, "h": 900},
+    "tailwind": {"src": "windrunner_aghanims_scepter.webm", "ss": 0.4, "t": 7.2, "cx": 0.5, "cy": 0.45, "w": 900}
+  }
+}

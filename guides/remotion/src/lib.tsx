@@ -95,6 +95,34 @@ const Tentacle: React.FC<{ x: number; y: number; len: number; ang: number; w: nu
   return <g><path d={d} fill={color} stroke="rgba(183,242,43,.35)" strokeWidth={3} strokeLinejoin="round" />{dots}</g>;
 };
 
+/** Gusts and leaves blowing across the screen (Windranger and other non-Bex heroes). */
+const Wind: React.FC = () => {
+  const t = useT();
+  const gusts = Array.from({ length: 9 }, (_, i) => {
+    const sp = 260 + random(`gs${i}`) * 240;
+    const len = 380 + random(`gl${i}`) * 420;
+    const y = 1180 + random(`gy${i}`) * 700;
+    const x = ((random(`gx${i}`) * 2400 + t * sp) % 2400) - len - 200;
+    const amp = 18 + random(`ga${i}`) * 30;
+    const d = `M${x} ${y} C ${x + len * 0.33} ${y - amp}, ${x + len * 0.66} ${y + amp}, ${x + len} ${y - amp * 0.4}`;
+    return <path key={`g${i}`} d={d} fill="none" stroke={i % 3 ? "rgba(183,242,43,.32)" : "rgba(63,214,192,.34)"} strokeWidth={4 + random(`gw${i}`) * 7} strokeLinecap="round" />;
+  });
+  const leaves = Array.from({ length: 14 }, (_, i) => {
+    const sp = 150 + random(`ls${i}`) * 200;
+    const x = ((random(`lx${i}`) * 1500 + t * sp) % 1500) - 200;
+    const y = 1150 + random(`ly${i}`) * 760 + Math.sin(t * 2 + i) * 40;
+    const s = 16 + random(`lz${i}`) * 22;
+    const rot = (t * 160 + i * 47) % 360;
+    return (
+      <g key={`l${i}`} transform={`translate(${x} ${y}) rotate(${rot}) scale(${s / 20})`}>
+        <path d="M-20 0 Q 0 -11 20 0 Q 0 11 -20 0 Z" fill={i % 2 ? "#4d8f2f" : "#2f6b3a"} stroke="rgba(183,242,43,.45)" strokeWidth={2} />
+        <line x1={-18} y1={0} x2={18} y2={0} stroke="rgba(183,242,43,.5)" strokeWidth={1.5} />
+      </g>
+    );
+  });
+  return <g>{gusts}{leaves}</g>;
+};
+
 export const Backdrop: React.FC = () => {
   const t = useT();
   return (
@@ -107,10 +135,12 @@ export const Backdrop: React.FC = () => {
           const r = 2 + random(`r${i}`) * 7;
           return <circle key={i} cx={x} cy={y} r={r} fill={i % 3 ? C.acid : C.violet} opacity={0.15 + 0.4 * random(`o${i}`) * (0.6 + 0.4 * Math.sin(t * 3 + i))} />;
         })}
+        {guide.hero === "bex" ? <>
         <Tentacle x={60} y={1990} len={620} ang={-1.75} w={150} seed={1} color="#2c5a56" />
         <Tentacle x={300} y={2000} len={430} ang={-1.4} w={120} seed={2.4} color="#234a4c" />
         <Tentacle x={1030} y={1990} len={640} ang={-1.35} w={150} seed={4} color="#2c5a56" />
         <Tentacle x={800} y={2000} len={400} ang={-1.75} w={110} seed={5.3} color="#234a4c" />
+              </> : <Wind />}
       </svg>
     </AbsoluteFill>
   );

@@ -111,7 +111,7 @@ const Gauge: React.FC<any> = ({ s, end }) => {
           })}
         </svg>
         <Img src={hd(s.icon)} style={{ position: "absolute", left: 190, top: 130, width: 200, height: 200, borderRadius: 100, border: `5px solid ${hue}` }} />
-        <div style={{ position: "absolute", top: 335, width: "100%", textAlign: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 108, color: hue, lineHeight: 1 }}>{Math.round(val * s.max)}</div>
+        <div style={{ position: "absolute", top: 335, width: "100%", textAlign: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 108, color: hue, lineHeight: 1 }}>{s.dec ? (val * s.max).toFixed(s.dec).replace(".", ",") : Math.round(val * s.max)}</div>
         <div style={{ position: "absolute", top: 452, width: "100%", textAlign: "center", ...label, fontSize: 38 }}>{s.unit}</div>
       </div>
       <Burst at={s.fullAt} x={540} y={1190} color={C.red} n={24} reach={620} />
@@ -169,6 +169,7 @@ const Combo: React.FC<any> = ({ s, end }) => {
           );
         })}
       </div>
+      {!s.noBar && <>
       <div style={{ position: "absolute", top: 1440, left: 60, width: W, height: 92, borderRadius: 46, background: "rgba(14,8,28,.94)", border: "4px solid rgba(255,255,255,.2)", overflow: "hidden" }}>
         {steps.map((x: any, i: number) => {
           const left = (acc / total) * W;
@@ -184,10 +185,11 @@ const Combo: React.FC<any> = ({ s, end }) => {
       <div style={{ position: "absolute", left: 60 + (s.threshold / total) * W - 4, top: 1418, width: 8, height: 136, background: C.red, borderRadius: 4 }} />
       <div style={{ position: "absolute", left: 60 + (s.threshold / total) * W - 80, top: 1556, width: 160, textAlign: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 40, color: C.red }}>{s.threshold}</div>
       <div style={{ position: "absolute", top: 1556, left: 60, fontFamily: HEAD, fontWeight: 900, fontSize: 44, color: C.text }}>{Math.round(now)} {s.unit}</div>
+      </>}
       {over && (
         <div style={{ position: "absolute", top: 440, width: "100%", textAlign: "center", transform: `scale(${2.2 - 1.2 * tp}) rotate(-4deg)`, opacity: tp, fontFamily: HEAD, fontWeight: 900, color: C.acid, textShadow: "0 12px 0 rgba(0,0,0,.6), 0 0 80px #000" }}>
-          <div style={{ fontSize: 270, lineHeight: 1 }}>{total}</div>
-          <div style={{ fontSize: 62, color: "#fff" }}>{s.unit} ЗА ПРОКАСТ</div>
+          <div style={{ fontSize: s.totalBig ? 200 : 270, lineHeight: 1 }}>{s.totalBig ?? total}</div>
+          <div style={{ fontSize: 62, color: "#fff" }}>{s.totalText ?? `${s.unit} ЗА ПРОКАСТ`}</div>
         </div>
       )}
       <Burst at={s.totalAt} x={540} y={620} color={C.acid} n={26} reach={700} />

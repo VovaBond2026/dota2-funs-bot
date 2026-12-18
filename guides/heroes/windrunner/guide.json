@@ -1,0 +1,556 @@
+{
+ "hero": "windrunner",
+ "name": "WINDRANGER",
+ "patch": "7.42a",
+ "tail": 1.7,
+ "pauses": [
+  [
+   51.0,
+   0.45
+  ],
+  [
+   56.3,
+   0.45
+  ],
+  [
+   60.45,
+   0.4
+  ],
+  [
+   63.55,
+   0.45
+  ],
+  [
+   67.9,
+   0.45
+  ],
+  [
+   72.1,
+   0.3
+  ],
+  [
+   79.95,
+   0.2
+  ]
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "clip": "power",
+   "kicker": "ГАЙД · ПАТЧ 7.42a",
+   "line1": "ЗВ'ЯЖИ",
+   "line2": "І РОЗСТРІЛЯЙ",
+   "nameAt": 0.9,
+   "share": {
+    "at": 1.04,
+    "value": 16.5,
+    "label": "УСІХ МАТЧІВ"
+   },
+   "trend": {
+    "at": 2.8,
+    "values": [
+     50.81,
+     50.76,
+     50.59,
+     50.41,
+     50.28,
+     50.65,
+     49.8
+    ],
+    "label": "ВІНРЕЙТ ЗА ТИЖДЕНЬ"
+   }
+  },
+  {
+   "type": "gauge",
+   "from": 5.4,
+   "clip": "shackle",
+   "icon": "windrunner_shackleshot",
+   "title": "ШЕКЛШОТ",
+   "unit": "СЕКУНД СТАНУ",
+   "max": 3.25,
+   "dec": 2,
+   "fillFrom": 10.0,
+   "fullAt": 12.18,
+   "burst": {
+    "at": 13.28,
+    "big": "0,6 С",
+    "text": "ЯКЩО ПОЗАДУ НІКОГО"
+   },
+   "chips": [
+    "ДЕРЕВО ПОЗАДУ",
+    "АБО КРІП / ГЕРОЙ"
+   ],
+   "chipsAt": 8.14
+  },
+  {
+   "type": "combo",
+   "from": 14.6,
+   "title": "КОМБО",
+   "noBar": true,
+   "threshold": 1,
+   "unit": "",
+   "totalAt": 18.42,
+   "totalBig": "−1",
+   "totalText": "ГЕРОЙ ВОРОГА",
+   "steps": [
+    {
+     "at": 15.26,
+     "key": "Q",
+     "icon": "windrunner_shackleshot",
+     "name": "ШЕКЛШОТ",
+     "note": "стан до 3,25 с",
+     "add": 1,
+     "clip": "shackle"
+    },
+    {
+     "at": 16.08,
+     "key": "W",
+     "icon": "windrunner_powershot",
+     "name": "ПАУЕРШОТ",
+     "note": "заряди на повну",
+     "add": 1,
+     "clip": "power"
+    },
+    {
+     "at": 17.64,
+     "key": "R",
+     "icon": "windrunner_focusfire",
+     "name": "ФОКУС ФАЄР",
+     "note": "добиває",
+     "add": 1,
+     "clip": "focus"
+    }
+   ]
+  },
+  {
+   "type": "ult",
+   "from": 19.16,
+   "clip": "focus",
+   "title": "УЛЬТА",
+   "icon": "windrunner_focusfire",
+   "shieldAt": 19.8,
+   "shield": [
+    350,
+    425,
+    500
+   ],
+   "shieldLabel": "+ ШВИДКОСТІ АТАКИ",
+   "second": {
+    "at": 23.34,
+    "icon": "windrunner_gale_force",
+    "name": "ГЕЙЛ ФОРС",
+    "text": "ШАРД: ВІТЕР ЗНОСИТЬ УСІХ"
+   }
+  },
+  {
+   "type": "skills",
+   "from": 27.48,
+   "title": "ПРОКАЧКА",
+   "rows": [
+    {
+     "key": "Q",
+     "icon": "windrunner_shackleshot",
+     "levels": [
+      4,
+      11
+     ]
+    },
+    {
+     "key": "W",
+     "icon": "windrunner_powershot",
+     "levels": [
+      1,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "key": "E",
+     "icon": "windrunner_windrun",
+     "levels": [
+      2,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "key": "R",
+     "icon": "windrunner_focusfire",
+     "levels": [
+      6,
+      12
+     ]
+    }
+   ],
+   "columns": 12,
+   "cues": {
+    "1": 28.3,
+    "2": 29.5,
+    "3": 29.7,
+    "4": 29.9,
+    "5": 30.1,
+    "6": 30.5,
+    "7": 30.75,
+    "8": 31.0,
+    "9": 31.2,
+    "10": 31.4,
+    "11": 31.6,
+    "12": 31.8
+   },
+   "order": [
+    "W",
+    "E",
+    "Q"
+   ],
+   "orderAt": [
+    28.26,
+    29.74,
+    32.58
+   ],
+   "note": "САППОРТ: ШЕКЛШОТ ДРУГИМ"
+  },
+  {
+   "type": "talents",
+   "from": 33.9,
+   "title": "ТАЛАНТИ",
+   "tiers": [
+    {
+     "level": 10,
+     "at": 34.28,
+     "pick": "left",
+     "left": {
+      "big": "+0,75 С",
+      "text": "тривалість віндрану",
+      "pick": 85
+     },
+     "right": {
+      "big": "+1 С",
+      "text": "сповільнення пауершота",
+      "pick": 15
+     }
+    },
+    {
+     "level": 15,
+     "at": 38.56,
+     "pick": "right",
+     "left": {
+      "big": "−15%",
+      "text": "менше втрат пауершота",
+      "pick": 44
+     },
+     "right": {
+      "big": "+40",
+      "text": "макс. швидкість бігу",
+      "pick": 56
+     }
+    },
+    {
+     "level": 20,
+     "at": 42.42,
+     "pick": "left",
+     "left": {
+      "big": "−8%",
+      "text": "штраф фокус фаєру",
+      "pick": 73
+     },
+     "right": {
+      "big": "+0,75 С",
+      "text": "стан шеклшота",
+      "pick": 27
+     }
+    },
+    {
+     "level": 25,
+     "at": 45.14,
+     "pick": "left",
+     "left": {
+      "big": "−16 С",
+      "text": "кулдаун ульти за кіл",
+      "pick": 77
+     },
+     "right": {
+      "big": "16%",
+      "text": "пауершот добиває",
+      "pick": 23
+     }
+    }
+   ],
+   "final": {
+    "at": 47.3,
+    "text": "БЕРИ НАЙПОПУЛЯРНІШЕ"
+   }
+  },
+  {
+   "type": "roles",
+   "from": 48.44,
+   "title": "ПОЗИЦІЯ 4 · 2",
+   "focus": [
+    "4",
+    "2"
+   ],
+   "rows": [
+    [
+     "4",
+     "СОФТ-САППОРТ",
+     49.4,
+     38
+    ],
+    [
+     "2",
+     "МІД",
+     50.8,
+     25
+    ],
+    [
+     "5",
+     "ХАРД-САППОРТ",
+     48.0,
+     17
+    ],
+    [
+     "1",
+     "КЕРІ",
+     49.7,
+     11
+    ],
+    [
+     "3",
+     "ОФЛЕЙН",
+     50.8,
+     9
+    ]
+   ]
+  },
+  {
+   "type": "build",
+   "from": 51.06,
+   "role": "ЧЕТВІРКА",
+   "n": 1,
+   "title": "ТЕМП",
+   "accent": "#b7f22b",
+   "items": [
+    {
+     "id": "magic_wand",
+     "at": 53.18,
+     "name": "ПАЛИЧКА",
+     "gold": 460,
+     "time": "~9 ХВ",
+     "why": "живучість на лінії"
+    },
+    {
+     "id": "urn_of_shadows",
+     "at": 54.2,
+     "name": "УРНА",
+     "gold": 875,
+     "time": "~11 ХВ",
+     "why": "тиск і кіли"
+    },
+    {
+     "id": "essence_distiller",
+     "at": 54.6,
+     "name": "ДИСТИЛЕР",
+     "gold": 1775,
+     "time": "~16 ХВ",
+     "why": "мана на скіли"
+    },
+    {
+     "id": "blink",
+     "at": 55.56,
+     "name": "БЛІНК",
+     "gold": 2250,
+     "why": "заліт під шеклшот"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 56.34,
+   "role": "ЧЕТВІРКА",
+   "n": 2,
+   "title": "ІНІЦІАТОР",
+   "accent": "#3fd6c0",
+   "items": [
+    {
+     "id": "arcane_boots",
+     "at": 57.56,
+     "name": "АРКАНИ",
+     "gold": 1500,
+     "why": "мана всій команді"
+    },
+    {
+     "id": "blink",
+     "at": 58.46,
+     "name": "БЛІНК",
+     "gold": 2250,
+     "why": "заліт під шеклшот"
+    },
+    {
+     "id": "force_staff",
+     "at": 59.02,
+     "name": "ФОРС СТАФ",
+     "gold": 2200,
+     "why": "сейв і позиція"
+    },
+    {
+     "id": "aghanims_shard",
+     "at": 59.86,
+     "name": "ШАРД",
+     "gold": 1400,
+     "why": "гейл форс"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 60.48,
+   "role": "ЧЕТВІРКА",
+   "n": 3,
+   "title": "СЕЙВ",
+   "accent": "#a678f5",
+   "items": [
+    {
+     "id": "glimmer_cape",
+     "at": 61.66,
+     "name": "ГЛІМЕР",
+     "gold": 2150,
+     "why": "ховає союзника"
+    },
+    {
+     "id": "solar_crest",
+     "at": 62.32,
+     "name": "СОЛАР",
+     "gold": 2575,
+     "why": "броня і швидкість"
+    },
+    {
+     "id": "lotus_orb",
+     "at": 62.9,
+     "name": "ЛОТУС",
+     "gold": 3850,
+     "why": "повертає скіли ворогу"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 63.58,
+   "role": "МІД",
+   "roleStat": "ВІНРЕЙТ 50,8%",
+   "n": 1,
+   "title": "МАЛЬСТРІМ",
+   "accent": "#ffc94a",
+   "items": [
+    {
+     "id": "maelstrom",
+     "at": 64.32,
+     "name": "МАЛЬСТРІМ",
+     "gold": 2950,
+     "time": "12–15 ХВ",
+     "why": "блискавки з фокус фаєром"
+    },
+    {
+     "id": "black_king_bar",
+     "at": 66.46,
+     "name": "БКБ",
+     "gold": 4050,
+     "why": "стріляй без контролю"
+    },
+    {
+     "id": "greater_crit",
+     "at": 67.24,
+     "name": "ДЕДАЛУС",
+     "gold": 5200,
+     "why": "крити на 225%"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 67.96,
+   "role": "МІД",
+   "roleStat": "ВІНРЕЙТ 50,8%",
+   "n": 2,
+   "title": "ПІКОФ",
+   "accent": "#ff7a4d",
+   "items": [
+    {
+     "id": "maelstrom",
+     "at": 68.92,
+     "name": "МАЛЬСТРІМ",
+     "gold": 2950,
+     "why": "фарм і шкода"
+    },
+    {
+     "id": "gungir",
+     "at": 69.84,
+     "name": "ГЛЕЙПНІР",
+     "gold": 4650,
+     "why": "корінь по площі"
+    }
+   ]
+  },
+  {
+   "type": "counters",
+   "from": 72.14,
+   "title": "КОНТРПІКИ",
+   "bad": [
+    {
+     "id": "ember_spirit",
+     "name": "ЕМБЕР",
+     "at": 72.98,
+     "d": -11.2
+    },
+    {
+     "id": "centaur",
+     "name": "КЕНТАВР",
+     "at": 76.2,
+     "d": -5.7
+    },
+    {
+     "id": "jakiro",
+     "name": "ДЖАКІРО",
+     "at": 76.94,
+     "d": -4.2
+    }
+   ],
+   "goodAt": 77.72,
+   "goodTitle": "ЗРУЧНІ ЦІЛІ",
+   "good": [
+    {
+     "id": "viper",
+     "name": "ВАЙПЕР",
+     "at": 77.86,
+     "d": 6.3
+    },
+    {
+     "id": "kez",
+     "name": "КЕЗ",
+     "at": 78.5,
+     "d": 5.5
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "from": 80.0,
+   "left": "ЧЕТВІРКА",
+   "right": "МІД",
+   "rightAt": 84.62,
+   "leftItem": "blink",
+   "rightItem": "maelstrom",
+   "lines": [
+    {
+     "at": 80.64,
+     "text": "ВЛУЧИ ШЕКЛШОТ"
+    },
+    {
+     "at": 86.28,
+     "text": "КОМЕНТУЙ І ЗБЕРІГАЙ"
+    }
+   ]
+  }
+ ]
+}
