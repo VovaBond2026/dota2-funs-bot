@@ -44512,5 +44512,184 @@
       "score": 28.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-1840.mp4"
     }
+  },
+  "vod2962980831-3501": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Денді емоційно зривається на тіммейтів після невдалого файту під вежею.",
+    "reason": "Емоційний рейдж Денді на команду — найпопулярніший формат каналу, що приносить найбільше переглядів та коментарів.",
+    "best_start": 20.0,
+    "best_end": 39.0,
+    "peak_time": 35.0,
+    "hook": "Денді не витримав гри союзників",
+    "seo_line": "Dendi Kunkka згорів на тіммейтів у пабліку | Dota 2",
+    "caption": "Денді більше не витримує геніальних рішень від своєї команди. А як часто вам руїнять гру власні тіммейти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не збираюся цього робити"
+      },
+      {
+        "i": 1,
+        "text": "Бро..."
+      },
+      {
+        "i": 2,
+        "text": "Подивимось, привіт"
+      },
+      {
+        "i": 3,
+        "text": "Та бляха, ви серйозно знущаєтесь, лузери?"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 2.45,
+        "end": 4.45,
+        "text": "I'm not gonna do it",
+        "words": [
+          {
+            "start": 2.45,
+            "end": 3.27,
+            "word": "I'm"
+          },
+          {
+            "start": 3.27,
+            "end": 3.41,
+            "word": "not"
+          },
+          {
+            "start": 3.41,
+            "end": 3.63,
+            "word": "gonna"
+          },
+          {
+            "start": 3.63,
+            "end": 3.87,
+            "word": "do"
+          },
+          {
+            "start": 3.87,
+            "end": 4.45,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 22.59,
+        "end": 23.27,
+        "text": "Bro",
+        "words": [
+          {
+            "start": 22.59,
+            "end": 23.27,
+            "word": "Bro"
+          }
+        ]
+      },
+      {
+        "start": 30.93,
+        "end": 32.49,
+        "text": "Let's see, hi",
+        "words": [
+          {
+            "start": 30.93,
+            "end": 31.61,
+            "word": "Let's"
+          },
+          {
+            "start": 31.61,
+            "end": 32.29,
+            "word": "see,"
+          },
+          {
+            "start": 32.31,
+            "end": 32.49,
+            "word": "hi"
+          }
+        ]
+      },
+      {
+        "start": 34.53,
+        "end": 37.83,
+        "text": "Fucking hell man, are you fucking kidding me you losers",
+        "words": [
+          {
+            "start": 34.53,
+            "end": 34.87,
+            "word": "Fucking"
+          },
+          {
+            "start": 34.87,
+            "end": 35.31,
+            "word": "hell"
+          },
+          {
+            "start": 35.31,
+            "end": 35.61,
+            "word": "man,"
+          },
+          {
+            "start": 35.69,
+            "end": 35.79,
+            "word": "are"
+          },
+          {
+            "start": 35.79,
+            "end": 35.97,
+            "word": "you"
+          },
+          {
+            "start": 35.97,
+            "end": 36.43,
+            "word": "fucking"
+          },
+          {
+            "start": 36.43,
+            "end": 36.83,
+            "word": "kidding"
+          },
+          {
+            "start": 36.83,
+            "end": 37.17,
+            "word": "me"
+          },
+          {
+            "start": 37.17,
+            "end": 37.37,
+            "word": "you"
+          },
+          {
+            "start": 37.37,
+            "end": 37.83,
+            "word": "losers"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-3501",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=0h58m21s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-3501.mp4"
+    }
   }
 }
