@@ -43998,5 +43998,286 @@
       "language": "en",
       "score": 1.49
     }
+  },
+  "FaintBoxyShieldDxAbomb-2drDWufSkAzI9W8Q": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Стрімер mason запускає тестовий матч проти ботів на Queen of Pain та блукає порожньою картою.",
+    "reason": "У кліпі відсутній екшен, бої чи цікаві емоції стрімера, це звичайне меню та ходить по карті.",
+    "best_start": 30.0,
+    "best_end": 45.0,
+    "peak_time": 35.0,
+    "hook": "Mason шукає спілкування з ботами",
+    "seo_line": "mason Queen of Pain грає проти ботів Dota 2",
+    "caption": "mason вирішив випробувати гру з ботами у Dota 2. Як вам такий формат тренування?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#mason"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чи можу я просто створити власну гру з ботами? О, ось воно. Гаразд, подивимося, що буде."
+      },
+      {
+        "i": 1,
+        "text": "Зараз я запущу гру. Подивимося, чи хтось заговорить зі мною. Вона буде зі мною говорити?"
+      },
+      {
+        "i": 2,
+        "text": "Поки що нічого."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.23,
+        "end": 10.33,
+        "text": "Can't they just like make my own bot game? Oh, so here we go. Okay, let's see what happens",
+        "words": [
+          {
+            "start": 1.23,
+            "end": 1.77,
+            "word": "Can't"
+          },
+          {
+            "start": 1.77,
+            "end": 1.85,
+            "word": "they"
+          },
+          {
+            "start": 1.85,
+            "end": 1.97,
+            "word": "just"
+          },
+          {
+            "start": 1.97,
+            "end": 2.09,
+            "word": "like"
+          },
+          {
+            "start": 2.09,
+            "end": 2.33,
+            "word": "make"
+          },
+          {
+            "start": 2.33,
+            "end": 2.51,
+            "word": "my"
+          },
+          {
+            "start": 2.51,
+            "end": 2.61,
+            "word": "own"
+          },
+          {
+            "start": 2.61,
+            "end": 2.79,
+            "word": "bot"
+          },
+          {
+            "start": 2.79,
+            "end": 3.09,
+            "word": "game?"
+          },
+          {
+            "start": 5.7,
+            "end": 6.08,
+            "word": "Oh,"
+          },
+          {
+            "start": 6.16,
+            "end": 6.28,
+            "word": "so"
+          },
+          {
+            "start": 6.28,
+            "end": 6.48,
+            "word": "here"
+          },
+          {
+            "start": 6.48,
+            "end": 6.64,
+            "word": "we"
+          },
+          {
+            "start": 6.64,
+            "end": 6.92,
+            "word": "go."
+          },
+          {
+            "start": 9.33,
+            "end": 9.65,
+            "word": "Okay,"
+          },
+          {
+            "start": 9.73,
+            "end": 9.87,
+            "word": "let's"
+          },
+          {
+            "start": 9.87,
+            "end": 9.95,
+            "word": "see"
+          },
+          {
+            "start": 9.95,
+            "end": 10.05,
+            "word": "what"
+          },
+          {
+            "start": 10.05,
+            "end": 10.33,
+            "word": "happens"
+          }
+        ]
+      },
+      {
+        "start": 10.33,
+        "end": 23.1,
+        "text": "I'm gonna now launch the game. Let's see if anyone talks to me. Okay. Is it gonna talk to me?",
+        "words": [
+          {
+            "start": 10.33,
+            "end": 10.87,
+            "word": "I'm"
+          },
+          {
+            "start": 10.87,
+            "end": 11.01,
+            "word": "gonna"
+          },
+          {
+            "start": 11.01,
+            "end": 11.19,
+            "word": "now"
+          },
+          {
+            "start": 11.19,
+            "end": 11.55,
+            "word": "launch"
+          },
+          {
+            "start": 11.55,
+            "end": 11.71,
+            "word": "the"
+          },
+          {
+            "start": 11.71,
+            "end": 12.05,
+            "word": "game."
+          },
+          {
+            "start": 12.35,
+            "end": 12.73,
+            "word": "Let's"
+          },
+          {
+            "start": 12.73,
+            "end": 12.83,
+            "word": "see"
+          },
+          {
+            "start": 12.83,
+            "end": 12.91,
+            "word": "if"
+          },
+          {
+            "start": 12.91,
+            "end": 13.11,
+            "word": "anyone"
+          },
+          {
+            "start": 13.11,
+            "end": 13.45,
+            "word": "talks"
+          },
+          {
+            "start": 13.45,
+            "end": 13.69,
+            "word": "to"
+          },
+          {
+            "start": 13.69,
+            "end": 13.81,
+            "word": "me."
+          },
+          {
+            "start": 19.06,
+            "end": 19.44,
+            "word": "Okay."
+          },
+          {
+            "start": 21.94,
+            "end": 22.32,
+            "word": "Is"
+          },
+          {
+            "start": 22.32,
+            "end": 22.42,
+            "word": "it"
+          },
+          {
+            "start": 22.42,
+            "end": 22.52,
+            "word": "gonna"
+          },
+          {
+            "start": 22.52,
+            "end": 22.8,
+            "word": "talk"
+          },
+          {
+            "start": 22.8,
+            "end": 22.98,
+            "word": "to"
+          },
+          {
+            "start": 22.98,
+            "end": 23.1,
+            "word": "me?"
+          }
+        ]
+      },
+      {
+        "start": 51.93,
+        "end": 52.89,
+        "text": "So far nothing",
+        "words": [
+          {
+            "start": 51.93,
+            "end": 52.31,
+            "word": "So"
+          },
+          {
+            "start": 52.31,
+            "end": 52.55,
+            "word": "far"
+          },
+          {
+            "start": 52.55,
+            "end": 52.89,
+            "word": "nothing"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FaintBoxyShieldDxAbomb-2drDWufSkAzI9W8Q",
+      "streamer": "masondota2",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "TOP 100 IN 1 MONTH IS BACK.",
+      "views": 42,
+      "duration": 60,
+      "created_at": "2026-12-18T20:37:30Z",
+      "url": "https://www.twitch.tv/masondota2/clip/FaintBoxyShieldDxAbomb-2drDWufSkAzI9W8Q",
+      "language": "en",
+      "score": 1.46
+    }
   }
 }
