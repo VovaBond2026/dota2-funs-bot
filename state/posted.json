@@ -2341,5 +2341,52 @@
         "due": "2026-12-19T18:00:00.000Z"
       }
     }
+  },
+  "vod2962980831-14913": {
+    "meta": {
+      "clip_id": "vod2962980831-14913",
+      "clip_url": "https://www.twitch.tv/videos/2962980831?t=4h8m33s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2962980831-14913.mp4",
+      "hook": "Для тата це завжди легко",
+      "caption": "Коли все під контролем і граєш на розслабоні. А як ви завершуєте складні партії?",
+      "seo_line": "Денді легко забирає бійку в Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "unknown",
+      "hero_source": "unknown",
+      "score": 7,
+      "what_happens": "Денді спокійно розносить ворогів у фінальній бійці та коментує гру.",
+      "reason": "Кліп має чіткий розважальний характер, демонструє впевнену перемогу стрімера та його спокійну реакцію.",
+      "window": [
+        0.0,
+        20.5
+      ],
+      "length_s": 23.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-19T16:38:28.142579+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b26b307dbb0560218abcd91",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-19T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b26b309d7fbee197ff4c469",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-19T20:30:00.000Z"
+      }
+    }
   }
 }

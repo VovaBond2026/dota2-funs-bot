@@ -46294,5 +46294,502 @@
       "score": 28.7,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-13903.mp4"
     }
+  },
+  "vod2962980831-14514": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Nyx Assassin",
+    "hero_source": "hud",
+    "what_happens": "Денді на Nyx Assassin разом із командою ловить ворожого Tidehunter і коментує бійку фразою «ля поліція».",
+    "reason": "Звичайний командний файт без жорсткого конфлікту в войсі чи епічного фейлу, хоч і з кумедною реплікою Денді.",
+    "best_start": 21.0,
+    "best_end": 36.5,
+    "peak_time": 29.0,
+    "hook": "Денді викликав поліцію в Доту",
+    "seo_line": "Dendi Nyx Assassin бійка на міді Dota 2",
+    "caption": "Денді оцінив командний файт як «дуже потужний». А ви часто бачите таку злагодженість у соло пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Давай сюди, споруди Dire укріплені"
+      },
+      {
+        "i": 1,
+        "text": "Ой проблема... Що? Ні-ні-ні, ля поліція, йоу!"
+      },
+      {
+        "i": 2,
+        "text": "Хороший файт, йоу, друже, дуже потужно, біг брейн!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 2.06,
+        "end": 12.15,
+        "text": "come now that way dire structures are fortified",
+        "words": [
+          {
+            "start": 2.06,
+            "end": 2.44,
+            "word": "come"
+          },
+          {
+            "start": 2.44,
+            "end": 2.8,
+            "word": "now"
+          },
+          {
+            "start": 2.8,
+            "end": 3.6,
+            "word": "that"
+          },
+          {
+            "start": 7.51,
+            "end": 7.89,
+            "word": "way"
+          },
+          {
+            "start": 9.39,
+            "end": 10.45,
+            "word": "dire"
+          },
+          {
+            "start": 10.45,
+            "end": 11.01,
+            "word": "structures"
+          },
+          {
+            "start": 11.01,
+            "end": 11.49,
+            "word": "are"
+          },
+          {
+            "start": 11.49,
+            "end": 12.15,
+            "word": "fortified"
+          }
+        ]
+      },
+      {
+        "start": 13.89,
+        "end": 30.46,
+        "text": "oh problem oh what's no no no no no no la policia yo",
+        "words": [
+          {
+            "start": 13.89,
+            "end": 14.73,
+            "word": "oh"
+          },
+          {
+            "start": 17.8,
+            "end": 18.64,
+            "word": "problem"
+          },
+          {
+            "start": 18.64,
+            "end": 20.58,
+            "word": "oh"
+          },
+          {
+            "start": 26.22,
+            "end": 27.66,
+            "word": "what's"
+          },
+          {
+            "start": 27.66,
+            "end": 28.08,
+            "word": "no"
+          },
+          {
+            "start": 28.08,
+            "end": 28.32,
+            "word": "no"
+          },
+          {
+            "start": 28.32,
+            "end": 28.5,
+            "word": "no"
+          },
+          {
+            "start": 28.5,
+            "end": 28.74,
+            "word": "no"
+          },
+          {
+            "start": 28.74,
+            "end": 28.84,
+            "word": "no"
+          },
+          {
+            "start": 28.84,
+            "end": 29.06,
+            "word": "no"
+          },
+          {
+            "start": 29.06,
+            "end": 29.44,
+            "word": "la"
+          },
+          {
+            "start": 29.44,
+            "end": 30.04,
+            "word": "policia"
+          },
+          {
+            "start": 30.04,
+            "end": 30.46,
+            "word": "yo"
+          }
+        ]
+      },
+      {
+        "start": 31.98,
+        "end": 40.41,
+        "text": "good job fight yo buddy very put usual big brain",
+        "words": [
+          {
+            "start": 31.98,
+            "end": 32.4,
+            "word": "good"
+          },
+          {
+            "start": 32.4,
+            "end": 32.62,
+            "word": "job"
+          },
+          {
+            "start": 32.62,
+            "end": 32.92,
+            "word": "fight"
+          },
+          {
+            "start": 32.92,
+            "end": 33.3,
+            "word": "yo"
+          },
+          {
+            "start": 33.3,
+            "end": 34.04,
+            "word": "buddy"
+          },
+          {
+            "start": 34.04,
+            "end": 34.48,
+            "word": "very"
+          },
+          {
+            "start": 34.48,
+            "end": 34.8,
+            "word": "put"
+          },
+          {
+            "start": 34.8,
+            "end": 35.1,
+            "word": "usual"
+          },
+          {
+            "start": 35.1,
+            "end": 36.18,
+            "word": "big"
+          },
+          {
+            "start": 40.11,
+            "end": 40.41,
+            "word": "brain"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-14514",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=4h1m54s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-14514.mp4"
+    }
+  },
+  "vod2962980831-14913": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спокійно розносить ворогів у фінальній бійці та коментує гру.",
+    "reason": "Кліп має чіткий розважальний характер, демонструє впевнену перемогу стрімера та його спокійну реакцію.",
+    "best_start": 0.0,
+    "best_end": 20.0,
+    "peak_time": 6.5,
+    "hook": "Для тата це завжди легко",
+    "seo_line": "Денді легко забирає бійку в Dota 2",
+    "caption": "Коли все під контролем і граєш на розслабоні. А як ви завершуєте складні партії?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Тіні бро, куди ти йдеш?"
+      },
+      {
+        "i": 1,
+        "text": "Ізі хлопці."
+      },
+      {
+        "i": 2,
+        "text": "Для тата це завжди ізі."
+      },
+      {
+        "i": 3,
+        "text": "Про що ви говорите? Ми 1-3."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 2.03,
+        "end": 3.41,
+        "text": "Tiny bro, where are you going?",
+        "words": [
+          {
+            "start": 2.03,
+            "end": 2.65,
+            "word": "Tiny"
+          },
+          {
+            "start": 2.65,
+            "end": 2.89,
+            "word": "bro,"
+          },
+          {
+            "start": 2.95,
+            "end": 3.03,
+            "word": "where"
+          },
+          {
+            "start": 3.03,
+            "end": 3.11,
+            "word": "are"
+          },
+          {
+            "start": 3.11,
+            "end": 3.17,
+            "word": "you"
+          },
+          {
+            "start": 3.17,
+            "end": 3.41,
+            "word": "going?"
+          }
+        ]
+      },
+      {
+        "start": 25.02,
+        "end": 27.56,
+        "text": "Easy guys. For Papa, it's always easy.",
+        "words": [
+          {
+            "start": 25.02,
+            "end": 25.3,
+            "word": "Easy"
+          },
+          {
+            "start": 25.3,
+            "end": 25.64,
+            "word": "guys."
+          },
+          {
+            "start": 26.24,
+            "end": 26.4,
+            "word": "For"
+          },
+          {
+            "start": 26.4,
+            "end": 26.68,
+            "word": "Papa,"
+          },
+          {
+            "start": 26.76,
+            "end": 26.98,
+            "word": "it's"
+          },
+          {
+            "start": 26.98,
+            "end": 27.16,
+            "word": "always"
+          },
+          {
+            "start": 27.16,
+            "end": 27.56,
+            "word": "easy."
+          }
+        ]
+      },
+      {
+        "start": 28.68,
+        "end": 34.12,
+        "text": "What are you talking? We are 1-3. It could be 2-2 at least. Last game was a big throw.",
+        "words": [
+          {
+            "start": 28.68,
+            "end": 29.06,
+            "word": "What"
+          },
+          {
+            "start": 29.06,
+            "end": 29.44,
+            "word": "are"
+          },
+          {
+            "start": 29.44,
+            "end": 29.54,
+            "word": "you"
+          },
+          {
+            "start": 29.54,
+            "end": 29.74,
+            "word": "talking?"
+          },
+          {
+            "start": 29.88,
+            "end": 29.94,
+            "word": "We"
+          },
+          {
+            "start": 29.94,
+            "end": 30.02,
+            "word": "are"
+          },
+          {
+            "start": 30.02,
+            "end": 30.2,
+            "word": "1"
+          },
+          {
+            "start": 30.2,
+            "end": 30.46,
+            "word": "-3."
+          },
+          {
+            "start": 30.94,
+            "end": 31.04,
+            "word": "It"
+          },
+          {
+            "start": 31.04,
+            "end": 31.2,
+            "word": "could"
+          },
+          {
+            "start": 31.2,
+            "end": 31.46,
+            "word": "be"
+          },
+          {
+            "start": 31.46,
+            "end": 32.12,
+            "word": "2"
+          },
+          {
+            "start": 32.12,
+            "end": 32.28,
+            "word": "-2"
+          },
+          {
+            "start": 32.28,
+            "end": 32.4,
+            "word": "at"
+          },
+          {
+            "start": 32.4,
+            "end": 32.64,
+            "word": "least."
+          },
+          {
+            "start": 33.16,
+            "end": 33.32,
+            "word": "Last"
+          },
+          {
+            "start": 33.32,
+            "end": 33.46,
+            "word": "game"
+          },
+          {
+            "start": 33.46,
+            "end": 33.62,
+            "word": "was"
+          },
+          {
+            "start": 33.62,
+            "end": 33.74,
+            "word": "a"
+          },
+          {
+            "start": 33.74,
+            "end": 33.88,
+            "word": "big"
+          },
+          {
+            "start": 33.88,
+            "end": 34.12,
+            "word": "throw."
+          }
+        ]
+      },
+      {
+        "start": 48.81,
+        "end": 49.85,
+        "text": "Fuga buisinka, Pris.",
+        "words": [
+          {
+            "start": 48.81,
+            "end": 49.19,
+            "word": "Fuga"
+          },
+          {
+            "start": 49.19,
+            "end": 49.57,
+            "word": "buisinka,"
+          },
+          {
+            "start": 49.69,
+            "end": 49.85,
+            "word": "Pris."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-14913",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=4h8m33s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-14913.mp4"
+    }
   }
 }
