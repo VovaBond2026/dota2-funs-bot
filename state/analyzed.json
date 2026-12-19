@@ -48533,5 +48533,569 @@
       "language": "en",
       "score": 1.29
     }
+  },
+  "PatientDeafOstrichShadyLulu-xlJ6qaY66uYtrNaz": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "faceless void",
+    "hero_source": "hud",
+    "what_happens": "Горгц скаржиться на токсичність гравців у пабліку та розбирає спірні ігрові моменти.",
+    "reason": "Кліп складається з розмов та роздумів стрімера без яскравого ігрового моменту чи екшну, що робить його нудним для TikTok.",
+    "best_start": 8.0,
+    "best_end": 14.5,
+    "peak_time": 10.5,
+    "hook": "Чому паблік у Доті такий токсичний?",
+    "seo_line": "Gorgc Faceless Void коментує помилки в пабліку Dota 2",
+    "caption": "Коли тіммейт починає звинувачувати тебе в кожній дрібниці. А як ви реагуєте на подібних паблік-плейерів?",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#gorgc",
+      "#facelessvoid"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чому так токсично?"
+      },
+      {
+        "i": 1,
+        "text": "Чому Пабло вказує на помилку?"
+      },
+      {
+        "i": 2,
+        "text": "Це не помилка в мідгеймі, хлопці."
+      },
+      {
+        "i": 3,
+        "text": "Мене це насправді дратує."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.21,
+        "end": 1.15,
+        "text": "I must have",
+        "words": [
+          {
+            "start": 0.21,
+            "end": 0.67,
+            "word": "I"
+          },
+          {
+            "start": 0.67,
+            "end": 0.77,
+            "word": "must"
+          },
+          {
+            "start": 0.77,
+            "end": 1.15,
+            "word": "have"
+          }
+        ]
+      },
+      {
+        "start": 3.39,
+        "end": 3.71,
+        "text": "This",
+        "words": [
+          {
+            "start": 3.39,
+            "end": 3.71,
+            "word": "This"
+          }
+        ]
+      },
+      {
+        "start": 8.44,
+        "end": 12.2,
+        "text": "Why so toxic why it's probably pointing out a mistake? That's not a mistake mid game guys. Tell me all right",
+        "words": [
+          {
+            "start": 8.44,
+            "end": 8.76,
+            "word": "Why"
+          },
+          {
+            "start": 8.76,
+            "end": 8.9,
+            "word": "so"
+          },
+          {
+            "start": 8.9,
+            "end": 9.1,
+            "word": "toxic"
+          },
+          {
+            "start": 9.1,
+            "end": 9.36,
+            "word": "why"
+          },
+          {
+            "start": 9.36,
+            "end": 9.5,
+            "word": "it's"
+          },
+          {
+            "start": 9.5,
+            "end": 9.62,
+            "word": "probably"
+          },
+          {
+            "start": 9.62,
+            "end": 9.98,
+            "word": "pointing"
+          },
+          {
+            "start": 9.98,
+            "end": 10.14,
+            "word": "out"
+          },
+          {
+            "start": 10.14,
+            "end": 10.22,
+            "word": "a"
+          },
+          {
+            "start": 10.22,
+            "end": 10.44,
+            "word": "mistake?"
+          },
+          {
+            "start": 10.5,
+            "end": 10.66,
+            "word": "That's"
+          },
+          {
+            "start": 10.66,
+            "end": 10.76,
+            "word": "not"
+          },
+          {
+            "start": 10.76,
+            "end": 10.8,
+            "word": "a"
+          },
+          {
+            "start": 10.8,
+            "end": 10.98,
+            "word": "mistake"
+          },
+          {
+            "start": 10.98,
+            "end": 11.18,
+            "word": "mid"
+          },
+          {
+            "start": 11.18,
+            "end": 11.3,
+            "word": "game"
+          },
+          {
+            "start": 11.3,
+            "end": 11.48,
+            "word": "guys."
+          },
+          {
+            "start": 11.54,
+            "end": 11.66,
+            "word": "Tell"
+          },
+          {
+            "start": 11.66,
+            "end": 11.8,
+            "word": "me"
+          },
+          {
+            "start": 11.8,
+            "end": 12.1,
+            "word": "all"
+          },
+          {
+            "start": 12.1,
+            "end": 12.2,
+            "word": "right"
+          }
+        ]
+      },
+      {
+        "start": 12.2,
+        "end": 15.3,
+        "text": "Tell me that's actually pissing me off. You know and public is my long",
+        "words": [
+          {
+            "start": 12.2,
+            "end": 12.4,
+            "word": "Tell"
+          },
+          {
+            "start": 12.4,
+            "end": 12.54,
+            "word": "me"
+          },
+          {
+            "start": 12.54,
+            "end": 12.78,
+            "word": "that's"
+          },
+          {
+            "start": 12.78,
+            "end": 13.0,
+            "word": "actually"
+          },
+          {
+            "start": 13.0,
+            "end": 13.26,
+            "word": "pissing"
+          },
+          {
+            "start": 13.26,
+            "end": 13.36,
+            "word": "me"
+          },
+          {
+            "start": 13.36,
+            "end": 13.62,
+            "word": "off."
+          },
+          {
+            "start": 13.88,
+            "end": 14.2,
+            "word": "You"
+          },
+          {
+            "start": 14.2,
+            "end": 14.34,
+            "word": "know"
+          },
+          {
+            "start": 14.34,
+            "end": 14.74,
+            "word": "and"
+          },
+          {
+            "start": 14.74,
+            "end": 14.94,
+            "word": "public"
+          },
+          {
+            "start": 14.94,
+            "end": 15.08,
+            "word": "is"
+          },
+          {
+            "start": 15.08,
+            "end": 15.14,
+            "word": "my"
+          },
+          {
+            "start": 15.14,
+            "end": 15.3,
+            "word": "long"
+          }
+        ]
+      },
+      {
+        "start": 16.24,
+        "end": 16.56,
+        "text": "okay",
+        "words": [
+          {
+            "start": 16.24,
+            "end": 16.56,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 18.94,
+        "end": 25.58,
+        "text": "Also be key be on me, and I think we can think about smoking. I always be key be though",
+        "words": [
+          {
+            "start": 18.94,
+            "end": 19.26,
+            "word": "Also"
+          },
+          {
+            "start": 19.26,
+            "end": 19.44,
+            "word": "be"
+          },
+          {
+            "start": 19.44,
+            "end": 19.58,
+            "word": "key"
+          },
+          {
+            "start": 19.58,
+            "end": 19.7,
+            "word": "be"
+          },
+          {
+            "start": 19.7,
+            "end": 19.86,
+            "word": "on"
+          },
+          {
+            "start": 19.86,
+            "end": 20.06,
+            "word": "me,"
+          },
+          {
+            "start": 20.26,
+            "end": 20.72,
+            "word": "and"
+          },
+          {
+            "start": 20.72,
+            "end": 21.02,
+            "word": "I"
+          },
+          {
+            "start": 21.02,
+            "end": 21.24,
+            "word": "think"
+          },
+          {
+            "start": 21.24,
+            "end": 21.38,
+            "word": "we"
+          },
+          {
+            "start": 21.38,
+            "end": 21.48,
+            "word": "can"
+          },
+          {
+            "start": 21.48,
+            "end": 21.6,
+            "word": "think"
+          },
+          {
+            "start": 21.6,
+            "end": 21.72,
+            "word": "about"
+          },
+          {
+            "start": 21.72,
+            "end": 22.12,
+            "word": "smoking."
+          },
+          {
+            "start": 24.58,
+            "end": 24.9,
+            "word": "I"
+          },
+          {
+            "start": 24.9,
+            "end": 25.04,
+            "word": "always"
+          },
+          {
+            "start": 25.04,
+            "end": 25.18,
+            "word": "be"
+          },
+          {
+            "start": 25.18,
+            "end": 25.28,
+            "word": "key"
+          },
+          {
+            "start": 25.28,
+            "end": 25.42,
+            "word": "be"
+          },
+          {
+            "start": 25.42,
+            "end": 25.58,
+            "word": "though"
+          }
+        ]
+      },
+      {
+        "start": 27.84,
+        "end": 29.98,
+        "text": "And we need to stop chain feeding us I have chrome",
+        "words": [
+          {
+            "start": 27.84,
+            "end": 28.16,
+            "word": "And"
+          },
+          {
+            "start": 28.16,
+            "end": 28.48,
+            "word": "we"
+          },
+          {
+            "start": 28.48,
+            "end": 28.6,
+            "word": "need"
+          },
+          {
+            "start": 28.6,
+            "end": 28.72,
+            "word": "to"
+          },
+          {
+            "start": 28.72,
+            "end": 29.02,
+            "word": "stop"
+          },
+          {
+            "start": 29.02,
+            "end": 29.22,
+            "word": "chain"
+          },
+          {
+            "start": 29.22,
+            "end": 29.38,
+            "word": "feeding"
+          },
+          {
+            "start": 29.38,
+            "end": 29.62,
+            "word": "us"
+          },
+          {
+            "start": 29.62,
+            "end": 29.74,
+            "word": "I"
+          },
+          {
+            "start": 29.74,
+            "end": 29.84,
+            "word": "have"
+          },
+          {
+            "start": 29.84,
+            "end": 29.98,
+            "word": "chrome"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PatientDeafOstrichShadyLulu-xlJ6qaY66uYtrNaz",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-19",
+      "title": "pablo flame",
+      "views": 128,
+      "duration": 30,
+      "created_at": "2026-12-19T19:22:26Z",
+      "url": "https://www.twitch.tv/gorgc/clip/PatientDeafOstrichShadyLulu-xlJ6qaY66uYtrNaz",
+      "language": "en",
+      "score": 11.38
+    }
+  },
+  "NiceBreakablePieTwitchRaid-OO-ogLIGEYuEvE8f": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді заморозив драфт і обирає героя в лобі пабліку.",
+    "reason": "Це просто меню піків та очікування початку гри, немає ніякого екшну чи реакцій.",
+    "best_start": 6.6,
+    "best_end": 15.0,
+    "peak_time": 8.0,
+    "hook": "Денді готується до нової битви",
+    "seo_line": "Денді вибір героя в лобі Dota 2",
+    "caption": "Як думаєте, хто виграє цю карту? Напишіть у коментарях!",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "10 секунд залишалось"
+      },
+      {
+        "i": 1,
+        "text": "5 секунд залишалось"
+      },
+      {
+        "i": 2,
+        "text": "йо, шо там Бразилія?"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 6.58,
+        "end": 46.77,
+        "text": "10 seconds remaining 5 seconds remaining yo, what's up Brazil?",
+        "words": [
+          {
+            "start": 6.58,
+            "end": 7.14,
+            "word": "10"
+          },
+          {
+            "start": 7.14,
+            "end": 7.6,
+            "word": "seconds"
+          },
+          {
+            "start": 7.6,
+            "end": 8.16,
+            "word": "remaining"
+          },
+          {
+            "start": 8.16,
+            "end": 9.36,
+            "word": "5"
+          },
+          {
+            "start": 12.14,
+            "end": 12.74,
+            "word": "seconds"
+          },
+          {
+            "start": 12.74,
+            "end": 13.36,
+            "word": "remaining"
+          },
+          {
+            "start": 13.36,
+            "end": 14.32,
+            "word": "yo,"
+          },
+          {
+            "start": 46.35,
+            "end": 46.45,
+            "word": "what's"
+          },
+          {
+            "start": 46.45,
+            "end": 46.55,
+            "word": "up"
+          },
+          {
+            "start": 46.55,
+            "end": 46.77,
+            "word": "Brazil?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "NiceBreakablePieTwitchRaid-OO-ogLIGEYuEvE8f",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-19",
+      "title": "SILENCER mid? or anything else?",
+      "views": 7,
+      "duration": 60,
+      "created_at": "2026-12-19T12:14:59Z",
+      "url": "https://www.twitch.tv/dendi/clip/NiceBreakablePieTwitchRaid-OO-ogLIGEYuEvE8f",
+      "language": "en",
+      "score": 0.55
+    }
   }
 }
