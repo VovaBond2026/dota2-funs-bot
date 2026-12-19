@@ -6359,7 +6359,8 @@
      178
     ]
    ],
-   "ratio": 0.02
+   "ratio": 0.02,
+   "fails": 1
   },
   "hIKFOV9uptE": {
    "channel": "Dota Labyrinth",
@@ -13883,6 +13884,128 @@
    ],
    "language": "English",
    "who": "ATF"
+  },
+  "LB0Q_5PpLgA": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=LB0Q_5PpLgA",
+   "channel": "Pirate (dota shorts)",
+   "title": "This is not how you gank Bex, guys 🙄 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-17T09:45:02+00:00",
+   "views": 56763,
+   "ratio": 8.76,
+   "analysed_at": "2026-12-19T00:06:17+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 22,
+   "content_type": "outplay",
+   "first_2s_visual": "Kez is in the mid lane river being targeted by enemy heroes while activating Ethereal and starting to channel.",
+   "first_2s_audio": "In-game sound effects of ability casts, hits, and hero vocalizations.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Kez gets ambushed near the mid lane river and turns around to cast abilities."
+    },
+    {
+     "t": 2,
+     "what": "Kez begins channeling Echo Slash/Falcon Rush while enemy heroes attack."
+    },
+    {
+     "t": 6,
+     "what": "Channeling completes, launching massive slash attacks against the attackers."
+    },
+    {
+     "t": 9,
+     "what": "Primal Beast enters the fight and digests an enemy hero."
+    },
+    {
+     "t": 12,
+     "what": "First hero falls, triggering double kill progress."
+    },
+    {
+     "t": 17,
+     "what": "Kez channels another spell sequence to finish off the remaining enemy."
+    },
+    {
+     "t": 20,
+     "what": "Mega kill streak announcement pops up as the turnaround gank concludes."
+    }
+   ],
+   "payoff_at_s": 20,
+   "ending": "Cuts immediately after the double kill and mega kill streak text banner displays on screen.",
+   "loops": false,
+   "layout": "9:16 vertical crop of Dota 2 gameplay focusing tightly on the hero combat area with UI elements at the bottom.",
+   "editing": "Vertical gameplay crop with channel watermark in the center bottom; minimal extra editing to maintain raw gameplay focus.",
+   "subtitles": "none",
+   "sound": "Raw Dota 2 game audio including spell cast effects, hit impacts, and announcer kill notifications.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Uses sarcastic tone ('This is not how you gank...') to tease an unexpected gank failure and highlight hero outplay.",
+   "why": "The video capitalized on interest in the hero Kez. Viewers are hooked by the initial 3v1 gank situation (0:00-0:02) and stay to see if the full channel spell (0:02-0:06) turns the fight around, leading to a satisfying mega-kill payoff at 0:20.",
+   "copy_for_us": "Select Twitch clips where a streamer gets ganked 1v2 or 1v3 but uses high-impact abilities to turn the fight completely around.",
+   "replicable": 4,
+   "heroes": [
+    "Kez",
+    "Primal Beast"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "BFQj1H57j2U": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=BFQj1H57j2U",
+   "channel": "Mr. ABC Dota 2",
+   "title": "My carry Void every game 😭 #dota2 #shorts",
+   "published": "2026-12-14T22:30:33+00:00",
+   "views": 31951,
+   "ratio": 4.21,
+   "analysed_at": "2026-12-19T00:06:55+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 8,
+   "content_type": "meme edit",
+   "first_2s_visual": "Vertical Dota 2 gameplay showing Templar Assassin advancing near mid lane while Faceless Void prepares to engage.",
+   "first_2s_audio": "Dota 2 gameplay spell sounds combined with upbeat goofy acoustic music.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Templar Assassin advances down the lane behind allied heroes."
+    },
+    {
+     "t": 2,
+     "what": "Faceless Void moves into the fight near the enemy team."
+    },
+    {
+     "t": 4,
+     "what": "Faceless Void casts Chronosphere, missing enemies entirely and catching teammate Templar Assassin."
+    },
+    {
+     "t": 6,
+     "what": "Templar Assassin stands frozen inside the allied Chronosphere while enemies walk away safely."
+    },
+    {
+     "t": 8,
+     "what": "Video cuts abruptly as the failed Chronosphere continues to hold the teammate."
+    }
+   ],
+   "payoff_at_s": 5,
+   "ending": "Cut right after the failed Chronosphere traps the allied Templar Assassin.",
+   "loops": false,
+   "layout": "9:16 vertical crop of gameplay framed by top and bottom channel branding banners.",
+   "editing": "Single un-cut clip overlayed with iconic goofy fail music right at the moment of the disastrous play.",
+   "subtitles": "none",
+   "sound": "In-game combat sound effects blended with acoustic comedic fail music.",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "Uses a highly relatable Dota meme template ('My carry Void every game 😭') that immediately sets expectations for a funny fail.",
+   "why": "The video succeeded due to its extreme brevity (8 seconds) and universal relatability across all skill levels. At second 5, the instant visual punchline of the empty Chronosphere catching an ally perfectly matches the comedic music drop, ensuring viewers stay until the end and share it with friends.",
+   "copy_for_us": "Clip short 8-10 second iconic gameplay fails like bad Chronospheres or missed Ravages, adding a universally recognized funny sound effect at the exact moment of the fail.",
+   "replicable": 5,
+   "heroes": [
+    "Faceless Void",
+    "Templar Assassin"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-18T18:03:44+00:00",
