@@ -46102,5 +46102,197 @@
       "language": "en",
       "score": 0.89
     }
+  },
+  "vod2962980831-13903": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Void Spirit",
+    "hero_source": "hud",
+    "what_happens": "Денді на Void Spirit натикається на ворожу засідку з кріпами Чена і гине.",
+    "reason": "Звичайна смерть від гангу без вибухових емоцій або конфлікту в голосовому чаті.",
+    "best_start": 16.0,
+    "best_end": 37.0,
+    "peak_time": 29.0,
+    "hook": "Денді потрапив у раптову засідку",
+    "seo_line": "Dendi Void Spirit фейл і смерть від гангу Dota 2",
+    "caption": "Денді зовсім не очікував побачити кріпів Чена на хайграунді. Часто потрапляєте у такі засідки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Якісь рандомні кріпи Чена чекають на тебе на хайграунді... серйозно? І кожен влітає,"
+      },
+      {
+        "i": 1,
+        "text": "як у кожного кора мінус дагер, до речі... буває."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 30.23,
+        "end": 40.21,
+        "text": "some random creeps of china waiting for you on the high ground hello and everyone running",
+        "words": [
+          {
+            "start": 30.23,
+            "end": 31.13,
+            "word": "some"
+          },
+          {
+            "start": 31.13,
+            "end": 32.03,
+            "word": "random"
+          },
+          {
+            "start": 32.03,
+            "end": 32.89,
+            "word": "creeps"
+          },
+          {
+            "start": 32.89,
+            "end": 33.01,
+            "word": "of"
+          },
+          {
+            "start": 33.01,
+            "end": 33.43,
+            "word": "china"
+          },
+          {
+            "start": 33.43,
+            "end": 35.75,
+            "word": "waiting"
+          },
+          {
+            "start": 35.75,
+            "end": 36.13,
+            "word": "for"
+          },
+          {
+            "start": 36.13,
+            "end": 36.33,
+            "word": "you"
+          },
+          {
+            "start": 36.33,
+            "end": 36.47,
+            "word": "on"
+          },
+          {
+            "start": 36.47,
+            "end": 36.57,
+            "word": "the"
+          },
+          {
+            "start": 36.57,
+            "end": 36.81,
+            "word": "high"
+          },
+          {
+            "start": 36.81,
+            "end": 37.21,
+            "word": "ground"
+          },
+          {
+            "start": 37.21,
+            "end": 38.21,
+            "word": "hello"
+          },
+          {
+            "start": 38.21,
+            "end": 39.21,
+            "word": "and"
+          },
+          {
+            "start": 39.21,
+            "end": 39.69,
+            "word": "everyone"
+          },
+          {
+            "start": 39.69,
+            "end": 40.21,
+            "word": "running"
+          }
+        ]
+      },
+      {
+        "start": 40.21,
+        "end": 45.56,
+        "text": "in like every core minus blink by the way happens",
+        "words": [
+          {
+            "start": 40.21,
+            "end": 40.33,
+            "word": "in"
+          },
+          {
+            "start": 40.33,
+            "end": 40.47,
+            "word": "like"
+          },
+          {
+            "start": 40.47,
+            "end": 40.77,
+            "word": "every"
+          },
+          {
+            "start": 40.77,
+            "end": 41.17,
+            "word": "core"
+          },
+          {
+            "start": 41.17,
+            "end": 41.89,
+            "word": "minus"
+          },
+          {
+            "start": 41.89,
+            "end": 42.15,
+            "word": "blink"
+          },
+          {
+            "start": 42.15,
+            "end": 42.39,
+            "word": "by"
+          },
+          {
+            "start": 42.39,
+            "end": 42.43,
+            "word": "the"
+          },
+          {
+            "start": 42.43,
+            "end": 42.59,
+            "word": "way"
+          },
+          {
+            "start": 44.54,
+            "end": 45.56,
+            "word": "happens"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-13903",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=3h51m43s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-13903.mp4"
+    }
   }
 }
