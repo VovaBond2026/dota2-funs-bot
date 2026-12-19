@@ -291,20 +291,28 @@
  },
  "2962874885": {
   "streamer": "AdmiralBulldog",
-  "scanned": 19741,
+  "scanned": 21540,
   "cut": []
  },
  "2962980831": {
   "streamer": "Dendi",
-  "scanned": 5282,
+  "scanned": 10686,
   "cut": [
    1415,
    642,
    2961,
    1875,
    4727,
-   3536
+   3536,
+   9936,
+   7331
   ],
   "title": "SILENCER mid? or anything else?"
+ },
+ "2963087103": {
+  "streamer": "Gorgc",
+  "scanned": 611,
+  "cut": [],
+  "title": "Collapse team vs Gorgc - Streamer tournament - Seeding match"
  }
 }

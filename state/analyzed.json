@@ -44691,5 +44691,701 @@
       "score": 29.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-3501.mp4"
     }
+  },
+  "vod2962980831-9901": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Earthshaker",
+    "hero_source": "hud",
+    "what_happens": "Dendi аналізує розстановку героїв суперника та розмірковує про вардинг на початку гри.",
+    "reason": "У кліпі немає жодного файту, вбивства чи яскравішої реакції, це лише звичайна рутина перед початком лайнінгу.",
+    "best_start": 38.0,
+    "best_end": 49.5,
+    "peak_time": 46.0,
+    "hook": "Dendi розбирає пік ворогів",
+    "seo_line": "Dendi Earthshaker аналіз піку ворогів Dota 2",
+    "caption": "Dendi оцінює розстановку ліній суперника на перших секундах гри. А ви завжди аналізуєте ворожий пік перед стартом?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О, це Бетрайдер на міді"
+      },
+      {
+        "i": 1,
+        "text": "Бетрайдер мід, Арк Ворден сапорт, мабуть"
+      },
+      {
+        "i": 2,
+        "text": "Венджа на офлейні"
+      },
+      {
+        "i": 3,
+        "text": "Добре, нам потрібен вард від роумінгу"
+      },
+      {
+        "i": 4,
+        "text": "від Арк Вордена чи когось такого"
+      },
+      {
+        "i": 5,
+        "text": "Погнали"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 9.56,
+        "end": 10.54,
+        "text": "Oh, it's bad meat",
+        "words": [
+          {
+            "start": 9.56,
+            "end": 10.0,
+            "word": "Oh,"
+          },
+          {
+            "start": 10.02,
+            "end": 10.16,
+            "word": "it's"
+          },
+          {
+            "start": 10.16,
+            "end": 10.32,
+            "word": "bad"
+          },
+          {
+            "start": 10.32,
+            "end": 10.54,
+            "word": "meat"
+          }
+        ]
+      },
+      {
+        "start": 11.98,
+        "end": 14.74,
+        "text": "It's a bit rider meat. Hardcore than support probably",
+        "words": [
+          {
+            "start": 11.98,
+            "end": 12.42,
+            "word": "It's"
+          },
+          {
+            "start": 12.42,
+            "end": 12.48,
+            "word": "a"
+          },
+          {
+            "start": 12.48,
+            "end": 12.54,
+            "word": "bit"
+          },
+          {
+            "start": 12.54,
+            "end": 12.7,
+            "word": "rider"
+          },
+          {
+            "start": 12.7,
+            "end": 12.96,
+            "word": "meat."
+          },
+          {
+            "start": 13.5,
+            "end": 13.94,
+            "word": "Hardcore"
+          },
+          {
+            "start": 13.94,
+            "end": 14.1,
+            "word": "than"
+          },
+          {
+            "start": 14.1,
+            "end": 14.32,
+            "word": "support"
+          },
+          {
+            "start": 14.32,
+            "end": 14.74,
+            "word": "probably"
+          }
+        ]
+      },
+      {
+        "start": 16.88,
+        "end": 17.8,
+        "text": "When show of lane",
+        "words": [
+          {
+            "start": 16.88,
+            "end": 17.32,
+            "word": "When"
+          },
+          {
+            "start": 17.32,
+            "end": 17.52,
+            "word": "show"
+          },
+          {
+            "start": 17.52,
+            "end": 17.66,
+            "word": "of"
+          },
+          {
+            "start": 17.66,
+            "end": 17.8,
+            "word": "lane"
+          }
+        ]
+      },
+      {
+        "start": 28.76,
+        "end": 32.7,
+        "text": "Okay, we need a word for some roaming from",
+        "words": [
+          {
+            "start": 28.76,
+            "end": 29.2,
+            "word": "Okay,"
+          },
+          {
+            "start": 29.54,
+            "end": 29.74,
+            "word": "we"
+          },
+          {
+            "start": 29.74,
+            "end": 29.94,
+            "word": "need"
+          },
+          {
+            "start": 29.94,
+            "end": 30.36,
+            "word": "a"
+          },
+          {
+            "start": 30.36,
+            "end": 31.04,
+            "word": "word"
+          },
+          {
+            "start": 31.04,
+            "end": 31.24,
+            "word": "for"
+          },
+          {
+            "start": 31.24,
+            "end": 31.48,
+            "word": "some"
+          },
+          {
+            "start": 31.48,
+            "end": 31.82,
+            "word": "roaming"
+          },
+          {
+            "start": 31.82,
+            "end": 32.7,
+            "word": "from"
+          }
+        ]
+      },
+      {
+        "start": 33.88,
+        "end": 35.18,
+        "text": "Hardcore than or some shit",
+        "words": [
+          {
+            "start": 33.88,
+            "end": 34.32,
+            "word": "Hardcore"
+          },
+          {
+            "start": 34.32,
+            "end": 34.54,
+            "word": "than"
+          },
+          {
+            "start": 34.54,
+            "end": 34.68,
+            "word": "or"
+          },
+          {
+            "start": 34.68,
+            "end": 34.84,
+            "word": "some"
+          },
+          {
+            "start": 34.84,
+            "end": 35.18,
+            "word": "shit"
+          }
+        ]
+      },
+      {
+        "start": 49.47,
+        "end": 49.91,
+        "text": "Let's roll",
+        "words": [
+          {
+            "start": 49.47,
+            "end": 49.91,
+            "word": "Let's"
+          },
+          {
+            "start": 49.91,
+            "end": 49.91,
+            "word": "roll"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-9901",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=2h45m1s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-9901.mp4"
+    }
+  },
+  "vod2962980831-7296": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Muerta",
+    "hero_source": "hud",
+    "what_happens": "Денді іронічно реагує та вітає ворогів, коли його команда успішно відбиває ворожий ґанк під вежею.",
+    "reason": "Звичайна ігрова ситуація та стримана реакція Денді, без яскравого фейлу чи епічного видовищного моменту.",
+    "best_start": 26.0,
+    "best_end": 48.0,
+    "peak_time": 35.0,
+    "hook": "Денді іронічно зустрів ворожий ґанк",
+    "seo_line": "Dendi Muerta саркастично зустрічає ворожий ганк у Dota 2",
+    "caption": "Вороги знову вирішили закемпити Денді на міді, але щось пішло не так. Як часто вас кемплять у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я"
+      },
+      {
+        "i": 1,
+        "text": "Удар, так"
+      },
+      {
+        "i": 2,
+        "text": "Є таке, якесь останнє слово?"
+      },
+      {
+        "i": 3,
+        "text": "Роблю свої ходи, можливо, але чи цього достатньо для перемоги, хлопці?"
+      },
+      {
+        "i": 4,
+        "text": "Для хороших гравців цього б вистачило. Оу, чорт"
+      },
+      {
+        "i": 5,
+        "text": "Окей"
+      },
+      {
+        "i": 6,
+        "text": "Хо-хо-хо-хо"
+      },
+      {
+        "i": 7,
+        "text": "Ласкаво просимо, хлопці"
+      },
+      {
+        "i": 8,
+        "text": "Ласкаво просимо усіх, хлопці"
+      },
+      {
+        "i": 9,
+        "text": "Ласкаво просимо на стрім. Вони знову будуть мене кемпити, чую"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.44,
+        "end": 2.87,
+        "text": "I",
+        "words": [
+          {
+            "start": 2.44,
+            "end": 2.87,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 5.12,
+        "end": 6.58,
+        "text": "Strike yes",
+        "words": [
+          {
+            "start": 5.12,
+            "end": 5.56,
+            "word": "Strike"
+          },
+          {
+            "start": 5.56,
+            "end": 6.58,
+            "word": "yes"
+          }
+        ]
+      },
+      {
+        "start": 11.56,
+        "end": 16.7,
+        "text": "We have it any last word",
+        "words": [
+          {
+            "start": 11.56,
+            "end": 12.42,
+            "word": "We"
+          },
+          {
+            "start": 12.42,
+            "end": 12.7,
+            "word": "have"
+          },
+          {
+            "start": 12.7,
+            "end": 13.12,
+            "word": "it"
+          },
+          {
+            "start": 13.12,
+            "end": 13.64,
+            "word": "any"
+          },
+          {
+            "start": 15.88,
+            "end": 16.34,
+            "word": "last"
+          },
+          {
+            "start": 16.34,
+            "end": 16.7,
+            "word": "word"
+          }
+        ]
+      },
+      {
+        "start": 19.74,
+        "end": 27.38,
+        "text": "I make my moves tiny set maybe but is it enough to win guys?",
+        "words": [
+          {
+            "start": 19.74,
+            "end": 20.7,
+            "word": "I"
+          },
+          {
+            "start": 20.7,
+            "end": 22.32,
+            "word": "make"
+          },
+          {
+            "start": 22.32,
+            "end": 22.82,
+            "word": "my"
+          },
+          {
+            "start": 22.82,
+            "end": 23.16,
+            "word": "moves"
+          },
+          {
+            "start": 23.16,
+            "end": 23.54,
+            "word": "tiny"
+          },
+          {
+            "start": 23.54,
+            "end": 23.94,
+            "word": "set"
+          },
+          {
+            "start": 23.94,
+            "end": 25.24,
+            "word": "maybe"
+          },
+          {
+            "start": 25.24,
+            "end": 26.24,
+            "word": "but"
+          },
+          {
+            "start": 26.24,
+            "end": 26.36,
+            "word": "is"
+          },
+          {
+            "start": 26.36,
+            "end": 26.46,
+            "word": "it"
+          },
+          {
+            "start": 26.46,
+            "end": 26.68,
+            "word": "enough"
+          },
+          {
+            "start": 26.68,
+            "end": 26.86,
+            "word": "to"
+          },
+          {
+            "start": 26.86,
+            "end": 27.0,
+            "word": "win"
+          },
+          {
+            "start": 27.0,
+            "end": 27.38,
+            "word": "guys?"
+          }
+        ]
+      },
+      {
+        "start": 28.34,
+        "end": 31.54,
+        "text": "Good place it would be enough. Oh shit",
+        "words": [
+          {
+            "start": 28.34,
+            "end": 29.2,
+            "word": "Good"
+          },
+          {
+            "start": 29.2,
+            "end": 29.48,
+            "word": "place"
+          },
+          {
+            "start": 29.48,
+            "end": 29.7,
+            "word": "it"
+          },
+          {
+            "start": 29.7,
+            "end": 29.82,
+            "word": "would"
+          },
+          {
+            "start": 29.82,
+            "end": 29.98,
+            "word": "be"
+          },
+          {
+            "start": 29.98,
+            "end": 30.26,
+            "word": "enough."
+          },
+          {
+            "start": 30.44,
+            "end": 31.24,
+            "word": "Oh"
+          },
+          {
+            "start": 31.24,
+            "end": 31.54,
+            "word": "shit"
+          }
+        ]
+      },
+      {
+        "start": 32.28,
+        "end": 32.82,
+        "text": "Okay",
+        "words": [
+          {
+            "start": 32.28,
+            "end": 32.82,
+            "word": "Okay"
+          }
+        ]
+      },
+      {
+        "start": 33.61,
+        "end": 35.0,
+        "text": "Ho ho ho ho",
+        "words": [
+          {
+            "start": 33.61,
+            "end": 34.04,
+            "word": "Ho"
+          },
+          {
+            "start": 34.04,
+            "end": 34.42,
+            "word": "ho"
+          },
+          {
+            "start": 34.42,
+            "end": 34.66,
+            "word": "ho"
+          },
+          {
+            "start": 34.66,
+            "end": 35.0,
+            "word": "ho"
+          }
+        ]
+      },
+      {
+        "start": 35.6,
+        "end": 36.98,
+        "text": "Welcome welcome guys",
+        "words": [
+          {
+            "start": 35.6,
+            "end": 36.04,
+            "word": "Welcome"
+          },
+          {
+            "start": 36.04,
+            "end": 36.48,
+            "word": "welcome"
+          },
+          {
+            "start": 36.48,
+            "end": 36.98,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 40.44,
+        "end": 42.01,
+        "text": "Welcome everybody guys",
+        "words": [
+          {
+            "start": 40.44,
+            "end": 40.87,
+            "word": "Welcome"
+          },
+          {
+            "start": 40.87,
+            "end": 41.51,
+            "word": "everybody"
+          },
+          {
+            "start": 41.51,
+            "end": 42.01,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 45.4,
+        "end": 49.86,
+        "text": "Welcome welcome to the stream. We're gonna camp me again guys. I bet",
+        "words": [
+          {
+            "start": 45.4,
+            "end": 45.88,
+            "word": "Welcome"
+          },
+          {
+            "start": 45.88,
+            "end": 46.36,
+            "word": "welcome"
+          },
+          {
+            "start": 46.36,
+            "end": 46.62,
+            "word": "to"
+          },
+          {
+            "start": 46.62,
+            "end": 46.76,
+            "word": "the"
+          },
+          {
+            "start": 46.76,
+            "end": 47.1,
+            "word": "stream."
+          },
+          {
+            "start": 47.86,
+            "end": 48.34,
+            "word": "We're"
+          },
+          {
+            "start": 48.34,
+            "end": 48.44,
+            "word": "gonna"
+          },
+          {
+            "start": 48.44,
+            "end": 48.66,
+            "word": "camp"
+          },
+          {
+            "start": 48.66,
+            "end": 48.9,
+            "word": "me"
+          },
+          {
+            "start": 48.9,
+            "end": 49.12,
+            "word": "again"
+          },
+          {
+            "start": 49.12,
+            "end": 49.42,
+            "word": "guys."
+          },
+          {
+            "start": 49.52,
+            "end": 49.7,
+            "word": "I"
+          },
+          {
+            "start": 49.7,
+            "end": 49.86,
+            "word": "bet"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2962980831-7296",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "SILENCER mid? or anything else?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T12:02:55Z",
+      "url": "https://www.twitch.tv/videos/2962980831?t=2h1m36s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-7296.mp4"
+    }
   }
 }
