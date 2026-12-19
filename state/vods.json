@@ -296,7 +296,7 @@
  },
  "2962980831": {
   "streamer": "Dendi",
-  "scanned": 16068,
+  "scanned": 22510,
   "cut": [
    1415,
    642,
@@ -311,14 +311,25 @@
    14295,
    13938,
    14549,
-   14948
+   14948,
+   18046,
+   18192
   ],
   "title": "SILENCER mid? or anything else?"
  },
  "2963087103": {
   "streamer": "Gorgc",
-  "scanned": 5860,
-  "cut": [],
+  "scanned": 22380,
+  "cut": [
+   12396,
+   17244
+  ],
   "title": "Collapse team vs Gorgc - Streamer tournament - Seeding match"
+ },
+ "2962946830": {
+  "streamer": "SingSing",
+  "scanned": 28430,
+  "cut": [],
+  "title": "BACK TO POISON ASSASSIN !MAGEBLOOD !HEADHUNTER - COOKED UP MY OWN BUILD"
  }
 }

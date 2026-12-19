@@ -46791,5 +46791,1747 @@
       "score": 24.7,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2962980831-14913.mp4"
     }
+  },
+  "vod2963087103-17209": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Gorgc дивиться на післяматчевий графік нетворсу, відповідає на донат про хейтерів і відходить від ПК.",
+    "reason": "Повна відсутність геймплею, звичайний перегляд графіків після гри та відхід стрімера у туалет без яскравих емоцій.",
+    "best_start": 28.0,
+    "best_end": 42.0,
+    "peak_time": 34.0,
+    "hook": "Gorgc не витримав цієї гри",
+    "seo_line": "Gorgc відповідає хейтерам після важкої гри Dota 2",
+    "caption": "Gorgc втомився від хейтерів після важкої гри. А скільки поразок поспіль витримуєте ви?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "DRTX, дякую за 7 місяців."
+      },
+      {
+        "i": 1,
+        "text": "Видихни."
+      },
+      {
+        "i": 2,
+        "text": "Та у мене й так вистачає хейтерів у чаті."
+      },
+      {
+        "i": 3,
+        "text": "Нам краще взагалі не говорити про цю гру."
+      },
+      {
+        "i": 4,
+        "text": "Піду відійду на хвилинку."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 29.46,
+        "end": 30.4,
+        "text": "DRTX, they're 7 months.",
+        "words": [
+          {
+            "start": 29.46,
+            "end": 29.82,
+            "word": "DRTX,"
+          },
+          {
+            "start": 29.82,
+            "end": 29.96,
+            "word": "they're"
+          },
+          {
+            "start": 29.96,
+            "end": 30.14,
+            "word": "7"
+          },
+          {
+            "start": 30.14,
+            "end": 30.4,
+            "word": "months."
+          }
+        ]
+      },
+      {
+        "start": 31.12,
+        "end": 32.06,
+        "text": "You're a breather.",
+        "words": [
+          {
+            "start": 31.12,
+            "end": 31.48,
+            "word": "You're"
+          },
+          {
+            "start": 31.48,
+            "end": 31.62,
+            "word": "a"
+          },
+          {
+            "start": 31.62,
+            "end": 32.06,
+            "word": "breather."
+          }
+        ]
+      },
+      {
+        "start": 32.94,
+        "end": 35.06,
+        "text": "Yeah, but I have enough haters in my chat.",
+        "words": [
+          {
+            "start": 32.94,
+            "end": 33.3,
+            "word": "Yeah,"
+          },
+          {
+            "start": 33.4,
+            "end": 33.46,
+            "word": "but"
+          },
+          {
+            "start": 33.46,
+            "end": 34.16,
+            "word": "I"
+          },
+          {
+            "start": 34.16,
+            "end": 34.34,
+            "word": "have"
+          },
+          {
+            "start": 34.34,
+            "end": 34.5,
+            "word": "enough"
+          },
+          {
+            "start": 34.5,
+            "end": 34.74,
+            "word": "haters"
+          },
+          {
+            "start": 34.74,
+            "end": 34.86,
+            "word": "in"
+          },
+          {
+            "start": 34.86,
+            "end": 34.98,
+            "word": "my"
+          },
+          {
+            "start": 34.98,
+            "end": 35.06,
+            "word": "chat."
+          }
+        ]
+      },
+      {
+        "start": 35.68,
+        "end": 39.32,
+        "text": "We don't need to talk about the game after that.",
+        "words": [
+          {
+            "start": 35.68,
+            "end": 36.04,
+            "word": "We"
+          },
+          {
+            "start": 36.04,
+            "end": 36.34,
+            "word": "don't"
+          },
+          {
+            "start": 36.34,
+            "end": 36.42,
+            "word": "need"
+          },
+          {
+            "start": 36.42,
+            "end": 36.54,
+            "word": "to"
+          },
+          {
+            "start": 36.54,
+            "end": 36.7,
+            "word": "talk"
+          },
+          {
+            "start": 36.7,
+            "end": 36.94,
+            "word": "about"
+          },
+          {
+            "start": 36.94,
+            "end": 38.68,
+            "word": "the"
+          },
+          {
+            "start": 38.68,
+            "end": 38.88,
+            "word": "game"
+          },
+          {
+            "start": 38.88,
+            "end": 39.08,
+            "word": "after"
+          },
+          {
+            "start": 39.08,
+            "end": 39.32,
+            "word": "that."
+          }
+        ]
+      },
+      {
+        "start": 39.9,
+        "end": 40.58,
+        "text": "Am I going to pee a bit?",
+        "words": [
+          {
+            "start": 39.9,
+            "end": 40.04,
+            "word": "Am"
+          },
+          {
+            "start": 40.04,
+            "end": 40.14,
+            "word": "I"
+          },
+          {
+            "start": 40.14,
+            "end": 40.22,
+            "word": "going"
+          },
+          {
+            "start": 40.22,
+            "end": 40.32,
+            "word": "to"
+          },
+          {
+            "start": 40.32,
+            "end": 40.38,
+            "word": "pee"
+          },
+          {
+            "start": 40.38,
+            "end": 40.46,
+            "word": "a"
+          },
+          {
+            "start": 40.46,
+            "end": 40.58,
+            "word": "bit?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963087103-17209",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Collapse team vs Gorgc - Streamer tournament - Seeding match",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-19T14:53:43Z",
+      "url": "https://www.twitch.tv/videos/2963087103?t=4h46m49s",
+      "login": "gorgc",
+      "language": "en",
+      "score": 24.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963087103-17209.mp4"
+    }
+  },
+  "NurturingAwkwardCoffeeAliens-ZtMq_1UCaJLYYDc6": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Faceless Void",
+    "hero_source": "speech",
+    "what_happens": "Gorgc розмовляє з тіммейтами на екрані статистики після поразки та категорично відмовляється від критики.",
+    "reason": "У кліпі немає ігрового процесу або яскравих моментів, це лише діалог стрімера з командою в меню після матчу.",
+    "best_start": 5.0,
+    "best_end": 25.0,
+    "peak_time": 15.0,
+    "hook": "Горг відмовляється слухати будь-яку критику",
+    "seo_line": "Gorgc посварився з тіммейтами після поразки | Dota 2",
+    "caption": "Gorgc не бажає слухати критику після важкої гри проти Collapse. А ви аналізуєте свої помилки після поразки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хотів почуватися добре, так, розумію, що вайб трохи зіпсований"
+      },
+      {
+        "i": 1,
+        "text": "для мене, але я не хочу чути жодної критики, якщо хочеш..."
+      },
+      {
+        "i": 2,
+        "text": "якщо хочеш зафлеймити, стоячи на лінії проти Collapse..."
+      },
+      {
+        "i": 3,
+        "text": "і хочеш розбирати закуп після цього, ок, але я міг би"
+      },
+      {
+        "i": 4,
+        "text": "сказати просто віддай мені іншу лінію, це нормально, якщо хочеш — йди"
+      },
+      {
+        "i": 5,
+        "text": "все ок, я не хочу це обговорювати, це дурниця"
+      },
+      {
+        "i": 6,
+        "text": "нам треба це обговорити, бо ми хочемо налаштувати тебе на успіх..."
+      },
+      {
+        "i": 7,
+        "text": "Зіба, ти мене бісиш. Ми більше не гратимемо з Wisp, ми..."
+      },
+      {
+        "i": 8,
+        "text": "не гратимемо з Shaker, це буде зовсім інша гра, давай ні, немає сенсу"
+      },
+      {
+        "i": 9,
+        "text": "обговорювати закуп на Faceless Void, я більше не гратиму на ньому"
+      },
+      {
+        "i": 10,
+        "text": "тому що... ми не обговорюємо закуп, ми говоримо про..."
+      },
+      {
+        "i": 11,
+        "text": "добре, Зіба, просто зупинись, будь ласка, я не можу зараз"
+      },
+      {
+        "i": 12,
+        "text": "добре, повернемось пізніше, просто зробимо скидання, вибач"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.62,
+        "text": "wanted to feel good yeah I mean I understand the vibes are a bit off",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.16,
+            "word": "wanted"
+          },
+          {
+            "start": 0.16,
+            "end": 0.28,
+            "word": "to"
+          },
+          {
+            "start": 0.28,
+            "end": 0.44,
+            "word": "feel"
+          },
+          {
+            "start": 0.44,
+            "end": 0.74,
+            "word": "good"
+          },
+          {
+            "start": 0.74,
+            "end": 1.92,
+            "word": "yeah"
+          },
+          {
+            "start": 1.92,
+            "end": 2.2,
+            "word": "I"
+          },
+          {
+            "start": 2.2,
+            "end": 2.28,
+            "word": "mean"
+          },
+          {
+            "start": 2.28,
+            "end": 3.22,
+            "word": "I"
+          },
+          {
+            "start": 3.22,
+            "end": 5.66,
+            "word": "understand"
+          },
+          {
+            "start": 5.66,
+            "end": 5.9,
+            "word": "the"
+          },
+          {
+            "start": 5.9,
+            "end": 6.08,
+            "word": "vibes"
+          },
+          {
+            "start": 6.08,
+            "end": 6.22,
+            "word": "are"
+          },
+          {
+            "start": 6.22,
+            "end": 6.3,
+            "word": "a"
+          },
+          {
+            "start": 6.3,
+            "end": 6.34,
+            "word": "bit"
+          },
+          {
+            "start": 6.34,
+            "end": 6.62,
+            "word": "off"
+          }
+        ]
+      },
+      {
+        "start": 6.62,
+        "end": 9.96,
+        "text": "for me but I don't want to hear any criticism if you want to if you want to",
+        "words": [
+          {
+            "start": 6.62,
+            "end": 6.72,
+            "word": "for"
+          },
+          {
+            "start": 6.72,
+            "end": 6.82,
+            "word": "me"
+          },
+          {
+            "start": 6.82,
+            "end": 7.32,
+            "word": "but"
+          },
+          {
+            "start": 7.32,
+            "end": 7.4,
+            "word": "I"
+          },
+          {
+            "start": 7.4,
+            "end": 7.58,
+            "word": "don't"
+          },
+          {
+            "start": 7.58,
+            "end": 7.7,
+            "word": "want"
+          },
+          {
+            "start": 7.7,
+            "end": 7.7,
+            "word": "to"
+          },
+          {
+            "start": 7.7,
+            "end": 7.82,
+            "word": "hear"
+          },
+          {
+            "start": 7.82,
+            "end": 8.02,
+            "word": "any"
+          },
+          {
+            "start": 8.02,
+            "end": 8.3,
+            "word": "criticism"
+          },
+          {
+            "start": 8.3,
+            "end": 8.92,
+            "word": "if"
+          },
+          {
+            "start": 8.92,
+            "end": 9.04,
+            "word": "you"
+          },
+          {
+            "start": 9.04,
+            "end": 9.22,
+            "word": "want"
+          },
+          {
+            "start": 9.22,
+            "end": 9.46,
+            "word": "to"
+          },
+          {
+            "start": 9.46,
+            "end": 9.66,
+            "word": "if"
+          },
+          {
+            "start": 9.66,
+            "end": 9.82,
+            "word": "you"
+          },
+          {
+            "start": 9.82,
+            "end": 9.9,
+            "word": "want"
+          },
+          {
+            "start": 9.9,
+            "end": 9.96,
+            "word": "to"
+          }
+        ]
+      },
+      {
+        "start": 9.96,
+        "end": 13.74,
+        "text": "flame score if you want to lane with it okay my player against collapse and you",
+        "words": [
+          {
+            "start": 9.96,
+            "end": 10.18,
+            "word": "flame"
+          },
+          {
+            "start": 10.18,
+            "end": 10.6,
+            "word": "score"
+          },
+          {
+            "start": 10.6,
+            "end": 10.84,
+            "word": "if"
+          },
+          {
+            "start": 10.84,
+            "end": 10.94,
+            "word": "you"
+          },
+          {
+            "start": 10.94,
+            "end": 11.08,
+            "word": "want"
+          },
+          {
+            "start": 11.08,
+            "end": 11.16,
+            "word": "to"
+          },
+          {
+            "start": 11.16,
+            "end": 11.28,
+            "word": "lane"
+          },
+          {
+            "start": 11.28,
+            "end": 11.4,
+            "word": "with"
+          },
+          {
+            "start": 11.4,
+            "end": 11.5,
+            "word": "it"
+          },
+          {
+            "start": 11.5,
+            "end": 11.72,
+            "word": "okay"
+          },
+          {
+            "start": 11.72,
+            "end": 11.9,
+            "word": "my"
+          },
+          {
+            "start": 11.9,
+            "end": 12.2,
+            "word": "player"
+          },
+          {
+            "start": 12.2,
+            "end": 12.48,
+            "word": "against"
+          },
+          {
+            "start": 12.48,
+            "end": 12.92,
+            "word": "collapse"
+          },
+          {
+            "start": 12.92,
+            "end": 13.62,
+            "word": "and"
+          },
+          {
+            "start": 13.62,
+            "end": 13.74,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 13.74,
+        "end": 20.72,
+        "text": "want to see like all of minutes pick item builds afterwards okay but I could",
+        "words": [
+          {
+            "start": 13.74,
+            "end": 13.86,
+            "word": "want"
+          },
+          {
+            "start": 13.86,
+            "end": 14.02,
+            "word": "to"
+          },
+          {
+            "start": 14.02,
+            "end": 14.16,
+            "word": "see"
+          },
+          {
+            "start": 14.16,
+            "end": 14.42,
+            "word": "like"
+          },
+          {
+            "start": 14.42,
+            "end": 14.68,
+            "word": "all"
+          },
+          {
+            "start": 14.68,
+            "end": 14.78,
+            "word": "of"
+          },
+          {
+            "start": 14.78,
+            "end": 15.12,
+            "word": "minutes"
+          },
+          {
+            "start": 15.12,
+            "end": 15.5,
+            "word": "pick"
+          },
+          {
+            "start": 15.5,
+            "end": 15.74,
+            "word": "item"
+          },
+          {
+            "start": 15.74,
+            "end": 15.92,
+            "word": "builds"
+          },
+          {
+            "start": 15.92,
+            "end": 16.2,
+            "word": "afterwards"
+          },
+          {
+            "start": 16.2,
+            "end": 16.7,
+            "word": "okay"
+          },
+          {
+            "start": 16.7,
+            "end": 17.04,
+            "word": "but"
+          },
+          {
+            "start": 17.04,
+            "end": 17.5,
+            "word": "I"
+          },
+          {
+            "start": 17.5,
+            "end": 20.72,
+            "word": "could"
+          }
+        ]
+      },
+      {
+        "start": 21.62,
+        "end": 25.26,
+        "text": "say just give me the other lane it's fine you know if you want to just go",
+        "words": [
+          {
+            "start": 21.62,
+            "end": 21.98,
+            "word": "say"
+          },
+          {
+            "start": 21.98,
+            "end": 22.34,
+            "word": "just"
+          },
+          {
+            "start": 22.34,
+            "end": 22.5,
+            "word": "give"
+          },
+          {
+            "start": 22.5,
+            "end": 22.6,
+            "word": "me"
+          },
+          {
+            "start": 22.6,
+            "end": 22.7,
+            "word": "the"
+          },
+          {
+            "start": 22.7,
+            "end": 22.82,
+            "word": "other"
+          },
+          {
+            "start": 22.82,
+            "end": 23.04,
+            "word": "lane"
+          },
+          {
+            "start": 23.04,
+            "end": 23.32,
+            "word": "it's"
+          },
+          {
+            "start": 23.32,
+            "end": 23.46,
+            "word": "fine"
+          },
+          {
+            "start": 23.46,
+            "end": 23.64,
+            "word": "you"
+          },
+          {
+            "start": 23.64,
+            "end": 23.74,
+            "word": "know"
+          },
+          {
+            "start": 23.74,
+            "end": 24.28,
+            "word": "if"
+          },
+          {
+            "start": 24.28,
+            "end": 24.42,
+            "word": "you"
+          },
+          {
+            "start": 24.42,
+            "end": 24.62,
+            "word": "want"
+          },
+          {
+            "start": 24.62,
+            "end": 24.82,
+            "word": "to"
+          },
+          {
+            "start": 24.82,
+            "end": 25.08,
+            "word": "just"
+          },
+          {
+            "start": 25.08,
+            "end": 25.26,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 25.26,
+        "end": 28.0,
+        "text": "it's it's okay I don't want to discuss this it's stupid",
+        "words": [
+          {
+            "start": 25.26,
+            "end": 25.56,
+            "word": "it's"
+          },
+          {
+            "start": 25.56,
+            "end": 25.8,
+            "word": "it's"
+          },
+          {
+            "start": 25.8,
+            "end": 26.0,
+            "word": "okay"
+          },
+          {
+            "start": 26.0,
+            "end": 26.4,
+            "word": "I"
+          },
+          {
+            "start": 26.4,
+            "end": 26.52,
+            "word": "don't"
+          },
+          {
+            "start": 26.52,
+            "end": 26.68,
+            "word": "want"
+          },
+          {
+            "start": 26.68,
+            "end": 26.86,
+            "word": "to"
+          },
+          {
+            "start": 26.86,
+            "end": 27.24,
+            "word": "discuss"
+          },
+          {
+            "start": 27.24,
+            "end": 27.56,
+            "word": "this"
+          },
+          {
+            "start": 27.56,
+            "end": 27.8,
+            "word": "it's"
+          },
+          {
+            "start": 27.8,
+            "end": 28.0,
+            "word": "stupid"
+          }
+        ]
+      },
+      {
+        "start": 30.84,
+        "end": 36.64,
+        "text": "we need to discuss it because we want to set you up for success we're not gonna",
+        "words": [
+          {
+            "start": 30.84,
+            "end": 31.24,
+            "word": "we"
+          },
+          {
+            "start": 31.24,
+            "end": 31.64,
+            "word": "need"
+          },
+          {
+            "start": 31.64,
+            "end": 32.2,
+            "word": "to"
+          },
+          {
+            "start": 32.2,
+            "end": 32.5,
+            "word": "discuss"
+          },
+          {
+            "start": 32.5,
+            "end": 32.78,
+            "word": "it"
+          },
+          {
+            "start": 32.78,
+            "end": 33.08,
+            "word": "because"
+          },
+          {
+            "start": 33.08,
+            "end": 33.52,
+            "word": "we"
+          },
+          {
+            "start": 33.52,
+            "end": 33.78,
+            "word": "want"
+          },
+          {
+            "start": 33.78,
+            "end": 34.0,
+            "word": "to"
+          },
+          {
+            "start": 34.0,
+            "end": 34.14,
+            "word": "set"
+          },
+          {
+            "start": 34.14,
+            "end": 34.26,
+            "word": "you"
+          },
+          {
+            "start": 34.26,
+            "end": 34.42,
+            "word": "up"
+          },
+          {
+            "start": 34.42,
+            "end": 34.74,
+            "word": "for"
+          },
+          {
+            "start": 34.74,
+            "end": 35.14,
+            "word": "success"
+          },
+          {
+            "start": 35.14,
+            "end": 36.36,
+            "word": "we're"
+          },
+          {
+            "start": 36.36,
+            "end": 36.48,
+            "word": "not"
+          },
+          {
+            "start": 36.48,
+            "end": 36.64,
+            "word": "gonna"
+          }
+        ]
+      },
+      {
+        "start": 36.64,
+        "end": 40.28,
+        "text": "play ziba you're gonna piss me off we're not gonna be playing a wisp again we're",
+        "words": [
+          {
+            "start": 36.64,
+            "end": 36.98,
+            "word": "play"
+          },
+          {
+            "start": 36.98,
+            "end": 37.44,
+            "word": "ziba"
+          },
+          {
+            "start": 37.44,
+            "end": 38.18,
+            "word": "you're"
+          },
+          {
+            "start": 38.18,
+            "end": 38.28,
+            "word": "gonna"
+          },
+          {
+            "start": 38.28,
+            "end": 38.4,
+            "word": "piss"
+          },
+          {
+            "start": 38.4,
+            "end": 38.52,
+            "word": "me"
+          },
+          {
+            "start": 38.52,
+            "end": 38.72,
+            "word": "off"
+          },
+          {
+            "start": 38.72,
+            "end": 38.92,
+            "word": "we're"
+          },
+          {
+            "start": 38.92,
+            "end": 39.02,
+            "word": "not"
+          },
+          {
+            "start": 39.02,
+            "end": 39.16,
+            "word": "gonna"
+          },
+          {
+            "start": 39.16,
+            "end": 39.28,
+            "word": "be"
+          },
+          {
+            "start": 39.28,
+            "end": 39.4,
+            "word": "playing"
+          },
+          {
+            "start": 39.4,
+            "end": 39.54,
+            "word": "a"
+          },
+          {
+            "start": 39.54,
+            "end": 39.74,
+            "word": "wisp"
+          },
+          {
+            "start": 39.74,
+            "end": 40.08,
+            "word": "again"
+          },
+          {
+            "start": 40.08,
+            "end": 40.28,
+            "word": "we're"
+          }
+        ]
+      },
+      {
+        "start": 40.28,
+        "end": 44.02,
+        "text": "not gonna play a shaker it won't be the same game let's not it's no there's no",
+        "words": [
+          {
+            "start": 40.28,
+            "end": 40.38,
+            "word": "not"
+          },
+          {
+            "start": 40.38,
+            "end": 40.5,
+            "word": "gonna"
+          },
+          {
+            "start": 40.5,
+            "end": 40.66,
+            "word": "play"
+          },
+          {
+            "start": 40.66,
+            "end": 40.8,
+            "word": "a"
+          },
+          {
+            "start": 40.8,
+            "end": 41.02,
+            "word": "shaker"
+          },
+          {
+            "start": 41.02,
+            "end": 41.24,
+            "word": "it"
+          },
+          {
+            "start": 41.24,
+            "end": 41.4,
+            "word": "won't"
+          },
+          {
+            "start": 41.4,
+            "end": 41.5,
+            "word": "be"
+          },
+          {
+            "start": 41.5,
+            "end": 41.6,
+            "word": "the"
+          },
+          {
+            "start": 41.6,
+            "end": 41.72,
+            "word": "same"
+          },
+          {
+            "start": 41.72,
+            "end": 41.9,
+            "word": "game"
+          },
+          {
+            "start": 41.9,
+            "end": 42.56,
+            "word": "let's"
+          },
+          {
+            "start": 42.56,
+            "end": 42.78,
+            "word": "not"
+          },
+          {
+            "start": 42.78,
+            "end": 43.22,
+            "word": "it's"
+          },
+          {
+            "start": 43.22,
+            "end": 43.4,
+            "word": "no"
+          },
+          {
+            "start": 43.4,
+            "end": 43.94,
+            "word": "there's"
+          },
+          {
+            "start": 43.94,
+            "end": 44.02,
+            "word": "no"
+          }
+        ]
+      },
+      {
+        "start": 44.02,
+        "end": 46.98,
+        "text": "point in talking about the faces void item build but I won't play faces void",
+        "words": [
+          {
+            "start": 44.02,
+            "end": 44.3,
+            "word": "point"
+          },
+          {
+            "start": 44.3,
+            "end": 44.5,
+            "word": "in"
+          },
+          {
+            "start": 44.5,
+            "end": 44.68,
+            "word": "talking"
+          },
+          {
+            "start": 44.68,
+            "end": 44.88,
+            "word": "about"
+          },
+          {
+            "start": 44.88,
+            "end": 44.98,
+            "word": "the"
+          },
+          {
+            "start": 44.98,
+            "end": 45.24,
+            "word": "faces"
+          },
+          {
+            "start": 45.24,
+            "end": 45.52,
+            "word": "void"
+          },
+          {
+            "start": 45.52,
+            "end": 45.76,
+            "word": "item"
+          },
+          {
+            "start": 45.76,
+            "end": 45.96,
+            "word": "build"
+          },
+          {
+            "start": 45.96,
+            "end": 46.14,
+            "word": "but"
+          },
+          {
+            "start": 46.14,
+            "end": 46.22,
+            "word": "I"
+          },
+          {
+            "start": 46.22,
+            "end": 46.36,
+            "word": "won't"
+          },
+          {
+            "start": 46.36,
+            "end": 46.46,
+            "word": "play"
+          },
+          {
+            "start": 46.46,
+            "end": 46.74,
+            "word": "faces"
+          },
+          {
+            "start": 46.74,
+            "end": 46.98,
+            "word": "void"
+          }
+        ]
+      },
+      {
+        "start": 46.98,
+        "end": 49.96,
+        "text": "because there's not gonna be talking about the item build we're talking about",
+        "words": [
+          {
+            "start": 46.98,
+            "end": 47.16,
+            "word": "because"
+          },
+          {
+            "start": 47.16,
+            "end": 47.34,
+            "word": "there's"
+          },
+          {
+            "start": 47.34,
+            "end": 47.48,
+            "word": "not"
+          },
+          {
+            "start": 47.48,
+            "end": 47.6,
+            "word": "gonna"
+          },
+          {
+            "start": 47.6,
+            "end": 47.7,
+            "word": "be"
+          },
+          {
+            "start": 47.7,
+            "end": 48.18,
+            "word": "talking"
+          },
+          {
+            "start": 48.18,
+            "end": 48.58,
+            "word": "about"
+          },
+          {
+            "start": 48.58,
+            "end": 48.78,
+            "word": "the"
+          },
+          {
+            "start": 48.78,
+            "end": 49.06,
+            "word": "item"
+          },
+          {
+            "start": 49.06,
+            "end": 49.34,
+            "word": "build"
+          },
+          {
+            "start": 49.34,
+            "end": 49.54,
+            "word": "we're"
+          },
+          {
+            "start": 49.54,
+            "end": 49.7,
+            "word": "talking"
+          },
+          {
+            "start": 49.7,
+            "end": 49.96,
+            "word": "about"
+          }
+        ]
+      },
+      {
+        "start": 49.96,
+        "end": 54.94,
+        "text": "okay ziba okay ever since the draft please just stop I can't right now",
+        "words": [
+          {
+            "start": 49.96,
+            "end": 50.54,
+            "word": "okay"
+          },
+          {
+            "start": 50.54,
+            "end": 51.16,
+            "word": "ziba"
+          },
+          {
+            "start": 51.16,
+            "end": 51.7,
+            "word": "okay"
+          },
+          {
+            "start": 51.7,
+            "end": 52.44,
+            "word": "ever"
+          },
+          {
+            "start": 52.44,
+            "end": 52.58,
+            "word": "since"
+          },
+          {
+            "start": 52.58,
+            "end": 52.72,
+            "word": "the"
+          },
+          {
+            "start": 52.72,
+            "end": 52.84,
+            "word": "draft"
+          },
+          {
+            "start": 52.84,
+            "end": 53.18,
+            "word": "please"
+          },
+          {
+            "start": 53.18,
+            "end": 53.58,
+            "word": "just"
+          },
+          {
+            "start": 53.58,
+            "end": 53.84,
+            "word": "stop"
+          },
+          {
+            "start": 53.84,
+            "end": 54.1,
+            "word": "I"
+          },
+          {
+            "start": 54.1,
+            "end": 54.52,
+            "word": "can't"
+          },
+          {
+            "start": 54.52,
+            "end": 54.72,
+            "word": "right"
+          },
+          {
+            "start": 54.72,
+            "end": 54.94,
+            "word": "now"
+          }
+        ]
+      },
+      {
+        "start": 54.94,
+        "end": 59.98,
+        "text": "okay wait let go back later just reset okay I sorry I can",
+        "words": [
+          {
+            "start": 54.94,
+            "end": 55.86,
+            "word": "okay"
+          },
+          {
+            "start": 55.86,
+            "end": 56.08,
+            "word": "wait"
+          },
+          {
+            "start": 56.08,
+            "end": 56.28,
+            "word": "let"
+          },
+          {
+            "start": 56.28,
+            "end": 56.56,
+            "word": "go"
+          },
+          {
+            "start": 56.56,
+            "end": 56.68,
+            "word": "back"
+          },
+          {
+            "start": 56.68,
+            "end": 56.94,
+            "word": "later"
+          },
+          {
+            "start": 56.94,
+            "end": 57.12,
+            "word": "just"
+          },
+          {
+            "start": 57.12,
+            "end": 57.38,
+            "word": "reset"
+          },
+          {
+            "start": 57.38,
+            "end": 57.76,
+            "word": "okay"
+          },
+          {
+            "start": 57.76,
+            "end": 59.48,
+            "word": "I"
+          },
+          {
+            "start": 59.48,
+            "end": 59.72,
+            "word": "sorry"
+          },
+          {
+            "start": 59.72,
+            "end": 59.94,
+            "word": "I"
+          },
+          {
+            "start": 59.94,
+            "end": 59.98,
+            "word": "can"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "NurturingAwkwardCoffeeAliens-ZtMq_1UCaJLYYDc6",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-19",
+      "title": "GORGC MAD",
+      "views": 103,
+      "duration": 60,
+      "created_at": "2026-12-19T19:37:25Z",
+      "url": "https://www.twitch.tv/gorgc/clip/NurturingAwkwardCoffeeAliens-ZtMq_1UCaJLYYDc6",
+      "language": "en",
+      "score": 10.89
+    }
+  },
+  "CarefulSecretiveStingrayPeteZarollTie-VoTm4-FKT4zzrUkN": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Earthshaker",
+    "hero_source": "hud",
+    "what_happens": "Денді розмірковує про вибір героїв та нову мету під час стадії драфту.",
+    "reason": "У кліпі немає ігрового екшну, конфліктів чи яскравих емоцій, це лише спокійна стадія піку.",
+    "best_start": 18.0,
+    "best_end": 35.0,
+    "peak_time": 21.0,
+    "hook": "Денді оцінює нову мету",
+    "seo_line": "Dendi аналізує пік героїв Earthshaker | Dota 2",
+    "caption": "Денді роздумує про розстановку ліній та нову мету під час піків. А як ви ставитеся до нетипових міддерів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Нам потрібні стани. Це погано для офлейну, можливо."
+      },
+      {
+        "i": 1,
+        "text": "Або сапорт Арк Варден, Вендж у сложну... Вівер мід? Нова мета?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 25.5,
+        "text": "remaining and we need stuns it's bad offline maybe or maybe support arc warden",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.48,
+            "word": "remaining"
+          },
+          {
+            "start": 0.48,
+            "end": 1.46,
+            "word": "and"
+          },
+          {
+            "start": 4.76,
+            "end": 4.9,
+            "word": "we"
+          },
+          {
+            "start": 4.9,
+            "end": 5.04,
+            "word": "need"
+          },
+          {
+            "start": 5.04,
+            "end": 6.46,
+            "word": "stuns"
+          },
+          {
+            "start": 18.62,
+            "end": 20.34,
+            "word": "it's"
+          },
+          {
+            "start": 20.34,
+            "end": 20.54,
+            "word": "bad"
+          },
+          {
+            "start": 20.54,
+            "end": 20.96,
+            "word": "offline"
+          },
+          {
+            "start": 20.96,
+            "end": 21.7,
+            "word": "maybe"
+          },
+          {
+            "start": 21.7,
+            "end": 23.66,
+            "word": "or"
+          },
+          {
+            "start": 23.66,
+            "end": 23.94,
+            "word": "maybe"
+          },
+          {
+            "start": 23.94,
+            "end": 24.28,
+            "word": "support"
+          },
+          {
+            "start": 24.28,
+            "end": 25.06,
+            "word": "arc"
+          },
+          {
+            "start": 25.06,
+            "end": 25.5,
+            "word": "warden"
+          }
+        ]
+      },
+      {
+        "start": 25.5,
+        "end": 31.98,
+        "text": "range offline and bad mid I don't know we were mid new meta",
+        "words": [
+          {
+            "start": 25.5,
+            "end": 25.84,
+            "word": "range"
+          },
+          {
+            "start": 25.84,
+            "end": 26.22,
+            "word": "offline"
+          },
+          {
+            "start": 26.22,
+            "end": 26.74,
+            "word": "and"
+          },
+          {
+            "start": 26.74,
+            "end": 26.92,
+            "word": "bad"
+          },
+          {
+            "start": 26.92,
+            "end": 27.14,
+            "word": "mid"
+          },
+          {
+            "start": 27.14,
+            "end": 28.74,
+            "word": "I"
+          },
+          {
+            "start": 28.74,
+            "end": 28.86,
+            "word": "don't"
+          },
+          {
+            "start": 28.86,
+            "end": 29.32,
+            "word": "know"
+          },
+          {
+            "start": 29.32,
+            "end": 30.74,
+            "word": "we"
+          },
+          {
+            "start": 30.74,
+            "end": 30.88,
+            "word": "were"
+          },
+          {
+            "start": 30.88,
+            "end": 31.12,
+            "word": "mid"
+          },
+          {
+            "start": 31.12,
+            "end": 31.78,
+            "word": "new"
+          },
+          {
+            "start": 31.78,
+            "end": 31.98,
+            "word": "meta"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CarefulSecretiveStingrayPeteZarollTie-VoTm4-FKT4zzrUkN",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-19",
+      "title": "SILENCER mid? or anything else?",
+      "views": 19,
+      "duration": 60,
+      "created_at": "2026-12-19T14:47:25Z",
+      "url": "https://www.twitch.tv/dendi/clip/CarefulSecretiveStingrayPeteZarollTie-VoTm4-FKT4zzrUkN",
+      "language": "en",
+      "score": 2.09
+    }
+  },
+  "MagnificentJollySandpiperOneHand-3llHFM_BbkZhUAVx": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Bex",
+    "hero_source": "hud",
+    "what_happens": "Dendi на новому герої Bex виборює першу кров у бійці на першому рівні.",
+    "reason": "Звичайний фрагмент з першою кров'ю на початку матчу без гучних емоцій чи конфлікту.",
+    "best_start": 0.0,
+    "best_end": 18.0,
+    "peak_time": 15.5,
+    "hook": "Денді забирає First Blood на Bex",
+    "seo_line": "Dendi Bex перше вбивство на 1 рівні | Dota 2",
+    "caption": "Денді спокійно забирає першу кров на початку гри. Як вам новий герой?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Та давай, бро, не тікай. Окей, забрали його."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.23,
+        "end": 30.37,
+        "text": "Come on, bro, don't run. Okay. We got him. Oh",
+        "words": [
+          {
+            "start": 1.23,
+            "end": 1.77,
+            "word": "Come"
+          },
+          {
+            "start": 1.77,
+            "end": 2.05,
+            "word": "on,"
+          },
+          {
+            "start": 2.09,
+            "end": 2.29,
+            "word": "bro,"
+          },
+          {
+            "start": 2.39,
+            "end": 3.29,
+            "word": "don't"
+          },
+          {
+            "start": 12.22,
+            "end": 12.72,
+            "word": "run."
+          },
+          {
+            "start": 13.02,
+            "end": 13.6,
+            "word": "Okay."
+          },
+          {
+            "start": 13.6,
+            "end": 13.88,
+            "word": "We"
+          },
+          {
+            "start": 13.88,
+            "end": 14.04,
+            "word": "got"
+          },
+          {
+            "start": 14.04,
+            "end": 15.32,
+            "word": "him."
+          },
+          {
+            "start": 29.79,
+            "end": 30.37,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 30.37,
+        "end": 31.41,
+        "text": "He's still died",
+        "words": [
+          {
+            "start": 30.37,
+            "end": 30.99,
+            "word": "He's"
+          },
+          {
+            "start": 30.99,
+            "end": 31.11,
+            "word": "still"
+          },
+          {
+            "start": 31.11,
+            "end": 31.41,
+            "word": "died"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "MagnificentJollySandpiperOneHand-3llHFM_BbkZhUAVx",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-19",
+      "title": "SILENCER mid? or anything else?",
+      "views": 9,
+      "duration": 60,
+      "created_at": "2026-12-19T16:39:02Z",
+      "url": "https://www.twitch.tv/dendi/clip/MagnificentJollySandpiperOneHand-3llHFM_BbkZhUAVx",
+      "language": "en",
+      "score": 1.29
+    }
   }
 }
