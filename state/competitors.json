@@ -14006,6 +14006,194 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "cpgaTdrSy3Q": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=cpgaTdrSy3Q",
+   "channel": "Dota Labyrinth",
+   "title": "This Tusk from Topson Shows Great Outplay in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-14T11:00:31+00:00",
+   "views": 178,
+   "ratio": 0.02,
+   "analysed_at": "2026-12-19T00:33:03+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 19,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson facecam on top with game UI, Tusk moving near top river lane.",
+   "first_2s_audio": "Topson saying he is coming and watching the fight.",
+   "hook_text": "TOPSON",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson pathing Tusk near river while talking."
+    },
+    {
+     "t": 3,
+     "what": "Topson approaches teamfight involving Primal Beast."
+    },
+    {
+     "t": 7,
+     "what": "Sponsor advertisement overlay interrupts the gameplay visual and audio."
+    },
+    {
+     "t": 11,
+     "what": "Gameplay resumes with Tusk engaging in the ongoing fight."
+    },
+    {
+     "t": 16,
+     "what": "Tusk executes abilities to seal the fight outcome."
+    },
+    {
+     "t": 19,
+     "what": "Clip ends abruptly after fight finishes."
+    }
+   ],
+   "payoff_at_s": 16,
+   "ending": "Abrupt cut after the fight ends.",
+   "loops": false,
+   "layout": "Vertical 9:16 format with streamer facecam at the top and main gameplay cropped below.",
+   "editing": "Split-screen layout with an intrusive sponsor pop-up animation mid-clip.",
+   "subtitles": "None for streamer dialogue; full-screen Russian text during the ad sequence.",
+   "sound": "Streamer voice chat mixed with game sounds and loud ad voiceover.",
+   "emotion": "Mild interest",
+   "context_needed": true,
+   "title_analysis": "Uses name-dropping and standard hashtags to target search algorithms.",
+   "why": "The clip flopped due to a sudden mid-video advertisement at second 7 that completely disrupted viewer retention and action flow.",
+   "copy_for_us": "Avoid interrupting active gameplay clips with full-screen promotional ads.",
+   "replicable": 3,
+   "heroes": [
+    "Tusk",
+    "Primal Beast"
+   ],
+   "language": "English",
+   "who": "Topson"
+  },
+  "iGP3cDF8WAg": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=iGP3cDF8WAg",
+   "channel": "Pirate (dota shorts)",
+   "title": "Ringmaster + AM bug exploit to kick lobby 😬 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-16T21:36:50+00:00",
+   "views": 31239,
+   "ratio": 4.82,
+   "analysed_at": "2026-12-19T00:36:22+00:00",
+   "model": "gemini-3.6-flash",
+   "duration_s": 21,
+   "content_type": "bug",
+   "first_2s_visual": "Top-down gameplay view of Ringmaster and Anti-Mage on the bottom lane against enemy heroes with watermark /DOTA_PIRATE on screen.",
+   "first_2s_audio": "In-game Dota 2 hero sound effects and ambient combat audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Ringmaster lanes with Anti-Mage on bottom lane against enemy heroes."
+    },
+    {
+     "t": 4,
+     "what": "Ringmaster uses a souvenir box spell on Anti-Mage during combat."
+    },
+    {
+     "t": 7,
+     "what": "Anti-Mage emerges and attacks enemy Faceless Void and Vengeful Spirit."
+    },
+    {
+     "t": 15,
+     "what": "The game server crashes, showing disconnection messages for multiple players in the system chat."
+    },
+    {
+     "t": 20,
+     "what": "System chat continues printing disconnect notifications for the entire lobby as the game breaks."
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Cut right after the game server crashes and chat floods with mass disconnect notifications.",
+   "loops": false,
+   "layout": "Vertical 9:16 crop of in-game gameplay footage with centered action and watermark.",
+   "editing": "Raw gameplay recording with a camera zoom-in at 00:15 onto the system chat log showing mass disconnects.",
+   "subtitles": "None, only in-game system chat text visible.",
+   "sound": "In-game hero voice lines and spell sound effects.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Directly states the game-breaking hero combo (Ringmaster + AM) and its outcome (kick lobby) to trigger extreme curiosity among active Dota 2 players.",
+   "why": "The video hooked viewers with a high-curiosity title about a game-breaking lobby-crashing bug. The initial seconds build anticipation by showing Ringmaster casting a souvenir skill on Anti-Mage at 00:04, leading directly to the dramatic payoff at 00:15 where the chat floods with instant server disconnections, driving high shareability and comments.",
+   "copy_for_us": "Highlight lobby-crashing or game-breaking bug clips from streamers by zooming in dramatically on the system chat box when mass disconnects or server errors occur.",
+   "replicable": 4,
+   "heroes": [
+    "Ringmaster",
+    "Anti-Mage",
+    "Faceless Void",
+    "Vengeful Spirit",
+    "Pudge",
+    "Axe",
+    "Templar Assassin"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "kTbpz7HdBqs": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=kTbpz7HdBqs",
+   "channel": "Dota Labyrinth",
+   "title": "Topson on a Mid New Hero Outplayed Mid in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-11T11:00:26+00:00",
+   "views": 30626,
+   "ratio": 4.18,
+   "analysed_at": "2026-12-19T00:37:23+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 23.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Split screen layout: Topson webcam with 'TOPSON' label and Ringmaster portrait on top; Ringmaster brawling against Tiny at mid lane river on bottom.",
+   "first_2s_audio": "In-game combat sound effects, hero grunts, and spell impact audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Ringmaster (Topson) engages in a close mid lane fight against Tiny near river stairs."
+    },
+    {
+     "t": 3.0,
+     "what": "Ringmaster is stunned and low HP, Topson begins channeling Tame the Beasts."
+    },
+    {
+     "t": 5.0,
+     "what": "Topson calmly says 'I\\'m gonna get madness on him' while positioning around creeps."
+    },
+    {
+     "t": 8.0,
+     "what": "Sponsor advertisement overlay covers the center screen with Russian promo voiceover while the fight continues."
+    },
+    {
+     "t": 13.0,
+     "what": "Ad disappears, Tiny is low HP and retreating towards his tower while Topson pursues."
+    },
+    {
+     "t": 18.0,
+     "what": "Tiny dies for First Blood; Topson grins and laughs."
+    },
+    {
+     "t": 20.0,
+     "what": "Topson smiles and chuckles: 'Mal1tne is malting for sure' as the clip ends."
+    }
+   ],
+   "payoff_at_s": 18.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "Vertical 9:16 split: top section has streamer webcam and hero portrait/level, bottom section shows gameplay view focused on mid lane with health bars and ability HUD.",
+   "editing": "Continuous uncut stream clip with a 4-second animated Russian ad overlay inserted at 0:08-0:12, simple subtitle captions at the bottom.",
+   "subtitles": "White text with black stroke, centered lower-middle, displaying Topson's spoken lines.",
+   "sound": "In-game hero spells and effects, streamer mic voice, loud Russian advertisement voiceover between 0:09 and 0:12.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Leverages star power ('Topson') combined with novelty ('New Hero') and promise of skill ('Outplayed Mid') to trigger high click-through rate.",
+   "why": "Took off because it drops the viewer instantly at 0:00 into a high-stakes, low-HP 1v1 trade on a newly released hero (Ringmaster) played by a two-time TI champion. The high tension holds attention across the mid-fight until the satisfying kill payoff at 18s.",
+   "copy_for_us": "Clip ex-pros testing brand-new heroes or unconventional picks in ranked games; start the clip right at the beginning of the decisive mid engagement so tension hooks the viewer instantly.",
+   "replicable": 5,
+   "heroes": [
+    "Ringmaster",
+    "Tiny"
+   ],
+   "language": "en",
+   "who": "Topson"
   }
  },
  "synth_at": "2026-12-18T18:03:44+00:00",
