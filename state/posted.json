@@ -2113,9 +2113,11 @@
         "via": "zernio",
         "post_id": "6b25b422ec657d2351b70e3d",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-19T08:00:00.000Z",
-        "metrics_at": "2026-12-19T08:01:24.629467+00:00"
+        "metrics_at": "2026-12-19T09:01:29.485511+00:00",
+        "sent_at": "2026-12-19T08:02:31.271Z",
+        "link": "https://www.instagram.com/reel/DhH2i7GI8GS/"
       },
       "tiktok": {
         "via": "zernio",
