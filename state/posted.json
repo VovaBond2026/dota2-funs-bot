@@ -2113,15 +2113,65 @@
         "via": "zernio",
         "post_id": "6b25b422ec657d2351b70e3d",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-19T08:00:00.000Z"
+        "status": "sending",
+        "due": "2026-12-19T08:00:00.000Z",
+        "metrics_at": "2026-12-19T08:01:24.629467+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b25b423f53a02f1fb0e131f",
         "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "sent",
+        "due": "2026-12-19T08:00:00.000Z",
+        "sent_at": "2026-12-19T08:01:22.452Z",
+        "metrics_at": "2026-12-19T08:01:24.629467+00:00"
+      }
+    }
+  },
+  "NastyGiantDugongBrokeBack-8OKn_rx6OvBAg-dI": {
+    "meta": {
+      "clip_id": "NastyGiantDugongBrokeBack-8OKn_rx6OvBAg-dI",
+      "clip_url": "https://www.twitch.tv/qojqva/clip/NastyGiantDugongBrokeBack-8OKn_rx6OvBAg-dI",
+      "streamer": "qojqva",
+      "twitch": "https://twitch.tv/qojqva",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/NastyGiantDugongBrokeBack-8OKn_rx6OvBAg-dI.mp4",
+      "hook": "Qojqva благає чат не дивитися",
+      "caption": "Qojqva зганьбився в замісі та благає чат переставити стрім на другий монітор і зайнятися роботою. А ви ховаєте свої фейли?",
+      "seo_line": "qojqva Invoker просить чат не дивитися на фейл Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#qojqva",
+        "#invoker"
+      ],
+      "hero": "Invoker",
+      "hero_source": "hud",
+      "score": 6,
+      "what_happens": "Qojqva закриває обличчя руками та благає чат не дивитися на його гру після фейлу на Invoker.",
+      "reason": "Кумедна та емоційна реакція стрімера після невдалого моменту, хоч і потребує трохи контексту.",
+      "window": [
+        16.0,
+        37.0
+      ],
+      "length_s": 23.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-19T08:13:20.217429+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b263ca2544a5ec751ab883a",
+        "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-19T08:00:00.000Z"
+        "due": "2026-12-19T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b263ca48c7262213be8a67f",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-19T11:30:00.000Z"
       }
     }
   }

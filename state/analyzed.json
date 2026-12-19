@@ -42327,5 +42327,1676 @@
       "language": "en",
       "score": 1.4
     }
+  },
+  "MagnificentRudeLouseRiPepperonis-mqpefuZMaiMxzDwL": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон дуріє на перших секундах матчу та виходить із командою під смоком без жодного екшену.",
+    "reason": "Кліп містить лише початкову стадію гри, активацію прогнозів та ходьбу під смоком без бійок чи кумедних моментів.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 1.5,
+    "hook": "Топсон дуріє на початку матчу",
+    "seo_line": "Topson Monkey King початок матчу та вихід під смоком Dota 2",
+    "caption": "Топсон дуріє на перших секундах матчу перед виходом під смок. А ви завжди купуєте смок на стартових секундах гри?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я маленький ґоблін. Я маленький ґоблін."
+      },
+      {
+        "i": 1,
+        "text": "Шлях цієї нечестивої людини був вирішений давним-давно."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.69,
+        "end": 2.69,
+        "text": "I'm a little goblin. I'm a little goblin.",
+        "words": [
+          {
+            "start": 0.69,
+            "end": 0.95,
+            "word": "I'm"
+          },
+          {
+            "start": 0.95,
+            "end": 0.95,
+            "word": "a"
+          },
+          {
+            "start": 0.95,
+            "end": 0.95,
+            "word": "little"
+          },
+          {
+            "start": 0.95,
+            "end": 1.47,
+            "word": "goblin."
+          },
+          {
+            "start": 1.51,
+            "end": 1.73,
+            "word": "I'm"
+          },
+          {
+            "start": 1.73,
+            "end": 1.87,
+            "word": "a"
+          },
+          {
+            "start": 1.87,
+            "end": 2.03,
+            "word": "little"
+          },
+          {
+            "start": 2.03,
+            "end": 2.69,
+            "word": "goblin."
+          }
+        ]
+      },
+      {
+        "start": 14.68,
+        "end": 19.08,
+        "text": "The path of this unclean man was decided long ago.",
+        "words": [
+          {
+            "start": 14.68,
+            "end": 15.28,
+            "word": "The"
+          },
+          {
+            "start": 15.28,
+            "end": 15.7,
+            "word": "path"
+          },
+          {
+            "start": 15.7,
+            "end": 15.96,
+            "word": "of"
+          },
+          {
+            "start": 15.96,
+            "end": 16.14,
+            "word": "this"
+          },
+          {
+            "start": 16.14,
+            "end": 16.98,
+            "word": "unclean"
+          },
+          {
+            "start": 16.98,
+            "end": 17.22,
+            "word": "man"
+          },
+          {
+            "start": 17.22,
+            "end": 17.6,
+            "word": "was"
+          },
+          {
+            "start": 17.6,
+            "end": 18.22,
+            "word": "decided"
+          },
+          {
+            "start": 18.22,
+            "end": 18.78,
+            "word": "long"
+          },
+          {
+            "start": 18.78,
+            "end": 19.08,
+            "word": "ago."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "MagnificentRudeLouseRiPepperonis-mqpefuZMaiMxzDwL",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "Back home! Testing Bex & Bogg",
+      "views": 66,
+      "duration": 30,
+      "created_at": "2026-12-18T06:52:30Z",
+      "url": "https://www.twitch.tv/topson/clip/MagnificentRudeLouseRiPepperonis-mqpefuZMaiMxzDwL",
+      "language": "en",
+      "score": 0.75
+    }
+  },
+  "EnticingRelatedPotHeyGirl-nQRmvMEo5o3Kj9w-": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Void Spirit",
+    "hero_source": "hud",
+    "what_happens": "Gorgc знаходиться на екрані стадії вибору та в головному меню Dota 2 без ігрового процесу.",
+    "reason": "Кліп містить лише екран вибору героя та головне меню гри, екшн та голосовий супровід відсутні.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 0.0,
+    "hook": "Нічого не відбувається в меню",
+    "seo_line": "Gorgc Void Spirit меню гри та вибір героя Dota 2",
+    "caption": "У кліпі показується лише стадія вибору та головне меню гри. Чи варто залишатися в черзі далі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "EnticingRelatedPotHeyGirl-nQRmvMEo5o3Kj9w-",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-18",
+      "title": "Gorgc Team vs Nightfall team - LB COMEBACK? Streamer tour delay 90s !team",
+      "views": 310,
+      "duration": 60,
+      "created_at": "2026-12-18T11:10:13Z",
+      "url": "https://www.twitch.tv/gorgc/clip/EnticingRelatedPotHeyGirl-nQRmvMEo5o3Kj9w-",
+      "language": "en",
+      "score": 4.71
+    }
+  },
+  "ModernIgnorantGullLitFam-zrIezW2DtmLOTk3v": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Weaver",
+    "hero_source": "hud",
+    "what_happens": "Стрімер mason очікує початку гри на стадії стратегії та закупівлі стартових предметів.",
+    "reason": "У кліпі немає геймплею, екшену або яскравих емоцій — лише екран очікування та завантаження матчу.",
+    "best_start": 10.0,
+    "best_end": 25.0,
+    "peak_time": 23.0,
+    "hook": "Mason готується до складної гри",
+    "seo_line": "mason Weaver очікування початку гри | Dota 2",
+    "caption": "Mason на стадії планування перед матчем. А як ви налаштовуєтесь на гру?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#mason"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Не хочу бути просто затичкою"
+      },
+      {
+        "i": 1,
+        "text": "Я прокинувся"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 10.74,
+        "end": 12.8,
+        "text": "Don't want to be the filler",
+        "words": [
+          {
+            "start": 10.74,
+            "end": 11.44,
+            "word": "Don't"
+          },
+          {
+            "start": 11.44,
+            "end": 11.9,
+            "word": "want"
+          },
+          {
+            "start": 11.9,
+            "end": 12.12,
+            "word": "to"
+          },
+          {
+            "start": 12.12,
+            "end": 12.2,
+            "word": "be"
+          },
+          {
+            "start": 12.2,
+            "end": 12.36,
+            "word": "the"
+          },
+          {
+            "start": 12.36,
+            "end": 12.8,
+            "word": "filler"
+          }
+        ]
+      },
+      {
+        "start": 19.5,
+        "end": 23.76,
+        "text": "I was up",
+        "words": [
+          {
+            "start": 19.5,
+            "end": 20.38,
+            "word": "I"
+          },
+          {
+            "start": 22.46,
+            "end": 23.34,
+            "word": "was"
+          },
+          {
+            "start": 23.34,
+            "end": 23.76,
+            "word": "up"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ModernIgnorantGullLitFam-zrIezW2DtmLOTk3v",
+      "streamer": "masondota2",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "TOP 100 IN 1 MONTH IS BACK.",
+      "views": 83,
+      "duration": 60,
+      "created_at": "2026-12-18T19:52:40Z",
+      "url": "https://www.twitch.tv/masondota2/clip/ModernIgnorantGullLitFam-zrIezW2DtmLOTk3v",
+      "language": "en",
+      "score": 3.45
+    }
+  },
+  "FrozenSparklyGullDancingBaby-IRWK3nlEjU7aRrhZ": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Lifestealer",
+    "hero_source": "hud",
+    "what_happens": "Mason намагається голосом попросити ChatGPT обрати йому героя на драфті, але дізнається, що ШІ його не чує.",
+    "reason": "Кліп знятий виключно на етапі вибору героя та очікування, стрімер довго друкує текст, геймплею немає.",
+    "best_start": 35.0,
+    "best_end": 49.0,
+    "peak_time": 46.7,
+    "hook": "Mason намагається поговорити з ШІ",
+    "seo_line": "Mason Lifestealer говорить з ChatGPT на піках Dota 2",
+    "caption": "Mason вирішив довірити свій пік штучному інтелекту, але технології виявилися не готовими. А ви б радилися з ChatGPT на драфті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#mason"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Лайфстілер непоганий тут."
+      },
+      {
+        "i": 1,
+        "text": "ЧатДжіпіті, мені терміново потрібна порада щодо героя."
+      },
+      {
+        "i": 2,
+        "text": "І яка користь із цієї фігні? Я не можу з ним говорити."
+      },
+      {
+        "i": 3,
+        "text": "Як мені з ним говорити? Я не розумію."
+      },
+      {
+        "i": 4,
+        "text": "Як мені поговорити з моєю... програмою?"
+      },
+      {
+        "i": 5,
+        "text": "Я ставлю йому питання в мікрофон, але воно не відповідає."
+      },
+      {
+        "i": 6,
+        "text": "Поточна версія озвучує текст, але не слухає ваш мікрофон."
+      },
+      {
+        "i": 7,
+        "text": "ЩО?!"
+      },
+      {
+        "i": 8,
+        "text": "Можу додати цю функцію до базової моделі. Так, будь ласка."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.08,
+        "text": "Life shield are good here.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.2,
+            "word": "Life"
+          },
+          {
+            "start": 0.2,
+            "end": 0.44,
+            "word": "shield"
+          },
+          {
+            "start": 0.44,
+            "end": 0.6,
+            "word": "are"
+          },
+          {
+            "start": 0.6,
+            "end": 0.76,
+            "word": "good"
+          },
+          {
+            "start": 0.76,
+            "end": 1.08,
+            "word": "here."
+          }
+        ]
+      },
+      {
+        "start": 5.06,
+        "end": 7.74,
+        "text": "Uh, JohnTPT, I'm gonna need a hero suggestion right now.",
+        "words": [
+          {
+            "start": 5.06,
+            "end": 5.34,
+            "word": "Uh,"
+          },
+          {
+            "start": 5.46,
+            "end": 6.06,
+            "word": "JohnTPT,"
+          },
+          {
+            "start": 6.16,
+            "end": 6.26,
+            "word": "I'm"
+          },
+          {
+            "start": 6.26,
+            "end": 6.36,
+            "word": "gonna"
+          },
+          {
+            "start": 6.36,
+            "end": 6.48,
+            "word": "need"
+          },
+          {
+            "start": 6.48,
+            "end": 6.58,
+            "word": "a"
+          },
+          {
+            "start": 6.58,
+            "end": 6.72,
+            "word": "hero"
+          },
+          {
+            "start": 6.72,
+            "end": 7.1,
+            "word": "suggestion"
+          },
+          {
+            "start": 7.1,
+            "end": 7.5,
+            "word": "right"
+          },
+          {
+            "start": 7.5,
+            "end": 7.74,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 12.74,
+        "end": 15.62,
+        "text": "W-what good is this shit? I can't talk to it.",
+        "words": [
+          {
+            "start": 12.74,
+            "end": 13.16,
+            "word": "W"
+          },
+          {
+            "start": 13.16,
+            "end": 13.68,
+            "word": "-what"
+          },
+          {
+            "start": 13.68,
+            "end": 13.92,
+            "word": "good"
+          },
+          {
+            "start": 13.92,
+            "end": 14.1,
+            "word": "is"
+          },
+          {
+            "start": 14.1,
+            "end": 14.28,
+            "word": "this"
+          },
+          {
+            "start": 14.28,
+            "end": 14.44,
+            "word": "shit?"
+          },
+          {
+            "start": 14.56,
+            "end": 14.7,
+            "word": "I"
+          },
+          {
+            "start": 14.7,
+            "end": 14.96,
+            "word": "can't"
+          },
+          {
+            "start": 14.96,
+            "end": 15.18,
+            "word": "talk"
+          },
+          {
+            "start": 15.18,
+            "end": 15.4,
+            "word": "to"
+          },
+          {
+            "start": 15.4,
+            "end": 15.62,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 19.84,
+        "end": 21.58,
+        "text": "How do I talk to it? I don't understand.",
+        "words": [
+          {
+            "start": 19.84,
+            "end": 20.18,
+            "word": "How"
+          },
+          {
+            "start": 20.18,
+            "end": 20.28,
+            "word": "do"
+          },
+          {
+            "start": 20.28,
+            "end": 20.34,
+            "word": "I"
+          },
+          {
+            "start": 20.34,
+            "end": 20.56,
+            "word": "talk"
+          },
+          {
+            "start": 20.56,
+            "end": 20.78,
+            "word": "to"
+          },
+          {
+            "start": 20.78,
+            "end": 20.94,
+            "word": "it?"
+          },
+          {
+            "start": 21.1,
+            "end": 21.22,
+            "word": "I"
+          },
+          {
+            "start": 21.22,
+            "end": 21.3,
+            "word": "don't"
+          },
+          {
+            "start": 21.3,
+            "end": 21.58,
+            "word": "understand."
+          }
+        ]
+      },
+      {
+        "start": 22.68,
+        "end": 26.58,
+        "text": "How do I talk to my, uh, program?",
+        "words": [
+          {
+            "start": 22.68,
+            "end": 23.16,
+            "word": "How"
+          },
+          {
+            "start": 23.16,
+            "end": 23.64,
+            "word": "do"
+          },
+          {
+            "start": 23.64,
+            "end": 23.98,
+            "word": "I"
+          },
+          {
+            "start": 23.98,
+            "end": 24.34,
+            "word": "talk"
+          },
+          {
+            "start": 24.34,
+            "end": 24.66,
+            "word": "to"
+          },
+          {
+            "start": 24.66,
+            "end": 25.06,
+            "word": "my,"
+          },
+          {
+            "start": 25.6,
+            "end": 25.92,
+            "word": "uh,"
+          },
+          {
+            "start": 26.58,
+            "end": 26.58,
+            "word": "program?"
+          }
+        ]
+      },
+      {
+        "start": 28.4,
+        "end": 33.56,
+        "text": "I'm asking it questions on my mic, but it doesn't answer me.",
+        "words": [
+          {
+            "start": 28.4,
+            "end": 28.88,
+            "word": "I'm"
+          },
+          {
+            "start": 28.88,
+            "end": 29.34,
+            "word": "asking"
+          },
+          {
+            "start": 29.34,
+            "end": 29.58,
+            "word": "it"
+          },
+          {
+            "start": 29.58,
+            "end": 29.96,
+            "word": "questions"
+          },
+          {
+            "start": 29.96,
+            "end": 30.64,
+            "word": "on"
+          },
+          {
+            "start": 30.64,
+            "end": 30.92,
+            "word": "my"
+          },
+          {
+            "start": 30.92,
+            "end": 31.32,
+            "word": "mic,"
+          },
+          {
+            "start": 31.36,
+            "end": 31.78,
+            "word": "but"
+          },
+          {
+            "start": 31.78,
+            "end": 32.24,
+            "word": "it"
+          },
+          {
+            "start": 32.24,
+            "end": 32.76,
+            "word": "doesn't"
+          },
+          {
+            "start": 32.76,
+            "end": 33.32,
+            "word": "answer"
+          },
+          {
+            "start": 33.32,
+            "end": 33.56,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 41.9,
+        "end": 45.34,
+        "text": "I can upgrade to push it. The current version speaks to you but doesn't listen to your microphone.",
+        "words": [
+          {
+            "start": 41.9,
+            "end": 42.16,
+            "word": "I"
+          },
+          {
+            "start": 42.16,
+            "end": 42.32,
+            "word": "can"
+          },
+          {
+            "start": 42.32,
+            "end": 42.6,
+            "word": "upgrade"
+          },
+          {
+            "start": 42.6,
+            "end": 42.78,
+            "word": "to"
+          },
+          {
+            "start": 42.78,
+            "end": 42.96,
+            "word": "push"
+          },
+          {
+            "start": 42.96,
+            "end": 43.1,
+            "word": "it."
+          },
+          {
+            "start": 43.2,
+            "end": 43.3,
+            "word": "The"
+          },
+          {
+            "start": 43.3,
+            "end": 43.52,
+            "word": "current"
+          },
+          {
+            "start": 43.52,
+            "end": 43.78,
+            "word": "version"
+          },
+          {
+            "start": 43.78,
+            "end": 44.08,
+            "word": "speaks"
+          },
+          {
+            "start": 44.08,
+            "end": 44.34,
+            "word": "to"
+          },
+          {
+            "start": 44.34,
+            "end": 44.4,
+            "word": "you"
+          },
+          {
+            "start": 44.4,
+            "end": 44.52,
+            "word": "but"
+          },
+          {
+            "start": 44.52,
+            "end": 44.7,
+            "word": "doesn't"
+          },
+          {
+            "start": 44.7,
+            "end": 44.86,
+            "word": "listen"
+          },
+          {
+            "start": 44.86,
+            "end": 44.96,
+            "word": "to"
+          },
+          {
+            "start": 44.96,
+            "end": 45.02,
+            "word": "your"
+          },
+          {
+            "start": 45.02,
+            "end": 45.34,
+            "word": "microphone."
+          }
+        ]
+      },
+      {
+        "start": 46.46,
+        "end": 46.94,
+        "text": "WHAT?!",
+        "words": [
+          {
+            "start": 46.46,
+            "end": 46.94,
+            "word": "WHAT?!"
+          }
+        ]
+      },
+      {
+        "start": 55.32,
+        "end": 58.86,
+        "text": "I can add this functioning upgrade to the default model. Yes, please.",
+        "words": [
+          {
+            "start": 55.32,
+            "end": 55.62,
+            "word": "I"
+          },
+          {
+            "start": 55.62,
+            "end": 55.72,
+            "word": "can"
+          },
+          {
+            "start": 55.72,
+            "end": 55.88,
+            "word": "add"
+          },
+          {
+            "start": 55.88,
+            "end": 56.0,
+            "word": "this"
+          },
+          {
+            "start": 56.0,
+            "end": 56.32,
+            "word": "functioning"
+          },
+          {
+            "start": 56.32,
+            "end": 56.58,
+            "word": "upgrade"
+          },
+          {
+            "start": 56.58,
+            "end": 56.78,
+            "word": "to"
+          },
+          {
+            "start": 56.78,
+            "end": 56.82,
+            "word": "the"
+          },
+          {
+            "start": 56.82,
+            "end": 57.04,
+            "word": "default"
+          },
+          {
+            "start": 57.04,
+            "end": 57.42,
+            "word": "model."
+          },
+          {
+            "start": 57.98,
+            "end": 58.34,
+            "word": "Yes,"
+          },
+          {
+            "start": 58.54,
+            "end": 58.86,
+            "word": "please."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FrozenSparklyGullDancingBaby-IRWK3nlEjU7aRrhZ",
+      "streamer": "masondota2",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "TOP 100 IN 1 MONTH IS BACK.",
+      "views": 42,
+      "duration": 60,
+      "created_at": "2026-12-18T20:48:54Z",
+      "url": "https://www.twitch.tv/masondota2/clip/FrozenSparklyGullDancingBaby-IRWK3nlEjU7aRrhZ",
+      "language": "en",
+      "score": 1.9
+    }
+  },
+  "OnerousMoldyCougarEleGiggle-UTWPFrJYiNE0iPrX": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Slark",
+    "hero_source": "hud",
+    "what_happens": "Мейсон на Slark біжить на лінію та бурхливо висловлює все, що думає про інтернет-драми й токсичний чат.",
+    "reason": "Чиста розмова та скарги на інтернет-драму без будь-якого екшену, кілів чи видовищних ігрових моментів у Доті.",
+    "best_start": 13.5,
+    "best_end": 28.5,
+    "peak_time": 20.0,
+    "hook": "Мейсон розніс токсиків у чаті",
+    "seo_line": "Mason Slark бомбить на токсиків | Dota 2",
+    "caption": "Мейсон більше не витримує інтернет-драм та токсиків. Як ви ставитеся до таких розмов на стрімах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#slark"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "сайти, але іноді я заходив, мене просто нудить від цього,"
+      },
+      {
+        "i": 1,
+        "text": "це огидно. Мені байдуже, всі хочуть бути злими 24/7"
+      },
+      {
+        "i": 2,
+        "text": "і вигадувати фігню, кожен хоче зробити когось поганцем."
+      },
+      {
+        "i": 3,
+        "text": "Ідіть нафіг. «О боже, він зрадив дружині!», а потім хтось лізе:"
+      },
+      {
+        "i": 4,
+        "text": "«А як же сімейні цінності?». Та це взагалі не він, що ви несете?!"
+      },
+      {
+        "i": 5,
+        "text": "Такий крінж, просто згиньте звідси, крінжові дурні."
+      },
+      {
+        "i": 6,
+        "text": "Коротше, граємо в Доту. Норм стоїш, Шейкер? Що там коїться?"
+      },
+      {
+        "i": 7,
+        "text": "«Ти реально аутист». Я аутист, бо не вважаю кайфом"
+      },
+      {
+        "i": 8,
+        "text": "поливати людей лайном цілодобово? Ну дуже аутично, бро,"
+      },
+      {
+        "i": 9,
+        "text": "так аутично з мого боку."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.72,
+        "text": "sites but sometimes I would go on them I'm just sick of it it's all",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.24,
+            "word": "sites"
+          },
+          {
+            "start": 0.24,
+            "end": 0.38,
+            "word": "but"
+          },
+          {
+            "start": 0.38,
+            "end": 0.7,
+            "word": "sometimes"
+          },
+          {
+            "start": 0.7,
+            "end": 0.88,
+            "word": "I"
+          },
+          {
+            "start": 0.88,
+            "end": 0.98,
+            "word": "would"
+          },
+          {
+            "start": 0.98,
+            "end": 1.2,
+            "word": "go"
+          },
+          {
+            "start": 1.2,
+            "end": 1.36,
+            "word": "on"
+          },
+          {
+            "start": 1.36,
+            "end": 1.56,
+            "word": "them"
+          },
+          {
+            "start": 1.56,
+            "end": 2.7,
+            "word": "I'm"
+          },
+          {
+            "start": 2.7,
+            "end": 2.86,
+            "word": "just"
+          },
+          {
+            "start": 2.86,
+            "end": 3.06,
+            "word": "sick"
+          },
+          {
+            "start": 3.06,
+            "end": 3.18,
+            "word": "of"
+          },
+          {
+            "start": 3.18,
+            "end": 3.32,
+            "word": "it"
+          },
+          {
+            "start": 3.32,
+            "end": 3.54,
+            "word": "it's"
+          },
+          {
+            "start": 3.54,
+            "end": 3.72,
+            "word": "all"
+          }
+        ]
+      },
+      {
+        "start": 3.72,
+        "end": 7.54,
+        "text": "disgusting to me like I don't care everyone just wants to be mad all the",
+        "words": [
+          {
+            "start": 3.72,
+            "end": 4.18,
+            "word": "disgusting"
+          },
+          {
+            "start": 4.18,
+            "end": 4.46,
+            "word": "to"
+          },
+          {
+            "start": 4.46,
+            "end": 4.6,
+            "word": "me"
+          },
+          {
+            "start": 4.6,
+            "end": 5.32,
+            "word": "like"
+          },
+          {
+            "start": 5.32,
+            "end": 5.46,
+            "word": "I"
+          },
+          {
+            "start": 5.46,
+            "end": 5.66,
+            "word": "don't"
+          },
+          {
+            "start": 5.66,
+            "end": 5.9,
+            "word": "care"
+          },
+          {
+            "start": 5.9,
+            "end": 6.34,
+            "word": "everyone"
+          },
+          {
+            "start": 6.34,
+            "end": 6.6,
+            "word": "just"
+          },
+          {
+            "start": 6.6,
+            "end": 6.84,
+            "word": "wants"
+          },
+          {
+            "start": 6.84,
+            "end": 7.02,
+            "word": "to"
+          },
+          {
+            "start": 7.02,
+            "end": 7.08,
+            "word": "be"
+          },
+          {
+            "start": 7.08,
+            "end": 7.28,
+            "word": "mad"
+          },
+          {
+            "start": 7.28,
+            "end": 7.46,
+            "word": "all"
+          },
+          {
+            "start": 7.46,
+            "end": 7.54,
+            "word": "the"
+          }
+        ]
+      },
+      {
+        "start": 7.54,
+        "end": 10.78,
+        "text": "time and make things up everyone's it wants to paint someone else the bad",
+        "words": [
+          {
+            "start": 7.54,
+            "end": 7.76,
+            "word": "time"
+          },
+          {
+            "start": 7.76,
+            "end": 7.9,
+            "word": "and"
+          },
+          {
+            "start": 7.9,
+            "end": 8.04,
+            "word": "make"
+          },
+          {
+            "start": 8.04,
+            "end": 8.26,
+            "word": "things"
+          },
+          {
+            "start": 8.26,
+            "end": 8.54,
+            "word": "up"
+          },
+          {
+            "start": 8.54,
+            "end": 9.4,
+            "word": "everyone's"
+          },
+          {
+            "start": 9.4,
+            "end": 9.48,
+            "word": "it"
+          },
+          {
+            "start": 9.48,
+            "end": 9.64,
+            "word": "wants"
+          },
+          {
+            "start": 9.64,
+            "end": 9.8,
+            "word": "to"
+          },
+          {
+            "start": 9.8,
+            "end": 9.96,
+            "word": "paint"
+          },
+          {
+            "start": 9.96,
+            "end": 10.2,
+            "word": "someone"
+          },
+          {
+            "start": 10.2,
+            "end": 10.4,
+            "word": "else"
+          },
+          {
+            "start": 10.4,
+            "end": 10.56,
+            "word": "the"
+          },
+          {
+            "start": 10.56,
+            "end": 10.78,
+            "word": "bad"
+          }
+        ]
+      },
+      {
+        "start": 10.78,
+        "end": 17.38,
+        "text": "guy like fuck off oh my god he cheated on his wife then some guy comes back",
+        "words": [
+          {
+            "start": 10.78,
+            "end": 11.02,
+            "word": "guy"
+          },
+          {
+            "start": 11.02,
+            "end": 12.14,
+            "word": "like"
+          },
+          {
+            "start": 12.14,
+            "end": 12.42,
+            "word": "fuck"
+          },
+          {
+            "start": 12.42,
+            "end": 12.84,
+            "word": "off"
+          },
+          {
+            "start": 12.84,
+            "end": 14.06,
+            "word": "oh"
+          },
+          {
+            "start": 14.06,
+            "end": 14.18,
+            "word": "my"
+          },
+          {
+            "start": 14.18,
+            "end": 14.32,
+            "word": "god"
+          },
+          {
+            "start": 14.32,
+            "end": 14.48,
+            "word": "he"
+          },
+          {
+            "start": 14.48,
+            "end": 14.76,
+            "word": "cheated"
+          },
+          {
+            "start": 14.76,
+            "end": 14.96,
+            "word": "on"
+          },
+          {
+            "start": 14.96,
+            "end": 15.08,
+            "word": "his"
+          },
+          {
+            "start": 15.08,
+            "end": 15.36,
+            "word": "wife"
+          },
+          {
+            "start": 15.36,
+            "end": 15.96,
+            "word": "then"
+          },
+          {
+            "start": 15.96,
+            "end": 16.88,
+            "word": "some"
+          },
+          {
+            "start": 16.88,
+            "end": 17.06,
+            "word": "guy"
+          },
+          {
+            "start": 17.06,
+            "end": 17.22,
+            "word": "comes"
+          },
+          {
+            "start": 17.22,
+            "end": 17.38,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 17.38,
+        "end": 23.2,
+        "text": "you know the family values bring that's not him what are you saying it's so",
+        "words": [
+          {
+            "start": 17.38,
+            "end": 17.5,
+            "word": "you"
+          },
+          {
+            "start": 17.5,
+            "end": 17.8,
+            "word": "know"
+          },
+          {
+            "start": 17.8,
+            "end": 17.98,
+            "word": "the"
+          },
+          {
+            "start": 17.98,
+            "end": 18.56,
+            "word": "family"
+          },
+          {
+            "start": 18.56,
+            "end": 19.1,
+            "word": "values"
+          },
+          {
+            "start": 19.1,
+            "end": 19.48,
+            "word": "bring"
+          },
+          {
+            "start": 19.48,
+            "end": 19.98,
+            "word": "that's"
+          },
+          {
+            "start": 19.98,
+            "end": 20.22,
+            "word": "not"
+          },
+          {
+            "start": 20.22,
+            "end": 20.52,
+            "word": "him"
+          },
+          {
+            "start": 20.52,
+            "end": 20.8,
+            "word": "what"
+          },
+          {
+            "start": 20.8,
+            "end": 20.94,
+            "word": "are"
+          },
+          {
+            "start": 20.94,
+            "end": 21.06,
+            "word": "you"
+          },
+          {
+            "start": 21.06,
+            "end": 21.58,
+            "word": "saying"
+          },
+          {
+            "start": 21.58,
+            "end": 22.98,
+            "word": "it's"
+          },
+          {
+            "start": 22.98,
+            "end": 23.2,
+            "word": "so"
+          }
+        ]
+      },
+      {
+        "start": 23.2,
+        "end": 28.68,
+        "text": "cringe like get the fuck out of here you fucking retarded cringe frog",
+        "words": [
+          {
+            "start": 23.2,
+            "end": 23.82,
+            "word": "cringe"
+          },
+          {
+            "start": 23.82,
+            "end": 25.82,
+            "word": "like"
+          },
+          {
+            "start": 25.82,
+            "end": 26.0,
+            "word": "get"
+          },
+          {
+            "start": 26.0,
+            "end": 26.2,
+            "word": "the"
+          },
+          {
+            "start": 26.2,
+            "end": 26.42,
+            "word": "fuck"
+          },
+          {
+            "start": 26.42,
+            "end": 26.66,
+            "word": "out"
+          },
+          {
+            "start": 26.66,
+            "end": 26.74,
+            "word": "of"
+          },
+          {
+            "start": 26.74,
+            "end": 26.94,
+            "word": "here"
+          },
+          {
+            "start": 26.94,
+            "end": 27.14,
+            "word": "you"
+          },
+          {
+            "start": 27.14,
+            "end": 27.44,
+            "word": "fucking"
+          },
+          {
+            "start": 27.44,
+            "end": 27.92,
+            "word": "retarded"
+          },
+          {
+            "start": 27.92,
+            "end": 28.3,
+            "word": "cringe"
+          },
+          {
+            "start": 28.3,
+            "end": 28.68,
+            "word": "frog"
+          }
+        ]
+      },
+      {
+        "start": 31.35,
+        "end": 37.74,
+        "text": "alright anyways let's play doh2 you good with shocker what's going on there you",
+        "words": [
+          {
+            "start": 31.35,
+            "end": 31.89,
+            "word": "alright"
+          },
+          {
+            "start": 31.89,
+            "end": 32.17,
+            "word": "anyways"
+          },
+          {
+            "start": 32.17,
+            "end": 32.31,
+            "word": "let's"
+          },
+          {
+            "start": 32.31,
+            "end": 32.43,
+            "word": "play"
+          },
+          {
+            "start": 32.43,
+            "end": 32.71,
+            "word": "doh2"
+          },
+          {
+            "start": 32.71,
+            "end": 33.83,
+            "word": "you"
+          },
+          {
+            "start": 35.52,
+            "end": 35.66,
+            "word": "good"
+          },
+          {
+            "start": 35.66,
+            "end": 35.8,
+            "word": "with"
+          },
+          {
+            "start": 35.8,
+            "end": 36.18,
+            "word": "shocker"
+          },
+          {
+            "start": 36.18,
+            "end": 36.34,
+            "word": "what's"
+          },
+          {
+            "start": 36.34,
+            "end": 36.44,
+            "word": "going"
+          },
+          {
+            "start": 36.44,
+            "end": 36.56,
+            "word": "on"
+          },
+          {
+            "start": 36.56,
+            "end": 36.72,
+            "word": "there"
+          },
+          {
+            "start": 36.72,
+            "end": 37.74,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 49.14,
+        "end": 53.42,
+        "text": "really are an autist I'm an autist because I don't find the discourse of",
+        "words": [
+          {
+            "start": 49.14,
+            "end": 49.4,
+            "word": "really"
+          },
+          {
+            "start": 49.4,
+            "end": 49.6,
+            "word": "are"
+          },
+          {
+            "start": 49.6,
+            "end": 49.7,
+            "word": "an"
+          },
+          {
+            "start": 49.7,
+            "end": 50.16,
+            "word": "autist"
+          },
+          {
+            "start": 50.16,
+            "end": 50.44,
+            "word": "I'm"
+          },
+          {
+            "start": 50.44,
+            "end": 50.5,
+            "word": "an"
+          },
+          {
+            "start": 50.5,
+            "end": 50.84,
+            "word": "autist"
+          },
+          {
+            "start": 50.84,
+            "end": 51.06,
+            "word": "because"
+          },
+          {
+            "start": 51.06,
+            "end": 51.28,
+            "word": "I"
+          },
+          {
+            "start": 51.28,
+            "end": 51.6,
+            "word": "don't"
+          },
+          {
+            "start": 51.6,
+            "end": 51.88,
+            "word": "find"
+          },
+          {
+            "start": 51.88,
+            "end": 52.78,
+            "word": "the"
+          },
+          {
+            "start": 52.78,
+            "end": 53.18,
+            "word": "discourse"
+          },
+          {
+            "start": 53.18,
+            "end": 53.42,
+            "word": "of"
+          }
+        ]
+      },
+      {
+        "start": 53.42,
+        "end": 58.3,
+        "text": "being negative to people 24-7 fun really autistic me man that's so autistic of",
+        "words": [
+          {
+            "start": 53.42,
+            "end": 53.6,
+            "word": "being"
+          },
+          {
+            "start": 53.6,
+            "end": 53.92,
+            "word": "negative"
+          },
+          {
+            "start": 53.92,
+            "end": 54.12,
+            "word": "to"
+          },
+          {
+            "start": 54.12,
+            "end": 54.3,
+            "word": "people"
+          },
+          {
+            "start": 54.3,
+            "end": 54.64,
+            "word": "24"
+          },
+          {
+            "start": 54.64,
+            "end": 55.04,
+            "word": "-7"
+          },
+          {
+            "start": 55.04,
+            "end": 55.32,
+            "word": "fun"
+          },
+          {
+            "start": 55.32,
+            "end": 56.24,
+            "word": "really"
+          },
+          {
+            "start": 56.24,
+            "end": 56.6,
+            "word": "autistic"
+          },
+          {
+            "start": 56.6,
+            "end": 56.88,
+            "word": "me"
+          },
+          {
+            "start": 56.88,
+            "end": 57.12,
+            "word": "man"
+          },
+          {
+            "start": 57.12,
+            "end": 57.6,
+            "word": "that's"
+          },
+          {
+            "start": 57.6,
+            "end": 57.74,
+            "word": "so"
+          },
+          {
+            "start": 57.74,
+            "end": 58.04,
+            "word": "autistic"
+          },
+          {
+            "start": 58.04,
+            "end": 58.3,
+            "word": "of"
+          }
+        ]
+      },
+      {
+        "start": 58.3,
+        "end": 58.42,
+        "text": "me",
+        "words": [
+          {
+            "start": 58.3,
+            "end": 58.42,
+            "word": "me"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "OnerousMoldyCougarEleGiggle-UTWPFrJYiNE0iPrX",
+      "streamer": "masondota2",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "TOP 100 IN 1 MONTH IS BACK.",
+      "views": 25,
+      "duration": 60,
+      "created_at": "2026-12-18T23:31:55Z",
+      "url": "https://www.twitch.tv/masondota2/clip/OnerousMoldyCougarEleGiggle-UTWPFrJYiNE0iPrX",
+      "language": "en",
+      "score": 1.49
+    }
   }
 }
