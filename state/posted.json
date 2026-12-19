@@ -2213,5 +2213,52 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7720976206321011975"
       }
     }
+  },
+  "vod2962980831-1840": {
+    "meta": {
+      "clip_id": "vod2962980831-1840",
+      "clip_url": "https://www.twitch.tv/videos/2962980831?t=0h30m40s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2962980831-1840.mp4",
+      "hook": "Денді вбив зовсім не того",
+      "caption": "Денді та його команда випадково зафокусили і закілили зовсім не того героя у бійці. А ви часто помиляєтеся з ціллю під час замісу?",
+      "seo_line": "Dendi Tiny вбив не того героя в замісі | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Tiny",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді на Tiny під час бійки з подивом усвідомлює, що вони з командою вбили взагалі не того ворожого героя.",
+      "reason": "Емоційна та кумедна реакція Денді на помилку в фокусі ворога, яка чудово підходить для короткого ролику.",
+      "window": [
+        32.5,
+        43.5
+      ],
+      "length_s": 13.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-19T13:07:54.855086+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2681ac5a2327aa91415dd2",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-19T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2681ae6cc13c823e6e9a08",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-19T15:00:00.000Z"
+      }
+    }
   }
 }
