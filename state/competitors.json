@@ -14194,6 +14194,70 @@
    ],
    "language": "en",
    "who": "Topson"
+  },
+  "DMuCw7RDOCY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=DMuCw7RDOCY",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg INSANE NEW HERO #dota2 #дота2",
+   "published": "2026-12-13T10:07:15+00:00",
+   "views": 18151,
+   "ratio": 3.75,
+   "analysed_at": "2026-12-19T01:03:12+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 29,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 gameplay showing Bex & Bogg casting spells into a teamfight in the lane.",
+   "first_2s_audio": "In-game fight sound effects, spell casting sounds, and background battle audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Bex & Bogg enters a mid lane clash and casts initial AOE skills."
+    },
+    {
+     "t": 4,
+     "what": "Heavy spell chaos erupts in the jungle area with multiple low health heroes."
+    },
+    {
+     "t": 8,
+     "what": "First kills land, triggering a Double Kill announcement on screen."
+    },
+    {
+     "t": 13,
+     "what": "Triple Kill announcement plays as Bex & Bogg continues chasing low targets."
+    },
+    {
+     "t": 15,
+     "what": "Ultra Kill banner appears as the hero zaps another enemy near trees."
+    },
+    {
+     "t": 26,
+     "what": "Final kill is secured near the trees, triggering the loud RAMPAGE banner."
+    },
+    {
+     "t": 28,
+     "what": "Bex & Bogg moves away as the audio fades out."
+    }
+   ],
+   "payoff_at_s": 26,
+   "ending": "Cuts right after the Rampage banner and sound play.",
+   "loops": false,
+   "layout": "9:16 vertical crop focused on the center gameplay area with blue team logo overlay at the top.",
+   "editing": "Clean capture of gameplay cropped for mobile format; no added cuts or zooms.",
+   "subtitles": "none",
+   "sound": "In-game sounds and default Dota 2 announcer voice lines (Double Kill, Triple Kill, Ultra Kill, Rampage).",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Leverages hype ('INSANE NEW HERO') and Dota 2 hashtags to attract interest toward custom or custom hero showcase plays.",
+   "why": "The clip hooks viewers instantly with high-intensity teamfighting right from 0:00. Retention stays extremely strong as the kill counter escalates (Double at 8s, Triple at 13s, Ultra at 15s), creating suspense until the Rampage payoff at 26s.",
+   "copy_for_us": "Select gameplay highlights that contain a clear build-up to a multi-kill streak (Double to Rampage), as the announcer escalation naturally keeps viewers watching until the final kill.",
+   "replicable": 4,
+   "heroes": [
+    "Bex & Bogg"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-18T18:03:44+00:00",
