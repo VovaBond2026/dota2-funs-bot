@@ -291,7 +291,16 @@
  },
  "2962874885": {
   "streamer": "AdmiralBulldog",
-  "scanned": 14282,
+  "scanned": 16107,
   "cut": []
+ },
+ "2962980831": {
+  "streamer": "Dendi",
+  "scanned": 1676,
+  "cut": [
+   1415,
+   642
+  ],
+  "title": "SILENCER mid? or anything else?"
  }
 }
