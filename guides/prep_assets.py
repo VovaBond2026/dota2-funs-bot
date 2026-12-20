@@ -75,10 +75,12 @@ def main(short):
     print(counts)
 
     # animated hero render with alpha -> webp frames (the loop is 8 s)
-    if not (dst / "render" / "f_120.webp").exists():
+    if not (dst / "render" / "f_001.webp").exists():
         ff("-c:v", "libvpx-vp9", "-i", src / "render.webm", "-vf", "fps=15,scale=1000:-2",
            "-c:v", "libwebp", "-quality", 88, "-pix_fmt", "yuva420p", dst / "render" / "f_%03d.webp")
     n = len(list((dst / "render").glob("f_*.webp")))
+    counts["__render"] = n  # loop length differs per hero (Bex 120 frames, PA 34)
+    (ROOT / "guides/remotion/src/clips.gen.json").write_text(json.dumps(counts))
     print("ready:", dst, "render frames:", n)
 
 

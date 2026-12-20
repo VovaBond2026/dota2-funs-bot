@@ -1,176 +1,172 @@
 {
- "hero": "bex",
- "name": "BEX & BOGG",
+ "hero": "phantom_assassin",
+ "name": "PHANTOM ASSASSIN",
  "patch": "7.42a",
- "tail": 1.7,
+ "tail": 1.5,
  "pauses": [
   [
-   45.98,
-   0.55
-  ],
-  [
-   53.3,
-   0.55
-  ],
-  [
-   58.85,
+   46.3,
    0.45
   ],
   [
-   62.3,
-   0.45
+   58.8,
+   0.6
   ],
   [
-   67.05,
-   0.55
+   62.75,
+   0.3
   ],
   [
-   72.2,
-   0.2
+   68.1,
+   0.3
+  ],
+  [
+   72.75,
+   0.3
   ]
  ],
  "scenes": [
   {
    "type": "hook",
    "from": 0,
-   "clip": "howl",
-   "kicker": "НОВИЙ ГЕРОЙ · ПАТЧ 7.42a",
-   "line1": "ВОРОГИ",
-   "line2": "Б'ЮТЬ СВОЇХ",
-   "nameAt": 2.98,
+   "clip": "coup",
+   "kicker": "ГАЙД · ПАТЧ 7.42a",
+   "line1": "ОДИН УДАР",
+   "line2": "450% ШКОДИ",
+   "nameAt": 3.24,
    "share": {
-    "at": 4.2,
-    "value": 49.8,
+    "at": 4.14,
+    "value": 16.1,
     "label": "УСІХ МАТЧІВ"
    },
    "trend": {
-    "at": 5.76,
+    "at": 5.72,
     "values": [
-     45.6,
-     47.7,
-     48.8,
-     49.1,
-     49.6,
-     50.0,
-     50.2
+     51.3,
+     51.0,
+     51.2,
+     50.9,
+     50.7,
+     50.6,
+     50.6
     ],
     "label": "ВІНРЕЙТ ЗА ТИЖДЕНЬ"
    }
   },
   {
    "type": "gauge",
-   "from": 7.38,
-   "clip": "mad",
-   "icon": "bex_madness",
-   "title": "БОЖЕВІЛЛЯ",
-   "unit": "СТАКІВ",
-   "max": 100,
-   "fillFrom": 7.8,
-   "fullAt": 10.2,
+   "from": 7.4,
+   "clip": "dagger",
+   "icon": "phantom_assassin_coup_de_grace",
+   "title": "КРИТ",
+   "unit": "% ШКОДИ",
+   "max": 450,
+   "fillFrom": 14.0,
+   "fullAt": 15.82,
    "burst": {
-    "at": 10.96,
-    "big": "2,5 С",
-    "text": "ВОРОГ Б'Є СВОЮ КОМАНДУ"
+    "at": 16.3,
+    "big": "×4,5",
+    "text": "ЗА ОДИН УДАР"
    },
    "chips": [
-    "+35% ШВИДКІСТЬ БІГУ",
-    "+150 ШВИДКІСТЬ АТАКИ"
+    "17% З АТАКИ",
+    "34% ПІСЛЯ КИНДЖАЛА"
    ],
-   "chipsAt": 12.2
+   "chipsAt": 9.52
   },
   {
    "type": "combo",
-   "from": 13.8,
+   "from": 17.3,
    "title": "КОМБО",
-   "threshold": 100,
-   "totalAt": 19.14,
-   "unit": "СТАКІВ",
+   "noBar": true,
+   "totalAt": 22.9,
+   "totalBig": "450%",
+   "totalText": "І ВОРОГА НЕМАЄ",
+   "unit": "",
    "steps": [
     {
-     "at": 15.04,
+     "at": 18.02,
      "key": "Q",
-     "icon": "bex_cosmic_horrors",
-     "name": "ЖАХИ",
-     "note": "корінь до 2,5 с",
-     "add": 8,
-     "clip": "horrors"
+     "icon": "phantom_assassin_stifling_dagger",
+     "name": "КИНДЖАЛ",
+     "note": "шанс криту ×2",
+     "add": 1,
+     "clip": "dagger"
     },
     {
-     "at": 16.14,
+     "at": 19.12,
      "key": "W",
-     "icon": "bex_eldritch_grasp",
-     "name": "ХВАТКА",
-     "note": "на союзника",
-     "add": 26,
-     "clip": "grasp"
+     "icon": "phantom_assassin_phantom_strike",
+     "name": "СТРАЙК",
+     "note": "+150 шв. атаки",
+     "add": 1,
+     "clip": "strike"
     },
     {
-     "at": 17.92,
-     "key": "E",
-     "icon": "bex_shriek",
-     "name": "КРИК",
-     "note": "тримай усі 4 с",
-     "add": 80,
-     "clip": "shriek"
+     "at": 22.46,
+     "key": "R",
+     "icon": "phantom_assassin_coup_de_grace",
+     "name": "КРИТ",
+     "note": "до 450%",
+     "add": 1,
+     "clip": "coup"
     }
    ]
   },
   {
    "type": "ult",
-   "from": 21.72,
-   "clip": "engorge",
-   "title": "УЛЬТА",
-   "icon": "bex_howling_mass",
-   "shieldAt": 22.36,
+   "from": 23.45,
+   "clip": "blur",
+   "title": "БЛЮР",
+   "icon": "phantom_assassin_blur",
+   "shieldAt": 23.58,
    "shield": [
-    600,
-    1200,
-    1800
+    20
    ],
-   "shieldLabel": "ЩИТ ВІД УСІЄЇ ШКОДИ",
+   "shieldLabel": "СЕКУНД ТЕБЕ НЕ ВИДНО НА МАПІ",
    "second": {
-    "at": 24.16,
-    "icon": "bex_engorge",
-    "name": "ЕНҐОРДЖ",
-    "text": "КОВТАЄ ВОРОГІВ НА 2 С"
+    "at": 25.3,
+    "icon": "aghanims_shard",
+    "name": "ШАРД",
+    "text": "КІЛ = −60% КУЛДАУНІВ"
    }
   },
   {
    "type": "skills",
-   "from": 26.4,
+   "from": 28.4,
    "title": "ПРОКАЧКА",
    "rows": [
     {
      "key": "Q",
-     "icon": "bex_cosmic_horrors",
+     "icon": "phantom_assassin_stifling_dagger",
      "levels": [
       1,
-      4,
-      8,
-      9
-     ]
-    },
-    {
-     "key": "W",
-     "icon": "bex_eldritch_grasp",
-     "levels": [
-      10,
-      11
-     ]
-    },
-    {
-     "key": "E",
-     "icon": "bex_shriek",
-     "levels": [
-      2,
       3,
       5,
       7
      ]
     },
     {
+     "key": "W",
+     "icon": "phantom_assassin_phantom_strike",
+     "levels": [
+      2,
+      4,
+      8,
+      9
+     ]
+    },
+    {
+     "key": "E",
+     "icon": "phantom_assassin_immaterial",
+     "levels": [
+      10,
+      11
+     ]
+    },
+    {
      "key": "R",
-     "icon": "bex_howling_mass",
+     "icon": "phantom_assassin_coup_de_grace",
      "levels": [
       6,
       12
@@ -179,386 +175,364 @@
    ],
    "columns": 12,
    "cues": {
-    "1": 28.26,
-    "2": 29.2,
-    "3": 29.42,
-    "4": 29.64,
-    "5": 29.86,
-    "6": 30.08,
-    "7": 30.3,
-    "8": 30.7,
-    "9": 30.95,
-    "10": 31.45,
-    "11": 31.65,
-    "12": 31.9
+    "1": 29.62,
+    "2": 30.62,
+    "3": 30.86,
+    "4": 31.08,
+    "5": 31.52,
+    "6": 31.72,
+    "7": 31.92,
+    "8": 32.1,
+    "9": 32.28,
+    "10": 32.5,
+    "11": 32.7,
+    "12": 32.9
    },
    "order": [
-    "E",
     "Q",
-    "W"
+    "W",
+    "E"
    ],
    "orderAt": [
-    29.2,
-    30.68,
-    31.4
+    31.52,
+    30.62,
+    32.5
    ],
-   "note": "УЛЬТА — НА 6, 12 І 18 РІВНІ"
+   "note": "КРИТ — НА 6, 12 І 18 РІВНІ"
   },
   {
    "type": "talents",
-   "from": 32.6,
+   "from": 33.95,
    "title": "ТАЛАНТИ",
    "tiers": [
     {
      "level": 10,
-     "at": 33.84,
+     "at": 34.36,
      "pick": "right",
+     "pickAt": 35.36,
+     "flashLeftAt": 38.34,
+     "leftTag": "ПРОФІ",
      "left": {
-      "big": "+50",
-      "text": "радіус хватки",
-      "pick": 38,
-      "wr": 1.7
+      "big": "−2,5 С",
+      "text": "кулдаун кинджала",
+      "pick": 56
      },
      "right": {
-      "big": "−2 С",
-      "text": "кулдаун жахів",
-      "pick": 62
+      "big": "+0,5 С",
+      "text": "довший Страйк",
+      "pick": 44,
+      "wr": 3.6
      }
     },
     {
      "level": 15,
-     "at": 36.96,
+     "at": 39.66,
      "pick": "right",
-     "pickAt": 39.62,
-     "flashLeftAt": 37.8,
+     "pickAt": 40.42,
+     "flashLeftAt": 40.0,
      "leftTag": "ПРОФІ",
      "left": {
-      "big": "−15 С",
-      "text": "кулдаун ульти",
-      "pick": 70
+      "big": "+20%",
+      "text": "шкода кинджала",
+      "pick": 59
      },
      "right": {
-      "big": "+175 HP",
-      "text": "здоров'я жахів",
-      "pick": 30,
-      "wr": 2.7
+      "big": "+15%",
+      "text": "ухилення",
+      "pick": 41,
+      "wr": 3.6
      }
     },
     {
      "level": 20,
-     "at": 41.82,
+     "at": 42.22,
      "pick": "right",
+     "pickAt": 43.4,
      "left": {
-      "big": "+350",
-      "text": "щит за ковтнутого",
-      "pick": 47
+      "big": "+60",
+      "text": "шв. атаки Страйку",
+      "pick": 48
      },
      "right": {
-      "big": "−0,2%",
-      "text": "опору магії за стак",
-      "pick": 53,
-      "wr": 1.7
+      "big": "+200",
+      "text": "дальність Страйку",
+      "pick": 52,
+      "wr": 0.5
      }
     },
     {
      "level": 25,
-     "at": 43.96,
-     "pick": "right",
+     "at": 44.26,
+     "pick": "left",
+     "pickAt": 45.48,
      "left": {
-      "big": "+1 С",
-      "text": "божевілля",
-      "pick": 49
+      "big": "×3",
+      "text": "кинджали",
+      "pick": 66,
+      "wr": 0.1
      },
      "right": {
-      "big": "+100",
-      "text": "швидкість жахів",
-      "pick": 51,
-      "wr": 1.2
+      "big": "+10%",
+      "text": "шанс криту",
+      "pick": 34
      }
     }
    ],
    "final": {
-    "at": 45.2,
-    "text": "ПРОСТО: УСЕ ПРАВОРУЧ"
+    "at": 46.0,
+    "text": "УСЕ ПРАВОРУЧ, КРІМ 25"
    }
   },
   {
    "type": "roles",
-   "from": 46.337,
-   "title": "ПОЗИЦІЯ 4 · 5",
+   "from": 46.593,
+   "title": "ПОЗИЦІЯ 1",
    "focus": [
-    "4",
-    "5"
+    "1"
    ],
    "rows": [
     [
-     "4",
-     "СОФТ-САППОРТ",
-     48.1,
-     35
-    ],
-    [
-     "5",
-     "ХАРД-САППОРТ",
-     46.9,
-     31
+     "1",
+     "КЕРІ",
+     50.7,
+     92
     ],
     [
      "2",
      "МІД",
-     47.5,
-     22
+     49.6,
+     5
     ],
     [
      "3",
      "ОФЛЕЙН",
-     46.1,
-     10
+     46.0,
+     2
     ],
     [
-     "1",
-     "КЕРІ",
-     39.5,
-     2
+     "5",
+     "ХАРД-САППОРТ",
+     45.2,
+     "<1"
+    ],
+    [
+     "4",
+     "СОФТ-САППОРТ",
+     43.2,
+     "<1"
     ]
    ]
   },
   {
    "type": "build",
-   "from": 48.5,
-   "role": "САППОРТ",
+   "from": 50.45,
+   "role": "КЕРІ",
    "n": 1,
-   "title": "ІНІЦІАТОР",
+   "title": "ФАРМ",
    "accent": "#b7f22b",
    "items": [
     {
-     "id": "arcane_boots",
-     "at": 50.49,
-     "name": "АРКАНИ",
-     "gold": 1500,
-     "time": "9–12 ХВ",
-     "why": "мана всій команді"
-    },
-    {
-     "id": "essence_distiller",
-     "at": 51.17,
-     "name": "ДИСТИЛЕР",
-     "gold": 1775,
-     "why": "бачить невидимих"
-    },
-    {
-     "id": "blink",
-     "at": 51.91,
-     "name": "БЛІНК",
-     "gold": 2250,
-     "time": "~20 ХВ",
-     "why": "заліт перед ультою"
-    },
-    {
-     "id": "aghanims_shard",
-     "at": 53.35,
-     "name": "ШАРД",
+     "id": "power_treads",
+     "at": 52.09,
+     "name": "ТРЕДИ",
      "gold": 1400,
-     "time": "~25 ХВ",
-     "why": "жахи діляться надвоє"
-    }
-   ]
-  },
-  {
-   "type": "build",
-   "from": 54.207,
-   "role": "САППОРТ",
-   "n": 2,
-   "title": "КОНТРОЛЬ",
-   "accent": "#3fd6c0",
-   "items": [
-    {
-     "id": "rod_of_atos",
-     "at": 55.84,
-     "name": "АТОС",
-     "gold": 2250,
-     "why": "корінь здалеку"
+     "why": "швидкість атаки"
     },
     {
-     "id": "gungir",
-     "at": 56.72,
-     "name": "ГЛЕЙПНІР",
-     "gold": 4650,
-     "why": "+60 до радіуса скілів"
-    },
-    {
-     "id": "ultimate_scepter",
-     "at": 59.4,
-     "name": "АГАНІМ",
-     "gold": 4200,
-     "time": "~31 ХВ",
-     "why": "щупальце: 350 шкоди"
-    }
-   ]
-  },
-  {
-   "type": "build",
-   "from": 60.242,
-   "role": "САППОРТ",
-   "n": 3,
-   "title": "СЕЙВ",
-   "accent": "#a678f5",
-   "items": [
-    {
-     "id": "glimmer_cape",
-     "at": 61.63,
-     "name": "ГЛІМЕР",
-     "gold": 2150,
-     "why": "ховає союзника"
-    },
-    {
-     "id": "force_staff",
-     "at": 62.41,
-     "name": "ФОРС СТАФ",
-     "gold": 2200,
-     "why": "виштовхує з бійки"
-    },
-    {
-     "id": "lotus_orb",
-     "at": 63.29,
-     "name": "ЛОТУС",
-     "gold": 3850,
-     "why": "повертає скіли ворогу"
-    }
-   ]
-  },
-  {
-   "type": "build",
-   "from": 64.142,
-   "role": "МІД",
-   "roleStat": "ВІНРЕЙТ 47,5%",
-   "n": 1,
-   "title": "ТЕМП",
-   "accent": "#ffc94a",
-   "items": [
-    {
-     "id": "bottle",
-     "at": 66.84,
-     "name": "БОТЛ",
-     "gold": 675,
-     "why": "мана й руни"
-    },
-    {
-     "id": "null_talisman",
-     "at": 67.24,
-     "name": "2 × НУЛИ",
-     "gold": 1010,
-     "count": 2,
-     "why": "дешевий інтелект"
-    },
-    {
-     "id": "blink",
-     "at": 67.84,
-     "name": "БЛІНК",
-     "gold": 2250,
-     "why": "заліт перед ультою"
-    },
-    {
-     "id": "ultimate_scepter",
-     "at": 68.44,
-     "name": "АГАНІМ",
-     "gold": 4200,
-     "why": "щупальце: 350 шкоди"
-    }
-   ]
-  },
-  {
-   "type": "build",
-   "from": 69.407,
-   "role": "МІД",
-   "roleStat": "ВІНРЕЙТ 47,5%",
-   "n": 2,
-   "title": "ТАНК",
-   "accent": "#ff7a4d",
-   "items": [
-    {
-     "id": "kaya_and_sange",
-     "at": 70.73,
-     "name": "КАЯ-САНДЖ",
-     "gold": 4000,
-     "why": "−25% мани на скіли"
-    },
-    {
-     "id": "shivas_guard",
-     "at": 71.57,
-     "name": "ШИВА",
-     "gold": 4500,
-     "why": "броня +17, радіус +60"
+     "id": "bfury",
+     "at": 52.77,
+     "name": "БЕТЛФУРІ",
+     "gold": 3900,
+     "time": "≤15 ХВ",
+     "why": "фарм цілих таборів"
     },
     {
      "id": "black_king_bar",
-     "at": 72.17,
+     "at": 53.47,
      "name": "БКБ",
      "gold": 4050,
-     "why": "захист від контролю"
+     "why": "імунітет до магії"
+    },
+    {
+     "id": "basher",
+     "at": 54.15,
+     "name": "БАШЕР",
+     "gold": 2875,
+     "why": "оглушає ціль"
+    }
+   ],
+   "stat": {
+    "at": 54.89,
+    "icon": "bfury",
+    "title": "БЕТЛФУРІ: ЧАСТКА ПЕРЕМОГ",
+    "bars": [
+     {
+      "label": "ДО 15 ХВ",
+      "value": 61,
+      "good": true,
+      "delay": 1.3
+     },
+     {
+      "label": "ДО 20 ХВ",
+      "value": 39,
+      "delay": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "build",
+   "from": 59.64,
+   "role": "КЕРІ",
+   "n": 2,
+   "title": "ТЕМП",
+   "accent": "#3fd6c0",
+   "items": [
+    {
+     "id": "desolator",
+     "at": 61.71,
+     "name": "ДЕСОЛЯТОР",
+     "gold": 3500,
+     "time": "≤20 ХВ",
+     "why": "кинджал знімає броню"
+    },
+    {
+     "id": "black_king_bar",
+     "at": 62.49,
+     "name": "БКБ",
+     "gold": 4050,
+     "why": "імунітет до магії"
+    },
+    {
+     "id": "abyssal_blade",
+     "at": 63.15,
+     "name": "АБІСАЛ",
+     "gold": 6150,
+     "why": "стан крізь БКБ"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 63.995,
+   "role": "КЕРІ",
+   "n": 3,
+   "title": "ПІД ВОРОГА",
+   "accent": "#a678f5",
+   "items": [
+    {
+     "id": "sphere",
+     "at": 65.67,
+     "name": "ЛІНКЕН",
+     "gold": 4800,
+     "why": "блокує один скіл"
+    },
+    {
+     "id": "monkey_king_bar",
+     "at": 66.75,
+     "name": "МКБ",
+     "gold": 5000,
+     "why": "б'є крізь ухилення"
+    },
+    {
+     "id": "nullifier",
+     "at": 68.13,
+     "name": "НУЛІФАЄР",
+     "gold": 4350,
+     "why": "знімає Гоуст і Глімер"
+    }
+   ]
+  },
+  {
+   "type": "build",
+   "from": 69.645,
+   "role": "КЕРІ",
+   "n": 4,
+   "title": "ЛЕЙТ",
+   "accent": "#ffc94a",
+   "items": [
+    {
+     "id": "satanic",
+     "at": 70.69,
+     "name": "САТАНІК",
+     "gold": 5050,
+     "why": "лікує з кожного удару"
+    },
+    {
+     "id": "ultimate_scepter",
+     "at": 71.33,
+     "name": "АГАНІМ",
+     "gold": 4200,
+     "why": "віяло ножів: −30% HP"
     }
    ]
   },
   {
    "type": "counters",
-   "from": 74.88,
+   "from": 74.595,
    "title": "КОНТРПІКИ",
    "bad": [
     {
+     "id": "skeleton_king",
+     "name": "ВРЕЙТ КІНГ",
+     "at": 76.03,
+     "d": -7.2
+    },
+    {
      "id": "abaddon",
      "name": "АБАДДОН",
-     "at": 76.11,
-     "d": -7.0
+     "at": 76.73,
+     "d": -6.9
     },
     {
-     "id": "riki",
-     "name": "РІКІ",
-     "at": 79.43,
-     "d": -4.4
-    },
-    {
-     "id": "grimstroke",
-     "name": "ГРІМСТРОУК",
-     "at": 79.7,
-     "d": -4.4
+     "id": "omniknight",
+     "name": "ОМНІНАЙТ",
+     "at": 79.19,
+     "d": -6.0
     }
    ],
-   "goodAt": 80.31,
+   "goodAt": 79.85,
    "goodTitle": "ЗРУЧНІ ЦІЛІ",
    "good": [
     {
-     "id": "lone_druid",
-     "name": "ЛОН ДРУЇД",
-     "at": 80.87,
-     "d": 10.0
+     "id": "furion",
+     "name": "ФУРІОН",
+     "at": 80.05,
+     "d": 10.1
     },
     {
-     "id": "terrorblade",
-     "name": "ТЕРОРБЛЕЙД",
-     "at": 81.55,
-     "d": 9.3
+     "id": "snapfire",
+     "name": "СНЕПФАЄР",
+     "at": 80.77,
+     "d": 7.0
+    },
+    {
+     "id": "lina",
+     "name": "ЛІНА",
+     "at": 81.43,
+     "d": 6.0
     }
    ]
   },
   {
    "type": "cta",
-   "from": 83.1,
-   "left": "САППОРТ",
-   "right": "МІД",
-   "rightAt": 83.71,
-   "leftItem": "blink",
-   "rightItem": "kaya_and_sange",
+   "from": 82.3,
+   "left": "БЕТЛФУРІ",
+   "right": "ДЕСОЛЯТОР",
+   "rightAt": 83.17,
+   "leftItem": "bfury",
+   "rightItem": "desolator",
    "lines": [
     {
-     "at": 85.19,
+     "at": 84.97,
      "text": "ПИШИ В КОМЕНТАРЯХ"
     },
     {
-     "at": 86.23,
+     "at": 86.01,
      "text": "ЗБЕРЕЖИ ВІДЕО"
     }
    ]
   }
  ],
- "duration": 88.989
+ "duration": 88.594
 }

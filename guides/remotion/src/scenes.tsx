@@ -32,7 +32,9 @@ const Hook: React.FC<any> = ({ s, end }) => {
   const share = pop(s.share.at);
   const tr = s.trend;
   const draw = ramp(t, tr.at, tr.at + 0.9);
-  const W = 500, H = 190, lo = 45, hi = 50.6;
+  const W = 500, H = 190;
+  const mn = Math.min(...tr.values), mx = Math.max(...tr.values), pad = Math.max(0.35, (mx - mn) * 0.3);
+  const lo = mn - pad * 2, hi = mx + pad * 0.4;
   const pts = tr.values.map((v: number, i: number) => [(i / (tr.values.length - 1)) * W, H - ((v - lo) / (hi - lo)) * H]);
   const at = draw * (pts.length - 1);
   const i0 = Math.min(Math.floor(at), pts.length - 2);
@@ -399,6 +401,37 @@ const Roles: React.FC<any> = ({ s }) => {
   );
 };
 
+/** Two-bar comparison shown in a build's spotlight area, e.g. item timing vs win rate. */
+const Stat: React.FC<{ st: any; accent: string }> = ({ st, accent }) => {
+  const t = useT();
+  const pop = usePop();
+  const p = pop(st.at, 13, 190);
+  const H = 330;
+  return (
+    <div style={{ position: "absolute", left: 90, top: 440, width: 900, height: 560, background: C.panel, border: `4px solid ${accent}`, borderRadius: 40,
+      boxSizing: "border-box", padding: "26px 40px", transform: `scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.4), zIndex: 6 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
+        <Img src={hd(st.icon)} style={{ width: 130, height: 95, borderRadius: 16, border: `4px solid ${accent}`, objectFit: "cover" }} />
+        <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 46, color: C.text, lineHeight: 1.1 }}>{st.title}</div>
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-around", alignItems: "flex-end", height: H, marginTop: 24 }}>
+        {st.bars.map((b: any, i: number) => {
+          const at = st.at + 0.25 + (b.delay ?? i * 0.9);
+          const g = easeOut(ramp(t, at, at + 0.7));
+          const col = b.good ? C.acid : C.red;
+          return (
+            <div key={i} style={{ width: 300, textAlign: "center" }}>
+              <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 76, color: col, opacity: g }}>{Math.round(b.value * g)}%</div>
+              <div style={{ height: 175 * (b.value / Math.max(...st.bars.map((x: any) => x.value))) * g, background: col, borderRadius: "18px 18px 6px 6px", margin: "8px auto 0", width: 190, boxShadow: `0 0 36px ${col}88` }} />
+              <div style={{ fontFamily: BODY, fontWeight: 900, fontSize: 36, color: C.text, marginTop: 12, opacity: ramp(t, at - 0.2, at) }}>{b.label}</div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
 /* ----------------------------------------------------------------- build */
 const Build: React.FC<any> = ({ s }) => {
   const t = useT();
@@ -443,8 +476,8 @@ const Build: React.FC<any> = ({ s }) => {
         if (t < x.at) return null;
         const inn = pop(x.at, 12, 210);
         const next = items[i + 1];
-        const leaveAt = next ? next.at - 0.06 : Infinity;
-        const out = next ? easeOut(ramp(t, leaveAt, leaveAt + 0.3)) : 0;
+        const leaveAt = next ? next.at - 0.06 : s.stat ? s.stat.at - 0.06 : Infinity;
+        const out = leaveAt < Infinity ? easeOut(ramp(t, leaveAt, leaveAt + 0.3)) : 0;
         const w = BW + (slotW - BW) * out, h = BH + (slotH - BH) * out;
         const left = BX + (slotX(i) - BX) * out;
         const top = BY + (SY - BY) * out - Math.sin(out * Math.PI) * 60;
@@ -461,14 +494,15 @@ const Build: React.FC<any> = ({ s }) => {
         );
       })}
       {/* the last item also gets a copy in its slot, so the full build reads at once */}
-      {cur === n - 1 && (
+      {cur === n - 1 && !s.stat && (
         <Img src={hd(items[n - 1].id)} style={{ position: "absolute", left: slotX(n - 1), top: SY, width: slotW, height: slotH, borderRadius: 24, border: `5px solid ${s.accent}`, boxSizing: "border-box", objectFit: "cover", transform: `scale(${pop(items[n - 1].at + 0.25)})` }} />
       )}
       {items.map((x: any, i: number) => t >= x.at && (
         <div key={i} style={{ position: "absolute", left: slotX(i) - 10, width: slotW + 20, top: SY + slotH + 12, textAlign: "center", fontFamily: BODY, fontWeight: 900, fontSize: n > 3 ? 31 : 36, color: i === cur ? s.accent : C.text, opacity: ramp(t, x.at, x.at + 0.2), whiteSpace: "nowrap" }}>{x.name}</div>
       ))}
       {cur >= 0 && <Burst at={it.at} x={540} y={BY + BH / 2} color={s.accent} n={18} reach={620} />}
-      {cur >= 0 && (
+      {s.stat && t >= s.stat.at && <Stat st={s.stat} accent={s.accent} />}
+      {cur >= 0 && !(s.stat && t >= s.stat.at) && (
         <div style={{ position: "absolute", top: 1000, width: "100%", textAlign: "center", transform: `translateY(${(1 - ip) * 40}px)`, opacity: ip }}>
           <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 84, color: C.text, lineHeight: 1.1, textShadow: "0 6px 0 rgba(0,0,0,.5)" }}>{it.name}</div>
           <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: 46, color: s.accent }}>{it.why}</div>
@@ -495,9 +529,9 @@ const Counters: React.FC<any> = ({ s }) => {
       <div key={x.id} style={{ position: "absolute", left: 60, top: y, width: 960, height: h, opacity: Math.min(1, p), transform: `translateX(${(1 - p) * (good ? 400 : -400)}px)` }}>
         <div style={{ position: "absolute", left: w - 30, top: h * 0.12, width: (960 - w + 30) * g, height: h * 0.76, background: good ? "linear-gradient(90deg,rgba(143,209,15,.2),rgba(183,242,43,.85))" : "linear-gradient(90deg,rgba(160,20,40,.3),rgba(255,77,94,.95))", borderRadius: 26 }} />
         <Icon id={x.id} size={w} h={h} glow={col} radius={26} style={{ position: "absolute" }} />
-        <div style={{ position: "absolute", left: w + 26, top: h / 2 - (h > 200 ? 84 : 58), color: C.text, textShadow: "0 3px 10px rgba(0,0,0,.6)" }}>
-          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: h > 200 ? 58 : 37, whiteSpace: "nowrap" }}>{x.name}</div>
-          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: h > 200 ? 84 : 60, lineHeight: 1 }}>{x.d > 0 ? "+" : "−"}{dec(Math.abs(x.d) * g)}%</div>
+        <div style={{ position: "absolute", left: w + 26, top: h / 2 - (h > 200 ? 84 : h < 150 ? 48 : 58), color: C.text, textShadow: "0 3px 10px rgba(0,0,0,.6)" }}>
+          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: h > 200 ? 58 : h < 150 ? 32 : 37, whiteSpace: "nowrap" }}>{x.name}</div>
+          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: h > 200 ? 84 : h < 150 ? 50 : 60, lineHeight: 1 }}>{x.d > 0 ? "+" : "−"}{dec(Math.abs(x.d) * g)}%</div>
         </div>
       </div>
     );
@@ -511,8 +545,14 @@ const Counters: React.FC<any> = ({ s }) => {
       {row(s.bad[1], 694, 168, false)}
       {row(s.bad[2], 886, 168, false)}
       <div style={{ position: "absolute", top: 1086, width: "100%", textAlign: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 62, color: C.acid, transform: `scale(${pop(s.goodAt)})` }}>{s.goodTitle}</div>
-      {row(s.good[0], 1190, 182, true)}
-      {row(s.good[1], 1396, 182, true)}
+      {s.good.length > 2 ? <>
+        {row(s.good[0], 1176, 136, true)}
+        {row(s.good[1], 1328, 136, true)}
+        {row(s.good[2], 1480, 136, true)}
+      </> : <>
+        {row(s.good[0], 1190, 182, true)}
+        {row(s.good[1], 1396, 182, true)}
+      </>}
     </AbsoluteFill>
   );
 };
@@ -526,7 +566,7 @@ const Cta: React.FC<any> = ({ s }) => {
     return (
       <div style={{ position: "absolute", left, top: 190, width: 470, textAlign: "center", transform: `scale(${p}) rotate(${rot + Math.sin(t * 3 + left) * 1.2}deg)` }}>
         <Icon id={item} size={430} h={312} glow={col} radius={40} style={{ margin: "0 auto" }} />
-        <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 66, color: col, marginTop: 14, textShadow: "0 6px 0 rgba(0,0,0,.5)" }}>{name}</div>
+        <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: name.length > 8 ? 52 : 66, color: col, marginTop: 14, textShadow: "0 6px 0 rgba(0,0,0,.5)", whiteSpace: "nowrap" }}>{name}</div>
       </div>
     );
   };

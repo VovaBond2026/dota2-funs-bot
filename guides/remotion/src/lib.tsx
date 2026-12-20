@@ -10,6 +10,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import guide from "./guide.gen.json";
+import clipCounts from "./clips.gen.json";
 
 export const G: any = guide;
 export const FPS = 30;
@@ -123,6 +124,38 @@ const Wind: React.FC = () => {
   return <g>{gusts}{leaves}</g>;
 };
 
+/** Phantom Assassin: daggers drift up the bottom of the screen, red crit slashes flash now and then. */
+const Daggers: React.FC = () => {
+  const t = useT();
+  const blades = Array.from({ length: 11 }, (_, i) => {
+    const sp = 70 + random(`ds${i}`) * 90;
+    const x = 40 + random(`dx${i}`) * 1000 + Math.sin(t * 0.8 + i) * 30;
+    const y = 2000 - ((random(`dy${i}`) * 900 + t * sp) % 900);
+    const s = 0.8 + random(`dz${i}`) * 0.9;
+    const rot = -35 + random(`dr${i}`) * 70 + Math.sin(t * 1.3 + i) * 8;
+    return (
+      <g key={`d${i}`} transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={0.55}>
+        <path d="M0 -70 L11 -14 L0 0 L-11 -14 Z" fill="#9fd8ff" stroke="rgba(255,255,255,.6)" strokeWidth={2} />
+        <rect x={-15} y={-2} width={30} height={6} rx={3} fill="#5b4390" />
+        <rect x={-4} y={4} width={8} height={24} rx={3} fill="#2a1d4a" />
+      </g>
+    );
+  });
+  const slashes = Array.from({ length: 4 }, (_, i) => {
+    const period = 3.4 + i * 0.7;
+    const ph = ((t + i * 1.9) % period) / 0.45;
+    if (ph > 1) return null;
+    const cx = 160 + random(`sx${i}`) * 760, cy = 1300 + random(`sy${i}`) * 520;
+    const len = 260 + random(`sl${i}`) * 200;
+    const k = Math.min(1, ph * 3);
+    return (
+      <line key={`s${i}`} x1={cx - len / 2} y1={cy + len / 4} x2={cx - len / 2 + len * k} y2={cy + len / 4 - (len / 2) * k}
+        stroke={C.red} strokeWidth={10 * (1 - ph) + 2} strokeLinecap="round" opacity={0.75 * (1 - ph)} />
+    );
+  });
+  return <g>{blades}{slashes}</g>;
+};
+
 export const Backdrop: React.FC = () => {
   const t = useT();
   return (
@@ -140,15 +173,15 @@ export const Backdrop: React.FC = () => {
         <Tentacle x={300} y={2000} len={430} ang={-1.4} w={120} seed={2.4} color="#234a4c" />
         <Tentacle x={1030} y={1990} len={640} ang={-1.35} w={150} seed={4} color="#2c5a56" />
         <Tentacle x={800} y={2000} len={400} ang={-1.75} w={110} seed={5.3} color="#234a4c" />
-              </> : <Wind />}
+              </> : guide.hero === "phantom_assassin" ? <Daggers /> : <Wind />}
       </svg>
     </AbsoluteFill>
   );
 };
 
-/** Valve's animated render: 8 s loop stored as 15 fps webp frames. */
+/** Valve's animated render: a short loop stored as 15 fps webp frames (count from prep_assets). */
 export const Hero: React.FC<{ width: number; left: number; top: number; opacity?: number; flip?: boolean }> = ({ width, left, top, opacity = 1, flip }) => {
-  const f = Math.floor(useCurrentFrame() / 2) % 120;
+  const f = Math.floor(useCurrentFrame() / 2) % ((clipCounts as any).__render || 120);
   return (
     <Img src={asset(`render/f_${String(f + 1).padStart(3, "0")}.webp`)}
       style={{ position: "absolute", width, left, top, opacity, transform: flip ? "scaleX(-1)" : undefined }} />
