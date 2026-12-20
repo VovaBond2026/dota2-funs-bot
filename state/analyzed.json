@@ -56817,5 +56817,381 @@
       "language": "uk",
       "score": 1.13
     }
+  },
+  "AbrasiveRelievedRuffCoolStoryBro-xfG5l_PTFJgiytDv": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Qojqva на Monkey King забирає баунті руну та починає звичайний лайнінг без яскравих моментів чи вбивств.",
+    "reason": "Звичайна рутинна гра на старті матчу без екшену, кілів, фейлів чи помітних емоцій стрімера.",
+    "best_start": 38.0,
+    "best_end": 56.0,
+    "peak_time": 48.0,
+    "hook": "Койква не розуміє свій мув",
+    "seo_line": "Qojqva Monkey King спокійний початок гри Dota 2",
+    "caption": "Qojqva аналізує свій старт на Monkey King. А ви часто шкодуєте про свої дії на перших хвилинах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Треба щось поїсти, я нічого не їв доки сюди йшов."
+      },
+      {
+        "i": 1,
+        "text": "Битва починається."
+      },
+      {
+        "i": 2,
+        "text": "Спробуй встигнути."
+      },
+      {
+        "i": 3,
+        "text": "Привіт. Я Ґейб Ньюелл."
+      },
+      {
+        "i": 4,
+        "text": "Ви щойно зробили First Blood."
+      },
+      {
+        "i": 5,
+        "text": "Дякую."
+      },
+      {
+        "i": 6,
+        "text": "Я певен, він застанив руну... Не знаю, чого я чекав."
+      },
+      {
+        "i": 7,
+        "text": "Не розумію, чому я зачекав."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.04,
+        "end": 4.04,
+        "text": "I'm gonna eat something man, I haven't eaten till I move down.",
+        "words": [
+          {
+            "start": 1.04,
+            "end": 1.54,
+            "word": "I'm"
+          },
+          {
+            "start": 1.54,
+            "end": 1.54,
+            "word": "gonna"
+          },
+          {
+            "start": 1.54,
+            "end": 1.68,
+            "word": "eat"
+          },
+          {
+            "start": 1.68,
+            "end": 2.02,
+            "word": "something"
+          },
+          {
+            "start": 2.02,
+            "end": 2.26,
+            "word": "man,"
+          },
+          {
+            "start": 2.28,
+            "end": 2.4,
+            "word": "I"
+          },
+          {
+            "start": 2.4,
+            "end": 2.52,
+            "word": "haven't"
+          },
+          {
+            "start": 2.52,
+            "end": 2.7,
+            "word": "eaten"
+          },
+          {
+            "start": 2.7,
+            "end": 3.0,
+            "word": "till"
+          },
+          {
+            "start": 3.0,
+            "end": 3.18,
+            "word": "I"
+          },
+          {
+            "start": 3.18,
+            "end": 3.8,
+            "word": "move"
+          },
+          {
+            "start": 3.8,
+            "end": 4.04,
+            "word": "down."
+          }
+        ]
+      },
+      {
+        "start": 7.01,
+        "end": 8.49,
+        "text": "The battle begins.",
+        "words": [
+          {
+            "start": 7.01,
+            "end": 7.49,
+            "word": "The"
+          },
+          {
+            "start": 7.49,
+            "end": 7.83,
+            "word": "battle"
+          },
+          {
+            "start": 7.83,
+            "end": 8.49,
+            "word": "begins."
+          }
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 12.99,
+        "text": "Try to keep up.",
+        "words": [
+          {
+            "start": 11.75,
+            "end": 12.23,
+            "word": "Try"
+          },
+          {
+            "start": 12.23,
+            "end": 12.53,
+            "word": "to"
+          },
+          {
+            "start": 12.53,
+            "end": 12.75,
+            "word": "keep"
+          },
+          {
+            "start": 12.75,
+            "end": 12.99,
+            "word": "up."
+          }
+        ]
+      },
+      {
+        "start": 16.28,
+        "end": 19.3,
+        "text": "Hello. I'm Gabe Newell.",
+        "words": [
+          {
+            "start": 16.28,
+            "end": 16.76,
+            "word": "Hello."
+          },
+          {
+            "start": 18.62,
+            "end": 18.86,
+            "word": "I'm"
+          },
+          {
+            "start": 18.86,
+            "end": 19.06,
+            "word": "Gabe"
+          },
+          {
+            "start": 19.06,
+            "end": 19.3,
+            "word": "Newell."
+          }
+        ]
+      },
+      {
+        "start": 19.54,
+        "end": 21.2,
+        "text": "You've just achieved first blood.",
+        "words": [
+          {
+            "start": 19.54,
+            "end": 20.02,
+            "word": "You've"
+          },
+          {
+            "start": 20.02,
+            "end": 20.2,
+            "word": "just"
+          },
+          {
+            "start": 20.2,
+            "end": 20.52,
+            "word": "achieved"
+          },
+          {
+            "start": 20.52,
+            "end": 20.88,
+            "word": "first"
+          },
+          {
+            "start": 20.88,
+            "end": 21.2,
+            "word": "blood."
+          }
+        ]
+      },
+      {
+        "start": 21.88,
+        "end": 22.0,
+        "text": "Thanks.",
+        "words": [
+          {
+            "start": 21.88,
+            "end": 22.0,
+            "word": "Thanks."
+          }
+        ]
+      },
+      {
+        "start": 26.96,
+        "end": 29.84,
+        "text": "I'm sure he's stunned to ruin by the... I don't know why I waited.",
+        "words": [
+          {
+            "start": 26.96,
+            "end": 27.44,
+            "word": "I'm"
+          },
+          {
+            "start": 27.44,
+            "end": 27.7,
+            "word": "sure"
+          },
+          {
+            "start": 27.7,
+            "end": 27.88,
+            "word": "he's"
+          },
+          {
+            "start": 27.88,
+            "end": 28.14,
+            "word": "stunned"
+          },
+          {
+            "start": 28.14,
+            "end": 28.3,
+            "word": "to"
+          },
+          {
+            "start": 28.3,
+            "end": 28.52,
+            "word": "ruin"
+          },
+          {
+            "start": 28.52,
+            "end": 28.7,
+            "word": "by"
+          },
+          {
+            "start": 28.7,
+            "end": 29.0,
+            "word": "the..."
+          },
+          {
+            "start": 29.0,
+            "end": 29.12,
+            "word": "I"
+          },
+          {
+            "start": 29.12,
+            "end": 29.24,
+            "word": "don't"
+          },
+          {
+            "start": 29.24,
+            "end": 29.36,
+            "word": "know"
+          },
+          {
+            "start": 29.36,
+            "end": 29.48,
+            "word": "why"
+          },
+          {
+            "start": 29.48,
+            "end": 29.62,
+            "word": "I"
+          },
+          {
+            "start": 29.62,
+            "end": 29.84,
+            "word": "waited."
+          }
+        ]
+      },
+      {
+        "start": 32.34,
+        "end": 34.24,
+        "text": "I am not sure why I waited.",
+        "words": [
+          {
+            "start": 32.34,
+            "end": 32.82,
+            "word": "I"
+          },
+          {
+            "start": 32.82,
+            "end": 33.28,
+            "word": "am"
+          },
+          {
+            "start": 33.28,
+            "end": 33.44,
+            "word": "not"
+          },
+          {
+            "start": 33.44,
+            "end": 33.66,
+            "word": "sure"
+          },
+          {
+            "start": 33.66,
+            "end": 33.9,
+            "word": "why"
+          },
+          {
+            "start": 33.9,
+            "end": 34.0,
+            "word": "I"
+          },
+          {
+            "start": 34.0,
+            "end": 34.24,
+            "word": "waited."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "AbrasiveRelievedRuffCoolStoryBro-xfG5l_PTFJgiytDv",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-20",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 14,
+      "duration": 60,
+      "created_at": "2026-12-20T19:10:09Z",
+      "url": "https://www.twitch.tv/qojqva/clip/AbrasiveRelievedRuffCoolStoryBro-xfG5l_PTFJgiytDv",
+      "language": "en",
+      "score": 1.1
+    }
   }
 }
