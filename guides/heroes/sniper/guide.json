@@ -1,0 +1,111 @@
+{
+  "hero": "sniper",
+  "name": "SNIPER",
+  "patch": "7.42a",
+  "tail": 1.4,
+  "credit": "YOUTUBE · DOTA 2 GAMEPLAY",
+  "theme": {
+    "title": "hud", "wipe": "scope", "itemIn": "lockon", "backdrop": "scope", "radius": 0.12,
+    "head": "Russo One", "body": "Oswald", "mono": "JetBrains Mono",
+    "colors": {
+      "bg": "#070a06", "panel": "rgba(16,22,13,0.93)", "line": "rgba(255,176,0,0.35)", "text": "#f2f3e8", "dim": "#a3ab90",
+      "acid": "#ffb000", "teal": "#a7d35a", "violet": "#7ec8e3", "gold": "#ffd24a", "red": "#ff4b3a",
+      "ink": "#0b0d06", "inkShadow": "#8a8f70", "deep": "#3c4630", "goodA": "#ffd36b", "goodB": "#ff9d00", "goodBorder": "#fff3cf",
+      "tag": "#2b321f", "glow1": "#26301c", "glow2": "#0d120a", "bar": "rgba(52,62,38,.94)",
+      "bgRGB": "7,10,6", "panelRGB": "14,18,10", "panelRGB2": "10,13,8", "acidRGB": "255,176,0", "goodBRGB": "255,157,0"
+    }
+  },
+  "pauses": [[26.4, 0.3]],
+  "scenes": [
+    {
+      "type": "hook", "from": 0, "clip": "m_c_fight",
+      "kicker": "ГАЙД · ПАТЧ 7.42a",
+      "line1": "ПОСТРІЛ", "line2": "НА 3000",
+      "nameAt": 0.9,
+      "share": {"at": 1.3, "value": 20.3, "label": "УСІХ МАТЧІВ"},
+      "trend": {"at": 3.36, "values": [51.1, 51.2, 50.7, 50.2, 49.7, 48.7, 47.9], "label": "ВІНРЕЙТ: ГЕРАЛЬД → ДИВАЙН"}
+    },
+    {
+      "type": "ranges", "from": 5.75, "clip": "m_c_assass", "title": "ДАЛЬНІСТЬ",
+      "rows": [
+        {"label": "АТАКА", "value": 550, "at": 6.0},
+        {"label": "+ ТЕЙК ЕЙМ (ПАСИВ)", "base": 550, "value": 950, "at": 6.35},
+        {"label": "ШРАПНЕЛЬ", "value": 1800, "at": 6.7},
+        {"label": "АССАСІНЕЙТ", "value": 3000, "at": 7.34}
+      ],
+      "chips": [
+        {"tag": "KEEN SCOPE", "text": "далі ціль — більше шкоди", "at": 10.28},
+        {"tag": "HEADSHOT 40%", "text": "відкидає ворога", "at": 13.42}
+      ]
+    },
+    {
+      "type": "skills", "from": 15.9, "title": "ПРОКАЧКА",
+      "rows": [
+        {"key": "Q", "icon": "sniper_shrapnel", "levels": [4, 5, 7, 8]},
+        {"key": "W", "icon": "sniper_headshot", "levels": [1, 3, 9, 10]},
+        {"key": "E", "icon": "sniper_take_aim", "levels": [2, 11]},
+        {"key": "R", "icon": "sniper_assassinate", "levels": [6, 12]}
+      ],
+      "columns": 12,
+      "cues": {"1": 16.4, "2": 16.6, "3": 16.8, "4": 17.04, "5": 17.24, "6": 17.44, "7": 17.64, "8": 17.84, "9": 18.48, "10": 18.66, "11": 18.84, "12": 19.0},
+      "order": ["Q", "W", "E"], "orderAt": [17.52, 18.48, 18.9],
+      "note": "УЛЬТА — НА 6, 12 І 18 РІВНІ"
+    },
+    {
+      "type": "talents", "from": 19.15, "title": "ТАЛАНТИ",
+      "tiers": [
+        {"level": 10, "at": 21.06, "pick": "right", "pickAt": 22.6, "flashLeftAt": 25.38, "leftTag": "ПРОФІ",
+          "left": {"big": "+30", "text": "шкода хедшоту", "pick": 69},
+          "right": {"big": "+50", "text": "дальність прицілу", "pick": 31, "wr": 3.0}},
+        {"level": 15, "at": 23.1, "pick": "right", "pickAt": 23.6,
+          "left": {"big": "+150", "text": "шкода ульти", "pick": 47},
+          "right": {"big": "+45", "text": "шв. атаки в прицілі", "pick": 53, "wr": 0.3}},
+        {"level": 20, "at": 23.7, "pick": "right", "pickAt": 24.2,
+          "left": {"big": "+30%", "text": "шкода шрапнелі", "pick": 40},
+          "right": {"big": "+2 С", "text": "довший приціл", "pick": 60, "wr": 1.1}},
+        {"level": 25, "at": 24.3, "pick": "right", "pickAt": 24.8, "flashLeftAt": 25.38, "leftTag": "ПРОФІ",
+          "left": {"big": "+50", "text": "відкидання хедшоту", "pick": 67},
+          "right": {"big": "−30 С", "text": "заряд шрапнелі", "pick": 33, "wr": 0.3}}
+      ],
+      "final": {"at": 25.7, "text": "УСЕ ПРАВОРУЧ"}
+    },
+    {
+      "type": "roles", "from": 26.4, "title": "МІД", "focus": ["2"], "bgClip": "m_c_laser",
+      "rows": [["2", "МІД", 51.7, 62], ["1", "КЕРІ", 49.5, 15], ["4", "СОФТ-САППОРТ", 46.9, 14], ["3", "ОФЛЕЙН", 48.2, 3], ["5", "ХАРД-САППОРТ", 45.7, 6]]
+    },
+    {
+      "type": "build", "from": 29.1, "role": "МІД", "n": 1, "title": "ЗБІРКА", "accent": "#ffb000",
+      "items": [
+        {"id": "power_treads", "at": 30.32, "name": "ТРЕДИ", "gold": 1400, "why": "швидкість атаки"},
+        {"id": "maelstrom", "at": 30.96, "name": "МАЛЬСТРІМ", "gold": 2950, "why": "блискавки по лінії"},
+        {"id": "hurricane_pike", "at": 31.58, "name": "ХУРРІКЕЙН ПАЙК", "gold": 4550, "why": "+дальність, відштовхує"},
+        {"id": "greater_crit", "at": 32.56, "name": "ДЕДАЛУС", "gold": 5200, "why": "крит із 3000"}
+      ]
+    },
+    {
+      "type": "build", "from": 33.2, "role": "МІД", "n": 2, "title": "ЛЕЙТ", "accent": "#ff4b3a",
+      "items": [
+        {"id": "satanic", "at": 33.84, "name": "САТАНІК", "gold": 5050, "why": "виживаєш після стрибка"},
+        {"id": "black_king_bar", "at": 34.7, "name": "БКБ", "gold": 4050, "why": "імунітет до контролю"}
+      ]
+    },
+    {
+      "type": "counters", "from": 36.55, "title": "КОНТРПІКИ",
+      "bad": [
+        {"id": "spectre", "name": "СПЕКТРА", "at": 37.76, "d": -9.6},
+        {"id": "skeleton_king", "name": "ВРЕЙТ КІНГ", "at": 38.4, "d": -5.8},
+        {"id": "lycan", "name": "ЛІКАН", "at": 38.9, "d": -5.6}
+      ],
+      "goodAt": 40.1, "goodTitle": "ЗРУЧНІ ЦІЛІ",
+      "good": [
+        {"id": "kez", "name": "КЕЗ", "at": 40.56, "d": 6.4},
+        {"id": "tinker", "name": "ТІНКЕР", "at": 40.95, "d": 6.3}
+      ]
+    },
+    {
+      "type": "cta", "from": 41.9, "left": "МІД", "right": "КЕРІ", "rightAt": 42.6, "bgClip": "m_c_fight2",
+      "leftItem": "maelstrom", "rightItem": "greater_crit",
+      "lines": [{"at": 44.1, "text": "ПИШИ В КОМЕНТАРЯХ"}]
+    }
+  ]
+}

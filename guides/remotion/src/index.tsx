@@ -1,11 +1,37 @@
 import React from "react";
 import { AbsoluteFill, Composition, registerRoot, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
-import { Backdrop, BODY, C, easeOut, FPS, G, HEAD, ramp, THEME, useT } from "./lib";
-import { SCENES } from "./scenes";
+import { Backdrop, BODY, C, easeOut, FPS, G, HEAD, MONO, ramp, THEME, useT } from "./lib";
+import { MatchBg, SCENES } from "./scenes";
 
-loadFont({ family: HEAD, url: staticFile("fonts/Unbounded.ttf"), weight: "200 900" });
-loadFont({ family: BODY, url: staticFile("fonts/Montserrat.ttf"), weight: "100 900" });
+loadFont({ family: "Unbounded", url: staticFile("fonts/Unbounded.ttf"), weight: "200 900" });
+loadFont({ family: "Montserrat", url: staticFile("fonts/Montserrat.ttf"), weight: "100 900" });
+// fonts a theme can pick ("head" / "body" / "mono" in guide.json); loading is lazy, unused ones cost nothing
+const FONTS: Record<string, [string, string]> = {
+  "Russo One": ["fonts/RussoOne.ttf", "400"], Oswald: ["fonts/Oswald.ttf", "200 700"], "JetBrains Mono": ["fonts/JetBrainsMono.ttf", "100 800"],
+};
+for (const f of [HEAD, BODY, MONO]) if (FONTS[f]) loadFont({ family: f, url: staticFile(FONTS[f][0]), weight: FONTS[f][1] });
+
+/** Wipe variant "scope": the view closes to a reticle-lined iris, then opens on the next scene. */
+const ScopeWipe: React.FC<{ at: number }> = ({ at }) => {
+  const t = useT() - at;
+  if (t < -0.28 || t > 0.3) return null;
+  const close = easeOut(ramp(t, -0.28, -0.02)), open = easeOut(ramp(t, 0.04, 0.3));
+  const r = 1250 * (1 - close) + 1250 * open + 1;
+  const cx = 540, cy = 960;
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      <defs><mask id={`iris${at}`}><rect width={1080} height={1920} fill="#fff" /><circle cx={cx} cy={cy} r={r} fill="#000" /></mask></defs>
+      <rect width={1080} height={1920} fill={C.glow2} mask={`url(#iris${at})`} />
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke={C.acid} strokeWidth={10} />
+      <circle cx={cx} cy={cy} r={r + 26} fill="none" stroke={`rgba(${C.acidRGB},.4)`} strokeWidth={4} strokeDasharray="6 22" />
+      {[[-1, 0], [1, 0], [0, -1], [0, 1]].map(([a, b], i) => (
+        <line key={i} x1={cx + a * (r + 40)} y1={cy + b * (r + 40)} x2={cx + a * (r + 1400)} y2={cy + b * (r + 1400)} stroke={C.acid} strokeWidth={8} />
+      ))}
+      {r < 60 && <circle cx={cx} cy={cy} r={14} fill={C.red} />}
+    </svg>
+  );
+};
 
 const TOTAL = Math.round(G.duration * FPS);
 
@@ -67,9 +93,9 @@ const Video: React.FC = () => {
         const end = scenes[i + 1]?.from ?? G.duration;
         if (t < s.from || t >= end) return null;
         const S = SCENES[s.type];
-        return <AbsoluteFill key={i} style={{ isolation: "isolate" }}><S s={s} end={end} /></AbsoluteFill>;
+        return <AbsoluteFill key={i} style={{ isolation: "isolate" }}>{s.bgClip && <MatchBg name={s.bgClip} from={s.from} end={end} />}<S s={s} end={end} /></AbsoluteFill>;
       })}
-      {scenes.slice(1).map((s, i) => THEME.wipe === "blade" ? <BladeWipe key={i} at={s.from} /> : <Wipe key={i} at={s.from} />)}
+      {scenes.slice(1).map((s, i) => THEME.wipe === "blade" ? <BladeWipe key={i} at={s.from} /> : THEME.wipe === "scope" ? <ScopeWipe key={i} at={s.from} /> : <Wipe key={i} at={s.from} />)}
       <div style={{ position: "absolute", top: 66, left: 60, right: 60, display: "flex", gap: 8 }}>
         {scenes.map((s, i) => {
           const end = scenes[i + 1]?.from ?? G.duration;

@@ -43,12 +43,16 @@ const BASE = {
   acidRGB: "183,242,43",
   goodBRGB: "143,209,15",
 };
-export const THEME: { title: string; wipe: string; itemIn: string } = {
-  title: "pop", wipe: "slime", itemIn: "spin", ...((guide as any).theme || {}),
+export const THEME: { title: string; wipe: string; itemIn: string; backdrop: string; radius: number; head: string; body: string; mono: string } = {
+  title: "pop", wipe: "slime", itemIn: "spin", backdrop: "auto", radius: 1,
+  head: "Unbounded", body: "Montserrat", mono: "JetBrains Mono", ...((guide as any).theme || {}),
 };
 export const C = { ...BASE, ...(((guide as any).theme || {}).colors || {}) };
-export const HEAD = "Unbounded";
-export const BODY = "Montserrat";
+export const HEAD = THEME.head;
+export const BODY = THEME.body;
+export const MONO = THEME.mono;
+/** Corner radius scaled by the theme (1 = rounded Bex look, ~0.1 = hard military corners). */
+export const R = (n: number) => Math.round(n * THEME.radius);
 
 export const asset = (p: string) => staticFile(`${G.hero}/${p}`);
 export const hd = (id: string) => asset(`hd/${id}.png`);
@@ -68,6 +72,46 @@ export const usePop = () => {
 export const ramp = (t: number, a: number, b: number, from = 0, to = 1) =>
   interpolate(t, [a, b], [from, to], clamp);
 export const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+
+/** Corner brackets of a scope reticle around a box; k = 0..1 closes them in from `spread` px outside. */
+export const Brackets: React.FC<{ w: number; h: number; k?: number; spread?: number; color?: string; len?: number; thick?: number }> = ({
+  w, h, k = 1, spread = 120, color = C.acid, len = 46, thick = 6,
+}) => {
+  const o = (1 - k) * spread;
+  const c = (x: number, y: number, sx: number, sy: number) => (
+    <path key={`${sx}${sy}`} d={`M${x} ${y + sy * len} L${x} ${y} L${x + sx * len} ${y}`} fill="none" stroke={color} strokeWidth={thick} strokeLinecap="square" />
+  );
+  return (
+    <svg width={w + 2 * spread} height={h + 2 * spread} style={{ position: "absolute", left: -spread, top: -spread, overflow: "visible", pointerEvents: "none" }}>
+      {c(spread - o, spread - o, 1, 1)}{c(spread + w + o, spread - o, -1, 1)}
+      {c(spread - o, spread + h + o, 1, -1)}{c(spread + w + o, spread + h + o, -1, -1)}
+    </svg>
+  );
+};
+
+/** Title variant "hud": typed out like scope telemetry between closing brackets, with a mono tag line. */
+const HudTitle: React.FC<{ text: string; from: number; color: string; top: number; size: number }> = ({ text, from, color, top, size }) => {
+  const t = useT();
+  const chars = [...text];
+  const shown = Math.floor(ramp(t, from, from + 0.04 * chars.length + 0.05) * chars.length);
+  const k = easeOut(ramp(t, from, from + 0.35));
+  const blink = Math.floor(t * 4) % 2 === 0;
+  const w = chars.length * size * 0.78 + 60, h = size * 1.35;
+  return (
+    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ position: "relative", width: w, height: h }}>
+        <Brackets w={w} h={h} k={k} spread={90} len={34} thick={5} />
+        <div style={{ position: "absolute", left: 0, right: 0, top: h + 6, textAlign: "center", fontFamily: MONO, fontWeight: 700, fontSize: 26, color: C.dim, letterSpacing: 4, opacity: k }}>
+          {"// " + String(Math.round(ramp(t, from, from + 0.6) * 3000)).padStart(4, "0") + " M"}
+        </div>
+        <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: HEAD, fontSize: size, color, letterSpacing: 2, whiteSpace: "pre", textShadow: `0 0 26px rgba(${C.acidRGB},.35), 0 6px 0 rgba(0,0,0,.5)` }}>
+          {chars.slice(0, shown).join("")}
+          <span style={{ display: "inline-block", width: size * 0.45, height: size * 0.85, marginLeft: 6, background: color, opacity: shown < chars.length || (blink && t < from + 1.6) ? 0.9 : 0 }} />
+        </div>
+      </div>
+    </div>
+  );
+};
 
 /** Title variant "slash": a blade cuts left to right and reveals slanted text, with a crimson underline. */
 const SlashTitle: React.FC<{ text: string; from: number; color: string; top: number; size: number }> = ({ text, from, color, top, size }) => {
@@ -97,6 +141,7 @@ export const Title: React.FC<{ text: string; from: number; color?: string; top?:
   const pop = usePop();
   const chars = [...text];
   if (THEME.title === "slash") return <SlashTitle text={text} from={from} color={color} top={top} size={size} />;
+  if (THEME.title === "hud") return <HudTitle text={text} from={from} color={color} top={top} size={Math.round(size * 0.92)} />;
   return (
     <div style={{
       position: "absolute", top, left: 0, right: 0, textAlign: "center", whiteSpace: "pre",
@@ -200,19 +245,49 @@ const Daggers: React.FC = () => {
   return <g>{blades}{slashes}</g>;
 };
 
+/** "scope" backdrop: tactical grid, rangefinder scale at the bottom, a reticle drifting over the field. */
+const ScopeField: React.FC = () => {
+  const t = useT();
+  const cx = 540 + Math.sin(t * 0.37) * 260, cy = 1500 + Math.sin(t * 0.53 + 1) * 150;
+  const grid = [];
+  for (let x = 0; x <= 1080; x += 90) grid.push(<line key={`gx${x}`} x1={x} y1={0} x2={x} y2={1920} stroke={`rgba(${C.acidRGB},.06)`} strokeWidth={2} />);
+  for (let y = 30; y <= 1920; y += 90) grid.push(<line key={`gy${y}`} x1={0} y1={y} x2={1080} y2={y} stroke={`rgba(${C.acidRGB},.06)`} strokeWidth={2} />);
+  const off = (t * 120) % 60;
+  const ticks = Array.from({ length: 20 }, (_, i) => {
+    const x = i * 60 - off;
+    const big = Math.round((i * 60 - off + t * 120) / 60) % 5 === 0;
+    return <line key={`t${i}`} x1={x} y1={1890} x2={x} y2={big ? 1850 : 1872} stroke={`rgba(${C.acidRGB},.45)`} strokeWidth={3} />;
+  });
+  return (
+    <g>
+      {grid}
+      {ticks}
+      <g opacity={0.45}>
+        <circle cx={cx} cy={cy} r={210} fill="none" stroke={`rgba(${C.acidRGB},.55)`} strokeWidth={3} />
+        <circle cx={cx} cy={cy} r={6} fill={C.red} />
+        {[[-1, 0], [1, 0], [0, -1], [0, 1]].map(([a, b], i) => (
+          <line key={i} x1={cx + a * 40} y1={cy + b * 40} x2={cx + a * 260} y2={cy + b * 260} stroke={`rgba(${C.acidRGB},.7)`} strokeWidth={3} />
+        ))}
+        {Array.from({ length: 7 }, (_, i) => <line key={`m${i}`} x1={cx - 14} y1={cy + 60 + i * 26} x2={cx + 14} y2={cy + 60 + i * 26} stroke={`rgba(${C.acidRGB},.6)`} strokeWidth={2} />)}
+      </g>
+    </g>
+  );
+};
+
 export const Backdrop: React.FC = () => {
   const t = useT();
+  const scope = THEME.backdrop === "scope";
   return (
     <AbsoluteFill style={{ background: `radial-gradient(900px 900px at ${50 + 8 * Math.sin(t * 0.5)}% 34%, ${C.glow1} 0%, ${C.glow2} 45%, ${C.bg} 100%)` }}>
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
-        {Array.from({ length: 34 }, (_, i) => {
+        {scope ? <ScopeField /> : Array.from({ length: 34 }, (_, i) => {
           const sp = 40 + random(`s${i}`) * 90;
           const y = 1960 - ((random(`y${i}`) * 2000 + t * sp) % 2000);
           const x = random(`x${i}`) * 1080 + Math.sin(t * 1.1 + i) * 26;
           const r = 2 + random(`r${i}`) * 7;
           return <circle key={i} cx={x} cy={y} r={r} fill={i % 3 ? C.acid : C.violet} opacity={0.15 + 0.4 * random(`o${i}`) * (0.6 + 0.4 * Math.sin(t * 3 + i))} />;
         })}
-        {guide.hero === "bex" ? <>
+        {scope ? null : guide.hero === "bex" ? <>
         <Tentacle x={60} y={1990} len={620} ang={-1.75} w={150} seed={1} color="#2c5a56" />
         <Tentacle x={300} y={2000} len={430} ang={-1.4} w={120} seed={2.4} color="#234a4c" />
         <Tentacle x={1030} y={1990} len={640} ang={-1.35} w={150} seed={4} color="#2c5a56" />
@@ -236,7 +311,7 @@ export const Icon: React.FC<{ id: string; size: number; h?: number; glow?: strin
   id, size, h, glow = C.violet, radius = 26, style,
 }) => (
   <div style={{
-    width: size, height: h ?? size, borderRadius: radius, overflow: "hidden", border: `5px solid ${glow}`,
+    width: size, height: h ?? size, borderRadius: R(radius), overflow: "hidden", border: `5px solid ${glow}`,
     boxShadow: `0 0 46px ${glow}88, 0 16px 34px rgba(0,0,0,.6)`, background: "#000", flexShrink: 0, boxSizing: "border-box", ...style,
   }}>
     <Img src={hd(id)} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />

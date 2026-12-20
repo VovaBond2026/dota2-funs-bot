@@ -1,0 +1,12 @@
+{
+  "items": ["power_treads", "maelstrom", "hurricane_pike", "greater_crit", "satanic", "black_king_bar"],
+  "heroes": ["spectre", "skeleton_king", "lycan", "kez", "tinker"],
+  "clips": {
+    "m_c_fight":   {"src": "../yt/hq_244.mp4", "ss": 0.0, "t": 9.0, "cx": 0.5, "cy": 0.49, "w": 960, "h": 860},
+    "m_c_assass":  {"src": "../yt/hq_576.mp4", "ss": 3.0, "t": 9.5, "cx": 0.55, "cy": 0.5, "w": 960, "h": 860},
+    "m_c_laser":   {"src": "../yt/hq_134.mp4", "ss": 6.5, "t": 5.5, "cx": 0.5, "cy": 0.49, "w": 960, "h": 860},
+    "m_c_push":    {"src": "../yt/hq_404.mp4", "ss": 5.5, "t": 6.5, "cx": 0.5, "cy": 0.49, "w": 960, "h": 860},
+    "m_c_fight2":  {"src": "../yt/hq_244.mp4", "ss": 8.5, "t": 9.0, "cx": 0.5, "cy": 0.49, "w": 960, "h": 860},
+    "aim":       {"src": "sniper_take_aim.webm", "ss": 1.0, "t": 6.0, "cx": 0.5, "cy": 0.4, "w": 900}
+  }
+}
