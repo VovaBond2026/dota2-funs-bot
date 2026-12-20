@@ -50231,5 +50231,161 @@
       "language": "en",
       "score": 1.42
     }
+  },
+  "vod2963938419-2049": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді фармить лінію після відступу з бійки та спокійно пояснює команді, чому не варто вступати в бійки без PA.",
+    "reason": "Звичайний фрагмент фарму та спокійного коментування макро-гри без яскравих моментів, вбивств чи емоційних реакцій.",
+    "best_start": 38.5,
+    "best_end": 49.0,
+    "peak_time": 42.0,
+    "hook": "Як правильно приймати бійки в Доті",
+    "seo_line": "Dendi Queen of Pain пояснює тактику командних бійок | Dota 2",
+    "caption": "Денді пояснює, чому не варто битися 4 в 5 без свого керрі. А ви чекаєте свого керрі перед файтом?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вам варто битися тільки тоді, коли Фантомка готова, бо Свен підключається до кожної бійки і ми б'ємося 5 проти 4."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 40.59,
+        "end": 45.67,
+        "text": "You should only take fights where PA can fight guys, because Sven connects into every fight and we are fighting 5v4.",
+        "words": [
+          {
+            "start": 40.59,
+            "end": 40.91,
+            "word": "You"
+          },
+          {
+            "start": 40.91,
+            "end": 41.01,
+            "word": "should"
+          },
+          {
+            "start": 41.01,
+            "end": 41.27,
+            "word": "only"
+          },
+          {
+            "start": 41.27,
+            "end": 41.47,
+            "word": "take"
+          },
+          {
+            "start": 41.47,
+            "end": 41.69,
+            "word": "fights"
+          },
+          {
+            "start": 41.69,
+            "end": 41.89,
+            "word": "where"
+          },
+          {
+            "start": 41.89,
+            "end": 42.17,
+            "word": "PA"
+          },
+          {
+            "start": 42.17,
+            "end": 42.39,
+            "word": "can"
+          },
+          {
+            "start": 42.39,
+            "end": 42.61,
+            "word": "fight"
+          },
+          {
+            "start": 42.61,
+            "end": 42.85,
+            "word": "guys,"
+          },
+          {
+            "start": 42.95,
+            "end": 43.11,
+            "word": "because"
+          },
+          {
+            "start": 43.11,
+            "end": 43.35,
+            "word": "Sven"
+          },
+          {
+            "start": 43.35,
+            "end": 43.71,
+            "word": "connects"
+          },
+          {
+            "start": 43.71,
+            "end": 43.97,
+            "word": "into"
+          },
+          {
+            "start": 43.97,
+            "end": 44.15,
+            "word": "every"
+          },
+          {
+            "start": 44.15,
+            "end": 44.43,
+            "word": "fight"
+          },
+          {
+            "start": 44.43,
+            "end": 44.61,
+            "word": "and"
+          },
+          {
+            "start": 44.61,
+            "end": 44.75,
+            "word": "we"
+          },
+          {
+            "start": 44.75,
+            "end": 44.81,
+            "word": "are"
+          },
+          {
+            "start": 44.81,
+            "end": 45.05,
+            "word": "fighting"
+          },
+          {
+            "start": 45.05,
+            "end": 45.67,
+            "word": "5v4."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-2049",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=0h34m9s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-2049.mp4"
+    }
   }
 }
