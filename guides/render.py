@@ -116,6 +116,10 @@ def main():
     out = ROOT / "out/guides" / short
     g = json.loads((PROJ / "src/guide.gen.json").read_text(encoding="utf-8"))
     total = round(g["duration"] * 30)
+    counts = json.loads((PROJ / "src/clips.gen.json").read_text(encoding="utf-8"))
+    if g["hero"] != short or counts.get("__hero") != short:
+        raise SystemExit(f"run build_audio.py {short} and prep_assets.py {short} first "
+                         f"(guide is for {g['hero']}, clip counts for {counts.get('__hero')})")
     bundle = out / "site"
     fresh = "--resume" not in sys.argv  # --resume keeps the bundle and finished frames
     if fresh or not (bundle / "index.html").exists():

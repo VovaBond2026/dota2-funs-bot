@@ -80,6 +80,7 @@ def main(short):
            "-c:v", "libwebp", "-quality", 88, "-pix_fmt", "yuva420p", dst / "render" / "f_%03d.webp")
     n = len(list((dst / "render").glob("f_*.webp")))
     counts["__render"] = n  # loop length differs per hero (Bex 120 frames, PA 34)
+    counts["__hero"] = short  # render.py refuses to render another hero with these counts
     (ROOT / "guides/remotion/src/clips.gen.json").write_text(json.dumps(counts))
     print("ready:", dst, "render frames:", n)
 

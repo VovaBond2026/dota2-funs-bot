@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img } from "remotion";
 import clips from "./clips.gen.json";
 import {
-  asset, BODY, Burst, C, dec, easeOut, fmt, FPS, G, hd, HEAD, Hero, Icon, ramp, shake, Title, usePop, useT,
+  asset, BODY, Burst, C, dec, easeOut, fmt, FPS, G, hd, HEAD, Hero, Icon, ramp, shake, THEME, Title, usePop, useT,
 } from "./lib";
 
 const label: React.CSSProperties = { fontFamily: BODY, fontWeight: 800, color: C.text };
@@ -44,16 +44,16 @@ const Hook: React.FC<any> = ({ s, end }) => {
   return (
     <AbsoluteFill style={{ transform: shake(t, 0.05, 14) + shake(t, s.nameAt, 18) }}>
       <Clip name={s.clip} at={0} dur={end} top={0} height={1250} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(12,7,24,.82) 0%, rgba(12,7,24,.1) 34%, rgba(12,7,24,.15) 45%, rgba(12,7,24,.9) 66%)" }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(${C.bgRGB},.82) 0%, rgba(${C.bgRGB},.1) 34%, rgba(${C.bgRGB},.15) 45%, rgba(${C.bgRGB},.9) 66%)` }} />
       <Hero width={1000 - 60 * named} left={60 - 20 * named} top={470 + 20 * Math.sin(t)} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 50%, rgba(12,7,24,.94) 72%)" }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 50%, rgba(${C.bgRGB},.94) 72%)` }} />
       <div style={{ position: "absolute", top: 180, width: "100%", textAlign: "center", opacity: 1 - named }}>
         <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 118, color: C.text, lineHeight: 1.04, textShadow: "0 8px 0 rgba(0,0,0,.5), 0 0 60px #000" }}>{s.line1}</div>
         <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 104, color: C.acid, lineHeight: 1.1, textShadow: "0 8px 0 rgba(0,0,0,.5), 0 0 60px #000", transform: `scale(${1 + 0.03 * Math.sin(t * 9)}) rotate(-2deg)` }}>{s.line2}</div>
       </div>
       {t >= s.nameAt && (
         <div style={{ position: "absolute", top: 180, width: "100%", textAlign: "center", transform: `scale(${2 - named})`, opacity: named }}>
-          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 112, color: C.acid, textShadow: "0 8px 0 rgba(0,0,0,.5), 0 0 70px rgba(183,242,43,.45)" }}>{G.name}</div>
+          <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 112, color: C.acid, textShadow: `0 8px 0 rgba(0,0,0,.5), 0 0 70px rgba(${C.acidRGB},.45)` }}>{G.name}</div>
           <div style={{ ...label, fontSize: 40, marginTop: 6, letterSpacing: 2 }}>{s.kicker}</div>
         </div>
       )}
@@ -61,7 +61,7 @@ const Hook: React.FC<any> = ({ s, end }) => {
       <div style={{ position: "absolute", left: 60, top: 1300, display: "flex", gap: 26 }}>
         <div style={{ width: 330, height: 330, transform: `scale(${share})`, position: "relative" }}>
           <svg width={330} height={330}>
-            <circle cx={165} cy={165} r={138} fill="rgba(20,11,40,.94)" stroke="rgba(255,255,255,.12)" strokeWidth={30} />
+            <circle cx={165} cy={165} r={138} fill={`rgba(${C.panelRGB},.94)`} stroke="rgba(255,255,255,.12)" strokeWidth={30} />
             <circle cx={165} cy={165} r={138} fill="none" stroke={C.acid} strokeWidth={30} strokeLinecap="round"
               strokeDasharray={`${(shareVal / 100) * 867} 867`} transform="rotate(-90 165 165)" />
           </svg>
@@ -70,7 +70,7 @@ const Hook: React.FC<any> = ({ s, end }) => {
             <div style={{ ...label, fontSize: 27, color: C.dim, textAlign: "center", lineHeight: 1.1, width: 180 }}>{s.share.label}</div>
           </div>
         </div>
-        <div style={{ width: 596, height: 330, background: "rgba(20,11,40,.94)", border: `3px solid ${C.line}`, borderRadius: 34, position: "relative", opacity: ramp(t, tr.at - 0.25, tr.at), transform: `translateX(${ramp(t, tr.at - 0.25, tr.at, 80, 0)}px)` }}>
+        <div style={{ width: 596, height: 330, background: `rgba(${C.panelRGB},.94)`, border: `3px solid ${C.line}`, borderRadius: 34, position: "relative", opacity: ramp(t, tr.at - 0.25, tr.at), transform: `translateX(${ramp(t, tr.at - 0.25, tr.at, 80, 0)}px)` }}>
           <div style={{ ...label, fontSize: 32, color: C.dim, position: "absolute", left: 32, top: 22 }}>{tr.label}</div>
           <svg width={590} height={330} style={{ position: "absolute", overflow: "visible" }}>
             <g transform="translate(40,98)">
@@ -102,7 +102,7 @@ const Gauge: React.FC<any> = ({ s, end }) => {
       <Title text={s.title} from={s.from} color={C.acid} />
       <div style={{ position: "absolute", left: 540 - 290, top: 900, width: 580, height: 580, transform: `scale(${pop(s.from + 0.1) * (full ? 1 + 0.03 * Math.sin(t * 26) : 1)})` }}>
         <svg width={580} height={580}>
-          <circle cx={290} cy={290} r={282} fill="rgba(14,8,28,.92)" />
+          <circle cx={290} cy={290} r={282} fill={`rgba(${C.panelRGB2},.92)`} />
           <g transform="rotate(135 290 290)">
             <circle cx={290} cy={290} r={R} fill="none" stroke="rgba(255,255,255,.13)" strokeWidth={46} strokeDasharray={`${len} 9999`} strokeLinecap="round" />
             <circle cx={290} cy={290} r={R} fill="none" stroke={hue} strokeWidth={46} strokeDasharray={`${len * val} 9999`} strokeLinecap="round" />
@@ -163,7 +163,7 @@ const Combo: React.FC<any> = ({ s, end }) => {
             <div key={i} style={{ width: 300, textAlign: "center", opacity: on ? 1 : 0.35, transform: `scale(${on ? 0.8 + 0.2 * p + (cur ? 0.03 * Math.sin(t * 10) : 0) : 0.8})` }}>
               <div style={{ position: "relative", display: "inline-block" }}>
                 <Icon id={x.icon} size={236} glow={on ? colors[i] : "#555"} />
-                <div style={{ position: "absolute", left: -18, top: -18, width: 78, height: 78, borderRadius: 18, background: "#fff", color: "#140b28", fontFamily: HEAD, fontWeight: 900, fontSize: 46, lineHeight: "76px", boxShadow: "0 7px 0 #b9b0d0" }}>{x.key}</div>
+                <div style={{ position: "absolute", left: -18, top: -18, width: 78, height: 78, borderRadius: 18, background: "#fff", color: C.ink, fontFamily: HEAD, fontWeight: 900, fontSize: 46, lineHeight: "76px", boxShadow: `0 7px 0 ${C.inkShadow}` }}>{x.key}</div>
               </div>
               <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 38, color: C.text, marginTop: 12 }}>{x.name}</div>
               <div style={{ ...label, fontSize: 30, color: C.dim, fontWeight: 700 }}>{x.note}</div>
@@ -172,13 +172,13 @@ const Combo: React.FC<any> = ({ s, end }) => {
         })}
       </div>
       {!s.noBar && <>
-      <div style={{ position: "absolute", top: 1440, left: 60, width: W, height: 92, borderRadius: 46, background: "rgba(14,8,28,.94)", border: "4px solid rgba(255,255,255,.2)", overflow: "hidden" }}>
+      <div style={{ position: "absolute", top: 1440, left: 60, width: W, height: 92, borderRadius: 46, background: `rgba(${C.panelRGB2},.94)`, border: "4px solid rgba(255,255,255,.2)", overflow: "hidden" }}>
         {steps.map((x: any, i: number) => {
           const left = (acc / total) * W;
           acc += x.add;
           const w = (x.add / total) * W * easeOut(ramp(t, x.at + 0.1, x.at + 0.75));
           return (
-            <div key={i} style={{ position: "absolute", left, width: w, height: "100%", background: colors[i], overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 38, color: "#140b28" }}>
+            <div key={i} style={{ position: "absolute", left, width: w, height: "100%", background: colors[i], overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: HEAD, fontWeight: 900, fontSize: 38, color: C.ink }}>
               {w > 60 ? `+${x.add}` : ""}
             </div>
           );
@@ -224,10 +224,10 @@ const Ult: React.FC<any> = ({ s, end }) => {
         </div>
       </div>
       <div style={{ position: "absolute", left: 60, top: 1430, width: 960, background: C.acid, borderRadius: 40, padding: 24, boxSizing: "border-box", display: "flex", gap: 28, alignItems: "center", transform: `scale(${p2})` }}>
-        <Icon id={s.second.icon} size={160} glow="#140b28" />
-        <div style={{ color: "#140b28" }}>
+        <Icon id={s.second.icon} size={160} glow={C.ink} />
+        <div style={{ color: C.ink }}>
           <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 64, lineHeight: 1.1 }}>{s.second.name}</div>
-          <div style={{ ...label, color: "#140b28", fontSize: 41, fontWeight: 900 }}>{s.second.text}</div>
+          <div style={{ ...label, color: C.ink, fontSize: 41, fontWeight: 900 }}>{s.second.text}</div>
         </div>
       </div>
       <Burst at={s.second.at} x={540} y={760} color={C.acid} n={22} reach={600} />
@@ -253,7 +253,7 @@ const Skills: React.FC<any> = ({ s }) => {
           <div key={r.key} style={{ position: "absolute", left: 40, top: y0 + ri * rowH, width: 1000, height: 160, transform: `translateX(${(1 - p) * -500}px)` }}>
             <div style={{ position: "absolute", left: 156, top: 8, width: 12 * cell, height: 144, borderRadius: 20, background: "rgba(255,255,255,.05)", border: `2px solid ${C.line}`, boxSizing: "border-box" }} />
             <Icon id={r.icon} size={142} glow={colors[r.key]} style={{ position: "absolute", top: 9 }} radius={22} />
-            <div style={{ position: "absolute", left: -8, top: -2, width: 52, height: 52, borderRadius: 13, background: "#fff", color: "#140b28", fontFamily: HEAD, fontWeight: 900, fontSize: 31, textAlign: "center", lineHeight: "50px" }}>{r.key}</div>
+            <div style={{ position: "absolute", left: -8, top: -2, width: 52, height: 52, borderRadius: 13, background: "#fff", color: C.ink, fontFamily: HEAD, fontWeight: 900, fontSize: 31, textAlign: "center", lineHeight: "50px" }}>{r.key}</div>
             {Array.from({ length: s.columns - 1 }, (_, i) => <div key={i} style={{ position: "absolute", left: 156 + (i + 1) * cell, top: 20, width: 2, height: 120, background: "rgba(255,255,255,.07)" }} />)}
           </div>
         );
@@ -268,7 +268,7 @@ const Skills: React.FC<any> = ({ s }) => {
       {pts.map((p) => {
         const k = pop(p.at, 10, 260);
         return (
-          <div key={p.lv} style={{ position: "absolute", left: p.x - 32, top: p.y - 46, width: 64, height: 92, borderRadius: 16, background: colors[p.key], boxShadow: `0 0 34px ${colors[p.key]}`, color: "#140b28", fontFamily: HEAD, fontWeight: 900, fontSize: p.lv > 9 ? 34 : 44, textAlign: "center", lineHeight: "90px", transform: `scale(${k})`, letterSpacing: -2 }}>{p.lv}</div>
+          <div key={p.lv} style={{ position: "absolute", left: p.x - 32, top: p.y - 46, width: 64, height: 92, borderRadius: 16, background: colors[p.key], boxShadow: `0 0 34px ${colors[p.key]}`, color: C.ink, fontFamily: HEAD, fontWeight: 900, fontSize: p.lv > 9 ? 34 : 44, textAlign: "center", lineHeight: "90px", transform: `scale(${k})`, letterSpacing: -2 }}>{p.lv}</div>
         );
       })}
       <div style={{ position: "absolute", top: 1200, left: 0, width: "100%", display: "flex", justifyContent: "center", alignItems: "center", gap: 24 }}>
@@ -306,17 +306,17 @@ const Talents: React.FC<any> = ({ s }) => {
     <AbsoluteFill>
       <Title text={s.title} from={s.from} color={C.acid} top={170} />
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
-        {[-1, 1].map((k) => <path key={k} d={`M${cx} 1560 q ${k * 60} 30 ${k * 120} 90 M${cx} 1560 q ${k * 20} 50 ${k * 40} 110`} stroke="#5b4390" strokeWidth={14} fill="none" strokeLinecap="round" />)}
-        <line x1={cx} y1={1570} x2={cx} y2={yOf(n - 1) + 20} stroke="#5b4390" strokeOpacity={0.35 * ramp(t, s.from + 0.2, s.from + 0.6)} strokeWidth={30} strokeLinecap="round" />
-        <line x1={cx} y1={1570} x2={cx} y2={Math.max(trunkTop, yOf(n - 1) + 20)} stroke="#5b4390" strokeWidth={30} strokeLinecap="round" />
+        {[-1, 1].map((k) => <path key={k} d={`M${cx} 1560 q ${k * 60} 30 ${k * 120} 90 M${cx} 1560 q ${k * 20} 50 ${k * 40} 110`} stroke={C.deep} strokeWidth={14} fill="none" strokeLinecap="round" />)}
+        <line x1={cx} y1={1570} x2={cx} y2={yOf(n - 1) + 20} stroke={C.deep} strokeOpacity={0.35 * ramp(t, s.from + 0.2, s.from + 0.6)} strokeWidth={30} strokeLinecap="round" />
+        <line x1={cx} y1={1570} x2={cx} y2={Math.max(trunkTop, yOf(n - 1) + 20)} stroke={C.deep} strokeWidth={30} strokeLinecap="round" />
         <line x1={cx} y1={1570} x2={cx} y2={Math.max(trunkTop, yOf(n - 1) + 20)} stroke={C.acid} strokeOpacity={0.55 + 0.25 * Math.sin(t * 5)} strokeWidth={9} strokeLinecap="round" />
-        {s.tiers.map((x: any, i: number) => [-1, 1].map((k) => <path key={`g${i}${k}`} d={branch(yOf(i), k)} stroke="#5b4390" strokeOpacity={0.35 * ramp(t, s.from + 0.2, s.from + 0.6)} strokeWidth={13} fill="none" strokeLinecap="round" />))}
+        {s.tiers.map((x: any, i: number) => [-1, 1].map((k) => <path key={`g${i}${k}`} d={branch(yOf(i), k)} stroke={C.deep} strokeOpacity={0.35 * ramp(t, s.from + 0.2, s.from + 0.6)} strokeWidth={13} fill="none" strokeLinecap="round" />))}
         {s.tiers.map((x: any, i: number) => {
           const g = easeOut(ramp(t, x.at - 0.1, x.at + 0.35));
           const chosen = t >= (x.pickAt ?? x.at + 0.9);
           return ["left", "right"].map((side) => {
             const good = chosen && x.pick === side;
-            return <path key={side + i} d={branch(yOf(i), side === "left" ? -1 : 1)} stroke={good ? C.acid : "#5b4390"} strokeWidth={good ? 20 : 13} fill="none" strokeLinecap="round" strokeDasharray={240} strokeDashoffset={240 * (1 - g)} />;
+            return <path key={side + i} d={branch(yOf(i), side === "left" ? -1 : 1)} stroke={good ? C.acid : C.deep} strokeWidth={good ? 20 : 13} fill="none" strokeLinecap="round" strokeDasharray={240} strokeDashoffset={240 * (1 - g)} />;
           });
         })}
       </svg>
@@ -337,28 +337,28 @@ const Talents: React.FC<any> = ({ s }) => {
               return (
                 <div key={side} style={{
                   position: "absolute", top: y - 108, left: side === "left" ? 24 : 628, width: 428, height: 216, boxSizing: "border-box", padding: "14px 24px",
-                  borderRadius: 32, background: good ? "linear-gradient(135deg,#c9ff3e,#8fd10f)" : C.panel, border: `4px solid ${good ? "#f2ffc9" : flash ? C.gold : C.line}`,
-                  boxShadow: good ? "0 0 70px rgba(183,242,43,.65)" : "none", color: good ? "#140b28" : C.text, opacity: p * (bad ? 0.62 : 1),
+                  borderRadius: 32, background: good ? `linear-gradient(135deg,${C.goodA},${C.goodB})` : C.panel, border: `4px solid ${good ? C.goodBorder : flash ? C.gold : C.line}`,
+                  boxShadow: good ? `0 0 70px rgba(${C.acidRGB},.65)` : "none", color: good ? C.ink : C.text, opacity: p * (bad ? 0.62 : 1),
                   transform: `translateX(${(1 - p) * (side === "left" ? -200 : 200)}px) scale(${good ? 0.94 + 0.09 * gp : bad ? 0.94 : 1})`,
                 }}>
                   <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: 60, lineHeight: 1.1, whiteSpace: "nowrap" }}>{d.big}</div>
                   <div style={{ fontFamily: BODY, fontWeight: 800, fontSize: d.text.length > 16 ? 33 : 36, lineHeight: 1.1, whiteSpace: "nowrap" }}>{d.text}</div>
                   <div style={{ position: "absolute", left: 24, right: 24, bottom: 20, display: "flex", alignItems: "center", gap: 14 }}>
-                    <div style={{ flex: 1, height: 20, borderRadius: 10, background: good ? "rgba(20,11,40,.22)" : "rgba(255,255,255,.14)", overflow: "hidden" }}>
-                      <div style={{ width: `${d.pick * easeOut(ramp(t, x.at + 0.2, x.at + 0.9))}%`, height: "100%", background: good ? "#140b28" : C.violet, borderRadius: 10 }} />
+                    <div style={{ flex: 1, height: 20, borderRadius: 10, background: good ? `rgba(${C.panelRGB},.22)` : "rgba(255,255,255,.14)", overflow: "hidden" }}>
+                      <div style={{ width: `${d.pick * easeOut(ramp(t, x.at + 0.2, x.at + 0.9))}%`, height: "100%", background: good ? C.ink : C.violet, borderRadius: 10 }} />
                     </div>
                     <div style={{ fontFamily: BODY, fontWeight: 900, fontSize: 34 }}>{d.pick}%</div>
                   </div>
                   {d.wr && t > x.at + 0.5 && (
-                    <div style={{ position: "absolute", right: 14, top: -36, background: good ? "#140b28" : "#3b2a66", color: C.acid, borderRadius: 18, padding: "5px 16px", fontFamily: BODY, fontWeight: 900, fontSize: 31, transform: `scale(${pop(x.at + 0.5)})`, whiteSpace: "nowrap" }}>▲ {dec(d.wr)}% ВР</div>
+                    <div style={{ position: "absolute", right: 14, top: -36, background: good ? C.ink : C.tag, color: C.acid, borderRadius: 18, padding: "5px 16px", fontFamily: BODY, fontWeight: 900, fontSize: 31, transform: `scale(${pop(x.at + 0.5)})`, whiteSpace: "nowrap" }}>▲ {dec(d.wr)}% ВР</div>
                   )}
                   {side === "left" && x.leftTag && t > (x.flashLeftAt ?? x.at) && (
-                    <div style={{ position: "absolute", left: 18, top: -26, background: C.gold, color: "#140b28", borderRadius: 18, padding: "5px 16px", fontFamily: BODY, fontWeight: 900, fontSize: 31, transform: `scale(${pop(x.flashLeftAt ?? x.at)})` }}>{x.leftTag}</div>
+                    <div style={{ position: "absolute", left: 18, top: -26, background: C.gold, color: C.ink, borderRadius: 18, padding: "5px 16px", fontFamily: BODY, fontWeight: 900, fontSize: 31, transform: `scale(${pop(x.flashLeftAt ?? x.at)})` }}>{x.leftTag}</div>
                   )}
                 </div>
               );
             })}
-            <div style={{ position: "absolute", left: cx - 66, top: y - 22, width: 132, height: 132, borderRadius: 66, background: "#140b28", border: `7px solid ${chosen ? C.acid : C.gold}`, boxSizing: "border-box", textAlign: "center", lineHeight: "116px", fontFamily: HEAD, fontWeight: 900, fontSize: 54, color: C.gold, opacity: 0.35 + 0.65 * Math.min(1, node), transform: `scale(${pop(s.from + 0.2 + i * 0.1) * (0.72 + 0.28 * node)})` }}>{x.level}</div>
+            <div style={{ position: "absolute", left: cx - 66, top: y - 22, width: 132, height: 132, borderRadius: 66, background: C.ink, border: `7px solid ${chosen ? C.acid : C.gold}`, boxSizing: "border-box", textAlign: "center", lineHeight: "116px", fontFamily: HEAD, fontWeight: 900, fontSize: 54, color: C.gold, opacity: 0.35 + 0.65 * Math.min(1, node), transform: `scale(${pop(s.from + 0.2 + i * 0.1) * (0.72 + 0.28 * node)})` }}>{x.level}</div>
             <Burst at={pk} x={842} y={y} color={C.acid} n={14} reach={300} />
           </React.Fragment>
         );
@@ -368,7 +368,7 @@ const Talents: React.FC<any> = ({ s }) => {
       </div>
       {t > s.final.at && (
         <div style={{ position: "absolute", top: 1495, left: 60, right: 60, textAlign: "center", transform: `scale(${fin})` }}>
-          <span style={{ display: "inline-block", background: C.gold, color: "#140b28", borderRadius: 28, padding: "18px 34px", fontFamily: HEAD, fontWeight: 900, fontSize: 48 }}>{s.final.text} <span style={{ display: "inline-block", transform: `translateX(${8 * Math.sin(t * 14)}px)` }}>→</span></span>
+          <span style={{ display: "inline-block", background: C.gold, color: C.ink, borderRadius: 28, padding: "18px 34px", fontFamily: HEAD, fontWeight: 900, fontSize: 48 }}>{s.final.text} <span style={{ display: "inline-block", transform: `translateX(${8 * Math.sin(t * 14)}px)` }}>→</span></span>
         </div>
       )}
     </AbsoluteFill>
@@ -381,7 +381,7 @@ const Roles: React.FC<any> = ({ s }) => {
   return (
     <AbsoluteFill>
       <Hero width={900} left={330} top={760} opacity={ramp(t, s.from, s.from + 0.3) * 0.9} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 45%, rgba(12,7,24,.35) 100%)" }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 45%, rgba(${C.bgRGB},.35) 100%)` }} />
       <Title text={s.title} from={s.from} color={C.acid} size={92} />
       <div style={{ position: "absolute", top: 350, left: 60, ...label, fontSize: 34, color: C.dim }}>ВІНРЕЙТ НА ПОЗИЦІЯХ</div>
       {s.rows.map(([k, name, wr, pick]: any, i: number) => {
@@ -389,7 +389,7 @@ const Roles: React.FC<any> = ({ s }) => {
         const g = easeOut(ramp(t, s.from + 0.2 + i * 0.1, s.from + 0.8 + i * 0.1));
         const w = (wr / Math.max(...s.rows.map((r: any) => r[2]))) * 900;
         return (
-          <div key={k} style={{ position: "absolute", left: 60, top: 410 + i * 128, width: w * g, height: 110, borderRadius: 26, overflow: "hidden", background: on ? "linear-gradient(90deg,#8fd10f,#c9ff3e)" : "rgba(70,48,120,.94)", color: on ? "#140b28" : C.text, boxShadow: on ? `0 0 ${40 + 16 * Math.sin(t * 8)}px rgba(183,242,43,.5)` : "none" }}>
+          <div key={k} style={{ position: "absolute", left: 60, top: 410 + i * 128, width: w * g, height: 110, borderRadius: 26, overflow: "hidden", background: on ? `linear-gradient(90deg,${C.goodB},${C.goodA})` : C.bar, color: on ? C.ink : C.text, boxShadow: on ? `0 0 ${40 + 16 * Math.sin(t * 8)}px rgba(${C.acidRGB},.5)` : "none" }}>
             <div style={{ position: "absolute", left: 22, top: 18, fontFamily: HEAD, fontWeight: 900, fontSize: 56 }}>{k}</div>
             <div style={{ position: "absolute", left: 100, top: 18, fontFamily: BODY, fontWeight: 900, fontSize: 36, whiteSpace: "nowrap" }}>{name}</div>
             <div style={{ position: "absolute", left: 100, top: 62, fontFamily: BODY, fontWeight: 700, fontSize: 28, opacity: 0.8, whiteSpace: "nowrap" }}>{pick}% ігор</div>
@@ -451,7 +451,7 @@ const Build: React.FC<any> = ({ s }) => {
   return (
     <AbsoluteFill>
       <div style={{ position: "absolute", top: 160, width: "100%", display: "flex", gap: 18, justifyContent: "center", transform: `translateY(${(1 - pop(s.from)) * -120}px)` }}>
-        <span style={{ fontFamily: BODY, fontWeight: 900, fontSize: 36, background: C.text, color: "#140b28", borderRadius: 16, padding: "8px 22px" }}>{s.role}</span>
+        <span style={{ fontFamily: BODY, fontWeight: 900, fontSize: 36, background: C.text, color: C.ink, borderRadius: 16, padding: "8px 22px" }}>{s.role}</span>
         <span style={{ fontFamily: BODY, fontWeight: 900, fontSize: 36, border: `3px solid ${s.accent}`, color: s.accent, borderRadius: 16, padding: "5px 22px" }}>ЗБІРКА {s.n}</span>
         {s.roleStat && <span style={{ fontFamily: BODY, fontWeight: 900, fontSize: 36, border: `3px solid ${C.line}`, color: C.text, borderRadius: 16, padding: "5px 22px" }}>{s.roleStat}</span>}
       </div>
@@ -468,7 +468,7 @@ const Build: React.FC<any> = ({ s }) => {
 
       {/* empty inventory slots */}
       {items.map((x: any, i: number) => (
-        <div key={i} style={{ position: "absolute", left: slotX(i), top: SY, width: slotW, height: slotH, borderRadius: 24, border: `4px dashed ${C.line}`, background: "rgba(14,8,28,.75)", boxSizing: "border-box", transform: `scale(${pop(s.from + 0.1 + i * 0.06)})` }} />
+        <div key={i} style={{ position: "absolute", left: slotX(i), top: SY, width: slotW, height: slotH, borderRadius: 24, border: `4px dashed ${C.line}`, background: `rgba(${C.panelRGB2},.75)`, boxSizing: "border-box", transform: `scale(${pop(s.from + 0.1 + i * 0.06)})` }} />
       ))}
 
       {/* every item: huge spotlight, then it flies into its slot */}
@@ -482,15 +482,26 @@ const Build: React.FC<any> = ({ s }) => {
         const left = BX + (slotX(i) - BX) * out;
         const top = BY + (SY - BY) * out - Math.sin(out * Math.PI) * 60;
         const bob = out ? 0 : 8 * Math.sin(t * 4);
+        const blink = THEME.itemIn === "blink";
+        const enter = blink
+          ? `translateX(${(1 - inn) * -300}px) skewX(${(1 - inn) * -14}deg) scale(${0.86 + 0.14 * inn})`
+          : `scale(${0.3 + 0.7 * inn}) rotate(${(1 - inn) * 14}deg)`;
+        const ghosts = blink && !out && t - x.at < 0.5;
         return (
-          <div key={i} style={{ position: "absolute", left, top: top + bob, width: w, height: h, zIndex: i === cur ? 5 : 4, transform: out ? `rotate(${Math.sin(out * Math.PI) * -10}deg)` : `scale(${0.3 + 0.7 * inn}) rotate(${(1 - inn) * 14}deg)` }}>
+          <React.Fragment key={i}>
+          {ghosts && [3, 2, 1].map((g) => (
+            <Img key={g} src={hd(x.id)} style={{ position: "absolute", left: left - g * 95 * (1 - ramp(t, x.at, x.at + 0.5)), top: top + bob, width: w, height: h, borderRadius: 44,
+              objectFit: "cover", opacity: (0.42 - g * 0.11) * (1 - ramp(t, x.at + 0.1, x.at + 0.5)), filter: `drop-shadow(0 0 30px ${s.accent})`, zIndex: 3 }} />
+          ))}
+          <div style={{ position: "absolute", left, top: top + bob, width: w, height: h, zIndex: i === cur ? 5 : 4, transform: out ? `rotate(${Math.sin(out * Math.PI) * -10}deg)` : enter }}>
             <div style={{ position: "absolute", inset: 0, borderRadius: 24 + 20 * (1 - out), overflow: "hidden", border: `${5 + 3 * (1 - out)}px solid ${s.accent}`, boxShadow: `0 0 ${40 + 60 * (1 - out)}px ${s.accent}99, 0 24px 50px rgba(0,0,0,.65)`, boxSizing: "border-box" }}>
               <Img src={hd(x.id)} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
               <div style={{ position: "absolute", top: 0, bottom: 0, width: "45%", left: `${ramp(t, x.at + 0.1, x.at + 0.6, -60, 140)}%`, background: "linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent)" }} />
             </div>
-            {x.count && <div style={{ position: "absolute", right: -10, bottom: -14, background: C.gold, color: "#140b28", fontFamily: HEAD, fontWeight: 900, fontSize: 40 + 34 * (1 - out), borderRadius: 18, padding: "2px 16px" }}>×{x.count}</div>}
-            {x.time && out < 0.4 && <div style={{ position: "absolute", right: -22, top: -30, background: C.text, color: "#140b28", fontFamily: HEAD, fontWeight: 900, fontSize: 48, borderRadius: 22, padding: "8px 24px", transform: "rotate(4deg)" }}>{x.time}</div>}
+            {x.count && <div style={{ position: "absolute", right: -10, bottom: -14, background: C.gold, color: C.ink, fontFamily: HEAD, fontWeight: 900, fontSize: 40 + 34 * (1 - out), borderRadius: 18, padding: "2px 16px" }}>×{x.count}</div>}
+            {x.time && out < 0.4 && <div style={{ position: "absolute", right: -22, top: -30, background: C.text, color: C.ink, fontFamily: HEAD, fontWeight: 900, fontSize: 48, borderRadius: 22, padding: "8px 24px", transform: "rotate(4deg)" }}>{x.time}</div>}
           </div>
+          </React.Fragment>
         );
       })}
       {/* the last item also gets a copy in its slot, so the full build reads at once */}
@@ -527,7 +538,7 @@ const Counters: React.FC<any> = ({ s }) => {
     const w = (h * 16) / 9;
     return (
       <div key={x.id} style={{ position: "absolute", left: 60, top: y, width: 960, height: h, opacity: Math.min(1, p), transform: `translateX(${(1 - p) * (good ? 400 : -400)}px)` }}>
-        <div style={{ position: "absolute", left: w - 30, top: h * 0.12, width: (960 - w + 30) * g, height: h * 0.76, background: good ? "linear-gradient(90deg,rgba(143,209,15,.2),rgba(183,242,43,.85))" : "linear-gradient(90deg,rgba(160,20,40,.3),rgba(255,77,94,.95))", borderRadius: 26 }} />
+        <div style={{ position: "absolute", left: w - 30, top: h * 0.12, width: (960 - w + 30) * g, height: h * 0.76, background: good ? `linear-gradient(90deg,rgba(${C.goodBRGB},.2),rgba(${C.acidRGB},.85))` : "linear-gradient(90deg,rgba(160,20,40,.3),rgba(255,77,94,.95))", borderRadius: 26 }} />
         <Icon id={x.id} size={w} h={h} glow={col} radius={26} style={{ position: "absolute" }} />
         <div style={{ position: "absolute", left: w + 26, top: h / 2 - (h > 200 ? 84 : h < 150 ? 48 : 58), color: C.text, textShadow: "0 3px 10px rgba(0,0,0,.6)" }}>
           <div style={{ fontFamily: HEAD, fontWeight: 900, fontSize: h > 200 ? 58 : h < 150 ? 32 : 37, whiteSpace: "nowrap" }}>{x.name}</div>
@@ -573,13 +584,13 @@ const Cta: React.FC<any> = ({ s }) => {
   return (
     <AbsoluteFill>
       <Hero width={940} left={90} top={530} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 52%, rgba(12,7,24,.93) 76%)" }} />
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 52%, rgba(${C.bgRGB},.93) 76%)` }} />
       {side(s.left, s.leftItem, s.from + 0.1, 50, C.acid, -4)}
       {side(s.right, s.rightItem, s.rightAt, 560, C.gold, 4)}
       <div style={{ position: "absolute", left: 540 - 75, top: 270, width: 150, height: 150, borderRadius: 75, background: C.red, fontFamily: HEAD, fontWeight: 900, fontSize: 56, color: "#fff", textAlign: "center", lineHeight: "146px", transform: `scale(${pop(s.rightAt + 0.1) * (1 + 0.05 * Math.sin(t * 9))})`, boxShadow: "0 0 60px rgba(255,77,94,.7)" }}>VS</div>
       {s.lines.map((l: any, i: number) => (
         <div key={i} style={{ position: "absolute", top: 1340 + i * 135, width: "100%", textAlign: "center", transform: `scale(${pop(l.at) * (1 + 0.02 * Math.sin(t * 7 + i))})` }}>
-          <span style={{ display: "inline-block", fontFamily: HEAD, fontWeight: 900, fontSize: 52, padding: "18px 38px", borderRadius: 30, background: i ? C.acid : C.text, color: "#140b28" }}>{l.text}</span>
+          <span style={{ display: "inline-block", fontFamily: HEAD, fontWeight: 900, fontSize: 52, padding: "18px 38px", borderRadius: 30, background: i ? C.acid : C.text, color: C.ink }}>{l.text}</span>
         </div>
       ))}
     </AbsoluteFill>

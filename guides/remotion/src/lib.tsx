@@ -14,7 +14,9 @@ import clipCounts from "./clips.gen.json";
 
 export const G: any = guide;
 export const FPS = 30;
-export const C = {
+/** Theme = colour palette + style variants. Defaults are the approved Bex & Bogg look;
+ *  a hero overrides any of them with "theme": {"colors": {...}, "title": ..., "wipe": ..., "itemIn": ...} in guide.json. */
+const BASE = {
   bg: "#0c0718",
   panel: "rgba(30,18,56,0.92)",
   line: "rgba(166,120,245,0.35)",
@@ -25,7 +27,26 @@ export const C = {
   violet: "#a678f5",
   gold: "#ffc94a",
   red: "#ff4d5e",
+  ink: "#140b28",
+  inkShadow: "#b9b0d0",
+  deep: "#5b4390",
+  goodA: "#c9ff3e",
+  goodB: "#8fd10f",
+  goodBorder: "#f2ffc9",
+  tag: "#3b2a66",
+  glow1: "#3a1c70",
+  glow2: "#1d0f3d",
+  bar: "rgba(70,48,120,.94)",
+  bgRGB: "12,7,24",
+  panelRGB: "20,11,40",
+  panelRGB2: "14,8,28",
+  acidRGB: "183,242,43",
+  goodBRGB: "143,209,15",
 };
+export const THEME: { title: string; wipe: string; itemIn: string } = {
+  title: "pop", wipe: "slime", itemIn: "spin", ...((guide as any).theme || {}),
+};
+export const C = { ...BASE, ...(((guide as any).theme || {}).colors || {}) };
 export const HEAD = "Unbounded";
 export const BODY = "Montserrat";
 
@@ -48,11 +69,34 @@ export const ramp = (t: number, a: number, b: number, from = 0, to = 1) =>
   interpolate(t, [a, b], [from, to], clamp);
 export const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
 
+/** Title variant "slash": a blade cuts left to right and reveals slanted text, with a crimson underline. */
+const SlashTitle: React.FC<{ text: string; from: number; color: string; top: number; size: number }> = ({ text, from, color, top, size }) => {
+  const t = useT();
+  const k = easeOut(ramp(t, from, from + 0.38));
+  const line = easeOut(ramp(t, from + 0.12, from + 0.5));
+  const glint = ramp(t, from + 0.3, from + 0.75);
+  return (
+    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ position: "relative", transform: "skewX(-9deg)" }}>
+        <div style={{
+          fontFamily: HEAD, fontWeight: 900, fontSize: size, color, letterSpacing: -1, whiteSpace: "pre",
+          clipPath: `inset(-20% ${100 - k * 100}% -20% -5%)`, textShadow: `-4px 0 0 rgba(${C.acidRGB},.35), 4px 0 0 rgba(255,59,92,.35), 0 8px 0 rgba(0,0,0,.5)`,
+          transform: `translateX(${(1 - k) * -30}px)`,
+        }}>{text}</div>
+        <div style={{ position: "absolute", left: `${k * 100}%`, top: "-10%", height: "120%", width: 6, background: "#fff", boxShadow: `0 0 26px ${C.acid}`, opacity: k < 1 ? 1 : 0, transform: "skewX(-14deg)" }} />
+        <div style={{ position: "absolute", left: -10, bottom: -14, height: 9, width: `${line * 104}%`, borderRadius: 5, background: `linear-gradient(90deg, ${C.red}, ${C.red}00)` }} />
+        <div style={{ position: "absolute", top: 0, bottom: 0, left: `${-20 + glint * 140}%`, width: "18%", background: "linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent)", opacity: glint > 0 && glint < 1 ? 1 : 0, mixBlendMode: "overlay" }} />
+      </div>
+    </div>
+  );
+};
+
 export const Title: React.FC<{ text: string; from: number; color?: string; top?: number; size?: number }> = ({
   text, from, color = C.text, top = 190, size = 84,
 }) => {
   const pop = usePop();
   const chars = [...text];
+  if (THEME.title === "slash") return <SlashTitle text={text} from={from} color={color} top={top} size={size} />;
   return (
     <div style={{
       position: "absolute", top, left: 0, right: 0, textAlign: "center", whiteSpace: "pre",
@@ -93,7 +137,7 @@ const Tentacle: React.FC<{ x: number; y: number; len: number; ang: number; w: nu
     py += Math.sin(a) * (len / n);
   }
   const d = "M" + [...L, ...R.reverse()].map((p) => p.map((v) => v.toFixed(1)).join(" ")).join("L") + "Z";
-  return <g><path d={d} fill={color} stroke="rgba(183,242,43,.35)" strokeWidth={3} strokeLinejoin="round" />{dots}</g>;
+  return <g><path d={d} fill={color} stroke={`rgba(${C.acidRGB},.35)`} strokeWidth={3} strokeLinejoin="round" />{dots}</g>;
 };
 
 /** Gusts and leaves blowing across the screen (Windranger and other non-Bex heroes). */
@@ -106,7 +150,7 @@ const Wind: React.FC = () => {
     const x = ((random(`gx${i}`) * 2400 + t * sp) % 2400) - len - 200;
     const amp = 18 + random(`ga${i}`) * 30;
     const d = `M${x} ${y} C ${x + len * 0.33} ${y - amp}, ${x + len * 0.66} ${y + amp}, ${x + len} ${y - amp * 0.4}`;
-    return <path key={`g${i}`} d={d} fill="none" stroke={i % 3 ? "rgba(183,242,43,.32)" : "rgba(63,214,192,.34)"} strokeWidth={4 + random(`gw${i}`) * 7} strokeLinecap="round" />;
+    return <path key={`g${i}`} d={d} fill="none" stroke={i % 3 ? `rgba(${C.acidRGB},.32)` : "rgba(63,214,192,.34)"} strokeWidth={4 + random(`gw${i}`) * 7} strokeLinecap="round" />;
   });
   const leaves = Array.from({ length: 14 }, (_, i) => {
     const sp = 150 + random(`ls${i}`) * 200;
@@ -116,8 +160,8 @@ const Wind: React.FC = () => {
     const rot = (t * 160 + i * 47) % 360;
     return (
       <g key={`l${i}`} transform={`translate(${x} ${y}) rotate(${rot}) scale(${s / 20})`}>
-        <path d="M-20 0 Q 0 -11 20 0 Q 0 11 -20 0 Z" fill={i % 2 ? "#4d8f2f" : "#2f6b3a"} stroke="rgba(183,242,43,.45)" strokeWidth={2} />
-        <line x1={-18} y1={0} x2={18} y2={0} stroke="rgba(183,242,43,.5)" strokeWidth={1.5} />
+        <path d="M-20 0 Q 0 -11 20 0 Q 0 11 -20 0 Z" fill={i % 2 ? "#4d8f2f" : "#2f6b3a"} stroke={`rgba(${C.acidRGB},.45)`} strokeWidth={2} />
+        <line x1={-18} y1={0} x2={18} y2={0} stroke={`rgba(${C.acidRGB},.5)`} strokeWidth={1.5} />
       </g>
     );
   });
@@ -136,7 +180,7 @@ const Daggers: React.FC = () => {
     return (
       <g key={`d${i}`} transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} opacity={0.55}>
         <path d="M0 -70 L11 -14 L0 0 L-11 -14 Z" fill="#9fd8ff" stroke="rgba(255,255,255,.6)" strokeWidth={2} />
-        <rect x={-15} y={-2} width={30} height={6} rx={3} fill="#5b4390" />
+        <rect x={-15} y={-2} width={30} height={6} rx={3} fill={C.deep} />
         <rect x={-4} y={4} width={8} height={24} rx={3} fill="#2a1d4a" />
       </g>
     );
@@ -159,7 +203,7 @@ const Daggers: React.FC = () => {
 export const Backdrop: React.FC = () => {
   const t = useT();
   return (
-    <AbsoluteFill style={{ background: `radial-gradient(900px 900px at ${50 + 8 * Math.sin(t * 0.5)}% 34%, #3a1c70 0%, #1d0f3d 45%, ${C.bg} 100%)` }}>
+    <AbsoluteFill style={{ background: `radial-gradient(900px 900px at ${50 + 8 * Math.sin(t * 0.5)}% 34%, ${C.glow1} 0%, ${C.glow2} 45%, ${C.bg} 100%)` }}>
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
         {Array.from({ length: 34 }, (_, i) => {
           const sp = 40 + random(`s${i}`) * 90;
