@@ -51829,5 +51829,790 @@
       "language": "uk",
       "score": 1.63
     }
+  },
+  "vod2963938419-5079": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Kez",
+    "hero_source": "hud",
+    "what_happens": "Денді дивується дивній ситуації в грі та емоційно реагує.",
+    "reason": "Кумедна та емоційна реакція Денді з чудовим моментом подиву, чудово підходить для шортсів.",
+    "best_start": 29.5,
+    "best_end": 42.5,
+    "peak_time": 36.5,
+    "hook": "Денді згорів від нового героя",
+    "seo_line": "Денді Kez кумедна реакція в Dota 2",
+    "caption": "Коли новий герой робить щось незрозуміле. А як ви реагуєте на подібні моменти в пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#kez",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "I go"
+      },
+      {
+        "i": 1,
+        "text": "So you say you could rush both sides"
+      },
+      {
+        "i": 2,
+        "text": "Set my gym"
+      },
+      {
+        "i": 3,
+        "text": "Son no BKB no dagger because if I'd I ready"
+      },
+      {
+        "i": 4,
+        "text": "Уп, фу-фу-фу-фу, ю..."
+      },
+      {
+        "i": 5,
+        "text": "Мої, мої очі, о..."
+      },
+      {
+        "i": 6,
+        "text": "май год"
+      },
+      {
+        "i": 7,
+        "text": "О мій год!"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 4.72,
+        "end": 5.46,
+        "text": "I go",
+        "words": [
+          {
+            "start": 4.72,
+            "end": 5.16,
+            "word": "I"
+          },
+          {
+            "start": 5.16,
+            "end": 5.46,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 7.35,
+        "end": 16.65,
+        "text": "So you say you could rush both sides",
+        "words": [
+          {
+            "start": 7.35,
+            "end": 9.01,
+            "word": "So"
+          },
+          {
+            "start": 10.58,
+            "end": 11.68,
+            "word": "you"
+          },
+          {
+            "start": 11.68,
+            "end": 12.04,
+            "word": "say"
+          },
+          {
+            "start": 12.04,
+            "end": 13.04,
+            "word": "you"
+          },
+          {
+            "start": 15.63,
+            "end": 15.79,
+            "word": "could"
+          },
+          {
+            "start": 15.79,
+            "end": 16.03,
+            "word": "rush"
+          },
+          {
+            "start": 16.03,
+            "end": 16.25,
+            "word": "both"
+          },
+          {
+            "start": 16.25,
+            "end": 16.65,
+            "word": "sides"
+          }
+        ]
+      },
+      {
+        "start": 17.59,
+        "end": 19.07,
+        "text": "Set my gym",
+        "words": [
+          {
+            "start": 17.59,
+            "end": 18.47,
+            "word": "Set"
+          },
+          {
+            "start": 18.47,
+            "end": 18.75,
+            "word": "my"
+          },
+          {
+            "start": 18.75,
+            "end": 19.07,
+            "word": "gym"
+          }
+        ]
+      },
+      {
+        "start": 20.19,
+        "end": 28.77,
+        "text": "Son no BKB no dagger because if I'd I ready",
+        "words": [
+          {
+            "start": 20.19,
+            "end": 21.07,
+            "word": "Son"
+          },
+          {
+            "start": 21.07,
+            "end": 21.35,
+            "word": "no"
+          },
+          {
+            "start": 21.35,
+            "end": 21.77,
+            "word": "BKB"
+          },
+          {
+            "start": 21.77,
+            "end": 21.99,
+            "word": "no"
+          },
+          {
+            "start": 21.99,
+            "end": 22.31,
+            "word": "dagger"
+          },
+          {
+            "start": 22.31,
+            "end": 23.55,
+            "word": "because"
+          },
+          {
+            "start": 23.55,
+            "end": 23.75,
+            "word": "if"
+          },
+          {
+            "start": 23.75,
+            "end": 24.09,
+            "word": "I'd"
+          },
+          {
+            "start": 24.09,
+            "end": 24.53,
+            "word": "I"
+          },
+          {
+            "start": 27.95,
+            "end": 28.77,
+            "word": "ready"
+          }
+        ]
+      },
+      {
+        "start": 30.09,
+        "end": 33.75,
+        "text": "Up whoo-whoo-whoo-whoo you",
+        "words": [
+          {
+            "start": 30.09,
+            "end": 30.97,
+            "word": "Up"
+          },
+          {
+            "start": 30.97,
+            "end": 31.29,
+            "word": "whoo"
+          },
+          {
+            "start": 31.29,
+            "end": 32.27,
+            "word": "-whoo"
+          },
+          {
+            "start": 32.27,
+            "end": 33.25,
+            "word": "-whoo"
+          },
+          {
+            "start": 33.25,
+            "end": 33.53,
+            "word": "-whoo"
+          },
+          {
+            "start": 33.53,
+            "end": 33.75,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 37.03,
+        "end": 40.27,
+        "text": "My my eyes oh",
+        "words": [
+          {
+            "start": 37.03,
+            "end": 37.91,
+            "word": "My"
+          },
+          {
+            "start": 37.91,
+            "end": 38.79,
+            "word": "my"
+          },
+          {
+            "start": 38.79,
+            "end": 39.83,
+            "word": "eyes"
+          },
+          {
+            "start": 39.83,
+            "end": 40.27,
+            "word": "oh"
+          }
+        ]
+      },
+      {
+        "start": 41.61,
+        "end": 42.61,
+        "text": "my god",
+        "words": [
+          {
+            "start": 41.61,
+            "end": 42.05,
+            "word": "my"
+          },
+          {
+            "start": 42.05,
+            "end": 42.61,
+            "word": "god"
+          }
+        ]
+      },
+      {
+        "start": 44.19,
+        "end": 44.81,
+        "text": "Oh my god",
+        "words": [
+          {
+            "start": 44.19,
+            "end": 44.25,
+            "word": "Oh"
+          },
+          {
+            "start": 44.25,
+            "end": 44.45,
+            "word": "my"
+          },
+          {
+            "start": 44.45,
+            "end": 44.81,
+            "word": "god"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-5079",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=1h24m39s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-5079.mp4"
+    }
+  },
+  "vod2963938419-5901": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді говорить про режим годування свого собаки та патерни його поведінки.",
+    "reason": "Кліп містить лише розмову стрімера про побутові речі на стадії піку героїв, відсутній будь-який ігровий екшен чи хайлайт.",
+    "best_start": 9.5,
+    "best_end": 28.0,
+    "peak_time": 11.0,
+    "hook": "Денді про звички свого собаки",
+    "seo_line": "Dendi Queen of Pain розповідає про собаку Dota 2",
+    "caption": "Коли гра ще не почалася, а стрімер вже вдається у філософію. А як ви проводите час у стадії драфту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "До речі, ви годуєте свого собаку в один і той самий час щодня?"
+      },
+      {
+        "i": 1,
+        "text": "Це може зміститися хвилин на 30 або годину, але зазвичай в той самий час, і какає він у різний час."
+      },
+      {
+        "i": 2,
+        "text": "Так, я помічав деякі патерни раніше: це могло бути через 10 хвилин після їжі,"
+      },
+      {
+        "i": 3,
+        "text": "він міг попісяти, а за п'ять хвилин покакати."
+      },
+      {
+        "i": 4,
+        "text": "Але це не завжди так."
+      },
+      {
+        "i": 5,
+        "text": "Він приходить, щоб вивести його на вулицю. Ну, він був на вулиці."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 9.52,
+        "end": 11.84,
+        "text": "Do you feed your dog at the same time every day? Yes",
+        "words": [
+          {
+            "start": 9.52,
+            "end": 10.02,
+            "word": "Do"
+          },
+          {
+            "start": 10.02,
+            "end": 10.1,
+            "word": "you"
+          },
+          {
+            "start": 10.1,
+            "end": 10.2,
+            "word": "feed"
+          },
+          {
+            "start": 10.2,
+            "end": 10.32,
+            "word": "your"
+          },
+          {
+            "start": 10.32,
+            "end": 10.46,
+            "word": "dog"
+          },
+          {
+            "start": 10.46,
+            "end": 10.58,
+            "word": "at"
+          },
+          {
+            "start": 10.58,
+            "end": 10.66,
+            "word": "the"
+          },
+          {
+            "start": 10.66,
+            "end": 10.84,
+            "word": "same"
+          },
+          {
+            "start": 10.84,
+            "end": 11.02,
+            "word": "time"
+          },
+          {
+            "start": 11.02,
+            "end": 11.26,
+            "word": "every"
+          },
+          {
+            "start": 11.26,
+            "end": 11.44,
+            "word": "day?"
+          },
+          {
+            "start": 11.84,
+            "end": 11.84,
+            "word": "Yes"
+          }
+        ]
+      },
+      {
+        "start": 13.1,
+        "end": 30.72,
+        "text": "It might move like 30 minutes to one hour, but usually same time and he poop random times",
+        "words": [
+          {
+            "start": 13.1,
+            "end": 13.58,
+            "word": "It"
+          },
+          {
+            "start": 13.58,
+            "end": 13.78,
+            "word": "might"
+          },
+          {
+            "start": 13.78,
+            "end": 14.06,
+            "word": "move"
+          },
+          {
+            "start": 14.06,
+            "end": 14.36,
+            "word": "like"
+          },
+          {
+            "start": 14.36,
+            "end": 14.62,
+            "word": "30"
+          },
+          {
+            "start": 14.62,
+            "end": 15.04,
+            "word": "minutes"
+          },
+          {
+            "start": 15.04,
+            "end": 16.06,
+            "word": "to"
+          },
+          {
+            "start": 16.06,
+            "end": 16.28,
+            "word": "one"
+          },
+          {
+            "start": 16.28,
+            "end": 16.52,
+            "word": "hour,"
+          },
+          {
+            "start": 16.52,
+            "end": 17.48,
+            "word": "but"
+          },
+          {
+            "start": 17.48,
+            "end": 17.8,
+            "word": "usually"
+          },
+          {
+            "start": 17.8,
+            "end": 18.1,
+            "word": "same"
+          },
+          {
+            "start": 18.1,
+            "end": 18.4,
+            "word": "time"
+          },
+          {
+            "start": 18.4,
+            "end": 19.38,
+            "word": "and"
+          },
+          {
+            "start": 29.78,
+            "end": 29.94,
+            "word": "he"
+          },
+          {
+            "start": 29.94,
+            "end": 30.12,
+            "word": "poop"
+          },
+          {
+            "start": 30.12,
+            "end": 30.36,
+            "word": "random"
+          },
+          {
+            "start": 30.36,
+            "end": 30.72,
+            "word": "times"
+          }
+        ]
+      },
+      {
+        "start": 30.72,
+        "end": 38.13,
+        "text": "Yes, I saw some patterns before it could be like after food in 10 minutes",
+        "words": [
+          {
+            "start": 30.72,
+            "end": 31.06,
+            "word": "Yes,"
+          },
+          {
+            "start": 31.2,
+            "end": 32.3,
+            "word": "I"
+          },
+          {
+            "start": 34.51,
+            "end": 34.75,
+            "word": "saw"
+          },
+          {
+            "start": 34.75,
+            "end": 35.01,
+            "word": "some"
+          },
+          {
+            "start": 35.01,
+            "end": 35.35,
+            "word": "patterns"
+          },
+          {
+            "start": 35.35,
+            "end": 35.75,
+            "word": "before"
+          },
+          {
+            "start": 35.75,
+            "end": 36.21,
+            "word": "it"
+          },
+          {
+            "start": 36.21,
+            "end": 36.37,
+            "word": "could"
+          },
+          {
+            "start": 36.37,
+            "end": 36.57,
+            "word": "be"
+          },
+          {
+            "start": 36.57,
+            "end": 36.87,
+            "word": "like"
+          },
+          {
+            "start": 36.87,
+            "end": 37.23,
+            "word": "after"
+          },
+          {
+            "start": 37.23,
+            "end": 37.53,
+            "word": "food"
+          },
+          {
+            "start": 37.53,
+            "end": 37.73,
+            "word": "in"
+          },
+          {
+            "start": 37.73,
+            "end": 37.89,
+            "word": "10"
+          },
+          {
+            "start": 37.89,
+            "end": 38.13,
+            "word": "minutes"
+          }
+        ]
+      },
+      {
+        "start": 38.13,
+        "end": 40.33,
+        "text": "He would pee and when in five minutes he would poop",
+        "words": [
+          {
+            "start": 38.13,
+            "end": 38.35,
+            "word": "He"
+          },
+          {
+            "start": 38.35,
+            "end": 38.49,
+            "word": "would"
+          },
+          {
+            "start": 38.49,
+            "end": 38.79,
+            "word": "pee"
+          },
+          {
+            "start": 38.79,
+            "end": 39.03,
+            "word": "and"
+          },
+          {
+            "start": 39.03,
+            "end": 39.19,
+            "word": "when"
+          },
+          {
+            "start": 39.19,
+            "end": 39.33,
+            "word": "in"
+          },
+          {
+            "start": 39.33,
+            "end": 39.51,
+            "word": "five"
+          },
+          {
+            "start": 39.51,
+            "end": 39.71,
+            "word": "minutes"
+          },
+          {
+            "start": 39.71,
+            "end": 39.93,
+            "word": "he"
+          },
+          {
+            "start": 39.93,
+            "end": 40.09,
+            "word": "would"
+          },
+          {
+            "start": 40.09,
+            "end": 40.33,
+            "word": "poop"
+          }
+        ]
+      },
+      {
+        "start": 41.01,
+        "end": 42.89,
+        "text": "But it's not always like this",
+        "words": [
+          {
+            "start": 41.01,
+            "end": 41.49,
+            "word": "But"
+          },
+          {
+            "start": 41.49,
+            "end": 41.97,
+            "word": "it's"
+          },
+          {
+            "start": 41.97,
+            "end": 42.09,
+            "word": "not"
+          },
+          {
+            "start": 42.09,
+            "end": 42.39,
+            "word": "always"
+          },
+          {
+            "start": 42.39,
+            "end": 42.61,
+            "word": "like"
+          },
+          {
+            "start": 42.61,
+            "end": 42.89,
+            "word": "this"
+          }
+        ]
+      },
+      {
+        "start": 47.11,
+        "end": 49.85,
+        "text": "He come to take him outside. Well, he was outside",
+        "words": [
+          {
+            "start": 47.11,
+            "end": 47.59,
+            "word": "He"
+          },
+          {
+            "start": 47.59,
+            "end": 47.77,
+            "word": "come"
+          },
+          {
+            "start": 47.77,
+            "end": 47.93,
+            "word": "to"
+          },
+          {
+            "start": 47.93,
+            "end": 48.19,
+            "word": "take"
+          },
+          {
+            "start": 48.19,
+            "end": 48.61,
+            "word": "him"
+          },
+          {
+            "start": 48.61,
+            "end": 49.03,
+            "word": "outside."
+          },
+          {
+            "start": 49.15,
+            "end": 49.31,
+            "word": "Well,"
+          },
+          {
+            "start": 49.31,
+            "end": 49.45,
+            "word": "he"
+          },
+          {
+            "start": 49.45,
+            "end": 49.61,
+            "word": "was"
+          },
+          {
+            "start": 49.61,
+            "end": 49.85,
+            "word": "outside"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-5901",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=1h38m21s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-5901.mp4"
+    }
   }
 }

@@ -2630,5 +2630,52 @@
         "metrics_src_at": "2026-12-20T13:01:27.037446+00:00"
       }
     }
+  },
+  "vod2963938419-5079": {
+    "meta": {
+      "clip_id": "vod2963938419-5079",
+      "clip_url": "https://www.twitch.tv/videos/2963938419?t=1h24m39s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2963938419-5079.mp4",
+      "hook": "Денді згорів від нового героя",
+      "caption": "Коли новий герой робить щось незрозуміле. А як ви реагуєте на подібні моменти в пабліку?",
+      "seo_line": "Денді Kez кумедна реакція в Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#kez"
+      ],
+      "hero": "Kez",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді дивується дивній ситуації в грі та емоційно реагує.",
+      "reason": "Кумедна та емоційна реакція Денді з чудовим моментом подиву, чудово підходить для шортсів.",
+      "window": [
+        29.0,
+        43.0
+      ],
+      "length_s": 16.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-20T14:08:56.070347+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b27e17a015a216e51cd20a1",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-20T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b27e17c1e9e91a216ada39f",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-20T15:00:00.000Z"
+      }
+    }
   }
 }
