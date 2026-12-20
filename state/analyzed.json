@@ -49097,5 +49097,309 @@
       "language": "en",
       "score": 0.55
     }
+  },
+  "FurryCrunchyAnacondaPupper-KmxmWP7RF6R1xPIu": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Tiny",
+    "hero_source": "hud",
+    "what_happens": "AdmiralBulldog анонсував легке вбивство, але союзники помилилися з комбо і він миттєво помер у файті.",
+    "reason": "Комічний момент, коли стрімер впевнений у легкому кілі, але файт обертається раптовою смертю.",
+    "best_start": 2.0,
+    "best_end": 20.0,
+    "peak_time": 16.5,
+    "hook": "AdmiralBulldog: халявний кіл чи фейл",
+    "seo_line": "AdmiralBulldog Tiny сказав про халявний кіл і одразу помер Dota 2",
+    "caption": "AdmiralBulldog гарантував легке вбивство, але комбо союзника пішло не так і файт закінчився катастрофою. Часто у вас так буває?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#admiralbulldog"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це халявний кіл, відходь назад!"
+      },
+      {
+        "i": 1,
+        "text": "Вона дала ульт і блінкнулася... Ні, ти зробив усе неправильно!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 1.36,
+        "end": 5.42,
+        "text": "That's a free kill backs him back when we're old hippie",
+        "words": [
+          {
+            "start": 1.36,
+            "end": 1.94,
+            "word": "That's"
+          },
+          {
+            "start": 1.94,
+            "end": 1.98,
+            "word": "a"
+          },
+          {
+            "start": 1.98,
+            "end": 2.14,
+            "word": "free"
+          },
+          {
+            "start": 2.14,
+            "end": 2.46,
+            "word": "kill"
+          },
+          {
+            "start": 2.46,
+            "end": 2.94,
+            "word": "backs"
+          },
+          {
+            "start": 2.94,
+            "end": 3.04,
+            "word": "him"
+          },
+          {
+            "start": 3.04,
+            "end": 3.18,
+            "word": "back"
+          },
+          {
+            "start": 3.18,
+            "end": 3.32,
+            "word": "when"
+          },
+          {
+            "start": 3.32,
+            "end": 3.44,
+            "word": "we're"
+          },
+          {
+            "start": 3.44,
+            "end": 3.66,
+            "word": "old"
+          },
+          {
+            "start": 3.66,
+            "end": 5.42,
+            "word": "hippie"
+          }
+        ]
+      },
+      {
+        "start": 5.42,
+        "end": 12.07,
+        "text": "She installed them blink on him. No, you did it wrong a minute",
+        "words": [
+          {
+            "start": 5.42,
+            "end": 5.9,
+            "word": "She"
+          },
+          {
+            "start": 5.9,
+            "end": 6.9,
+            "word": "installed"
+          },
+          {
+            "start": 6.9,
+            "end": 7.14,
+            "word": "them"
+          },
+          {
+            "start": 7.14,
+            "end": 7.44,
+            "word": "blink"
+          },
+          {
+            "start": 7.44,
+            "end": 7.66,
+            "word": "on"
+          },
+          {
+            "start": 7.66,
+            "end": 7.94,
+            "word": "him."
+          },
+          {
+            "start": 10.03,
+            "end": 10.51,
+            "word": "No,"
+          },
+          {
+            "start": 10.55,
+            "end": 10.89,
+            "word": "you"
+          },
+          {
+            "start": 10.89,
+            "end": 11.05,
+            "word": "did"
+          },
+          {
+            "start": 11.05,
+            "end": 11.13,
+            "word": "it"
+          },
+          {
+            "start": 11.13,
+            "end": 11.41,
+            "word": "wrong"
+          },
+          {
+            "start": 11.41,
+            "end": 11.87,
+            "word": "a"
+          },
+          {
+            "start": 11.87,
+            "end": 12.07,
+            "word": "minute"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FurryCrunchyAnacondaPupper-KmxmWP7RF6R1xPIu",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "HUGE munk's play",
+      "views": 9,
+      "duration": 19.9,
+      "created_at": "2026-12-20T11:45:47Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/FurryCrunchyAnacondaPupper-KmxmWP7RF6R1xPIu",
+      "language": "en",
+      "score": 4.92
+    }
+  },
+  "LightAdorableCocoaOptimizePrime-wAuYmFL4cJ1OY4-A": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Windranger",
+    "hero_source": "hud",
+    "what_happens": "AdmiralBulldog стоїть на міді за Windranger та розмінюється ударами з ворожою Queen of Pain під час звичайного лайнінгу.",
+    "reason": "У відео немає жодного яскравого моменту, вбивства, фейлу чи емоційної реакції — звичайний фарм кріпів на лайні.",
+    "best_start": 10.0,
+    "best_end": 25.0,
+    "peak_time": 14.0,
+    "hook": "Будні на міді в Дота 2",
+    "seo_line": "AdmiralBulldog Windranger звичайний лайнінг у міді Dota 2",
+    "caption": "Звичайний розмін ударами та фарм кріпів на міді. А як проходить ваш лайнінг?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#admiralbulldog"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Лови стрілу! Я йду, вже рухаюсь, біжу як вітер, я далеко попереду, я під атакою!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.56,
+        "end": 25.18,
+        "text": "have an arrow I go already moving I run like the wind I'm way ahead",
+        "words": [
+          {
+            "start": 4.56,
+            "end": 5.02,
+            "word": "have"
+          },
+          {
+            "start": 5.02,
+            "end": 5.16,
+            "word": "an"
+          },
+          {
+            "start": 5.16,
+            "end": 5.42,
+            "word": "arrow"
+          },
+          {
+            "start": 5.42,
+            "end": 6.4,
+            "word": "I"
+          },
+          {
+            "start": 9.86,
+            "end": 10.12,
+            "word": "go"
+          },
+          {
+            "start": 10.12,
+            "end": 11.12,
+            "word": "already"
+          },
+          {
+            "start": 19.5,
+            "end": 19.92,
+            "word": "moving"
+          },
+          {
+            "start": 19.92,
+            "end": 21.76,
+            "word": "I"
+          },
+          {
+            "start": 21.76,
+            "end": 22.0,
+            "word": "run"
+          },
+          {
+            "start": 22.0,
+            "end": 22.22,
+            "word": "like"
+          },
+          {
+            "start": 22.22,
+            "end": 22.36,
+            "word": "the"
+          },
+          {
+            "start": 22.36,
+            "end": 22.66,
+            "word": "wind"
+          },
+          {
+            "start": 22.66,
+            "end": 24.68,
+            "word": "I'm"
+          },
+          {
+            "start": 24.68,
+            "end": 24.84,
+            "word": "way"
+          },
+          {
+            "start": 24.84,
+            "end": 25.18,
+            "word": "ahead"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "LightAdorableCocoaOptimizePrime-wAuYmFL4cJ1OY4-A",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "🔴VODS ON KICK 🔴24/7 STREAM 👉 @admiralbulldog247 🔴PRIME 🔴YOUNG 🔴SHREDDED 🔴LUSCIOUS HAIR 🔴",
+      "views": 5,
+      "duration": 30,
+      "created_at": "2026-12-20T10:44:39Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/LightAdorableCocoaOptimizePrime-wAuYmFL4cJ1OY4-A",
+      "language": "en",
+      "score": 1.77
+    }
   }
 }
