@@ -8342,7 +8342,8 @@
      1915
     ]
    ],
-   "ratio": 0.25
+   "ratio": 0.25,
+   "fails": 1
   },
   "THx3Jry2GwI": {
    "channel": "Gorgc (official)",
@@ -16110,6 +16111,158 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "Ooa8Otfp5a4": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=Ooa8Otfp5a4",
+   "channel": "Pirate (dota shorts)",
+   "title": "Tata Sven is here, baby 💀 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-18T09:48:41+00:00",
+   "views": 38304,
+   "ratio": 6.05,
+   "analysed_at": "2026-12-20T00:06:28+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 13,
+   "content_type": "outplay",
+   "first_2s_visual": "9:16 gameplay crop of Sven running into the river and blinking directly into a clumped enemy team with God's Strength active.",
+   "first_2s_audio": "Aggressive phonk/bass beat alongside Sven's battle cry and weapon swings.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Sven runs into the river towards enemies."
+    },
+    {
+     "t": 1,
+     "what": "Sven activates God's Strength and casts Storm Hammer into four clumped enemies."
+    },
+    {
+     "t": 3,
+     "what": "Sven cleaves through the stunned enemies; massive burst damage visible."
+    },
+    {
+     "t": 5,
+     "what": "Double kill and triple kill notifications pop up simultaneously."
+    },
+    {
+     "t": 8,
+     "what": "Sven finishes off Wraith King for an Ultra Kill."
+    },
+    {
+     "t": 10,
+     "what": "Sven chases down the fleeing fifth hero (Windranger)."
+    },
+    {
+     "t": 11,
+     "what": "Final hit lands, giant red text 'RAMPAGE!!!' flashes on screen with announcer scream."
+    },
+    {
+     "t": 12,
+     "what": "Sven walks away as announcer proclaims Rampage."
+    }
+   ],
+   "payoff_at_s": 11,
+   "ending": "cut right after the Rampage is secured and announcer call finishes",
+   "loops": false,
+   "layout": "Vertical 9:16 crop centered on hero action, top scoreboard pinned at top, Sven HUD/inventory pinned at bottom, channel watermark above HUD.",
+   "editing": "Repositioned UI elements (top bar and hero HUD), continuous cut with camera panning, animated 3D red text 'RAMPAGE!!!' overlaid at the payoff.",
+   "subtitles": "none",
+   "sound": "Trending phonk soundtrack synced with Sven's loud cleave sound effects and Dota killstreak announcer.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity / hype line referencing Sven's devastating team wipe potential.",
+   "why": "Zero wasted seconds: the video drops the viewer immediately into a 5-man initiation at second 1. Sven cleave teamwipes provide universal, highly satisfying visual feedback (exploding HP bars) synced with aggressive phonk music. The rapid progression from triple kill at 0:05 to Ultra at 0:08 and Rampage at 0:11 holds viewer retention through the entire 13-second runtime, boosting completion rate.",
+   "copy_for_us": "When featuring multi-kills or Rampages from streamers, cut straight to the initiation (under 1 second before the jump) and keep the total duration under 15 seconds to maximize completion rate.",
+   "replicable": 4,
+   "heroes": [
+    "Sven",
+    "Wraith King",
+    "Tidehunter",
+    "Lich",
+    "Windranger"
+   ],
+   "language": "en",
+   "who": "Godly"
+  },
+  "LXjhGQJKZec": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=LXjhGQJKZec",
+   "channel": "Rampage Clip TV",
+   "title": "Lion SAVAGE Support Gone Carry #dota2 #дота2",
+   "published": "2026-12-18T21:00:29+00:00",
+   "views": 20020,
+   "ratio": 4.32,
+   "analysed_at": "2026-12-20T00:08:22+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 35.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Spectator view of Lion blinking and engaging an enemy team near Dire jungle/river with bottom HUD showing 24 Finger of Death stacks.",
+   "first_2s_audio": "In-game combat sound effects: spell impacts, stun sounds, and hero grunts.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Lion initiates with Earth Spike and Mana Drain in the river area."
+    },
+    {
+     "t": 5.0,
+     "what": "Lion casts Finger of Death to burst down the first enemy, earning a Killing Spree."
+    },
+    {
+     "t": 8.0,
+     "what": "Lion finishes the second target for a Double Kill (stacks reach 29)."
+    },
+    {
+     "t": 10.0,
+     "what": "Chat popup shows 'WTF IS WRONG WU' as Lion rotates down the river looking for more enemies."
+    },
+    {
+     "t": 14.0,
+     "what": "Lion catches multiple enemy heroes near the river ramp and pops BKB."
+    },
+    {
+     "t": 18.0,
+     "what": "AoE Earth Spike and massive Finger of Death secure Triple Kill and immediately an Ultra Kill."
+    },
+    {
+     "t": 24.0,
+     "what": "Lion chases the final escaping hero through the Radiant jungle."
+    },
+    {
+     "t": 29.0,
+     "what": "Lion blinks in, lands Earth Spike and multi-target Mana Drain."
+    },
+    {
+     "t": 32.0,
+     "what": "Lion casts Finger of Death on the last survivor to complete the Rampage."
+    },
+    {
+     "t": 35.0,
+     "what": "Video cuts right as the Rampage voice line echoes."
+    }
+   ],
+   "payoff_at_s": 32.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical layout featuring channel logo at the top, cropped gameplay in center, and hero status HUD pinned at the bottom",
+   "editing": "Clean replay clip tracking the hero with static custom overlays (top logo and bottom pinned hero inventory/skills); no artificial zooms or cuts",
+   "subtitles": "none",
+   "sound": "Default Dota 2 gameplay sound effects and kill streak announcer lines",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Curiosity and archetype subversion by highlighting a classic support hero turning into a savage hard carry",
+   "why": "It fulfills a universally beloved Dota 2 power fantasy: a hard support hero (Lion) stacking Finger of Death infinitely (24 to 30+ stacks) and solo wiping an entire enemy team. The action starts immediately at second 0 and steadily escalates to a Rampage at second 32 without any downtime.",
+   "copy_for_us": "Clip clips where streamers play support heroes built as late-game raid bosses (e.g. carry Lion, DPS Dazzle, Witch Doctor Rampage); place the hero's item inventory and kill stack counter clearly visible at the bottom.",
+   "replicable": 4,
+   "heroes": [
+    "Lion",
+    "Pangolier",
+    "Winter Wyvern",
+    "Silencer",
+    "Void Spirit"
+   ],
+   "language": "en",
+   "who": "Camarada Eluterio"
   }
  },
  "synth_at": "2026-12-19T14:33:40+00:00",
