@@ -2677,5 +2677,40 @@
         "due": "2026-12-20T15:00:00.000Z"
       }
     }
+  },
+  "guide-phantom-assassin-742a": {
+    "meta": {
+      "clip_id": "guide-phantom-assassin-742a",
+      "streamer": "Гайд",
+      "kind": "manual",
+      "video": "out/phantom_assassin_guide.mp4",
+      "hook": "Phantom Assassin гайд Dota 2 патч 7.42a: таланти, збірки, предмети",
+      "caption": "Фарм чи темп — яку збірку на Фантомку береш ти?",
+      "seo_line": "Phantom Assassin гайд Dota 2 патч 7.42a: таланти, збірки, предмети",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#phantomassassin",
+        "#гайддота2"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-20T15:05:18.463154+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b27eeb4f0a463519ab41dea",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-20T15:05:24.123Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b27eeb6deb03705f455d14d",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-20T15:05:26.962Z"
+      }
+    }
   }
 }
