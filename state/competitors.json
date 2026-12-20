@@ -16413,6 +16413,144 @@
    ],
    "language": "en",
    "who": "unknown"
+  },
+  "L3xRYyHMlCM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=L3xRYyHMlCM",
+   "channel": "Pirate (dota shorts)",
+   "title": "Lowkey hate how good Kez as carry is 🐔 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-14T14:54:07+00:00",
+   "views": 1750,
+   "ratio": 0.28,
+   "analysed_at": "2026-12-20T01:04:20+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 30.0,
+   "content_type": "pro match replay / teamfight highlight",
+   "first_2s_visual": "Spectator view of a river clash near Dire secret shop featuring Pangolier, Tofu, and Saksa with health bars and spell indicators visible.",
+   "first_2s_audio": "In-game Dota 2 combat sound effects, Pangolier rolling audio, and spell impacts without voiceover or commentary.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Chaotic teamfight initiates near Dire jungle ramp; spectator camera focuses on Saksa and Pangolier."
+    },
+    {
+     "t": 3.0,
+     "what": "Sand King burrows in and stuns multiple heroes as spells fly everywhere."
+    },
+    {
+     "t": 7.0,
+     "what": "miCKe on Kez secures the first kill; kill streak announcement appears on screen."
+    },
+    {
+     "t": 9.0,
+     "what": "Double kill announcement for miCKe as Liquid crushes the fight."
+    },
+    {
+     "t": 14.0,
+     "what": "Liquid chases fleeing enemy heroes (watson) past the Dire T2 tower area."
+    },
+    {
+     "t": 22.0,
+     "what": "miCKe cancels enemy TP and claims a Triple Kill."
+    },
+    {
+     "t": 26.0,
+     "what": "Ammar and CHIRA_JUNIOR call 'GG' in all-chat as the final enemy heroes fall."
+    },
+    {
+     "t": 28.0,
+     "what": "Announcer shouts Ultra Kill for miCKe; clip ends right after."
+    }
+   ],
+   "payoff_at_s": 28.0,
+   "ending": "Cuts abruptly right as the ultra kill banner appears and 'GG' appears in chat.",
+   "loops": false,
+   "layout": "9:16 vertical crop of full 16:9 spectator replay, displaying the top hero bar and bottom selected unit HUD with watermark /DOTA_PIRATE.",
+   "editing": "Raw spectator replay footage cropped to vertical with automated camera pans; no zoom-ins, meme edits, or custom sound effects.",
+   "subtitles": "none",
+   "sound": "Default Dota 2 in-game sound effects and standard announcer lines; no streamer voice or added music.",
+   "emotion": "Mild awe / indifference due to one-sided stomp.",
+   "context_needed": true,
+   "title_analysis": "Opinion statement ('Lowkey hate how good Kez as carry is') intended to spark discussion about hero balance, but disconnected from the visual presentation.",
+   "why": "The video flopped because it lacks any immediate hook: no text, no commentary, and no clear protagonist in the first 2 seconds. The 9:16 crop makes a wide teamfight completely disorienting, and the spectator HUD constantly switches between different heroes (Pangolier, Witch Doctor, Sand King, Kez, Lycan). Furthermore, Liquid is already ahead by 26k net worth at minute 26, so the fight lacks any tension or unexpected twist, feeling like standard tournament filler rather than an engaging short.",
+   "copy_for_us": "Never post raw vertical crops of full 5v5 teamfights without locked player perspective or zooms; vertical viewers cannot track 10 heroes across the screen without clear guidance.",
+   "replicable": 1,
+   "heroes": [
+    "Pangolier",
+    "Witch Doctor",
+    "Sand King",
+    "Kez",
+    "Lycan",
+    "Winter Wyvern"
+   ],
+   "language": "en",
+   "who": "Liquid.miCKe, Ammar The F, Saksa, watson"
+  },
+  "ng_dyT1wcOY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=ng_dyT1wcOY",
+   "channel": "Pirate (dota shorts)",
+   "title": "WHOS MAKES HEAL STACK FLAT????? 😂 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-18T09:48:57+00:00",
+   "views": 27605,
+   "ratio": 4.36,
+   "analysed_at": "2026-12-20T01:05:05+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 34.0,
+   "content_type": "meme edit",
+   "first_2s_visual": "inventory screen displaying Silencer holding multiple items",
+   "first_2s_audio": "upbeat meme song intro starting with a rhythmic beat",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "inventory screen showing Silencer with multiple items"
+    },
+    {
+     "t": 4.0,
+     "what": "gameplay starts with Pugna dropping wards and casting spells"
+    },
+    {
+     "t": 11.0,
+     "what": "team fight erupts with multiple heroes casting global abilities"
+    },
+    {
+     "t": 16.0,
+     "what": "double kill notification appears on screen"
+    },
+    {
+     "t": 20.0,
+     "what": "second teamfight begins near the jungle path"
+    },
+    {
+     "t": 27.0,
+     "what": "heroes chasing down remaining enemies"
+    },
+    {
+     "t": 31.0,
+     "what": "final double kill secures the chaotic end"
+    }
+   ],
+   "payoff_at_s": 15.5,
+   "ending": "cut right after the chaotic double kill and spell effects",
+   "loops": false,
+   "layout": "9:16 vertical crop with standard minimap and ability bar visible",
+   "editing": "fast-paced cuts, chaotic teamfight zooms, custom inventory screen intro, upbeat meme music overlay",
+   "subtitles": "no captions",
+   "sound": "upbeat meme soundtrack combined with loud in-game Dota 2 casting and kill sound effects",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "curiosity and irony question about game mechanics",
+   "why": "the video performs well because of the funny inventory intro followed by high-energy team fight chaos, keeping viewers entertained until the final payoff without needing deep game knowledge",
+   "copy_for_us": "include a funny item inventory preview at the start of every short to hook viewers immediately before diving into teamfight action",
+   "replicable": 4,
+   "heroes": [
+    "Silencer",
+    "Pugna"
+   ],
+   "language": "english",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-19T14:33:40+00:00",
