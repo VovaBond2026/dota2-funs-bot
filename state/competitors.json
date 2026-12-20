@@ -12537,7 +12537,8 @@
      27605
     ]
    ],
-   "ratio": 4.36
+   "ratio": 4.36,
+   "fails": 1
   },
   "Ooa8Otfp5a4": {
    "channel": "Pirate (dota shorts)",
@@ -16263,6 +16264,155 @@
    ],
    "language": "en",
    "who": "Camarada Eluterio"
+  },
+  "KuHvnNOdcRQ": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=KuHvnNOdcRQ",
+   "channel": "Mr. ABC Dota 2",
+   "title": "3 Bex Mistakes Costing You Free MMR (Dota 2) #dota2 #bexandbogg #dota2guide #dota2tips #dota2shorts",
+   "published": "2026-12-15T15:30:23+00:00",
+   "views": 1915,
+   "ratio": 0.25,
+   "analysed_at": "2026-12-20T00:31:21+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 47.95,
+   "content_type": "tutorial",
+   "first_2s_visual": "Bex hero portrait with Bogg monster, skill icons, and title bar 'Dota 2 Coaching - Bex & Bogg'",
+   "first_2s_audio": "Bex is taking over Dota pubs right now and almost everyone is still playing this hero wrong",
+   "hook_text": "STOP DOING THESE BEX MISTAKES",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Intro graphic with Bex character and subtitle text highlighting meta dominance"
+    },
+    {
+     "t": 3.2,
+     "what": "Showcase of recent ranked match loss history with Bex"
+    },
+    {
+     "t": 7.9,
+     "what": "Transition from loss history to win streak graphic with MMR gain"
+    },
+    {
+     "t": 11.0,
+     "what": "Mistake #1 explanation: Eldritch Grasp with no setup diagram"
+    },
+    {
+     "t": 21.0,
+     "what": "Alternative anchor strategies involving allies and towers"
+    },
+    {
+     "t": 34.0,
+     "what": "Mistake #2 explanation: Channeling Shriek raw diagram"
+    },
+    {
+     "t": 56.0,
+     "what": "Mistake #3 explanation: Empty mana ultimate and mana cost breakdown"
+    },
+    {
+     "t": 120.0,
+     "what": "Recap of 3 fixed habits and outro call-to-action comment prompt"
+    }
+   ],
+   "payoff_at_s": 8.0,
+   "ending": "fades out with comment prompt question about favorite Bex combo",
+   "loops": false,
+   "layout": "9:16 vertical crop with animated UI diagrams, icons, and text boxes",
+   "editing": "high-paced kinetic typography, step-by-step UI overlays, icon animations, crisp sound effects, voiceover narration",
+   "subtitles": "bold centered word-by-word captions with color highlights on keywords",
+   "sound": "energetic AI voiceover narration, smooth electronic background beat, clean UI sound effects",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "numbered list curiosity hook promising MMR gains by fixing specific mistakes",
+   "why": "This tutorial video flopped because it relies heavily on instructional graphics and meta explanations rather than high-energy streamer reactions, drama, or funny fails. Dota 2 shorts on meme or streamer channels perform better with raw human emotion and instant entertainment value rather than structured guide content.",
+   "copy_for_us": "avoid tutorial style breakdowns and stick to high-energy Twitch streamer clips with natural reactions and funny moments",
+   "replicable": 2,
+   "heroes": [
+    "Bex"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "_mtn6EOLDv0": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=_mtn6EOLDv0",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg Epic Comeback RAMPAGE #dota2 #дота2",
+   "published": "2026-12-16T06:31:22+00:00",
+   "views": 17880,
+   "ratio": 3.85,
+   "analysed_at": "2026-12-20T00:34:55+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 37.6,
+   "content_type": "outplay",
+   "first_2s_visual": "Radiant base defense near the Tier 4 towers / Ancient during an intense chaotic late-game fight (score 80 to 74), showing Windranger positioned behind teammates.",
+   "first_2s_audio": "Loud teamfight spell sounds, explosions, and the in-game announcer warning: 'Radiant's Ancient is under attack!'",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Late-game base defense in Radiant base; Windranger begins firing into the clumped Dire push."
+    },
+    {
+     "t": 2.0,
+     "what": "Windranger channels Powershot into the crowd as the Ancient is taking damage."
+    },
+    {
+     "t": 6.0,
+     "what": "Windranger activates Focus Fire and Satanic/BKB, melting enemy heroes one by one."
+    },
+    {
+     "t": 10.0,
+     "what": "Announcer calls 'got a double kill!' as two Dire heroes fall."
+    },
+    {
+     "t": 13.0,
+     "what": "Windranger secures the third kill: 'TRIPLE KILL!' announcement appears on screen."
+    },
+    {
+     "t": 17.0,
+     "what": "Enemy buys back; massive giant enemy (Tidehunter) pushes forward into the base."
+    },
+    {
+     "t": 22.0,
+     "what": "Windranger repositions, dodging spells and sustaining through lifesteal while focusing the gigantic frontline."
+    },
+    {
+     "t": 28.0,
+     "what": "Tidehunter drops: announcer shouts 'ULTRA KILL!' with kill streak fanfare."
+    },
+    {
+     "t": 32.0,
+     "what": "Windranger chases down the final surviving enemy hero."
+    },
+    {
+     "t": 34.0,
+     "what": "Final shot lands: 'RAMPAGE!' announcement rings out across the screen."
+    },
+    {
+     "t": 37.0,
+     "what": "Clip ends cleanly right after the Rampage voice line finishes."
+    }
+   ],
+   "payoff_at_s": 34.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "Vertical 9:16 frame with channel logo banner at the top, center-cropped 16:9 gameplay, and hero ability/item HUD anchored at the bottom.",
+   "editing": "Clean replay capture without cuts; customized vertical framing keeping both the hero action and the bottom ability bar visible; natural game audio.",
+   "subtitles": "none",
+   "sound": "Default Dota 2 game audio with crisp ability sound effects, hero lines, and high-volume default announcer kill callouts.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Highlights the player name, promises a dramatic scenario ('Epic Comeback RAMPAGE'), and includes general search tags (#dota2).",
+   "why": "High retention driven by clear, escalating stakes: the Ancient is under attack at 80+ kills late game, and viewers stay engaged through each successive kill announcement (Double -> Triple -> Ultra -> Rampage). The continuous progression of kill announcements at 10s, 13s, 28s, and 34s prevents drop-off.",
+   "copy_for_us": "When editing base defense clips, place a prominent high-contrast hook text stating the base HP or situation (e.g., '1 Hit From Losing') to immediately amplify the comeback tension before the rampage chain starts.",
+   "replicable": 4,
+   "heroes": [
+    "Windranger",
+    "Tidehunter"
+   ],
+   "language": "en",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-19T14:33:40+00:00",
