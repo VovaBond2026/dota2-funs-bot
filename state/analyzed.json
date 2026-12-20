@@ -52614,5 +52614,480 @@
       "score": 29.9,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-5901.mp4"
     }
+  },
+  "vod2963938419-7069": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на Queen of Pain потрапляє під комбінацію суперників біля бази та гине під час масового замісу.",
+    "reason": "Звичайна командна бійка із загибеллю стрімера, відсутній яскравий сольний аутплей чи хайповий фейл.",
+    "best_start": 31.0,
+    "best_end": 46.0,
+    "peak_time": 41.0,
+    "hook": "Денді потрапив у заміс століття",
+    "seo_line": "Dendi Queen of Pain хаотичний файт та смерть | Dota 2",
+    "caption": "Коли заміс пішов абсолютно не за планом. Часто потрапляєте в такий хаос у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Гей! Воу, гей йо, воу, воу, гей йо, воу, воу!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 40.12,
+        "end": 44.54,
+        "text": "Hey whoa, hey yo, whoa, whoa, hey yo, whoa, whoa!",
+        "words": [
+          {
+            "start": 40.12,
+            "end": 40.7,
+            "word": "Hey"
+          },
+          {
+            "start": 40.7,
+            "end": 41.28,
+            "word": "whoa,"
+          },
+          {
+            "start": 41.64,
+            "end": 41.88,
+            "word": "hey"
+          },
+          {
+            "start": 41.88,
+            "end": 42.16,
+            "word": "yo,"
+          },
+          {
+            "start": 42.28,
+            "end": 42.42,
+            "word": "whoa,"
+          },
+          {
+            "start": 42.42,
+            "end": 42.72,
+            "word": "whoa,"
+          },
+          {
+            "start": 43.04,
+            "end": 43.6,
+            "word": "hey"
+          },
+          {
+            "start": 43.6,
+            "end": 43.98,
+            "word": "yo,"
+          },
+          {
+            "start": 44.1,
+            "end": 44.28,
+            "word": "whoa,"
+          },
+          {
+            "start": 44.32,
+            "end": 44.54,
+            "word": "whoa!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-7069",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=1h57m49s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-7069.mp4"
+    }
+  },
+  "vod2963938419-7406": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на Queen of Pain раптово помирає під час файту на базі та емоційно реагує.",
+    "reason": "Момент містить раптову смерть про-гравця та його кумедну реакцію на ворога, але файт не надто видовищний.",
+    "best_start": 26.0,
+    "best_end": 47.0,
+    "peak_time": 38.5,
+    "hook": "Денді в шоці від раптової смерті",
+    "seo_line": "Dendi Queen of Pain раптове вбивство та реакція | Dota 2",
+    "caption": "Денді спокійно дефав трон, поки вороги не вискочили просто нізвідки. Часто у вас бувають такі раптові вліти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чувак, нізвідки просто! Звідки ти взагалі узявся, Семсер! Розслабся, малий."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 37.39,
+        "end": 45.45,
+        "text": "out of nowhere man where are you even coming from you seem Sam sir relax",
+        "words": [
+          {
+            "start": 37.39,
+            "end": 38.27,
+            "word": "out"
+          },
+          {
+            "start": 38.27,
+            "end": 38.77,
+            "word": "of"
+          },
+          {
+            "start": 38.77,
+            "end": 39.21,
+            "word": "nowhere"
+          },
+          {
+            "start": 39.21,
+            "end": 39.59,
+            "word": "man"
+          },
+          {
+            "start": 39.59,
+            "end": 39.87,
+            "word": "where"
+          },
+          {
+            "start": 39.87,
+            "end": 39.99,
+            "word": "are"
+          },
+          {
+            "start": 39.99,
+            "end": 40.09,
+            "word": "you"
+          },
+          {
+            "start": 40.09,
+            "end": 40.41,
+            "word": "even"
+          },
+          {
+            "start": 40.41,
+            "end": 40.85,
+            "word": "coming"
+          },
+          {
+            "start": 40.85,
+            "end": 41.21,
+            "word": "from"
+          },
+          {
+            "start": 41.21,
+            "end": 41.43,
+            "word": "you"
+          },
+          {
+            "start": 41.43,
+            "end": 41.89,
+            "word": "seem"
+          },
+          {
+            "start": 41.89,
+            "end": 42.49,
+            "word": "Sam"
+          },
+          {
+            "start": 42.49,
+            "end": 42.99,
+            "word": "sir"
+          },
+          {
+            "start": 42.99,
+            "end": 45.45,
+            "word": "relax"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-7406",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=2h3m26s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-7406.mp4"
+    }
+  },
+  "SnappyOddAntelopeHumbleLife-ho7b075mJk8N40rj": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Денді грає на Kunkka, коментує гру та з огидою реагує на повідомлення в чаті.",
+    "reason": "У кліпі відсутні соковиті моменти, кіли чи ігровий конфлікт, лише звичайна ходьба по карті та розмови.",
+    "best_start": 43.0,
+    "best_end": 57.0,
+    "peak_time": 46.5,
+    "hook": "Денді не витримав побаченого",
+    "seo_line": "Dendi Kunkka кумедна реакція стрімера | Dota 2",
+    "caption": "Денді схопився за голову прямо під час гри. Що його так шокувало?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Від нього тхне так, ніби він з'їв своє..."
+      },
+      {
+        "i": 1,
+        "text": "Схоже, він реально це зробив"
+      },
+      {
+        "i": 2,
+        "text": "Можна було зайти з обох боків"
+      },
+      {
+        "i": 3,
+        "text": "У Свена немає BKB та Dagger, тому якщо я..."
+      },
+      {
+        "i": 4,
+        "text": "Я ще не готовий"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.36,
+        "end": 4.54,
+        "text": "He smells like he ate his poop. I have a",
+        "words": [
+          {
+            "start": 1.36,
+            "end": 1.82,
+            "word": "He"
+          },
+          {
+            "start": 1.82,
+            "end": 2.02,
+            "word": "smells"
+          },
+          {
+            "start": 2.02,
+            "end": 2.3,
+            "word": "like"
+          },
+          {
+            "start": 2.3,
+            "end": 2.46,
+            "word": "he"
+          },
+          {
+            "start": 2.46,
+            "end": 2.68,
+            "word": "ate"
+          },
+          {
+            "start": 2.68,
+            "end": 2.88,
+            "word": "his"
+          },
+          {
+            "start": 2.88,
+            "end": 3.16,
+            "word": "poop."
+          },
+          {
+            "start": 3.64,
+            "end": 3.86,
+            "word": "I"
+          },
+          {
+            "start": 3.86,
+            "end": 4.1,
+            "word": "have"
+          },
+          {
+            "start": 4.1,
+            "end": 4.54,
+            "word": "a"
+          }
+        ]
+      },
+      {
+        "start": 7.12,
+        "end": 8.56,
+        "text": "Feeling he actually did",
+        "words": [
+          {
+            "start": 7.12,
+            "end": 7.68,
+            "word": "Feeling"
+          },
+          {
+            "start": 7.68,
+            "end": 7.96,
+            "word": "he"
+          },
+          {
+            "start": 7.96,
+            "end": 8.22,
+            "word": "actually"
+          },
+          {
+            "start": 8.22,
+            "end": 8.56,
+            "word": "did"
+          }
+        ]
+      },
+      {
+        "start": 26.33,
+        "end": 31.4,
+        "text": "You could rush both sides",
+        "words": [
+          {
+            "start": 26.33,
+            "end": 26.89,
+            "word": "You"
+          },
+          {
+            "start": 29.48,
+            "end": 30.04,
+            "word": "could"
+          },
+          {
+            "start": 30.04,
+            "end": 30.3,
+            "word": "rush"
+          },
+          {
+            "start": 30.3,
+            "end": 30.52,
+            "word": "both"
+          },
+          {
+            "start": 30.52,
+            "end": 31.4,
+            "word": "sides"
+          }
+        ]
+      },
+      {
+        "start": 34.78,
+        "end": 38.14,
+        "text": "So no BKB no dagger because if I",
+        "words": [
+          {
+            "start": 34.78,
+            "end": 35.34,
+            "word": "So"
+          },
+          {
+            "start": 35.34,
+            "end": 35.6,
+            "word": "no"
+          },
+          {
+            "start": 35.6,
+            "end": 36.04,
+            "word": "BKB"
+          },
+          {
+            "start": 36.04,
+            "end": 36.24,
+            "word": "no"
+          },
+          {
+            "start": 36.24,
+            "end": 36.56,
+            "word": "dagger"
+          },
+          {
+            "start": 36.56,
+            "end": 37.82,
+            "word": "because"
+          },
+          {
+            "start": 37.82,
+            "end": 38.02,
+            "word": "if"
+          },
+          {
+            "start": 38.02,
+            "end": 38.14,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 38.14,
+        "end": 43.1,
+        "text": "I am not ready",
+        "words": [
+          {
+            "start": 38.14,
+            "end": 38.8,
+            "word": "I"
+          },
+          {
+            "start": 41.62,
+            "end": 42.08,
+            "word": "am"
+          },
+          {
+            "start": 42.08,
+            "end": 42.44,
+            "word": "not"
+          },
+          {
+            "start": 42.44,
+            "end": 43.1,
+            "word": "ready"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SnappyOddAntelopeHumbleLife-ho7b075mJk8N40rj",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "ALF POOPING PREDICTED",
+      "views": 199,
+      "duration": 56.8,
+      "created_at": "2026-12-20T13:32:41Z",
+      "url": "https://www.twitch.tv/dendi/clip/SnappyOddAntelopeHumbleLife-ho7b075mJk8N40rj",
+      "language": "en",
+      "score": 127.19
+    }
   }
 }
