@@ -2532,15 +2532,17 @@
         "via": "zernio",
         "post_id": "6b27051f20b925d4e417e7df",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-20T08:00:00.000Z"
+        "status": "sending",
+        "due": "2026-12-20T08:00:00.000Z",
+        "metrics_at": "2026-12-20T08:01:29.022378+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b27052192fa79cb0875866d",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-20T08:00:00.000Z"
+        "status": "sending",
+        "due": "2026-12-20T08:00:00.000Z",
+        "metrics_at": "2026-12-20T08:01:29.022378+00:00"
       }
     }
   }
