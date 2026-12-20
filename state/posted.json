@@ -2667,14 +2667,63 @@
         "post_id": "6b27e17a015a216e51cd20a1",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-20T15:00:00.000Z"
+        "due": "2026-12-20T15:00:00.000Z",
+        "metrics_at": "2026-12-20T15:01:30.878340+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b27e17c1e9e91a216ada39f",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-20T15:00:00.000Z"
+        "due": "2026-12-20T15:00:00.000Z",
+        "metrics_at": "2026-12-20T15:01:30.878340+00:00"
+      }
+    }
+  },
+  "vod2963938419-10264": {
+    "meta": {
+      "clip_id": "vod2963938419-10264",
+      "clip_url": "https://www.twitch.tv/videos/2963938419?t=2h51m4s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2963938419-10264.mp4",
+      "hook": "Денді не повірив своїм очам",
+      "caption": "Коли ворожий герой виживає на 1 ХП після ультимейту! Часто потрапляєте у такі ситуації?",
+      "seo_line": "Dendi Queen of Pain ворог вижив на 1 ХП Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Queen of Pain",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді на Queen of Pain віддає ультимейт, але ворог виживає на соплях, від чого стрімер епічно емоціонує.",
+      "reason": "Гучний та щирий вигук Денді 'Are you kidding me?' створює чудий аудіо-спайк та ідеально передає біль кожного гравця в Доту.",
+      "window": [
+        30.5,
+        44.5
+      ],
+      "length_s": 16.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-20T15:08:55.154730+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b27ef8a8e3d27f4f040a986",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-20T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b27ef8e533b98ea5b2bccd4",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-20T18:00:00.000Z"
       }
     }
   },

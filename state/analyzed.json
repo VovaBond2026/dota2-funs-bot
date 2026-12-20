@@ -53089,5 +53089,138 @@
       "language": "en",
       "score": 127.19
     }
+  },
+  "vod2963938419-10264": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на Queen of Pain віддає ультимейт, але ворог виживає на соплях, від чого стрімер епічно емоціонує.",
+    "reason": "Гучний та щирий вигук Денді 'Are you kidding me?' створює чудий аудіо-спайк та ідеально передає біль кожного гравця в Доту.",
+    "best_start": 31.0,
+    "best_end": 44.0,
+    "peak_time": 38.5,
+    "hook": "Денді не повірив своїм очам",
+    "seo_line": "Dendi Queen of Pain ворог вижив на 1 ХП Dota 2",
+    "caption": "Коли ворожий герой виживає на 1 ХП після ультимейту! Часто потрапляєте у такі ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Не використав це"
+      },
+      {
+        "i": 1,
+        "text": "Та ти знущаєшся з мене?!"
+      },
+      {
+        "i": 2,
+        "text": "Окей, розслабте ті дверні замки"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 9.78,
+        "end": 11.12,
+        "text": "Didn't use it",
+        "words": [
+          {
+            "start": 9.78,
+            "end": 10.36,
+            "word": "Didn't"
+          },
+          {
+            "start": 10.36,
+            "end": 10.54,
+            "word": "use"
+          },
+          {
+            "start": 10.54,
+            "end": 11.12,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 34.42,
+        "end": 40.36,
+        "text": "Are you kidding me?",
+        "words": [
+          {
+            "start": 34.42,
+            "end": 35.34,
+            "word": "Are"
+          },
+          {
+            "start": 38.32,
+            "end": 39.24,
+            "word": "you"
+          },
+          {
+            "start": 39.24,
+            "end": 39.9,
+            "word": "kidding"
+          },
+          {
+            "start": 39.9,
+            "end": 40.36,
+            "word": "me?"
+          }
+        ]
+      },
+      {
+        "start": 47.63,
+        "end": 49.47,
+        "text": "Okay, relax them door locks",
+        "words": [
+          {
+            "start": 47.63,
+            "end": 48.23,
+            "word": "Okay,"
+          },
+          {
+            "start": 48.29,
+            "end": 48.53,
+            "word": "relax"
+          },
+          {
+            "start": 48.53,
+            "end": 48.81,
+            "word": "them"
+          },
+          {
+            "start": 48.81,
+            "end": 49.13,
+            "word": "door"
+          },
+          {
+            "start": 49.13,
+            "end": 49.47,
+            "word": "locks"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-10264",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=2h51m4s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-10264.mp4"
+    }
   }
 }
