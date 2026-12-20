@@ -49401,5 +49401,835 @@
       "language": "en",
       "score": 1.77
     }
+  },
+  "vod2963938419-813": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на стадії драфту намагається зрозуміти, кого мав на увазі тіммейт під скороченням ES.",
+    "reason": "Весь кліп проходить на екрані драфту та завантаження, без реального геймплею, екшену чи вибухових емоцій.",
+    "best_start": 6.0,
+    "best_end": 25.0,
+    "peak_time": 12.0,
+    "hook": "Денді розгадує думки тіммейтів",
+    "seo_line": "Dendi Queen of Pain розгадує скорочення ES | Dota 2",
+    "caption": "Коли тіммейт просить взяти ES, а варіантів забагато. Який ES ваш улюблений?",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#dendi",
+      "#queenofpain"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Візьми ES. Знаєш, скільки героїв ES?"
+      },
+      {
+        "i": 1,
+        "text": "Ember Spirit, Earth Spirit, Earthshaker..."
+      },
+      {
+        "i": 2,
+        "text": "Знаєш чи ні?"
+      },
+      {
+        "i": 3,
+        "text": "Гоку, знаєш чи ні? Мені читати твої думки?"
+      },
+      {
+        "i": 4,
+        "text": "Зараз спробую..."
+      },
+      {
+        "i": 5,
+        "text": "О, Earth Spirit, зрозумів, бро. Зараз візьму, чекай."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 6.0,
+        "end": 9.84,
+        "text": "Play ES, you know that ES can be amber spirit",
+        "words": [
+          {
+            "start": 6.0,
+            "end": 6.6,
+            "word": "Play"
+          },
+          {
+            "start": 6.6,
+            "end": 7.24,
+            "word": "ES,"
+          },
+          {
+            "start": 7.6,
+            "end": 7.68,
+            "word": "you"
+          },
+          {
+            "start": 7.68,
+            "end": 7.8,
+            "word": "know"
+          },
+          {
+            "start": 7.8,
+            "end": 7.98,
+            "word": "that"
+          },
+          {
+            "start": 7.98,
+            "end": 8.32,
+            "word": "ES"
+          },
+          {
+            "start": 8.32,
+            "end": 8.66,
+            "word": "can"
+          },
+          {
+            "start": 8.66,
+            "end": 8.86,
+            "word": "be"
+          },
+          {
+            "start": 8.86,
+            "end": 9.4,
+            "word": "amber"
+          },
+          {
+            "start": 9.4,
+            "end": 9.84,
+            "word": "spirit"
+          }
+        ]
+      },
+      {
+        "start": 10.44,
+        "end": 13.2,
+        "text": "Earth spirit earth shaker",
+        "words": [
+          {
+            "start": 10.44,
+            "end": 11.04,
+            "word": "Earth"
+          },
+          {
+            "start": 11.04,
+            "end": 11.6,
+            "word": "spirit"
+          },
+          {
+            "start": 11.6,
+            "end": 12.64,
+            "word": "earth"
+          },
+          {
+            "start": 12.64,
+            "end": 13.2,
+            "word": "shaker"
+          }
+        ]
+      },
+      {
+        "start": 13.72,
+        "end": 15.32,
+        "text": "Do you know or not?",
+        "words": [
+          {
+            "start": 13.72,
+            "end": 14.24,
+            "word": "Do"
+          },
+          {
+            "start": 14.24,
+            "end": 14.34,
+            "word": "you"
+          },
+          {
+            "start": 14.34,
+            "end": 14.58,
+            "word": "know"
+          },
+          {
+            "start": 14.58,
+            "end": 15.08,
+            "word": "or"
+          },
+          {
+            "start": 15.08,
+            "end": 15.32,
+            "word": "not?"
+          }
+        ]
+      },
+      {
+        "start": 17.25,
+        "end": 24.79,
+        "text": "Goku, do you know or not? Should I read your minds?",
+        "words": [
+          {
+            "start": 17.25,
+            "end": 17.85,
+            "word": "Goku,"
+          },
+          {
+            "start": 18.03,
+            "end": 18.33,
+            "word": "do"
+          },
+          {
+            "start": 18.33,
+            "end": 18.43,
+            "word": "you"
+          },
+          {
+            "start": 18.43,
+            "end": 18.59,
+            "word": "know"
+          },
+          {
+            "start": 18.59,
+            "end": 18.73,
+            "word": "or"
+          },
+          {
+            "start": 18.73,
+            "end": 18.95,
+            "word": "not?"
+          },
+          {
+            "start": 23.37,
+            "end": 23.65,
+            "word": "Should"
+          },
+          {
+            "start": 23.65,
+            "end": 23.79,
+            "word": "I"
+          },
+          {
+            "start": 23.79,
+            "end": 24.07,
+            "word": "read"
+          },
+          {
+            "start": 24.07,
+            "end": 24.29,
+            "word": "your"
+          },
+          {
+            "start": 24.29,
+            "end": 24.79,
+            "word": "minds?"
+          }
+        ]
+      },
+      {
+        "start": 26.25,
+        "end": 27.17,
+        "text": "I'll try",
+        "words": [
+          {
+            "start": 26.25,
+            "end": 26.85,
+            "word": "I'll"
+          },
+          {
+            "start": 26.85,
+            "end": 27.17,
+            "word": "try"
+          }
+        ]
+      },
+      {
+        "start": 28.27,
+        "end": 37.34,
+        "text": "Player spirit meet. Oh, it's our spirit. I see bro. Okay picking picking it right now. Wait a moment",
+        "words": [
+          {
+            "start": 28.27,
+            "end": 28.87,
+            "word": "Player"
+          },
+          {
+            "start": 28.87,
+            "end": 29.47,
+            "word": "spirit"
+          },
+          {
+            "start": 29.47,
+            "end": 29.99,
+            "word": "meet."
+          },
+          {
+            "start": 30.35,
+            "end": 30.55,
+            "word": "Oh,"
+          },
+          {
+            "start": 30.59,
+            "end": 30.87,
+            "word": "it's"
+          },
+          {
+            "start": 30.87,
+            "end": 31.01,
+            "word": "our"
+          },
+          {
+            "start": 31.01,
+            "end": 31.41,
+            "word": "spirit."
+          },
+          {
+            "start": 31.55,
+            "end": 31.71,
+            "word": "I"
+          },
+          {
+            "start": 31.71,
+            "end": 31.95,
+            "word": "see"
+          },
+          {
+            "start": 31.95,
+            "end": 32.17,
+            "word": "bro."
+          },
+          {
+            "start": 32.21,
+            "end": 32.49,
+            "word": "Okay"
+          },
+          {
+            "start": 32.49,
+            "end": 33.59,
+            "word": "picking"
+          },
+          {
+            "start": 35.44,
+            "end": 35.8,
+            "word": "picking"
+          },
+          {
+            "start": 35.8,
+            "end": 36.08,
+            "word": "it"
+          },
+          {
+            "start": 36.08,
+            "end": 36.26,
+            "word": "right"
+          },
+          {
+            "start": 36.26,
+            "end": 36.58,
+            "word": "now."
+          },
+          {
+            "start": 36.58,
+            "end": 36.92,
+            "word": "Wait"
+          },
+          {
+            "start": 36.92,
+            "end": 37.04,
+            "word": "a"
+          },
+          {
+            "start": 37.04,
+            "end": 37.34,
+            "word": "moment"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-813",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=0h13m33s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-813.mp4"
+    }
+  },
+  "vod2963938419-1514": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на Queen of Pain благає союзників збити каст ворогові, але помирає і жорстко розчаровується.",
+    "reason": "Емоційний фейл та класичний тілт Денді, але самій бійці дещо бракує видовищності.",
+    "best_start": 32.5,
+    "best_end": 46.0,
+    "peak_time": 37.5,
+    "hook": "Денді благав команду про допомогу",
+    "seo_line": "Dendi Queen of Pain помирає у файті Dota 2",
+    "caption": "Денді до останнього вірив у допомогу тиммейтів, але каст так і не збили. А як часто ваші союзники ігнорують прохання під час замісу?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чекаємо активу. Думаю, це того варте."
+      },
+      {
+        "i": 1,
+        "text": "Чи можна вижити з цим? Мабуть, ні."
+      },
+      {
+        "i": 2,
+        "text": "Будь ласка, збийте йому каст, поки він не кастанув!"
+      },
+      {
+        "i": 3,
+        "text": "Ехх, ось вам і руна знизу..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 3.24,
+        "end": 7.0,
+        "text": "Wait for active. I think this is worth it.",
+        "words": [
+          {
+            "start": 3.24,
+            "end": 4.0,
+            "word": "Wait"
+          },
+          {
+            "start": 4.0,
+            "end": 4.14,
+            "word": "for"
+          },
+          {
+            "start": 4.14,
+            "end": 4.32,
+            "word": "active."
+          },
+          {
+            "start": 5.04,
+            "end": 5.38,
+            "word": "I"
+          },
+          {
+            "start": 5.38,
+            "end": 5.58,
+            "word": "think"
+          },
+          {
+            "start": 5.58,
+            "end": 5.74,
+            "word": "this"
+          },
+          {
+            "start": 5.74,
+            "end": 5.88,
+            "word": "is"
+          },
+          {
+            "start": 5.88,
+            "end": 6.08,
+            "word": "worth"
+          },
+          {
+            "start": 6.08,
+            "end": 7.0,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 15.92,
+        "end": 20.76,
+        "text": "Can you survive with shit? I probably cannot.",
+        "words": [
+          {
+            "start": 15.92,
+            "end": 16.68,
+            "word": "Can"
+          },
+          {
+            "start": 16.68,
+            "end": 16.78,
+            "word": "you"
+          },
+          {
+            "start": 16.78,
+            "end": 17.16,
+            "word": "survive"
+          },
+          {
+            "start": 17.16,
+            "end": 17.46,
+            "word": "with"
+          },
+          {
+            "start": 17.46,
+            "end": 17.74,
+            "word": "shit?"
+          },
+          {
+            "start": 19.96,
+            "end": 20.26,
+            "word": "I"
+          },
+          {
+            "start": 20.26,
+            "end": 20.36,
+            "word": "probably"
+          },
+          {
+            "start": 20.36,
+            "end": 20.76,
+            "word": "cannot."
+          }
+        ]
+      },
+      {
+        "start": 34.96,
+        "end": 38.84,
+        "text": "Please, please cancel before he cast spells.",
+        "words": [
+          {
+            "start": 34.96,
+            "end": 35.72,
+            "word": "Please,"
+          },
+          {
+            "start": 35.78,
+            "end": 35.92,
+            "word": "please"
+          },
+          {
+            "start": 35.92,
+            "end": 36.48,
+            "word": "cancel"
+          },
+          {
+            "start": 36.48,
+            "end": 37.34,
+            "word": "before"
+          },
+          {
+            "start": 37.34,
+            "end": 37.72,
+            "word": "he"
+          },
+          {
+            "start": 37.72,
+            "end": 38.14,
+            "word": "cast"
+          },
+          {
+            "start": 38.14,
+            "end": 38.84,
+            "word": "spells."
+          }
+        ]
+      },
+      {
+        "start": 38.84,
+        "end": 45.96,
+        "text": "This is the rule bottom.",
+        "words": [
+          {
+            "start": 38.84,
+            "end": 39.9,
+            "word": "This"
+          },
+          {
+            "start": 44.8,
+            "end": 45.04,
+            "word": "is"
+          },
+          {
+            "start": 45.04,
+            "end": 45.04,
+            "word": "the"
+          },
+          {
+            "start": 45.04,
+            "end": 45.56,
+            "word": "rule"
+          },
+          {
+            "start": 45.56,
+            "end": 45.96,
+            "word": "bottom."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-1514",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=0h25m14s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-1514.mp4"
+    }
+  },
+  "CallousInventiveKeyboardCmonBruh-7PTrYCJNeRRKeNiy": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Snapfire",
+    "hero_source": "hud",
+    "what_happens": "AdmiralBulldog спокійно фармить пачку кріпів на Snapfire, поки тіммейт коментує гру.",
+    "reason": "У кліпі немає екшену, кілів, фейлів чи смішних реакцій: звичайна рутинна ходьба картою без кульмінації.",
+    "best_start": 8.0,
+    "best_end": 22.0,
+    "peak_time": 15.0,
+    "hook": "Коли в пабліку всі пітніють",
+    "seo_line": "AdmiralBulldog Snapfire спокійний фарм пабліку | Dota 2",
+    "caption": "AdmiralBulldog на чилі фармить лінію на Snapfire, поки тіммейти намагаються виграти. А ви часто трайхардите в пабліках?",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#admiralbulldog",
+      "#snapfire"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вони нічого не кажуть"
+      },
+      {
+        "i": 1,
+        "text": "Вони взагалі мовчать"
+      },
+      {
+        "i": 2,
+        "text": "Почекай трохи"
+      },
+      {
+        "i": 3,
+        "text": "Давай заберемо це"
+      },
+      {
+        "i": 4,
+        "text": "Бляха, танго так жорстко пітніє"
+      },
+      {
+        "i": 5,
+        "text": "Робимо ноги"
+      },
+      {
+        "i": 6,
+        "text": "Так сильно старається"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 2.22,
+        "end": 3.24,
+        "text": "They don't say anything",
+        "words": [
+          {
+            "start": 2.22,
+            "end": 2.7,
+            "word": "They"
+          },
+          {
+            "start": 2.7,
+            "end": 3.04,
+            "word": "don't"
+          },
+          {
+            "start": 3.04,
+            "end": 3.04,
+            "word": "say"
+          },
+          {
+            "start": 3.04,
+            "end": 3.24,
+            "word": "anything"
+          }
+        ]
+      },
+      {
+        "start": 3.73,
+        "end": 6.22,
+        "text": "They don't say anything",
+        "words": [
+          {
+            "start": 3.73,
+            "end": 4.26,
+            "word": "They"
+          },
+          {
+            "start": 4.26,
+            "end": 5.46,
+            "word": "don't"
+          },
+          {
+            "start": 5.46,
+            "end": 5.58,
+            "word": "say"
+          },
+          {
+            "start": 5.58,
+            "end": 6.22,
+            "word": "anything"
+          }
+        ]
+      },
+      {
+        "start": 6.76,
+        "end": 8.18,
+        "text": "Wait a long",
+        "words": [
+          {
+            "start": 6.76,
+            "end": 7.58,
+            "word": "Wait"
+          },
+          {
+            "start": 7.58,
+            "end": 7.78,
+            "word": "a"
+          },
+          {
+            "start": 7.78,
+            "end": 8.18,
+            "word": "long"
+          }
+        ]
+      },
+      {
+        "start": 8.18,
+        "end": 9.28,
+        "text": "Let's get that",
+        "words": [
+          {
+            "start": 8.18,
+            "end": 8.82,
+            "word": "Let's"
+          },
+          {
+            "start": 8.82,
+            "end": 8.94,
+            "word": "get"
+          },
+          {
+            "start": 8.94,
+            "end": 9.28,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 13.65,
+        "end": 19.8,
+        "text": "Fucking tango is trying so hard",
+        "words": [
+          {
+            "start": 13.65,
+            "end": 14.71,
+            "word": "Fucking"
+          },
+          {
+            "start": 17.78,
+            "end": 18.56,
+            "word": "tango"
+          },
+          {
+            "start": 18.56,
+            "end": 18.84,
+            "word": "is"
+          },
+          {
+            "start": 18.84,
+            "end": 19.08,
+            "word": "trying"
+          },
+          {
+            "start": 19.08,
+            "end": 19.4,
+            "word": "so"
+          },
+          {
+            "start": 19.4,
+            "end": 19.8,
+            "word": "hard"
+          }
+        ]
+      },
+      {
+        "start": 20.56,
+        "end": 22.0,
+        "text": "Making tracks",
+        "words": [
+          {
+            "start": 20.56,
+            "end": 21.42,
+            "word": "Making"
+          },
+          {
+            "start": 21.42,
+            "end": 22.0,
+            "word": "tracks"
+          }
+        ]
+      },
+      {
+        "start": 22.56,
+        "end": 25.24,
+        "text": "Try so hard",
+        "words": [
+          {
+            "start": 22.56,
+            "end": 23.9,
+            "word": "Try"
+          },
+          {
+            "start": 23.9,
+            "end": 24.58,
+            "word": "so"
+          },
+          {
+            "start": 24.58,
+            "end": 25.24,
+            "word": "hard"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CallousInventiveKeyboardCmonBruh-7PTrYCJNeRRKeNiy",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "🔴VODS ON KICK 🔴24/7 STREAM 👉 @admiralbulldog247 🔴PRIME 🔴YOUNG 🔴SHREDDED 🔴LUSCIOUS HAIR 🔴",
+      "views": 5,
+      "duration": 30,
+      "created_at": "2026-12-20T10:34:08Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/CallousInventiveKeyboardCmonBruh-7PTrYCJNeRRKeNiy",
+      "language": "en",
+      "score": 1.42
+    }
   }
 }
