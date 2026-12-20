@@ -339,13 +339,16 @@
  },
  "2963878585": {
   "streamer": "Ghostik",
-  "scanned": 17991,
-  "cut": [],
+  "scanned": 20440,
+  "cut": [
+   20439,
+   20272
+  ],
   "title": "🫪 Дивимось РЕКВЕСТИ на розбан 🫪"
  },
  "2963938419": {
   "streamer": "Dendi",
-  "scanned": 10530,
+  "scanned": 20620,
   "cut": [
    848,
    1549,
@@ -358,8 +361,31 @@
    7104,
    7441,
    10299,
-   10026
+   10026,
+   19518,
+   12586
   ],
   "title": "dota journey! focus up"
+ },
+ "2963847105": {
+  "streamer": "SingSing",
+  "scanned": 26160,
+  "cut": [],
+  "title": "FINISHING ATLAS ENDGAME !BUILD !MAGEBLOOD !HEADHUNTER"
+ },
+ "2963996802": {
+  "streamer": "qojqva",
+  "scanned": 22390,
+  "cut": [
+   15299,
+   12789
+  ],
+  "title": "FINISHING MY METAFY GUIDE TODAY, STREAM BACK TMRW"
+ },
+ "2964180682": {
+  "streamer": "Gorgc",
+  "scanned": 17660,
+  "cut": [],
+  "title": "STREAMER TOUR WARMUP - PLAYING AGAINST GPK OR COOMAN STACK"
  }
 }
