@@ -50387,5 +50387,1447 @@
       "score": 24.2,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-2049.mp4"
     }
+  },
+  "vod2963938419-3537": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Денді розмірковує про лінії та аналізує ворожий пік перед початком гри.",
+    "reason": "У кліпі немає екшену, файтів чи яскравих емоцій — лише звичайний роздум стрімера під час очікування.",
+    "best_start": 18.5,
+    "best_end": 36.0,
+    "peak_time": 24.0,
+    "hook": "Денді аналізує ворожий пік",
+    "seo_line": "Dendi на Kunkka розбирає розстановку ліній | Dota 2",
+    "caption": "Денді розмірковує про важкі лінії та аналізує матчапи ще до виходу кріпів. А ви аналізуєте ворожий пік перед грою?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "kunkka"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "За вашим компасом"
+      },
+      {
+        "i": 1,
+        "text": "Як забажаєте"
+      },
+      {
+        "i": 2,
+        "text": "Справедливо"
+      },
+      {
+        "i": 3,
+        "text": "Подивимось, тут Магнус мід чи Бетрайдер мід"
+      },
+      {
+        "i": 4,
+        "text": "Так, що буде з лініями? Обидві просто знищать"
+      },
+      {
+        "i": 5,
+        "text": "Бо там Чен і Свен. Не думаю, що мої ДБ та ВР вистоять, але подивимось"
+      },
+      {
+        "i": 6,
+        "text": "Сподіваюся на краще, ДБ і ВР — не найслабша лінія"
+      },
+      {
+        "i": 7,
+        "text": "А як щодо Войд Спіріта"
+      },
+      {
+        "i": 8,
+        "text": "Проти Віч Доктора з Бетрайдером, або Чен з Бетрайдером і Віч Доктор зі Свеном"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.12,
+        "text": "By your compass",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.3,
+            "word": "By"
+          },
+          {
+            "start": 0.3,
+            "end": 0.64,
+            "word": "your"
+          },
+          {
+            "start": 0.64,
+            "end": 1.12,
+            "word": "compass"
+          }
+        ]
+      },
+      {
+        "start": 3.42,
+        "end": 7.54,
+        "text": "As you wish",
+        "words": [
+          {
+            "start": 3.42,
+            "end": 3.94,
+            "word": "As"
+          },
+          {
+            "start": 6.56,
+            "end": 7.08,
+            "word": "you"
+          },
+          {
+            "start": 7.08,
+            "end": 7.54,
+            "word": "wish"
+          }
+        ]
+      },
+      {
+        "start": 12.45,
+        "end": 13.29,
+        "text": "Fair enough",
+        "words": [
+          {
+            "start": 12.45,
+            "end": 12.97,
+            "word": "Fair"
+          },
+          {
+            "start": 12.97,
+            "end": 13.29,
+            "word": "enough"
+          }
+        ]
+      },
+      {
+        "start": 18.8,
+        "end": 20.88,
+        "text": "Let's see if it's Magnus meat or betrider meat",
+        "words": [
+          {
+            "start": 18.8,
+            "end": 19.32,
+            "word": "Let's"
+          },
+          {
+            "start": 19.32,
+            "end": 19.42,
+            "word": "see"
+          },
+          {
+            "start": 19.42,
+            "end": 19.52,
+            "word": "if"
+          },
+          {
+            "start": 19.52,
+            "end": 19.7,
+            "word": "it's"
+          },
+          {
+            "start": 19.7,
+            "end": 19.98,
+            "word": "Magnus"
+          },
+          {
+            "start": 19.98,
+            "end": 20.16,
+            "word": "meat"
+          },
+          {
+            "start": 20.16,
+            "end": 20.32,
+            "word": "or"
+          },
+          {
+            "start": 20.32,
+            "end": 20.66,
+            "word": "betrider"
+          },
+          {
+            "start": 20.66,
+            "end": 20.88,
+            "word": "meat"
+          }
+        ]
+      },
+      {
+        "start": 23.08,
+        "end": 26.0,
+        "text": "Okay, what's gonna happen with lanes both gonna get destroyed",
+        "words": [
+          {
+            "start": 23.08,
+            "end": 23.6,
+            "word": "Okay,"
+          },
+          {
+            "start": 23.66,
+            "end": 24.14,
+            "word": "what's"
+          },
+          {
+            "start": 24.14,
+            "end": 24.3,
+            "word": "gonna"
+          },
+          {
+            "start": 24.3,
+            "end": 24.54,
+            "word": "happen"
+          },
+          {
+            "start": 24.54,
+            "end": 24.7,
+            "word": "with"
+          },
+          {
+            "start": 24.7,
+            "end": 24.92,
+            "word": "lanes"
+          },
+          {
+            "start": 24.92,
+            "end": 25.2,
+            "word": "both"
+          },
+          {
+            "start": 25.2,
+            "end": 25.44,
+            "word": "gonna"
+          },
+          {
+            "start": 25.44,
+            "end": 25.6,
+            "word": "get"
+          },
+          {
+            "start": 25.6,
+            "end": 26.0,
+            "word": "destroyed"
+          }
+        ]
+      },
+      {
+        "start": 28.36,
+        "end": 33.36,
+        "text": "Because it's a chance when I don't think my DB windranger gonna do well, but let's see",
+        "words": [
+          {
+            "start": 28.36,
+            "end": 28.88,
+            "word": "Because"
+          },
+          {
+            "start": 28.88,
+            "end": 29.3,
+            "word": "it's"
+          },
+          {
+            "start": 29.3,
+            "end": 29.62,
+            "word": "a"
+          },
+          {
+            "start": 29.62,
+            "end": 29.72,
+            "word": "chance"
+          },
+          {
+            "start": 29.72,
+            "end": 30.02,
+            "word": "when"
+          },
+          {
+            "start": 30.02,
+            "end": 30.92,
+            "word": "I"
+          },
+          {
+            "start": 30.92,
+            "end": 31.04,
+            "word": "don't"
+          },
+          {
+            "start": 31.04,
+            "end": 31.22,
+            "word": "think"
+          },
+          {
+            "start": 31.22,
+            "end": 31.48,
+            "word": "my"
+          },
+          {
+            "start": 31.48,
+            "end": 31.76,
+            "word": "DB"
+          },
+          {
+            "start": 31.76,
+            "end": 32.2,
+            "word": "windranger"
+          },
+          {
+            "start": 32.2,
+            "end": 32.48,
+            "word": "gonna"
+          },
+          {
+            "start": 32.48,
+            "end": 32.68,
+            "word": "do"
+          },
+          {
+            "start": 32.68,
+            "end": 32.8,
+            "word": "well,"
+          },
+          {
+            "start": 32.8,
+            "end": 32.98,
+            "word": "but"
+          },
+          {
+            "start": 32.98,
+            "end": 33.24,
+            "word": "let's"
+          },
+          {
+            "start": 33.24,
+            "end": 33.36,
+            "word": "see"
+          }
+        ]
+      },
+      {
+        "start": 33.36,
+        "end": 35.7,
+        "text": "I hope for the best DB windranger is not a weak lane",
+        "words": [
+          {
+            "start": 33.36,
+            "end": 33.46,
+            "word": "I"
+          },
+          {
+            "start": 33.46,
+            "end": 33.64,
+            "word": "hope"
+          },
+          {
+            "start": 33.64,
+            "end": 33.78,
+            "word": "for"
+          },
+          {
+            "start": 33.78,
+            "end": 33.88,
+            "word": "the"
+          },
+          {
+            "start": 33.88,
+            "end": 34.02,
+            "word": "best"
+          },
+          {
+            "start": 34.02,
+            "end": 34.26,
+            "word": "DB"
+          },
+          {
+            "start": 34.26,
+            "end": 34.72,
+            "word": "windranger"
+          },
+          {
+            "start": 34.72,
+            "end": 34.98,
+            "word": "is"
+          },
+          {
+            "start": 34.98,
+            "end": 35.16,
+            "word": "not"
+          },
+          {
+            "start": 35.16,
+            "end": 35.32,
+            "word": "a"
+          },
+          {
+            "start": 35.32,
+            "end": 35.44,
+            "word": "weak"
+          },
+          {
+            "start": 35.44,
+            "end": 35.7,
+            "word": "lane"
+          }
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 38.2,
+        "text": "does avoid spirit",
+        "words": [
+          {
+            "start": 37.0,
+            "end": 37.52,
+            "word": "does"
+          },
+          {
+            "start": 37.52,
+            "end": 37.8,
+            "word": "avoid"
+          },
+          {
+            "start": 37.8,
+            "end": 38.2,
+            "word": "spirit"
+          }
+        ]
+      },
+      {
+        "start": 39.24,
+        "end": 45.98,
+        "text": "Against most likely wish doctor betrider, maybe it's Shen betrider and wish doctors when I change tax",
+        "words": [
+          {
+            "start": 39.24,
+            "end": 39.86,
+            "word": "Against"
+          },
+          {
+            "start": 39.86,
+            "end": 40.48,
+            "word": "most"
+          },
+          {
+            "start": 40.48,
+            "end": 40.78,
+            "word": "likely"
+          },
+          {
+            "start": 40.78,
+            "end": 40.98,
+            "word": "wish"
+          },
+          {
+            "start": 40.98,
+            "end": 41.26,
+            "word": "doctor"
+          },
+          {
+            "start": 41.26,
+            "end": 41.82,
+            "word": "betrider,"
+          },
+          {
+            "start": 42.32,
+            "end": 42.46,
+            "word": "maybe"
+          },
+          {
+            "start": 42.46,
+            "end": 42.6,
+            "word": "it's"
+          },
+          {
+            "start": 42.6,
+            "end": 42.8,
+            "word": "Shen"
+          },
+          {
+            "start": 42.8,
+            "end": 43.26,
+            "word": "betrider"
+          },
+          {
+            "start": 43.26,
+            "end": 43.42,
+            "word": "and"
+          },
+          {
+            "start": 43.42,
+            "end": 43.68,
+            "word": "wish"
+          },
+          {
+            "start": 43.68,
+            "end": 43.9,
+            "word": "doctors"
+          },
+          {
+            "start": 43.9,
+            "end": 44.22,
+            "word": "when"
+          },
+          {
+            "start": 44.22,
+            "end": 45.06,
+            "word": "I"
+          },
+          {
+            "start": 45.06,
+            "end": 45.48,
+            "word": "change"
+          },
+          {
+            "start": 45.48,
+            "end": 45.98,
+            "word": "tax"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-3537",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=0h58m57s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-3537.mp4"
+    }
+  },
+  "vod2963938419-4562": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Денді припускається помилки у файті, помирає на 13-му рівні та аналізує свій фейл.",
+    "reason": "У кліпі немає яскравого емоційного спалаху чи конфлікту, лише спокійний аналіз власної помилки після смерті.",
+    "best_start": 0.0,
+    "best_end": 10.5,
+    "peak_time": 6.5,
+    "hook": "Денді жорстко факапить у файті",
+    "seo_line": "Dendi Kunkka зробив помилку у файті | Dota 2",
+    "caption": "Денді визнав свою провину після невдалої бійки. Часто берете вину на себе після програного файту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#kunkka"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Величезна поразка, хлопці."
+      },
+      {
+        "i": 1,
+        "text": "Моя провина..."
+      },
+      {
+        "i": 2,
+        "text": "Помираю на 13 рівні, стільки віддав ворогу."
+      },
+      {
+        "i": 3,
+        "text": "Там, мабуть, був сентрі, бо я був у інвізі. Це так дратує."
+      },
+      {
+        "i": 4,
+        "text": "Якби ми не атакували в той момент і просто зачекали, був би великий шанс."
+      },
+      {
+        "i": 5,
+        "text": "Але оскільки ми напали, він побачив мене на сентрі та застанив."
+      },
+      {
+        "i": 6,
+        "text": "Все одно це був занадто глибокий чейс."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.4,
+        "text": "Huge lose huge L guys",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.68,
+            "word": "Huge"
+          },
+          {
+            "start": 0.68,
+            "end": 1.46,
+            "word": "lose"
+          },
+          {
+            "start": 1.46,
+            "end": 2.72,
+            "word": "huge"
+          },
+          {
+            "start": 2.72,
+            "end": 3.08,
+            "word": "L"
+          },
+          {
+            "start": 3.08,
+            "end": 3.4,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 4.9,
+        "end": 5.78,
+        "text": "My bad",
+        "words": [
+          {
+            "start": 4.9,
+            "end": 5.34,
+            "word": "My"
+          },
+          {
+            "start": 5.34,
+            "end": 5.78,
+            "word": "bad"
+          }
+        ]
+      },
+      {
+        "start": 7.84,
+        "end": 10.46,
+        "text": "Flo 13 I die gives so much to enemy",
+        "words": [
+          {
+            "start": 7.84,
+            "end": 8.28,
+            "word": "Flo"
+          },
+          {
+            "start": 8.28,
+            "end": 8.72,
+            "word": "13"
+          },
+          {
+            "start": 8.72,
+            "end": 8.96,
+            "word": "I"
+          },
+          {
+            "start": 8.96,
+            "end": 9.2,
+            "word": "die"
+          },
+          {
+            "start": 9.2,
+            "end": 9.7,
+            "word": "gives"
+          },
+          {
+            "start": 9.7,
+            "end": 9.92,
+            "word": "so"
+          },
+          {
+            "start": 9.92,
+            "end": 10.12,
+            "word": "much"
+          },
+          {
+            "start": 10.12,
+            "end": 10.26,
+            "word": "to"
+          },
+          {
+            "start": 10.26,
+            "end": 10.46,
+            "word": "enemy"
+          }
+        ]
+      },
+      {
+        "start": 23.04,
+        "end": 27.72,
+        "text": "It was probably a sentry here because I was in this so annoying. It sent out. Just stunned me",
+        "words": [
+          {
+            "start": 23.04,
+            "end": 23.48,
+            "word": "It"
+          },
+          {
+            "start": 23.48,
+            "end": 23.6,
+            "word": "was"
+          },
+          {
+            "start": 23.6,
+            "end": 23.94,
+            "word": "probably"
+          },
+          {
+            "start": 23.94,
+            "end": 24.1,
+            "word": "a"
+          },
+          {
+            "start": 24.1,
+            "end": 24.38,
+            "word": "sentry"
+          },
+          {
+            "start": 24.38,
+            "end": 24.64,
+            "word": "here"
+          },
+          {
+            "start": 24.64,
+            "end": 24.96,
+            "word": "because"
+          },
+          {
+            "start": 24.96,
+            "end": 25.06,
+            "word": "I"
+          },
+          {
+            "start": 25.06,
+            "end": 25.2,
+            "word": "was"
+          },
+          {
+            "start": 25.2,
+            "end": 25.38,
+            "word": "in"
+          },
+          {
+            "start": 25.38,
+            "end": 25.6,
+            "word": "this"
+          },
+          {
+            "start": 25.6,
+            "end": 26.1,
+            "word": "so"
+          },
+          {
+            "start": 26.1,
+            "end": 26.4,
+            "word": "annoying."
+          },
+          {
+            "start": 26.52,
+            "end": 26.6,
+            "word": "It"
+          },
+          {
+            "start": 26.6,
+            "end": 26.8,
+            "word": "sent"
+          },
+          {
+            "start": 26.8,
+            "end": 26.98,
+            "word": "out."
+          },
+          {
+            "start": 27.02,
+            "end": 27.18,
+            "word": "Just"
+          },
+          {
+            "start": 27.18,
+            "end": 27.44,
+            "word": "stunned"
+          },
+          {
+            "start": 27.44,
+            "end": 27.72,
+            "word": "me"
+          }
+        ]
+      },
+      {
+        "start": 28.94,
+        "end": 35.0,
+        "text": "If you didn't attack like this moment, for example, if we just wait I would just X marks and big chance",
+        "words": [
+          {
+            "start": 28.94,
+            "end": 29.38,
+            "word": "If"
+          },
+          {
+            "start": 29.38,
+            "end": 29.48,
+            "word": "you"
+          },
+          {
+            "start": 29.48,
+            "end": 29.72,
+            "word": "didn't"
+          },
+          {
+            "start": 29.72,
+            "end": 30.1,
+            "word": "attack"
+          },
+          {
+            "start": 30.1,
+            "end": 30.52,
+            "word": "like"
+          },
+          {
+            "start": 30.52,
+            "end": 30.7,
+            "word": "this"
+          },
+          {
+            "start": 30.7,
+            "end": 31.02,
+            "word": "moment,"
+          },
+          {
+            "start": 31.02,
+            "end": 31.34,
+            "word": "for"
+          },
+          {
+            "start": 31.34,
+            "end": 31.66,
+            "word": "example,"
+          },
+          {
+            "start": 31.74,
+            "end": 31.94,
+            "word": "if"
+          },
+          {
+            "start": 31.94,
+            "end": 32.06,
+            "word": "we"
+          },
+          {
+            "start": 32.06,
+            "end": 32.28,
+            "word": "just"
+          },
+          {
+            "start": 32.28,
+            "end": 32.6,
+            "word": "wait"
+          },
+          {
+            "start": 32.6,
+            "end": 33.14,
+            "word": "I"
+          },
+          {
+            "start": 33.14,
+            "end": 33.26,
+            "word": "would"
+          },
+          {
+            "start": 33.26,
+            "end": 33.44,
+            "word": "just"
+          },
+          {
+            "start": 33.44,
+            "end": 33.62,
+            "word": "X"
+          },
+          {
+            "start": 33.62,
+            "end": 33.88,
+            "word": "marks"
+          },
+          {
+            "start": 33.88,
+            "end": 34.18,
+            "word": "and"
+          },
+          {
+            "start": 34.18,
+            "end": 34.64,
+            "word": "big"
+          },
+          {
+            "start": 34.64,
+            "end": 35.0,
+            "word": "chance"
+          }
+        ]
+      },
+      {
+        "start": 35.0,
+        "end": 40.18,
+        "text": "But since we attack a center was not going for me eventually, but I think when he saw me on sentry in stun",
+        "words": [
+          {
+            "start": 35.0,
+            "end": 35.72,
+            "word": "But"
+          },
+          {
+            "start": 35.72,
+            "end": 35.88,
+            "word": "since"
+          },
+          {
+            "start": 35.88,
+            "end": 36.08,
+            "word": "we"
+          },
+          {
+            "start": 36.08,
+            "end": 36.28,
+            "word": "attack"
+          },
+          {
+            "start": 36.28,
+            "end": 36.56,
+            "word": "a"
+          },
+          {
+            "start": 36.56,
+            "end": 36.72,
+            "word": "center"
+          },
+          {
+            "start": 36.72,
+            "end": 36.94,
+            "word": "was"
+          },
+          {
+            "start": 36.94,
+            "end": 37.12,
+            "word": "not"
+          },
+          {
+            "start": 37.12,
+            "end": 37.32,
+            "word": "going"
+          },
+          {
+            "start": 37.32,
+            "end": 37.5,
+            "word": "for"
+          },
+          {
+            "start": 37.5,
+            "end": 37.66,
+            "word": "me"
+          },
+          {
+            "start": 37.66,
+            "end": 38.14,
+            "word": "eventually,"
+          },
+          {
+            "start": 38.14,
+            "end": 38.36,
+            "word": "but"
+          },
+          {
+            "start": 38.36,
+            "end": 38.46,
+            "word": "I"
+          },
+          {
+            "start": 38.46,
+            "end": 38.58,
+            "word": "think"
+          },
+          {
+            "start": 38.58,
+            "end": 38.76,
+            "word": "when"
+          },
+          {
+            "start": 38.76,
+            "end": 38.9,
+            "word": "he"
+          },
+          {
+            "start": 38.9,
+            "end": 39.1,
+            "word": "saw"
+          },
+          {
+            "start": 39.1,
+            "end": 39.26,
+            "word": "me"
+          },
+          {
+            "start": 39.26,
+            "end": 39.34,
+            "word": "on"
+          },
+          {
+            "start": 39.34,
+            "end": 39.74,
+            "word": "sentry"
+          },
+          {
+            "start": 39.74,
+            "end": 39.88,
+            "word": "in"
+          },
+          {
+            "start": 39.88,
+            "end": 40.18,
+            "word": "stun"
+          }
+        ]
+      },
+      {
+        "start": 40.18,
+        "end": 44.74,
+        "text": "Still over chase",
+        "words": [
+          {
+            "start": 40.18,
+            "end": 41.28,
+            "word": "Still"
+          },
+          {
+            "start": 43.36,
+            "end": 44.42,
+            "word": "over"
+          },
+          {
+            "start": 44.42,
+            "end": 44.74,
+            "word": "chase"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2963938419-4562",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "dota journey! focus up",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-20T12:05:40Z",
+      "url": "https://www.twitch.tv/videos/2963938419?t=1h16m2s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2963938419-4562.mp4"
+    }
+  },
+  "DeadCuriousPenguinPrimeMe-BZDUNQHtLicQAa03": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Dendi на Queen of Pain вривається у бій, але швидко відступає, залишаючи союзника помирати зі словами вибачення.",
+    "reason": "Кумедний цинічний коментар від Денді, проте сам файт буденний, без гучного рейву, шаленого скілу чи яскравої драми.",
+    "best_start": 12.0,
+    "best_end": 27.5,
+    "peak_time": 20.5,
+    "hook": "Денді покинув тіммейта на смерть",
+    "seo_line": "Dendi Queen of Pain сейвить себе замість тіммейта Dota 2",
+    "caption": "Денді швидко прорахував шанси на виживання у файті. А ви до кінця бʼєтеся за союзника чи одразу тікаєте?",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#dendi",
+      "#queenofpain"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я повертаюся."
+      },
+      {
+        "i": 1,
+        "text": "Глянь мід."
+      },
+      {
+        "i": 2,
+        "text": "Верхня вежа ворога падає."
+      },
+      {
+        "i": 3,
+        "text": "Ваша центральна вежа під атакою."
+      },
+      {
+        "i": 4,
+        "text": "Вибач, бро."
+      },
+      {
+        "i": 5,
+        "text": "Твоя доля — померти."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.87,
+        "end": 1.83,
+        "text": "I'm coming back.",
+        "words": [
+          {
+            "start": 0.87,
+            "end": 1.51,
+            "word": "I'm"
+          },
+          {
+            "start": 1.51,
+            "end": 1.59,
+            "word": "coming"
+          },
+          {
+            "start": 1.59,
+            "end": 1.83,
+            "word": "back."
+          }
+        ]
+      },
+      {
+        "start": 2.45,
+        "end": 2.79,
+        "text": "Look me.",
+        "words": [
+          {
+            "start": 2.45,
+            "end": 2.65,
+            "word": "Look"
+          },
+          {
+            "start": 2.65,
+            "end": 2.79,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 6.44,
+        "end": 8.42,
+        "text": "The enemy's top tower is falling.",
+        "words": [
+          {
+            "start": 6.44,
+            "end": 6.56,
+            "word": "The"
+          },
+          {
+            "start": 6.56,
+            "end": 7.12,
+            "word": "enemy's"
+          },
+          {
+            "start": 7.12,
+            "end": 7.32,
+            "word": "top"
+          },
+          {
+            "start": 7.32,
+            "end": 7.8,
+            "word": "tower"
+          },
+          {
+            "start": 7.8,
+            "end": 8.14,
+            "word": "is"
+          },
+          {
+            "start": 8.14,
+            "end": 8.42,
+            "word": "falling."
+          }
+        ]
+      },
+      {
+        "start": 11.56,
+        "end": 13.4,
+        "text": "Your middle tower is under attack.",
+        "words": [
+          {
+            "start": 11.56,
+            "end": 11.72,
+            "word": "Your"
+          },
+          {
+            "start": 11.72,
+            "end": 12.04,
+            "word": "middle"
+          },
+          {
+            "start": 12.04,
+            "end": 12.44,
+            "word": "tower"
+          },
+          {
+            "start": 12.44,
+            "end": 12.76,
+            "word": "is"
+          },
+          {
+            "start": 12.76,
+            "end": 12.98,
+            "word": "under"
+          },
+          {
+            "start": 12.98,
+            "end": 13.4,
+            "word": "attack."
+          }
+        ]
+      },
+      {
+        "start": 20.79,
+        "end": 21.67,
+        "text": "Sorry bro.",
+        "words": [
+          {
+            "start": 20.79,
+            "end": 21.43,
+            "word": "Sorry"
+          },
+          {
+            "start": 21.43,
+            "end": 21.67,
+            "word": "bro."
+          }
+        ]
+      },
+      {
+        "start": 25.69,
+        "end": 26.77,
+        "text": "It's your life to die.",
+        "words": [
+          {
+            "start": 25.69,
+            "end": 26.07,
+            "word": "It's"
+          },
+          {
+            "start": 26.07,
+            "end": 26.19,
+            "word": "your"
+          },
+          {
+            "start": 26.19,
+            "end": 26.43,
+            "word": "life"
+          },
+          {
+            "start": 26.43,
+            "end": 26.59,
+            "word": "to"
+          },
+          {
+            "start": 26.59,
+            "end": 26.77,
+            "word": "die."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "DeadCuriousPenguinPrimeMe-BZDUNQHtLicQAa03",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "DONDO KILLS TEAM MATE IN RAGE",
+      "views": 8,
+      "duration": 30,
+      "created_at": "2026-12-20T12:28:51Z",
+      "url": "https://www.twitch.tv/dendi/clip/DeadCuriousPenguinPrimeMe-BZDUNQHtLicQAa03",
+      "language": "en",
+      "score": 5.01
+    }
+  },
+  "PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Ghostik раптово помирає у фіналі битви з босом Crownfall, але його команда добиває боса та здобуває перемогу.",
+    "reason": "Кумедний фейл зі смертю за кілька секунд до перемоги на босі, проте івентовий PvE-режим викликає значно менше інтересу в TikTok, ніж рейтингові пабліки чи драма.",
+    "best_start": 3.0,
+    "best_end": 20.5,
+    "peak_time": 6.5,
+    "hook": "Коли помер, але тіммейти затягнули",
+    "seo_line": "Ghostik Kunkka помер на босі перед перемогою | Dota 2",
+    "caption": "Ghostik упав за крок до перемоги, але команда дотиснула боса. А ви вже пройшли цю подію?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#ghostik",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Блядь, я що?"
+      },
+      {
+        "i": 1,
+        "text": "Та їбать!"
+      },
+      {
+        "i": 2,
+        "text": "Привіт Колі, Віті і Вові."
+      },
+      {
+        "i": 3,
+        "text": "Коля, Вітя і Вова, плюсаніть, якщо ви в чаті."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 5.02,
+        "end": 6.02,
+        "text": "Блядь я шо?",
+        "words": [
+          {
+            "start": 5.02,
+            "end": 5.66,
+            "word": "Блядь"
+          },
+          {
+            "start": 5.66,
+            "end": 5.76,
+            "word": "я"
+          },
+          {
+            "start": 5.76,
+            "end": 6.02,
+            "word": "шо?"
+          }
+        ]
+      },
+      {
+        "start": 6.46,
+        "end": 7.26,
+        "text": "Та і бать!",
+        "words": [
+          {
+            "start": 6.46,
+            "end": 6.8,
+            "word": "Та"
+          },
+          {
+            "start": 6.8,
+            "end": 6.9,
+            "word": "і"
+          },
+          {
+            "start": 6.9,
+            "end": 7.26,
+            "word": "бать!"
+          }
+        ]
+      },
+      {
+        "start": 16.88,
+        "end": 18.62,
+        "text": "Привіт, Колі Віті Євові.",
+        "words": [
+          {
+            "start": 16.88,
+            "end": 17.52,
+            "word": "Привіт,"
+          },
+          {
+            "start": 17.58,
+            "end": 17.86,
+            "word": "Колі"
+          },
+          {
+            "start": 17.86,
+            "end": 18.18,
+            "word": "Віті"
+          },
+          {
+            "start": 18.18,
+            "end": 18.62,
+            "word": "Євові."
+          }
+        ]
+      },
+      {
+        "start": 21.46,
+        "end": 24.08,
+        "text": "Колі Віті Євова, приймайте, якщо ви в чаті.",
+        "words": [
+          {
+            "start": 21.46,
+            "end": 22.1,
+            "word": "Колі"
+          },
+          {
+            "start": 22.1,
+            "end": 22.44,
+            "word": "Віті"
+          },
+          {
+            "start": 22.44,
+            "end": 22.86,
+            "word": "Євова,"
+          },
+          {
+            "start": 22.88,
+            "end": 23.24,
+            "word": "приймайте,"
+          },
+          {
+            "start": 23.32,
+            "end": 23.5,
+            "word": "якщо"
+          },
+          {
+            "start": 23.5,
+            "end": 23.6,
+            "word": "ви"
+          },
+          {
+            "start": 23.6,
+            "end": 23.66,
+            "word": "в"
+          },
+          {
+            "start": 23.66,
+            "end": 24.08,
+            "word": "чаті."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "live",
+      "title": "коля, вітя і вова",
+      "views": 5,
+      "duration": 25.8,
+      "created_at": "2026-12-20T13:08:39Z",
+      "url": "https://www.twitch.tv/ghostik/clip/PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj",
+      "language": "uk",
+      "score": 1.63
+    }
   }
 }
