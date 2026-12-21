@@ -384,8 +384,10 @@
  },
  "2964180682": {
   "streamer": "Gorgc",
-  "scanned": 20645,
-  "cut": [],
+  "scanned": 20960,
+  "cut": [
+   20959
+  ],
   "title": "STREAMER TOUR WARMUP - PLAYING AGAINST GPK OR COOMAN STACK"
  }
 }

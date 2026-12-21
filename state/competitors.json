@@ -18225,6 +18225,196 @@
    ],
    "language": "english",
    "who": "unknown"
+  },
+  "CnXCyyaVJf0": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=CnXCyyaVJf0",
+   "channel": "Dota Labyrinth",
+   "title": "Topson on Arc Warden Shows How To Win vs Earth Spirit in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-16T11:00:19+00:00",
+   "views": 1359,
+   "ratio": 0.19,
+   "analysed_at": "2026-12-21T00:02:58+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 17.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson webcam at the top showing him concentrated, and Arc Warden fighting Earth Spirit on the river high ground in the game view below.",
+   "first_2s_audio": "Intense game sounds and mechanical clicking.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Arc Warden trades hits with Earth Spirit on the river stair ledge."
+    },
+    {
+     "t": 5,
+     "what": "Arc Warden spawns Spark Wraith and traps Earth Spirit in a bubble."
+    },
+    {
+     "t": 10,
+     "what": "An intrusive sponsor ad for Tastydrop pops up over the gameplay, breaking the action."
+    },
+    {
+     "t": 14,
+     "what": "Gameplay resumes, Arc Warden finishes off Earth Spirit."
+    }
+   ],
+   "payoff_at_s": 15.5,
+   "ending": "fades out right after the kill without finishing the clip reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop with Topson's facecam in a rounded box at the top and the game window below",
+   "editing": "standard Twitch clip cut with a full-screen disruptive mid-roll promotional ad inserted right in the middle of the fight",
+   "subtitles": "none",
+   "sound": "original game audio and clicks, overridden by a loud Russian voiceover advertising a loot website in the middle",
+   "emotion": "annoyance due to mid-video ad",
+   "context_needed": false,
+   "title_analysis": "SEO-heavy description with pro player name drop and game tags to capture search traffic",
+   "why": "The video flopped because of a terrible mid-roll commercial for a loot website right at 10 seconds, destroying viewer retention and engagement during the peak action. Typical successful shorts on this channel do not insert jarring promotional video segments right when the play is happening.",
+   "copy_for_us": "Never insert mid-video sponsor ads or graphical overlays right during the climax of the clip, as it kills retention completely.",
+   "replicable": 2,
+   "heroes": [
+    "Arc Warden",
+    "Earth Spirit"
+   ],
+   "language": "Russian",
+   "who": "Topson"
+  },
+  "OteWCoUt-yg": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=OteWCoUt-yg",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg INSANE Rampage #dota2 #дота2",
+   "published": "2026-12-19T11:00:15+00:00",
+   "views": 54585,
+   "ratio": 11.51,
+   "analysed_at": "2026-12-21T00:06:04+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 22.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 view of Hoodwink moving through the river towards Dire territory with custom 9:16 vertical crop and HUD at the bottom.",
+   "first_2s_audio": "Ambient Dota 2 river sounds and hero footsteps, followed by spell cast sound effects.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Hoodwink roams through the river into the Dire mid river area."
+    },
+    {
+     "t": 2.0,
+     "what": "Hoodwink launches an Acorn Shot into a cluster of Dire heroes around a massive Pudge."
+    },
+    {
+     "t": 4.0,
+     "what": "Teamfight breaks out; Pudge uses Dismember/Dismember shard swallow while chaos ensues around Batrider's fire."
+    },
+    {
+     "t": 8.0,
+     "what": "Hoodwink starts channeling Sharpshooter from safe range behind a tree."
+    },
+    {
+     "t": 11.0,
+     "what": "Sharpshooter fires, exploding into the grouped enemies; kill feed lights up with a Double Kill."
+    },
+    {
+     "t": 13.0,
+     "what": "Hoodwink follows up with attacks and Acorn bounces, securing a Triple Kill."
+    },
+    {
+     "t": 17.0,
+     "what": "Hoodwink charges a second Sharpshooter aimed down Dire lane at low-health fleeing targets."
+    },
+    {
+     "t": 20.0,
+     "what": "Sharpshooter projectile snipes the fleeing hero in fog for an Ultra Kill."
+    },
+    {
+     "t": 21.0,
+     "what": "Final enemy falls instantly, triggering the Rampage and Holy Shit announcer callout."
+    },
+    {
+     "t": 22.0,
+     "what": "Video hard cuts immediately after the Rampage banner appears."
+    }
+   ],
+   "payoff_at_s": 21.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop: channel logo pinned at the top header, gameplay action centered, hero portrait and skill/item HUD fixed at the bottom.",
+   "editing": "Clean replay camera tracking with vertical split framing, no extra meme edits or zooms, relying strictly on clean in-game camera movement.",
+   "subtitles": "none",
+   "sound": "In-game Dota 2 ability SFX and Gabe Newell / announcer kill streaks (Double Kill, Triple Kill, Ultra Kill, Rampage, Holy Shit). No background music or voice commentary.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop",
+   "why": "Clear, readable teamfight action from second 2. The escalating kill streak announcements (Double -> Triple -> long-range blind Sharpshooter snipe for Ultra and Rampage at 0:21) create natural, irresistible retention till the final second.",
+   "copy_for_us": "When featuring teamfight multi-kills, keep the original announcer audio completely audible and clear; the escalating Double Kill -> Rampage audio cues are the strongest retention driver in Dota Shorts.",
+   "replicable": 4,
+   "heroes": [
+    "Hoodwink",
+    "Pudge",
+    "Batrider",
+    "Medusa",
+    "Clockwerk"
+   ],
+   "language": "en",
+   "who": "Uncle Drugs"
+  },
+  "jCU4YyZds5k": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=jCU4YyZds5k",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Miracle Arc Warden 100 to 0 😱 #dota2 #shorts",
+   "published": "2026-12-19T19:00:05+00:00",
+   "views": 36051,
+   "ratio": 4.76,
+   "analysed_at": "2026-12-21T00:07:01+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 28.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Arc Warden trapped in Monkey King's Wukong's Command ultimate circle with multiple illusions hitting him.",
+   "first_2s_audio": "Caster shouting 'What is this? What is this?!' with intense teamfight sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Arc Warden is trapped inside Monkey King's ultimate ring while taking heavy damage."
+    },
+    {
+     "t": 6.0,
+     "what": "Caster comments on the 16-second duration and whether it's an instant kill."
+    },
+    {
+     "t": 14.0,
+     "what": "Arc Warden's health drops low while casting spells inside the ring."
+    },
+    {
+     "t": 22.0,
+     "what": "Arc Warden turns the tables, firing massive laser spells and sunstrike effects."
+    },
+    {
+     "t": 26.0,
+     "what": "Enemies get obliterated as Arc Warden secures counter kills."
+    }
+   ],
+   "payoff_at_s": 23.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the top lane radiant jungle fight, ability icons and health bars at the bottom.",
+   "editing": "Single continuous gameplay clip with caster audio overlay, no heavy meme inserts, natural game pacing.",
+   "subtitles": "none",
+   "sound": "High-energy English casting overlay, game sound effects, ability casts.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop (Miracle) combined with dramatic stakes (100 to 0) and an emoji for curiosity.",
+   "why": "The video succeeded because it features a legendary pro player (Miracle-) pulling off an incredible 100-to-0 comeback turnaround from an almost certain death situation inside a Monkey King ultimate. The high-tension casting in the first two seconds hooks the viewer immediately, and the payoff arrives at 23 seconds with a satisfying explosion of spells.",
+   "copy_for_us": "Always feature a top pro streamer like Miracle- or Topson in a high-stakes near-death turnaround, highlighting the dramatic caster audio right from the first second.",
+   "replicable": 5,
+   "heroes": [
+    "Arc Warden",
+    "Monkey King"
+   ],
+   "language": "English",
+   "who": "Miracle-"
   }
  },
  "synth_at": "2026-12-20T12:32:35+00:00",
