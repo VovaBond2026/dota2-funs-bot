@@ -60294,5 +60294,2633 @@
       "language": "en",
       "score": 1.98
     }
+  },
+  "vod2964836709-12966": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Dendi емоційно кричить на тіммейта через невдалий мув у лісі, після чого союзник флеймить його в чаті.",
+    "reason": "Емоційний рейдж Денді на нового героя Bex & Bogg та класичний конфлікт із флеймом у чаті від союзника, що ідеально працює в TikTok.",
+    "best_start": 32.5,
+    "best_end": 50.0,
+    "peak_time": 35.5,
+    "hook": "Денді не витримав гри тіммейта",
+    "seo_line": "Dendi Bex & Bogg згорів на тіммейта в пабліку Dota 2",
+    "caption": "Денді знову страждає через геніїв позиціонування у своїй команді. А як ви реагуєте на подібних тіммейтів у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ох, іноді я шкодую, що покинув навчання."
+      },
+      {
+        "i": 1,
+        "text": "Ми ж знаємо, куди йдемо, так, Богг?"
+      },
+      {
+        "i": 2,
+        "text": "Я посаджу тебе он там."
+      },
+      {
+        "i": 3,
+        "text": "Мудра відьма завжди ставить варди."
+      },
+      {
+        "i": 4,
+        "text": "Хто ж не любить воду?"
+      },
+      {
+        "i": 5,
+        "text": "Я можу цим замахнутися."
+      },
+      {
+        "i": 6,
+        "text": "Та б***ь, ну куди?!"
+      },
+      {
+        "i": 7,
+        "text": "Кур'єра сил пітьми вбито..."
+      },
+      {
+        "i": 8,
+        "text": "Б***ь, ну й**анутий..."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.05,
+        "end": 4.05,
+        "text": "Oh, sometimes I wish I continued my apprenticeship.",
+        "words": [
+          {
+            "start": 0.05,
+            "end": 0.81,
+            "word": "Oh,"
+          },
+          {
+            "start": 0.95,
+            "end": 2.09,
+            "word": "sometimes"
+          },
+          {
+            "start": 2.09,
+            "end": 2.43,
+            "word": "I"
+          },
+          {
+            "start": 2.43,
+            "end": 2.63,
+            "word": "wish"
+          },
+          {
+            "start": 2.63,
+            "end": 2.81,
+            "word": "I"
+          },
+          {
+            "start": 2.81,
+            "end": 3.25,
+            "word": "continued"
+          },
+          {
+            "start": 3.25,
+            "end": 3.57,
+            "word": "my"
+          },
+          {
+            "start": 3.57,
+            "end": 4.05,
+            "word": "apprenticeship."
+          }
+        ]
+      },
+      {
+        "start": 4.21,
+        "end": 5.49,
+        "text": "We know where we're going, right, Bob?",
+        "words": [
+          {
+            "start": 4.21,
+            "end": 4.29,
+            "word": "We"
+          },
+          {
+            "start": 4.29,
+            "end": 4.41,
+            "word": "know"
+          },
+          {
+            "start": 4.41,
+            "end": 4.57,
+            "word": "where"
+          },
+          {
+            "start": 4.57,
+            "end": 4.71,
+            "word": "we're"
+          },
+          {
+            "start": 4.71,
+            "end": 4.95,
+            "word": "going,"
+          },
+          {
+            "start": 5.07,
+            "end": 5.21,
+            "word": "right,"
+          },
+          {
+            "start": 5.39,
+            "end": 5.49,
+            "word": "Bob?"
+          }
+        ]
+      },
+      {
+        "start": 11.12,
+        "end": 12.42,
+        "text": "I'll set you down over there.",
+        "words": [
+          {
+            "start": 11.12,
+            "end": 11.28,
+            "word": "I'll"
+          },
+          {
+            "start": 11.28,
+            "end": 11.4,
+            "word": "set"
+          },
+          {
+            "start": 11.4,
+            "end": 11.6,
+            "word": "you"
+          },
+          {
+            "start": 11.6,
+            "end": 11.82,
+            "word": "down"
+          },
+          {
+            "start": 11.82,
+            "end": 11.88,
+            "word": "over"
+          },
+          {
+            "start": 11.88,
+            "end": 12.42,
+            "word": "there."
+          }
+        ]
+      },
+      {
+        "start": 15.46,
+        "end": 17.28,
+        "text": "A wise witch watches with wards.",
+        "words": [
+          {
+            "start": 15.46,
+            "end": 15.76,
+            "word": "A"
+          },
+          {
+            "start": 15.76,
+            "end": 16.02,
+            "word": "wise"
+          },
+          {
+            "start": 16.02,
+            "end": 16.32,
+            "word": "witch"
+          },
+          {
+            "start": 16.32,
+            "end": 16.7,
+            "word": "watches"
+          },
+          {
+            "start": 16.7,
+            "end": 16.9,
+            "word": "with"
+          },
+          {
+            "start": 16.9,
+            "end": 17.28,
+            "word": "wards."
+          }
+        ]
+      },
+      {
+        "start": 20.76,
+        "end": 21.68,
+        "text": "Who doesn't like water?",
+        "words": [
+          {
+            "start": 20.76,
+            "end": 20.94,
+            "word": "Who"
+          },
+          {
+            "start": 20.94,
+            "end": 21.14,
+            "word": "doesn't"
+          },
+          {
+            "start": 21.14,
+            "end": 21.4,
+            "word": "like"
+          },
+          {
+            "start": 21.4,
+            "end": 21.68,
+            "word": "water?"
+          }
+        ]
+      },
+      {
+        "start": 24.4,
+        "end": 25.68,
+        "text": "I can swing at you.",
+        "words": [
+          {
+            "start": 24.4,
+            "end": 24.88,
+            "word": "I"
+          },
+          {
+            "start": 24.88,
+            "end": 25.04,
+            "word": "can"
+          },
+          {
+            "start": 25.04,
+            "end": 25.24,
+            "word": "swing"
+          },
+          {
+            "start": 25.24,
+            "end": 25.58,
+            "word": "at"
+          },
+          {
+            "start": 25.58,
+            "end": 25.68,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 34.91,
+        "end": 35.91,
+        "text": "Where are you going?",
+        "words": [
+          {
+            "start": 34.91,
+            "end": 35.25,
+            "word": "Where"
+          },
+          {
+            "start": 35.25,
+            "end": 35.85,
+            "word": "are"
+          },
+          {
+            "start": 35.85,
+            "end": 35.85,
+            "word": "you"
+          },
+          {
+            "start": 35.85,
+            "end": 35.91,
+            "word": "going?"
+          }
+        ]
+      },
+      {
+        "start": 40.5,
+        "end": 41.62,
+        "text": "This courier has been...",
+        "words": [
+          {
+            "start": 40.5,
+            "end": 40.78,
+            "word": "This"
+          },
+          {
+            "start": 40.78,
+            "end": 41.16,
+            "word": "courier"
+          },
+          {
+            "start": 41.16,
+            "end": 41.48,
+            "word": "has"
+          },
+          {
+            "start": 41.48,
+            "end": 41.62,
+            "word": "been..."
+          }
+        ]
+      },
+      {
+        "start": 41.62,
+        "end": 42.68,
+        "text": "F**k, what the f**k?",
+        "words": [
+          {
+            "start": 41.62,
+            "end": 41.96,
+            "word": "F**k,"
+          },
+          {
+            "start": 42.02,
+            "end": 42.14,
+            "word": "what"
+          },
+          {
+            "start": 42.14,
+            "end": 42.38,
+            "word": "the"
+          },
+          {
+            "start": 42.38,
+            "end": 42.68,
+            "word": "f**k?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2964836709-12966",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "EARLY DOTA - EARLY WINS - super P M A (family friendly)",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-21T11:31:51Z",
+      "url": "https://www.twitch.tv/videos/2964836709?t=3h36m6s",
+      "login": "dendi",
+      "language": "en",
+      "score": 34.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2964836709-12966.mp4"
+    }
+  },
+  "vod2964836709-12771": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді люто згорає на союзного Сларка через боягузливий мувмент та небажання битися в пабліку.",
+    "reason": "Емоційний рейдж Денді на тіммейта англійською з добірним матом. Конфлікти та тільт стрімера — найпопулярніший формат каналу, який збирає найбільше переглядів.",
+    "best_start": 27.0,
+    "best_end": 46.0,
+    "peak_time": 33.5,
+    "hook": "Денді не витримав мувів союзника",
+    "seo_line": "Dendi Bex & Bogg згорів на тіммейта через руїн | Dota 2",
+    "caption": "Коли союзник боїться натиснути кнопки й просто тікає в кущі. А як часто вам трапляються подібні тіммейти в пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Та ну, бро, я нічого не збираюся блокувати"
+      },
+      {
+        "i": 1,
+        "text": "Бро, бл*ть, що це за рух, дрібне лайно?! У нього є повнс, чувак! Зберися, ти, сміття!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 5.96,
+        "end": 17.04,
+        "text": "Come on bro, I'm not gonna block and block anything",
+        "words": [
+          {
+            "start": 5.96,
+            "end": 6.56,
+            "word": "Come"
+          },
+          {
+            "start": 6.56,
+            "end": 6.86,
+            "word": "on"
+          },
+          {
+            "start": 6.86,
+            "end": 7.26,
+            "word": "bro,"
+          },
+          {
+            "start": 10.08,
+            "end": 12.86,
+            "word": "I'm"
+          },
+          {
+            "start": 15.36,
+            "end": 15.48,
+            "word": "not"
+          },
+          {
+            "start": 15.48,
+            "end": 15.64,
+            "word": "gonna"
+          },
+          {
+            "start": 15.64,
+            "end": 15.94,
+            "word": "block"
+          },
+          {
+            "start": 15.94,
+            "end": 16.12,
+            "word": "and"
+          },
+          {
+            "start": 16.12,
+            "end": 16.34,
+            "word": "block"
+          },
+          {
+            "start": 16.34,
+            "end": 17.04,
+            "word": "anything"
+          }
+        ]
+      },
+      {
+        "start": 32.01,
+        "end": 43.91,
+        "text": "Bro bled what is this moment you little piece of shit he have a fucking pounds man, and I'm under illusion man up you garbage",
+        "words": [
+          {
+            "start": 32.01,
+            "end": 32.61,
+            "word": "Bro"
+          },
+          {
+            "start": 32.61,
+            "end": 33.09,
+            "word": "bled"
+          },
+          {
+            "start": 33.09,
+            "end": 33.35,
+            "word": "what"
+          },
+          {
+            "start": 33.35,
+            "end": 33.59,
+            "word": "is"
+          },
+          {
+            "start": 33.59,
+            "end": 33.75,
+            "word": "this"
+          },
+          {
+            "start": 33.75,
+            "end": 34.19,
+            "word": "moment"
+          },
+          {
+            "start": 34.19,
+            "end": 34.57,
+            "word": "you"
+          },
+          {
+            "start": 34.57,
+            "end": 35.33,
+            "word": "little"
+          },
+          {
+            "start": 35.33,
+            "end": 35.81,
+            "word": "piece"
+          },
+          {
+            "start": 35.81,
+            "end": 36.05,
+            "word": "of"
+          },
+          {
+            "start": 36.05,
+            "end": 36.41,
+            "word": "shit"
+          },
+          {
+            "start": 36.41,
+            "end": 37.23,
+            "word": "he"
+          },
+          {
+            "start": 39.85,
+            "end": 40.03,
+            "word": "have"
+          },
+          {
+            "start": 40.03,
+            "end": 40.21,
+            "word": "a"
+          },
+          {
+            "start": 40.21,
+            "end": 40.43,
+            "word": "fucking"
+          },
+          {
+            "start": 40.43,
+            "end": 41.01,
+            "word": "pounds"
+          },
+          {
+            "start": 41.01,
+            "end": 41.39,
+            "word": "man,"
+          },
+          {
+            "start": 41.59,
+            "end": 42.19,
+            "word": "and"
+          },
+          {
+            "start": 42.19,
+            "end": 42.33,
+            "word": "I'm"
+          },
+          {
+            "start": 42.33,
+            "end": 42.55,
+            "word": "under"
+          },
+          {
+            "start": 42.55,
+            "end": 42.89,
+            "word": "illusion"
+          },
+          {
+            "start": 42.89,
+            "end": 43.19,
+            "word": "man"
+          },
+          {
+            "start": 43.19,
+            "end": 43.51,
+            "word": "up"
+          },
+          {
+            "start": 43.51,
+            "end": 43.65,
+            "word": "you"
+          },
+          {
+            "start": 43.65,
+            "end": 43.91,
+            "word": "garbage"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2964836709-12771",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "EARLY DOTA - EARLY WINS - super P M A (family friendly)",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-21T11:31:51Z",
+      "url": "https://www.twitch.tv/videos/2964836709?t=3h32m51s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2964836709-12771.mp4"
+    }
+  },
+  "vod2964939243-7971": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "qojqva переглядає післяматчеве меню статистики та дивується зламаним аугментам гравців.",
+    "reason": "У кліпі немає активного геймплею чи видовищного моменту, лише огляд статистики в меню.",
+    "best_start": 14.0,
+    "best_end": 36.5,
+    "peak_time": 18.0,
+    "hook": "qojqva не розуміє цих аугментів",
+    "seo_line": "qojqva переглядає статистику та аугменти після матчу в Dota 2",
+    "caption": "qojqva дивується, звідки в суперників беруться такі імбові аугменти. А ви вивчаєте детально післяматчеве меню?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Підсилювач аугментів і базові характеристики чудово поєднуються, чорт."
+      },
+      {
+        "i": 1,
+        "text": "Як отримати такі дідько імбові аугменти?"
+      },
+      {
+        "i": 2,
+        "text": "У мене ж нічого немає!"
+      },
+      {
+        "i": 3,
+        "text": "Просто Quarterstaff, зрозуміло."
+      },
+      {
+        "i": 4,
+        "text": "Що це взагалі робить?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 3.54,
+        "end": 8.34,
+        "text": "Augment amplifier and the base stats is so good together, damn.",
+        "words": [
+          {
+            "start": 3.54,
+            "end": 4.32,
+            "word": "Augment"
+          },
+          {
+            "start": 4.32,
+            "end": 5.0,
+            "word": "amplifier"
+          },
+          {
+            "start": 5.0,
+            "end": 5.38,
+            "word": "and"
+          },
+          {
+            "start": 5.38,
+            "end": 5.54,
+            "word": "the"
+          },
+          {
+            "start": 5.54,
+            "end": 5.84,
+            "word": "base"
+          },
+          {
+            "start": 5.84,
+            "end": 6.28,
+            "word": "stats"
+          },
+          {
+            "start": 6.28,
+            "end": 6.66,
+            "word": "is"
+          },
+          {
+            "start": 6.66,
+            "end": 6.86,
+            "word": "so"
+          },
+          {
+            "start": 6.86,
+            "end": 7.06,
+            "word": "good"
+          },
+          {
+            "start": 7.06,
+            "end": 7.44,
+            "word": "together,"
+          },
+          {
+            "start": 7.44,
+            "end": 8.34,
+            "word": "damn."
+          }
+        ]
+      },
+      {
+        "start": 14.69,
+        "end": 18.49,
+        "text": "How do I get, like, Augments that fucking broken?",
+        "words": [
+          {
+            "start": 14.69,
+            "end": 15.19,
+            "word": "How"
+          },
+          {
+            "start": 15.19,
+            "end": 15.81,
+            "word": "do"
+          },
+          {
+            "start": 15.81,
+            "end": 15.97,
+            "word": "I"
+          },
+          {
+            "start": 15.97,
+            "end": 16.21,
+            "word": "get,"
+          },
+          {
+            "start": 16.21,
+            "end": 16.47,
+            "word": "like,"
+          },
+          {
+            "start": 16.89,
+            "end": 17.45,
+            "word": "Augments"
+          },
+          {
+            "start": 17.45,
+            "end": 17.69,
+            "word": "that"
+          },
+          {
+            "start": 17.69,
+            "end": 18.03,
+            "word": "fucking"
+          },
+          {
+            "start": 18.03,
+            "end": 18.49,
+            "word": "broken?"
+          }
+        ]
+      },
+      {
+        "start": 19.67,
+        "end": 20.91,
+        "text": "I don't have shit!",
+        "words": [
+          {
+            "start": 19.67,
+            "end": 20.21,
+            "word": "I"
+          },
+          {
+            "start": 20.21,
+            "end": 20.33,
+            "word": "don't"
+          },
+          {
+            "start": 20.33,
+            "end": 20.43,
+            "word": "have"
+          },
+          {
+            "start": 20.43,
+            "end": 20.91,
+            "word": "shit!"
+          }
+        ]
+      },
+      {
+        "start": 34.24,
+        "end": 36.1,
+        "text": "Just a quarter of stuff, alright.",
+        "words": [
+          {
+            "start": 34.24,
+            "end": 34.5,
+            "word": "Just"
+          },
+          {
+            "start": 34.5,
+            "end": 34.68,
+            "word": "a"
+          },
+          {
+            "start": 34.68,
+            "end": 34.86,
+            "word": "quarter"
+          },
+          {
+            "start": 34.86,
+            "end": 35.02,
+            "word": "of"
+          },
+          {
+            "start": 35.02,
+            "end": 35.24,
+            "word": "stuff,"
+          },
+          {
+            "start": 35.8,
+            "end": 36.1,
+            "word": "alright."
+          }
+        ]
+      },
+      {
+        "start": 43.27,
+        "end": 44.31,
+        "text": "What does this even do?",
+        "words": [
+          {
+            "start": 43.27,
+            "end": 43.55,
+            "word": "What"
+          },
+          {
+            "start": 43.55,
+            "end": 43.67,
+            "word": "does"
+          },
+          {
+            "start": 43.67,
+            "end": 43.79,
+            "word": "this"
+          },
+          {
+            "start": 43.79,
+            "end": 44.03,
+            "word": "even"
+          },
+          {
+            "start": 44.03,
+            "end": 44.31,
+            "word": "do?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2964939243-7971",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-21T14:39:45Z",
+      "url": "https://www.twitch.tv/videos/2964939243?t=2h12m51s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 28.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2964939243-7971.mp4"
+    }
+  },
+  "vod2964939243-11422": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Sand King",
+    "hero_source": "appearance",
+    "what_happens": "Стрімер qojqva шукає матч і заходить у кастомний режим Midway of Madness.",
+    "reason": "Кліп не містить жодного яскравого моменту, бійки чи емоційної реакції, більшість часу займає очікування в меню.",
+    "best_start": 35.0,
+    "best_end": 49.0,
+    "peak_time": 40.0,
+    "hook": "qojqva вирішив зіграти в кастомку",
+    "seo_line": "qojqva заходить у кастомний режим | Dota 2",
+    "caption": "qojqva шукає нові відчуття у кастомках Доти. Граєте в подібні режими?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "Я б хотів зіграти в Midway of Madness на Інвокері, якщо вийде."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 34.83,
+        "end": 48.1,
+        "text": "I kind of want to play Midway of Madness with Invoker, if it happens.",
+        "words": [
+          {
+            "start": 34.83,
+            "end": 35.19,
+            "word": "I"
+          },
+          {
+            "start": 35.19,
+            "end": 35.31,
+            "word": "kind"
+          },
+          {
+            "start": 35.31,
+            "end": 35.37,
+            "word": "of"
+          },
+          {
+            "start": 35.37,
+            "end": 35.47,
+            "word": "want"
+          },
+          {
+            "start": 35.47,
+            "end": 35.53,
+            "word": "to"
+          },
+          {
+            "start": 35.53,
+            "end": 35.81,
+            "word": "play"
+          },
+          {
+            "start": 35.81,
+            "end": 39.95,
+            "word": "Midway"
+          },
+          {
+            "start": 39.95,
+            "end": 40.03,
+            "word": "of"
+          },
+          {
+            "start": 40.03,
+            "end": 40.45,
+            "word": "Madness"
+          },
+          {
+            "start": 40.45,
+            "end": 42.99,
+            "word": "with"
+          },
+          {
+            "start": 42.99,
+            "end": 43.35,
+            "word": "Invoker,"
+          },
+          {
+            "start": 47.3,
+            "end": 47.76,
+            "word": "if"
+          },
+          {
+            "start": 47.76,
+            "end": 47.84,
+            "word": "it"
+          },
+          {
+            "start": 47.84,
+            "end": 48.1,
+            "word": "happens."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2964939243-11422",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-21T14:39:45Z",
+      "url": "https://www.twitch.tv/videos/2964939243?t=3h10m22s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 26.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2964939243-11422.mp4"
+    }
+  },
+  "AssiduousSweetChipmunkPrimeMe-2v_o7ON2S--S70st": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді шокований тим, як його швидко вбивають на лінії, і сміється з імбовості цього моменту.",
+    "reason": "Чудова емоція та щирий шок від легендарного Денді, який не очікував такої смерті в грі.",
+    "best_start": 0,
+    "best_end": 22,
+    "peak_time": 10,
+    "hook": "Денді не витримав такої імби",
+    "seo_line": "Денді шокований дивною смертю у Dota 2",
+    "caption": "А як ви реагуєте на подібних героїв у пабліку? Денді був явно не готовий до такого!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "This master is actually beast laner"
+      },
+      {
+        "i": 1,
+        "text": "What am I dead? I'm actually dead to this."
+      },
+      {
+        "i": 2,
+        "text": "I'm dead to this. Holy shit. This is imba."
+      },
+      {
+        "i": 3,
+        "text": "Oh my god, I saw tiktoks how these masters are killing like this fucking hell man"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.92,
+        "text": "This master is actually beast laner",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.46,
+            "word": "This"
+          },
+          {
+            "start": 0.46,
+            "end": 0.72,
+            "word": "master"
+          },
+          {
+            "start": 0.72,
+            "end": 0.92,
+            "word": "is"
+          },
+          {
+            "start": 0.92,
+            "end": 1.16,
+            "word": "actually"
+          },
+          {
+            "start": 1.16,
+            "end": 1.48,
+            "word": "beast"
+          },
+          {
+            "start": 1.48,
+            "end": 1.92,
+            "word": "laner"
+          }
+        ]
+      },
+      {
+        "start": 9.11,
+        "end": 18.13,
+        "text": "What am I dead? I'm actually dead to this. I'm dead to this. Holy shit. This is imba. I ha my bad",
+        "words": [
+          {
+            "start": 9.11,
+            "end": 9.67,
+            "word": "What"
+          },
+          {
+            "start": 9.67,
+            "end": 9.91,
+            "word": "am"
+          },
+          {
+            "start": 9.91,
+            "end": 10.03,
+            "word": "I"
+          },
+          {
+            "start": 10.03,
+            "end": 10.21,
+            "word": "dead?"
+          },
+          {
+            "start": 10.77,
+            "end": 11.11,
+            "word": "I'm"
+          },
+          {
+            "start": 11.11,
+            "end": 11.37,
+            "word": "actually"
+          },
+          {
+            "start": 11.37,
+            "end": 11.61,
+            "word": "dead"
+          },
+          {
+            "start": 11.61,
+            "end": 11.79,
+            "word": "to"
+          },
+          {
+            "start": 11.79,
+            "end": 12.01,
+            "word": "this."
+          },
+          {
+            "start": 12.73,
+            "end": 13.29,
+            "word": "I'm"
+          },
+          {
+            "start": 13.29,
+            "end": 13.45,
+            "word": "dead"
+          },
+          {
+            "start": 13.45,
+            "end": 13.65,
+            "word": "to"
+          },
+          {
+            "start": 13.65,
+            "end": 13.89,
+            "word": "this."
+          },
+          {
+            "start": 14.27,
+            "end": 14.83,
+            "word": "Holy"
+          },
+          {
+            "start": 14.83,
+            "end": 15.15,
+            "word": "shit."
+          },
+          {
+            "start": 15.23,
+            "end": 15.33,
+            "word": "This"
+          },
+          {
+            "start": 15.33,
+            "end": 15.49,
+            "word": "is"
+          },
+          {
+            "start": 15.49,
+            "end": 15.85,
+            "word": "imba."
+          },
+          {
+            "start": 16.03,
+            "end": 16.19,
+            "word": "I"
+          },
+          {
+            "start": 16.19,
+            "end": 16.41,
+            "word": "ha"
+          },
+          {
+            "start": 16.41,
+            "end": 17.63,
+            "word": "my"
+          },
+          {
+            "start": 17.63,
+            "end": 18.13,
+            "word": "bad"
+          }
+        ]
+      },
+      {
+        "start": 21.17,
+        "end": 29.83,
+        "text": "Oh my god, I saw tiktoks how these masters are killing like this fucking hell man",
+        "words": [
+          {
+            "start": 21.17,
+            "end": 21.73,
+            "word": "Oh"
+          },
+          {
+            "start": 21.73,
+            "end": 22.29,
+            "word": "my"
+          },
+          {
+            "start": 22.29,
+            "end": 22.57,
+            "word": "god,"
+          },
+          {
+            "start": 22.57,
+            "end": 23.67,
+            "word": "I"
+          },
+          {
+            "start": 23.67,
+            "end": 23.83,
+            "word": "saw"
+          },
+          {
+            "start": 23.83,
+            "end": 24.37,
+            "word": "tiktoks"
+          },
+          {
+            "start": 24.37,
+            "end": 24.97,
+            "word": "how"
+          },
+          {
+            "start": 24.97,
+            "end": 25.73,
+            "word": "these"
+          },
+          {
+            "start": 25.73,
+            "end": 26.01,
+            "word": "masters"
+          },
+          {
+            "start": 26.01,
+            "end": 26.29,
+            "word": "are"
+          },
+          {
+            "start": 26.29,
+            "end": 26.51,
+            "word": "killing"
+          },
+          {
+            "start": 26.51,
+            "end": 26.79,
+            "word": "like"
+          },
+          {
+            "start": 26.79,
+            "end": 27.25,
+            "word": "this"
+          },
+          {
+            "start": 27.25,
+            "end": 29.03,
+            "word": "fucking"
+          },
+          {
+            "start": 29.03,
+            "end": 29.49,
+            "word": "hell"
+          },
+          {
+            "start": 29.49,
+            "end": 29.83,
+            "word": "man"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "AssiduousSweetChipmunkPrimeMe-2v_o7ON2S--S70st",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-21",
+      "title": "beastmaster destroying Papa",
+      "views": 44,
+      "duration": 30,
+      "created_at": "2026-12-21T15:37:27Z",
+      "url": "https://www.twitch.tv/dendi/clip/AssiduousSweetChipmunkPrimeMe-2v_o7ON2S--S70st",
+      "language": "en",
+      "score": 5.39
+    }
+  },
+  "VainHotHorseKreygasm-rVwE0HJeHwYKHEHD": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Batrider",
+    "hero_source": "hud",
+    "what_happens": "Горг роздумує про ігровий процес на Батрідері під час старту гри.",
+    "reason": "Кліп складається з розмов на базі та купівлі предметів на початку гри без жодного екшену чи яскравого моменту, що робить його непридатним для TikTok.",
+    "best_start": 3.0,
+    "best_end": 22.0,
+    "peak_time": 10.0,
+    "hook": "Горг пояснює дивні нюанси гри",
+    "seo_line": "Gorgc Batrider роздумує на початку гри Dota 2",
+    "caption": "А ви купуєте ботл на мід одразу? Як часто ваші тиммейти мовчать на початку гри?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "з об'єктивної точки зору. Це просто правда."
+      },
+      {
+        "i": 1,
+        "text": "Ой, хлопче, тут якась дичина коїться."
+      },
+      {
+        "i": 2,
+        "text": "Трохи моторошно, але і блокує непогано."
+      },
+      {
+        "i": 3,
+        "text": "Але натомість я кажу: будь ласка, я не хочу говорити."
+      },
+      {
+        "i": 4,
+        "text": "Я не знаю, як себе виразити в такій ситуації, бо думаю про інше."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.1,
+        "text": "with like objectively speaking. That's just true. That's why you don't do it.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.26,
+            "word": "with"
+          },
+          {
+            "start": 0.26,
+            "end": 0.54,
+            "word": "like"
+          },
+          {
+            "start": 0.54,
+            "end": 1.04,
+            "word": "objectively"
+          },
+          {
+            "start": 1.04,
+            "end": 1.42,
+            "word": "speaking."
+          },
+          {
+            "start": 1.62,
+            "end": 1.74,
+            "word": "That's"
+          },
+          {
+            "start": 1.74,
+            "end": 1.84,
+            "word": "just"
+          },
+          {
+            "start": 1.84,
+            "end": 2.08,
+            "word": "true."
+          },
+          {
+            "start": 2.16,
+            "end": 2.36,
+            "word": "That's"
+          },
+          {
+            "start": 2.36,
+            "end": 2.48,
+            "word": "why"
+          },
+          {
+            "start": 2.48,
+            "end": 2.58,
+            "word": "you"
+          },
+          {
+            "start": 2.58,
+            "end": 2.76,
+            "word": "don't"
+          },
+          {
+            "start": 2.76,
+            "end": 2.86,
+            "word": "do"
+          },
+          {
+            "start": 2.86,
+            "end": 3.1,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 4.42,
+        "end": 11.68,
+        "text": "Do you buy bottle mid? I guess so. Oh boy, there's some shit going on. Genius.",
+        "words": [
+          {
+            "start": 4.42,
+            "end": 4.8,
+            "word": "Do"
+          },
+          {
+            "start": 4.8,
+            "end": 4.9,
+            "word": "you"
+          },
+          {
+            "start": 4.9,
+            "end": 4.98,
+            "word": "buy"
+          },
+          {
+            "start": 4.98,
+            "end": 5.36,
+            "word": "bottle"
+          },
+          {
+            "start": 5.36,
+            "end": 5.58,
+            "word": "mid?"
+          },
+          {
+            "start": 5.96,
+            "end": 6.06,
+            "word": "I"
+          },
+          {
+            "start": 6.06,
+            "end": 6.2,
+            "word": "guess"
+          },
+          {
+            "start": 6.2,
+            "end": 6.44,
+            "word": "so."
+          },
+          {
+            "start": 8.46,
+            "end": 8.84,
+            "word": "Oh"
+          },
+          {
+            "start": 8.84,
+            "end": 8.96,
+            "word": "boy,"
+          },
+          {
+            "start": 9.18,
+            "end": 9.42,
+            "word": "there's"
+          },
+          {
+            "start": 9.42,
+            "end": 9.56,
+            "word": "some"
+          },
+          {
+            "start": 9.56,
+            "end": 9.76,
+            "word": "shit"
+          },
+          {
+            "start": 9.76,
+            "end": 9.98,
+            "word": "going"
+          },
+          {
+            "start": 9.98,
+            "end": 10.26,
+            "word": "on."
+          },
+          {
+            "start": 11.3,
+            "end": 11.68,
+            "word": "Genius."
+          }
+        ]
+      },
+      {
+        "start": 13.26,
+        "end": 21.94,
+        "text": "Kind of scary though. And it blocks so well. That's what I should say in a level-headed manner,",
+        "words": [
+          {
+            "start": 13.26,
+            "end": 13.64,
+            "word": "Kind"
+          },
+          {
+            "start": 13.64,
+            "end": 14.02,
+            "word": "of"
+          },
+          {
+            "start": 14.02,
+            "end": 14.24,
+            "word": "scary"
+          },
+          {
+            "start": 14.24,
+            "end": 14.48,
+            "word": "though."
+          },
+          {
+            "start": 16.16,
+            "end": 16.46,
+            "word": "And"
+          },
+          {
+            "start": 16.46,
+            "end": 16.52,
+            "word": "it"
+          },
+          {
+            "start": 16.52,
+            "end": 16.76,
+            "word": "blocks"
+          },
+          {
+            "start": 16.76,
+            "end": 16.98,
+            "word": "so"
+          },
+          {
+            "start": 16.98,
+            "end": 17.14,
+            "word": "well."
+          },
+          {
+            "start": 19.98,
+            "end": 20.36,
+            "word": "That's"
+          },
+          {
+            "start": 20.36,
+            "end": 20.48,
+            "word": "what"
+          },
+          {
+            "start": 20.48,
+            "end": 20.6,
+            "word": "I"
+          },
+          {
+            "start": 20.6,
+            "end": 20.78,
+            "word": "should"
+          },
+          {
+            "start": 20.78,
+            "end": 21.04,
+            "word": "say"
+          },
+          {
+            "start": 21.04,
+            "end": 21.16,
+            "word": "in"
+          },
+          {
+            "start": 21.16,
+            "end": 21.26,
+            "word": "a"
+          },
+          {
+            "start": 21.26,
+            "end": 21.44,
+            "word": "level"
+          },
+          {
+            "start": 21.44,
+            "end": 21.64,
+            "word": "-headed"
+          },
+          {
+            "start": 21.64,
+            "end": 21.94,
+            "word": "manner,"
+          }
+        ]
+      },
+      {
+        "start": 22.08,
+        "end": 24.84,
+        "text": "but instead I say, please, I don't want to talk, you know, like I don't know how to",
+        "words": [
+          {
+            "start": 22.08,
+            "end": 22.18,
+            "word": "but"
+          },
+          {
+            "start": 22.18,
+            "end": 22.42,
+            "word": "instead"
+          },
+          {
+            "start": 22.42,
+            "end": 22.56,
+            "word": "I"
+          },
+          {
+            "start": 22.56,
+            "end": 22.68,
+            "word": "say,"
+          },
+          {
+            "start": 22.72,
+            "end": 22.92,
+            "word": "please,"
+          },
+          {
+            "start": 23.06,
+            "end": 23.12,
+            "word": "I"
+          },
+          {
+            "start": 23.12,
+            "end": 23.2,
+            "word": "don't"
+          },
+          {
+            "start": 23.2,
+            "end": 23.32,
+            "word": "want"
+          },
+          {
+            "start": 23.32,
+            "end": 23.36,
+            "word": "to"
+          },
+          {
+            "start": 23.36,
+            "end": 23.54,
+            "word": "talk,"
+          },
+          {
+            "start": 23.84,
+            "end": 23.86,
+            "word": "you"
+          },
+          {
+            "start": 23.86,
+            "end": 23.94,
+            "word": "know,"
+          },
+          {
+            "start": 24.0,
+            "end": 24.14,
+            "word": "like"
+          },
+          {
+            "start": 24.14,
+            "end": 24.36,
+            "word": "I"
+          },
+          {
+            "start": 24.36,
+            "end": 24.58,
+            "word": "don't"
+          },
+          {
+            "start": 24.58,
+            "end": 24.68,
+            "word": "know"
+          },
+          {
+            "start": 24.68,
+            "end": 24.74,
+            "word": "how"
+          },
+          {
+            "start": 24.74,
+            "end": 24.84,
+            "word": "to"
+          }
+        ]
+      },
+      {
+        "start": 24.84,
+        "end": 27.74,
+        "text": "express myself in that situation because I'm thinking about other stuff.",
+        "words": [
+          {
+            "start": 24.84,
+            "end": 25.08,
+            "word": "express"
+          },
+          {
+            "start": 25.08,
+            "end": 25.44,
+            "word": "myself"
+          },
+          {
+            "start": 25.44,
+            "end": 25.62,
+            "word": "in"
+          },
+          {
+            "start": 25.62,
+            "end": 25.74,
+            "word": "that"
+          },
+          {
+            "start": 25.74,
+            "end": 26.08,
+            "word": "situation"
+          },
+          {
+            "start": 26.08,
+            "end": 26.32,
+            "word": "because"
+          },
+          {
+            "start": 26.32,
+            "end": 26.82,
+            "word": "I'm"
+          },
+          {
+            "start": 26.82,
+            "end": 27.1,
+            "word": "thinking"
+          },
+          {
+            "start": 27.1,
+            "end": 27.28,
+            "word": "about"
+          },
+          {
+            "start": 27.28,
+            "end": 27.46,
+            "word": "other"
+          },
+          {
+            "start": 27.46,
+            "end": 27.74,
+            "word": "stuff."
+          }
+        ]
+      },
+      {
+        "start": 40.88,
+        "end": 48.92,
+        "text": "It's your player. Is he talking about me? Either way, I'm pretty happy I would play",
+        "words": [
+          {
+            "start": 40.88,
+            "end": 41.26,
+            "word": "It's"
+          },
+          {
+            "start": 41.26,
+            "end": 41.38,
+            "word": "your"
+          },
+          {
+            "start": 41.38,
+            "end": 41.66,
+            "word": "player."
+          },
+          {
+            "start": 41.82,
+            "end": 41.84,
+            "word": "Is"
+          },
+          {
+            "start": 41.84,
+            "end": 41.9,
+            "word": "he"
+          },
+          {
+            "start": 41.9,
+            "end": 42.08,
+            "word": "talking"
+          },
+          {
+            "start": 42.08,
+            "end": 42.26,
+            "word": "about"
+          },
+          {
+            "start": 42.26,
+            "end": 42.44,
+            "word": "me?"
+          },
+          {
+            "start": 47.36,
+            "end": 47.74,
+            "word": "Either"
+          },
+          {
+            "start": 47.74,
+            "end": 47.9,
+            "word": "way,"
+          },
+          {
+            "start": 47.94,
+            "end": 48.18,
+            "word": "I'm"
+          },
+          {
+            "start": 48.18,
+            "end": 48.32,
+            "word": "pretty"
+          },
+          {
+            "start": 48.32,
+            "end": 48.54,
+            "word": "happy"
+          },
+          {
+            "start": 48.54,
+            "end": 48.68,
+            "word": "I"
+          },
+          {
+            "start": 48.68,
+            "end": 48.76,
+            "word": "would"
+          },
+          {
+            "start": 48.76,
+            "end": 48.92,
+            "word": "play"
+          }
+        ]
+      },
+      {
+        "start": 48.92,
+        "end": 56.08,
+        "text": "yesterday. It was just closer than it looked that series. If you see the other teams playing",
+        "words": [
+          {
+            "start": 48.92,
+            "end": 49.08,
+            "word": "yesterday."
+          },
+          {
+            "start": 49.08,
+            "end": 49.38,
+            "word": "It"
+          },
+          {
+            "start": 49.38,
+            "end": 49.48,
+            "word": "was"
+          },
+          {
+            "start": 49.48,
+            "end": 49.66,
+            "word": "just"
+          },
+          {
+            "start": 49.66,
+            "end": 50.22,
+            "word": "closer"
+          },
+          {
+            "start": 50.22,
+            "end": 50.5,
+            "word": "than"
+          },
+          {
+            "start": 50.5,
+            "end": 50.6,
+            "word": "it"
+          },
+          {
+            "start": 50.6,
+            "end": 50.78,
+            "word": "looked"
+          },
+          {
+            "start": 50.78,
+            "end": 50.96,
+            "word": "that"
+          },
+          {
+            "start": 50.96,
+            "end": 51.22,
+            "word": "series."
+          },
+          {
+            "start": 54.8,
+            "end": 55.16,
+            "word": "If"
+          },
+          {
+            "start": 55.16,
+            "end": 55.26,
+            "word": "you"
+          },
+          {
+            "start": 55.26,
+            "end": 55.32,
+            "word": "see"
+          },
+          {
+            "start": 55.32,
+            "end": 55.44,
+            "word": "the"
+          },
+          {
+            "start": 55.44,
+            "end": 55.58,
+            "word": "other"
+          },
+          {
+            "start": 55.58,
+            "end": 55.8,
+            "word": "teams"
+          },
+          {
+            "start": 55.8,
+            "end": 56.08,
+            "word": "playing"
+          }
+        ]
+      },
+      {
+        "start": 56.08,
+        "end": 57.94,
+        "text": "in Zwist, it's not even close when they're playing.",
+        "words": [
+          {
+            "start": 56.08,
+            "end": 56.22,
+            "word": "in"
+          },
+          {
+            "start": 56.22,
+            "end": 56.5,
+            "word": "Zwist,"
+          },
+          {
+            "start": 56.56,
+            "end": 56.66,
+            "word": "it's"
+          },
+          {
+            "start": 56.66,
+            "end": 56.76,
+            "word": "not"
+          },
+          {
+            "start": 56.76,
+            "end": 56.84,
+            "word": "even"
+          },
+          {
+            "start": 56.84,
+            "end": 57.18,
+            "word": "close"
+          },
+          {
+            "start": 57.18,
+            "end": 57.64,
+            "word": "when"
+          },
+          {
+            "start": 57.64,
+            "end": 57.72,
+            "word": "they're"
+          },
+          {
+            "start": 57.72,
+            "end": 57.94,
+            "word": "playing."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "VainHotHorseKreygasm-rVwE0HJeHwYKHEHD",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-20",
+      "title": "STREAMER TOUR WARMUP - PLAYING AGAINST GPK OR COOMAN STACK",
+      "views": 274,
+      "duration": 60,
+      "created_at": "2026-12-20T18:15:32Z",
+      "url": "https://www.twitch.tv/gorgc/clip/VainHotHorseKreygasm-rVwE0HJeHwYKHEHD",
+      "language": "en",
+      "score": 2.79
+    }
+  },
+  "TameFriendlySquidHeyGuys-G1kM6TsRgAvtuIA8": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді коментує сюрреалістичність пабліків у Dota 2 та якість гравців у своїй команді.",
+    "reason": "Роздуми стримера цікаві, але кліп складається лише з розмови без епічного ігрового моменту чи фану.",
+    "best_start": 0.4,
+    "best_end": 23.4,
+    "peak_time": 17.3,
+    "hook": "Денді згорів від пабліків у Доті",
+    "seo_line": "Dendi Bex & Bogg коментує жахливі пабліки у Dota 2",
+    "caption": "А ви теж у шоці від якості ігор у пабліку? Як вам новий герой?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Окей, я реально не хочу нічого клікати"
+      },
+      {
+        "i": 1,
+        "text": "Це сюрреалізм, те як гра дає гравців"
+      },
+      {
+        "i": 2,
+        "text": "І те, як люди грають, і що вони драфтять"
+      },
+      {
+        "i": 3,
+        "text": "Це просто капець, з ким я маю грати?"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.4,
+        "end": 5.6,
+        "text": "Okay, I really I really don't I don't want to click anything like I just don't want to click buttons like",
+        "words": [
+          {
+            "start": 0.4,
+            "end": 1.0,
+            "word": "Okay,"
+          },
+          {
+            "start": 1.08,
+            "end": 1.46,
+            "word": "I"
+          },
+          {
+            "start": 1.46,
+            "end": 1.7,
+            "word": "really"
+          },
+          {
+            "start": 1.7,
+            "end": 1.88,
+            "word": "I"
+          },
+          {
+            "start": 1.88,
+            "end": 2.08,
+            "word": "really"
+          },
+          {
+            "start": 2.08,
+            "end": 2.38,
+            "word": "don't"
+          },
+          {
+            "start": 2.38,
+            "end": 2.54,
+            "word": "I"
+          },
+          {
+            "start": 2.54,
+            "end": 2.78,
+            "word": "don't"
+          },
+          {
+            "start": 2.78,
+            "end": 2.86,
+            "word": "want"
+          },
+          {
+            "start": 2.86,
+            "end": 2.94,
+            "word": "to"
+          },
+          {
+            "start": 2.94,
+            "end": 3.1,
+            "word": "click"
+          },
+          {
+            "start": 3.1,
+            "end": 3.46,
+            "word": "anything"
+          },
+          {
+            "start": 3.46,
+            "end": 3.82,
+            "word": "like"
+          },
+          {
+            "start": 3.82,
+            "end": 4.0,
+            "word": "I"
+          },
+          {
+            "start": 4.0,
+            "end": 4.16,
+            "word": "just"
+          },
+          {
+            "start": 4.16,
+            "end": 4.42,
+            "word": "don't"
+          },
+          {
+            "start": 4.42,
+            "end": 4.46,
+            "word": "want"
+          },
+          {
+            "start": 4.46,
+            "end": 4.5,
+            "word": "to"
+          },
+          {
+            "start": 4.5,
+            "end": 4.64,
+            "word": "click"
+          },
+          {
+            "start": 4.64,
+            "end": 4.94,
+            "word": "buttons"
+          },
+          {
+            "start": 4.94,
+            "end": 5.6,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 6.6,
+        "end": 12.58,
+        "text": "It's surreal not only I'm saying not only how the game is like giving players",
+        "words": [
+          {
+            "start": 6.6,
+            "end": 7.08,
+            "word": "It's"
+          },
+          {
+            "start": 7.08,
+            "end": 7.56,
+            "word": "surreal"
+          },
+          {
+            "start": 7.56,
+            "end": 8.14,
+            "word": "not"
+          },
+          {
+            "start": 8.14,
+            "end": 8.52,
+            "word": "only"
+          },
+          {
+            "start": 8.52,
+            "end": 9.12,
+            "word": "I'm"
+          },
+          {
+            "start": 9.12,
+            "end": 9.34,
+            "word": "saying"
+          },
+          {
+            "start": 9.34,
+            "end": 9.66,
+            "word": "not"
+          },
+          {
+            "start": 9.66,
+            "end": 10.3,
+            "word": "only"
+          },
+          {
+            "start": 10.3,
+            "end": 10.52,
+            "word": "how"
+          },
+          {
+            "start": 10.52,
+            "end": 10.7,
+            "word": "the"
+          },
+          {
+            "start": 10.7,
+            "end": 10.96,
+            "word": "game"
+          },
+          {
+            "start": 10.96,
+            "end": 11.2,
+            "word": "is"
+          },
+          {
+            "start": 11.2,
+            "end": 11.38,
+            "word": "like"
+          },
+          {
+            "start": 11.38,
+            "end": 12.0,
+            "word": "giving"
+          },
+          {
+            "start": 12.0,
+            "end": 12.58,
+            "word": "players"
+          }
+        ]
+      },
+      {
+        "start": 12.58,
+        "end": 17.28,
+        "text": "Not only how players bad, but also what they draft like all together",
+        "words": [
+          {
+            "start": 12.58,
+            "end": 13.3,
+            "word": "Not"
+          },
+          {
+            "start": 13.3,
+            "end": 13.68,
+            "word": "only"
+          },
+          {
+            "start": 13.68,
+            "end": 13.9,
+            "word": "how"
+          },
+          {
+            "start": 13.9,
+            "end": 14.34,
+            "word": "players"
+          },
+          {
+            "start": 14.34,
+            "end": 14.72,
+            "word": "bad,"
+          },
+          {
+            "start": 14.8,
+            "end": 15.28,
+            "word": "but"
+          },
+          {
+            "start": 15.28,
+            "end": 15.66,
+            "word": "also"
+          },
+          {
+            "start": 15.66,
+            "end": 15.92,
+            "word": "what"
+          },
+          {
+            "start": 15.92,
+            "end": 16.1,
+            "word": "they"
+          },
+          {
+            "start": 16.1,
+            "end": 16.36,
+            "word": "draft"
+          },
+          {
+            "start": 16.36,
+            "end": 16.6,
+            "word": "like"
+          },
+          {
+            "start": 16.6,
+            "end": 16.9,
+            "word": "all"
+          },
+          {
+            "start": 16.9,
+            "end": 17.28,
+            "word": "together"
+          }
+        ]
+      },
+      {
+        "start": 17.28,
+        "end": 23.4,
+        "text": "This is surreal like what am I doing like I feel speak backs. Who am I supposed to play within this fucking game, man?",
+        "words": [
+          {
+            "start": 17.28,
+            "end": 17.9,
+            "word": "This"
+          },
+          {
+            "start": 17.9,
+            "end": 18.02,
+            "word": "is"
+          },
+          {
+            "start": 18.02,
+            "end": 18.44,
+            "word": "surreal"
+          },
+          {
+            "start": 18.44,
+            "end": 19.06,
+            "word": "like"
+          },
+          {
+            "start": 19.06,
+            "end": 19.28,
+            "word": "what"
+          },
+          {
+            "start": 19.28,
+            "end": 19.38,
+            "word": "am"
+          },
+          {
+            "start": 19.38,
+            "end": 19.48,
+            "word": "I"
+          },
+          {
+            "start": 19.48,
+            "end": 19.66,
+            "word": "doing"
+          },
+          {
+            "start": 19.66,
+            "end": 19.86,
+            "word": "like"
+          },
+          {
+            "start": 19.86,
+            "end": 20.02,
+            "word": "I"
+          },
+          {
+            "start": 20.02,
+            "end": 20.16,
+            "word": "feel"
+          },
+          {
+            "start": 20.16,
+            "end": 20.34,
+            "word": "speak"
+          },
+          {
+            "start": 20.34,
+            "end": 20.68,
+            "word": "backs."
+          },
+          {
+            "start": 20.84,
+            "end": 21.18,
+            "word": "Who"
+          },
+          {
+            "start": 21.18,
+            "end": 21.3,
+            "word": "am"
+          },
+          {
+            "start": 21.3,
+            "end": 21.42,
+            "word": "I"
+          },
+          {
+            "start": 21.42,
+            "end": 21.62,
+            "word": "supposed"
+          },
+          {
+            "start": 21.62,
+            "end": 21.92,
+            "word": "to"
+          },
+          {
+            "start": 21.92,
+            "end": 22.1,
+            "word": "play"
+          },
+          {
+            "start": 22.1,
+            "end": 22.32,
+            "word": "within"
+          },
+          {
+            "start": 22.32,
+            "end": 22.56,
+            "word": "this"
+          },
+          {
+            "start": 22.56,
+            "end": 22.9,
+            "word": "fucking"
+          },
+          {
+            "start": 22.9,
+            "end": 23.22,
+            "word": "game,"
+          },
+          {
+            "start": 23.22,
+            "end": 23.4,
+            "word": "man?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TameFriendlySquidHeyGuys-G1kM6TsRgAvtuIA8",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-21",
+      "title": "i really don't want to click anything",
+      "views": 13,
+      "duration": 29.2,
+      "created_at": "2026-12-21T15:15:15Z",
+      "url": "https://www.twitch.tv/dendi/clip/TameFriendlySquidHeyGuys-G1kM6TsRgAvtuIA8",
+      "language": "en",
+      "score": 1.51
+    }
+  },
+  "IronicBoldThymeM4xHeh-mIpjmOW7raqZ6eX-": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "qojqva пояснює користь раннього стіка проти Чена та спокійно виходить на лінію.",
+    "reason": "Звичайний початок матчу та спокійний коментар про купування стіків без екшену, кілів чи яскравих емоцій.",
+    "best_start": 10.0,
+    "best_end": 27.0,
+    "peak_time": 21.0,
+    "hook": "qojqva розкриває фішку проти Чена",
+    "seo_line": "qojqva на Magnus пояснює фішку зі стіками проти Chen | Dota 2",
+    "caption": "qojqva пояснює, чому ранній стік проти Чена це мастхев. А ви купуєте стіки на перші гроші?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Думаю, проти Чена реально треба брати ранній стік, бо це теж спел"
+      },
+      {
+        "i": 1,
+        "text": "Це дає дуже багато стіків"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 10.14,
+        "end": 24.14,
+        "text": "I think you should actually buy stick early against Chen because this this is a spell too",
+        "words": [
+          {
+            "start": 10.14,
+            "end": 10.74,
+            "word": "I"
+          },
+          {
+            "start": 18.22,
+            "end": 18.82,
+            "word": "think"
+          },
+          {
+            "start": 18.82,
+            "end": 19.02,
+            "word": "you"
+          },
+          {
+            "start": 19.02,
+            "end": 19.14,
+            "word": "should"
+          },
+          {
+            "start": 19.14,
+            "end": 19.48,
+            "word": "actually"
+          },
+          {
+            "start": 19.48,
+            "end": 19.68,
+            "word": "buy"
+          },
+          {
+            "start": 19.68,
+            "end": 20.02,
+            "word": "stick"
+          },
+          {
+            "start": 20.02,
+            "end": 20.38,
+            "word": "early"
+          },
+          {
+            "start": 20.38,
+            "end": 20.72,
+            "word": "against"
+          },
+          {
+            "start": 20.72,
+            "end": 20.98,
+            "word": "Chen"
+          },
+          {
+            "start": 20.98,
+            "end": 22.38,
+            "word": "because"
+          },
+          {
+            "start": 22.38,
+            "end": 22.68,
+            "word": "this"
+          },
+          {
+            "start": 22.68,
+            "end": 23.24,
+            "word": "this"
+          },
+          {
+            "start": 23.24,
+            "end": 23.36,
+            "word": "is"
+          },
+          {
+            "start": 23.36,
+            "end": 23.5,
+            "word": "a"
+          },
+          {
+            "start": 23.5,
+            "end": 23.84,
+            "word": "spell"
+          },
+          {
+            "start": 23.84,
+            "end": 24.14,
+            "word": "too"
+          }
+        ]
+      },
+      {
+        "start": 25.64,
+        "end": 26.8,
+        "text": "It's a lot of sticks",
+        "words": [
+          {
+            "start": 25.64,
+            "end": 26.24,
+            "word": "It's"
+          },
+          {
+            "start": 26.24,
+            "end": 26.24,
+            "word": "a"
+          },
+          {
+            "start": 26.24,
+            "end": 26.38,
+            "word": "lot"
+          },
+          {
+            "start": 26.38,
+            "end": 26.54,
+            "word": "of"
+          },
+          {
+            "start": 26.54,
+            "end": 26.8,
+            "word": "sticks"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "IronicBoldThymeM4xHeh-mIpjmOW7raqZ6eX-",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-21",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 21,
+      "duration": 60,
+      "created_at": "2026-12-21T17:02:52Z",
+      "url": "https://www.twitch.tv/qojqva/clip/IronicBoldThymeM4xHeh-mIpjmOW7raqZ6eX-",
+      "language": "en",
+      "score": 1.42
+    }
   }
 }
