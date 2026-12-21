@@ -3065,9 +3065,11 @@
         "via": "zernio",
         "post_id": "6b28de21002500c714cc2b89",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-21T15:00:00.000Z",
-        "metrics_at": "2026-12-21T15:01:30.733043+00:00"
+        "metrics_at": "2026-12-21T16:31:13.949937+00:00",
+        "sent_at": "2026-12-21T15:02:40.333Z",
+        "link": "https://www.instagram.com/reel/DhNwKGNT_uA/"
       },
       "tiktok": {
         "via": "zernio",
