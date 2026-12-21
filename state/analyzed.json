@@ -62922,5 +62922,456 @@
       "language": "en",
       "score": 1.42
     }
+  },
+  "GorgeousAgreeableAlbatrossPeteZarollTie-WCejJFD9V1UvrwrA": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Lycan",
+    "hero_source": "hud",
+    "what_happens": "qojqva разом із союзниками забирає першу кров під час сутички за руну баунті.",
+    "reason": "Звичайна сутичка за руну на старті гри без яскравих емоцій, флейму чи епічного моменту.",
+    "best_start": 10.0,
+    "best_end": 24.0,
+    "peak_time": 19.0,
+    "hook": "Перша кров на руні баунті",
+    "seo_line": "qojqva Lycan забирає першу кров на руні | Dota 2",
+    "caption": "qojqva розпочинає гру з швидкого фб на руні баунті. Як вам Lycan у нинішньому патчі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Бій починається, звісно."
+      },
+      {
+        "i": 1,
+        "text": "Ні, моя благодать!"
+      },
+      {
+        "i": 2,
+        "text": "Атакуй!"
+      },
+      {
+        "i": 3,
+        "text": "Екіпаж розбито."
+      },
+      {
+        "i": 4,
+        "text": "Дякую і щасливо!"
+      },
+      {
+        "i": 5,
+        "text": "Перша кров!"
+      },
+      {
+        "i": 6,
+        "text": "Я — альфа-вовк."
+      },
+      {
+        "i": 7,
+        "text": "Огидно любити."
+      },
+      {
+        "i": 8,
+        "text": "Думаю про Башер чи БКБ."
+      },
+      {
+        "i": 9,
+        "text": "Маю на увазі Гарпун, БКБ, Башер."
+      },
+      {
+        "i": 10,
+        "text": "Звучить непогано як на мене."
+      },
+      {
+        "i": 11,
+        "text": "Насправді, я міг би зібрати Оркід у цій грі."
+      },
+      {
+        "i": 12,
+        "text": "Непогана гра для Оркіду."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 8.94,
+        "end": 10.98,
+        "text": "The battle begins, of course.",
+        "words": [
+          {
+            "start": 8.94,
+            "end": 9.22,
+            "word": "The"
+          },
+          {
+            "start": 9.22,
+            "end": 9.5,
+            "word": "battle"
+          },
+          {
+            "start": 9.5,
+            "end": 10.0,
+            "word": "begins,"
+          },
+          {
+            "start": 10.16,
+            "end": 10.5,
+            "word": "of"
+          },
+          {
+            "start": 10.5,
+            "end": 10.98,
+            "word": "course."
+          }
+        ]
+      },
+      {
+        "start": 12.72,
+        "end": 14.26,
+        "text": "No, my boon!",
+        "words": [
+          {
+            "start": 12.72,
+            "end": 13.4,
+            "word": "No,"
+          },
+          {
+            "start": 13.64,
+            "end": 13.86,
+            "word": "my"
+          },
+          {
+            "start": 13.86,
+            "end": 14.26,
+            "word": "boon!"
+          }
+        ]
+      },
+      {
+        "start": 15.42,
+        "end": 15.78,
+        "text": "Attack!",
+        "words": [
+          {
+            "start": 15.42,
+            "end": 15.78,
+            "word": "Attack!"
+          }
+        ]
+      },
+      {
+        "start": 19.17,
+        "end": 19.85,
+        "text": "Crew splat.",
+        "words": [
+          {
+            "start": 19.17,
+            "end": 19.47,
+            "word": "Crew"
+          },
+          {
+            "start": 19.47,
+            "end": 19.85,
+            "word": "splat."
+          }
+        ]
+      },
+      {
+        "start": 20.23,
+        "end": 21.21,
+        "text": "Thanks and have fun.",
+        "words": [
+          {
+            "start": 20.23,
+            "end": 20.53,
+            "word": "Thanks"
+          },
+          {
+            "start": 20.53,
+            "end": 20.79,
+            "word": "and"
+          },
+          {
+            "start": 20.79,
+            "end": 20.95,
+            "word": "have"
+          },
+          {
+            "start": 20.95,
+            "end": 21.21,
+            "word": "fun."
+          }
+        ]
+      },
+      {
+        "start": 21.83,
+        "end": 22.59,
+        "text": "First blood!",
+        "words": [
+          {
+            "start": 21.83,
+            "end": 22.19,
+            "word": "First"
+          },
+          {
+            "start": 22.19,
+            "end": 22.59,
+            "word": "blood!"
+          }
+        ]
+      },
+      {
+        "start": 23.29,
+        "end": 25.25,
+        "text": "I am the Alphabooth.",
+        "words": [
+          {
+            "start": 23.29,
+            "end": 23.57,
+            "word": "I"
+          },
+          {
+            "start": 23.57,
+            "end": 24.11,
+            "word": "am"
+          },
+          {
+            "start": 24.11,
+            "end": 24.39,
+            "word": "the"
+          },
+          {
+            "start": 24.39,
+            "end": 25.25,
+            "word": "Alphabooth."
+          }
+        ]
+      },
+      {
+        "start": 28.44,
+        "end": 29.6,
+        "text": "Filty to love.",
+        "words": [
+          {
+            "start": 28.44,
+            "end": 29.1,
+            "word": "Filty"
+          },
+          {
+            "start": 29.1,
+            "end": 29.44,
+            "word": "to"
+          },
+          {
+            "start": 29.44,
+            "end": 29.6,
+            "word": "love."
+          }
+        ]
+      },
+      {
+        "start": 29.62,
+        "end": 31.28,
+        "text": "Thinking Bash or BKB.",
+        "words": [
+          {
+            "start": 29.62,
+            "end": 29.86,
+            "word": "Thinking"
+          },
+          {
+            "start": 29.86,
+            "end": 30.34,
+            "word": "Bash"
+          },
+          {
+            "start": 30.34,
+            "end": 30.6,
+            "word": "or"
+          },
+          {
+            "start": 30.6,
+            "end": 31.28,
+            "word": "BKB."
+          }
+        ]
+      },
+      {
+        "start": 32.26,
+        "end": 35.12,
+        "text": "I mean Harpoon, BKB, Bash.",
+        "words": [
+          {
+            "start": 32.26,
+            "end": 32.54,
+            "word": "I"
+          },
+          {
+            "start": 32.54,
+            "end": 32.68,
+            "word": "mean"
+          },
+          {
+            "start": 32.68,
+            "end": 33.3,
+            "word": "Harpoon,"
+          },
+          {
+            "start": 33.78,
+            "end": 34.72,
+            "word": "BKB,"
+          },
+          {
+            "start": 34.74,
+            "end": 35.12,
+            "word": "Bash."
+          }
+        ]
+      },
+      {
+        "start": 36.34,
+        "end": 37.78,
+        "text": "Sounds pretty good to me.",
+        "words": [
+          {
+            "start": 36.34,
+            "end": 37.02,
+            "word": "Sounds"
+          },
+          {
+            "start": 37.02,
+            "end": 37.32,
+            "word": "pretty"
+          },
+          {
+            "start": 37.32,
+            "end": 37.5,
+            "word": "good"
+          },
+          {
+            "start": 37.5,
+            "end": 37.68,
+            "word": "to"
+          },
+          {
+            "start": 37.68,
+            "end": 37.78,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 38.62,
+        "end": 40.66,
+        "text": "Actually, I could maybe do an orchid this game.",
+        "words": [
+          {
+            "start": 38.62,
+            "end": 38.98,
+            "word": "Actually,"
+          },
+          {
+            "start": 39.04,
+            "end": 39.14,
+            "word": "I"
+          },
+          {
+            "start": 39.14,
+            "end": 39.22,
+            "word": "could"
+          },
+          {
+            "start": 39.22,
+            "end": 39.42,
+            "word": "maybe"
+          },
+          {
+            "start": 39.42,
+            "end": 39.6,
+            "word": "do"
+          },
+          {
+            "start": 39.6,
+            "end": 39.7,
+            "word": "an"
+          },
+          {
+            "start": 39.7,
+            "end": 40.1,
+            "word": "orchid"
+          },
+          {
+            "start": 40.1,
+            "end": 40.38,
+            "word": "this"
+          },
+          {
+            "start": 40.38,
+            "end": 40.66,
+            "word": "game."
+          }
+        ]
+      },
+      {
+        "start": 41.98,
+        "end": 44.26,
+        "text": "It's pretty good orchid game for me.",
+        "words": [
+          {
+            "start": 41.98,
+            "end": 42.58,
+            "word": "It's"
+          },
+          {
+            "start": 42.58,
+            "end": 42.82,
+            "word": "pretty"
+          },
+          {
+            "start": 42.82,
+            "end": 43.04,
+            "word": "good"
+          },
+          {
+            "start": 43.04,
+            "end": 43.46,
+            "word": "orchid"
+          },
+          {
+            "start": 43.46,
+            "end": 43.68,
+            "word": "game"
+          },
+          {
+            "start": 43.68,
+            "end": 43.9,
+            "word": "for"
+          },
+          {
+            "start": 43.9,
+            "end": 44.26,
+            "word": "me."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GorgeousAgreeableAlbatrossPeteZarollTie-WCejJFD9V1UvrwrA",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-21",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 17,
+      "duration": 60,
+      "created_at": "2026-12-21T18:46:20Z",
+      "url": "https://www.twitch.tv/qojqva/clip/GorgeousAgreeableAlbatrossPeteZarollTie-WCejJFD9V1UvrwrA",
+      "language": "en",
+      "score": 1.47
+    }
   }
 }

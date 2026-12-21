@@ -1,18 +1,16 @@
-<!-- generated 2026-12-21 00:31 Kyiv from 38 videos -->
-* **Prioritize Dendi voice clips:** Focus heavily on Dendi streams. Dendi clips generated the channel's only mega-viral hits (>30k views), whereas clips of Gorgc, Ghostik, and qojqva capped under 1.7k views (*Strong evidence: 2 of 2 videos over 30k views are Dendi*).
-* **Select team conflict and rage moments:** Pick clips featuring voice-chat drama, teammate flaming, or streamer tilt. Both top-performing videos (37.5k and 32.8k views) involved intense team conflict/raging, driving 280–1080+ shares (*Strong evidence*).
-* **Avoid demo-mode and practice clips:** Do not post hero testing in demo mode or Ability Draft trials (e.g., Topson testing Bex & Bogg or Ability Draft, which plateaued at 0–1.1k views) (*Moderate evidence: 4 videos*).
-* **Avoid static text guides:** Stop posting template hero guides (`guide-*`). They underperform in views (<850 views) and have near-zero completion rates on TikTok (<2%) (*Moderate evidence: 5 videos*).
-* **Keep clip length between 18 and 23 seconds:** Aim for 18–23s duration. Clips in this range had the highest view-to-share ratios, giving enough context for emotional payoff without dragging (*Strong evidence: top 2 videos were 19.5s and 23s*).
-* **Avoid clips under 12 seconds:** Do not pick cut-short clips under 12 seconds; they fail to build narrative context and get low engagement (<1k views) (*Tentative evidence: 4 videos*).
-* **Use drama and emotion-driven hooks:** Write hooks focused on emotional reactions or conflict. 
-  * *Do:* «Денді не витримав гри союзників», «Тіммейт жорстко згорів на Денді».
-  * *Avoid:* Bland descriptions like «Topson тестує скіли Ringmaster» or «Денді забирає First Blood».
-* **Name the streamer in the hook:** Always mention the streamer's name upfront in the on-screen hook text to catch immediate recognition.
-* **Keep hook length under 6 words:** Ensure the hook text on screen is punchy and instantly readable within 1.5 seconds.
-* **Ask relatable, team-oriented questions in captions:** Frame caption questions around low-MMR team struggles to drive comment section debates. 
-  * *Example:* «А як ви реагуєте на подібних тиммейтів у пабліку?» (*Driven up to 52 comments on top clips*).
-* **Use standard 4-tag hashtag set:** Use exactly 4 target hashtags per post: `#dota2 #дота2 #дота2українською #{streamer_name}`. Avoid over-tagging random hero names.
-* **Optimize strictly for TikTok viral mechanics:** Design content primarily for TikTok shareability. TikTok accounts for >99% of total channel views (37k vs 170 views on Instagram, where reach is locked at ~110–140 views per reel regardless of performance) (*Strong evidence*).
-* **Target posting windows between 10:00 and 17:00 Kyiv time:** Schedule posts for Thursday and Friday daytime/early evening (Thu 17:00, Fri 10:00 produced the top performances) (*Tentative evidence: 2 videos*).
-* **Drop clips without clear resolution:** Never select clips where an action or fight cuts off mid-moment without a clear kill, reaction, or outcome.
+<!-- generated 2026-12-22 00:31 Kyiv from 43 videos -->
+* **Prioritize Dendi voice-chat conflict and rage moments**: Focus heavily on clips where Dendi rages at teammates or teammates rage at him in pub games. *(Evidence: Strong. Top 2 videos reached 39.1k and 34.2k views, while non-rage Dendi clips average <1.3k views; n=2 breakout hits out of 40 total clips).*
+* **Avoid hero testing, demo mode, and minigame/boss events**: Do not post hero demo testing, Ability Draft, or Crownfall boss fights. *(Evidence: Moderate. 100% of demo/event clips flopped between 0 and 1,123 views; n=5 clips).*
+* **Frame hooks around drama and conflict, not basic gameplay**: Write hooks about emotional breakdowns or team fights rather than basic skill tests. 
+  * *Do*: "Тіммейт жгостко згорів на Денді", "Денді не витримав гри союзників".
+  * *Avoid*: "Topson тестує скіли Ringmaster", "Ghostik випробовує нового героя в доті".
+* **Use high-emotion Ukrainian verbs in the hook**: Include words like "згорів", "не витримав", or "згоряє" directly on-screen. *(Evidence: Present in 100% of videos exceeding 30,000 views).*
+* **Keep hook length under 6 words**: Keep screen text short, readable, and single-line punchy (e.g., "Денді вбив зовсім не того"). *(Evidence: Top 2 videos used 5–6 word hooks).*
+* **Target video duration between 18 and 23 seconds**: Select clip segments trimmed to 18–23s. *(Evidence: Moderate. Top 2 videos were 19.5s and 23.0s with high TikTok completion rates of 37.8% and 46.5%. Clips <13s or >25s failed to go viral; n=30+ clips).*
+* **Drive comments with captions about pub teammate frustration**: End captions with questions about handling bad teammates.
+  * *Do*: "А як ви реагуєте на подібних тиммейтів?" / "Часто потрапляєте на таких тіммейтів у пабліку?" *(Evidence: Generated 47 and 56 comments on top videos vs 0 comments on passive captions).*
+* **Select moments optimized for shares (relatable toxicity)**: Choose clips that prompt users to send them to friends. *(Evidence: Strong correlation on TikTok. Top video had 1,111 shares and 38.9k views; videos with 0–3 shares stayed under 1.5k views).*
+* **Deprioritize Gorgc, Ghostik, Qojqva, and AdmiralBulldog**: Reduce clips of secondary streamers unless the moment is an extreme blowout. *(Evidence: 100% of clips featuring these streamers failed to break 1.7k views; n=12 clips).*
+* **Focus 95% of optimization efforts on TikTok**: Optimize content specifically for TikTok metrics. *(Evidence: Strong. TikTok drove 99%+ of channel reach [up to 35.3k per video]. Instagram Reels reach is hard-capped by the algorithm at 100–140 reach per post regardless of video performance; n=40 clips).*
+* **Use a consistent 4-hashtag stack**: Use `#dota2 #дота2 #дота2українською #[streamer_name]`. Avoid diluting with random hero tags. *(Evidence: Used in top 2 performing clips).*
+* **Treat static patch guides as low-priority filler**: Text/slide guides (e.g., Pudge, Abaddon, WR 7.42a) get high engagement rates (3.0%–4.2% TikTok ER) but remain view-capped at 500–850 views. Use only when low on clip inventory. *(Evidence: n=6 guide videos).*
