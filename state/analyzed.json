@@ -59037,5 +59037,654 @@
       "language": "en",
       "score": 5.33
     }
+  },
+  "LaconicFurryBibimbapItsBoshyTime--Qm07v5HB6WL2MtT": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Batrider",
+    "hero_source": "hud",
+    "what_happens": "Горг розбирає драфт у лобі та пояснює вибір предметів на героя.",
+    "reason": "Це меню драфту та розмова стрімера про білди, тут немає ігрового екшену чи емоційного моменту для тіктока.",
+    "best_start": 5.0,
+    "best_end": 26.0,
+    "peak_time": 6.5,
+    "hook": "Горг пояснює правильний білд на героя",
+    "seo_line": "Gorgc Batrider розбір білду в лобі Dota 2",
+    "caption": "А ви згодні з думкою Горга щодо предметів? Пишіть у коментарях!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Отже, фейслес войд ірон білд був неправильним учора."
+      },
+      {
+        "i": 1,
+        "text": "Ні, не обов'язково."
+      },
+      {
+        "i": 2,
+        "text": "Ось чому я не хотів це обговорювати,"
+      },
+      {
+        "i": 3,
+        "text": "бо розумію, чому він вважає, що батлф'юрі може бути кращим."
+      },
+      {
+        "i": 4,
+        "text": "Але причина, чому батлф'юрі на воїді не працює,"
+      },
+      {
+        "i": 5,
+        "text": "полягає в тому, що він занадто повільний проти уісбегів."
+      },
+      {
+        "i": 6,
+        "text": "І плюс білд через батлф'юрі зазвичай кращий,"
+      },
+      {
+        "i": 7,
+        "text": "якщо тебе не можуть швидко вбити,"
+      },
+      {
+        "i": 8,
+        "text": "адже ти хочеш грати на фарм, так?"
+      },
+      {
+        "i": 9,
+        "text": "Тому ти хочеш пропустити BKB у цьому білді також,"
+      },
+      {
+        "i": 10,
+        "text": "але я не можу пропустити BKB у цій грі, бо у них..."
+      },
+      {
+        "i": 11,
+        "text": "Так."
+      },
+      {
+        "i": 12,
+        "text": "Я збираюся закинути мої бали."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 5.03,
+        "end": 8.63,
+        "text": "So the faceless void iron bill is wrong yesterday. No, not necessarily",
+        "words": [
+          {
+            "start": 5.03,
+            "end": 5.39,
+            "word": "So"
+          },
+          {
+            "start": 5.39,
+            "end": 5.49,
+            "word": "the"
+          },
+          {
+            "start": 5.49,
+            "end": 5.83,
+            "word": "faceless"
+          },
+          {
+            "start": 5.83,
+            "end": 6.17,
+            "word": "void"
+          },
+          {
+            "start": 6.17,
+            "end": 6.35,
+            "word": "iron"
+          },
+          {
+            "start": 6.35,
+            "end": 6.49,
+            "word": "bill"
+          },
+          {
+            "start": 6.49,
+            "end": 6.61,
+            "word": "is"
+          },
+          {
+            "start": 6.61,
+            "end": 6.77,
+            "word": "wrong"
+          },
+          {
+            "start": 6.77,
+            "end": 7.13,
+            "word": "yesterday."
+          },
+          {
+            "start": 7.59,
+            "end": 7.95,
+            "word": "No,"
+          },
+          {
+            "start": 7.97,
+            "end": 8.21,
+            "word": "not"
+          },
+          {
+            "start": 8.21,
+            "end": 8.63,
+            "word": "necessarily"
+          }
+        ]
+      },
+      {
+        "start": 8.63,
+        "end": 12.05,
+        "text": "That's why I didn't want to discuss it because I understand why he thinks biofury might be better",
+        "words": [
+          {
+            "start": 8.63,
+            "end": 9.01,
+            "word": "That's"
+          },
+          {
+            "start": 9.01,
+            "end": 9.15,
+            "word": "why"
+          },
+          {
+            "start": 9.15,
+            "end": 9.25,
+            "word": "I"
+          },
+          {
+            "start": 9.25,
+            "end": 9.37,
+            "word": "didn't"
+          },
+          {
+            "start": 9.37,
+            "end": 9.47,
+            "word": "want"
+          },
+          {
+            "start": 9.47,
+            "end": 9.55,
+            "word": "to"
+          },
+          {
+            "start": 9.55,
+            "end": 9.77,
+            "word": "discuss"
+          },
+          {
+            "start": 9.77,
+            "end": 9.99,
+            "word": "it"
+          },
+          {
+            "start": 9.99,
+            "end": 10.11,
+            "word": "because"
+          },
+          {
+            "start": 10.11,
+            "end": 10.39,
+            "word": "I"
+          },
+          {
+            "start": 10.39,
+            "end": 10.57,
+            "word": "understand"
+          },
+          {
+            "start": 10.57,
+            "end": 10.85,
+            "word": "why"
+          },
+          {
+            "start": 10.85,
+            "end": 10.97,
+            "word": "he"
+          },
+          {
+            "start": 10.97,
+            "end": 11.11,
+            "word": "thinks"
+          },
+          {
+            "start": 11.11,
+            "end": 11.49,
+            "word": "biofury"
+          },
+          {
+            "start": 11.49,
+            "end": 11.71,
+            "word": "might"
+          },
+          {
+            "start": 11.71,
+            "end": 11.85,
+            "word": "be"
+          },
+          {
+            "start": 11.85,
+            "end": 12.05,
+            "word": "better"
+          }
+        ]
+      },
+      {
+        "start": 12.05,
+        "end": 18.27,
+        "text": "But it's the reason the faceless void the biofury doesn't work is because it's too slow against whist bags and plus battlefury build",
+        "words": [
+          {
+            "start": 12.05,
+            "end": 12.65,
+            "word": "But"
+          },
+          {
+            "start": 12.65,
+            "end": 12.95,
+            "word": "it's"
+          },
+          {
+            "start": 12.95,
+            "end": 13.23,
+            "word": "the"
+          },
+          {
+            "start": 13.23,
+            "end": 13.47,
+            "word": "reason"
+          },
+          {
+            "start": 13.47,
+            "end": 13.63,
+            "word": "the"
+          },
+          {
+            "start": 13.63,
+            "end": 13.87,
+            "word": "faceless"
+          },
+          {
+            "start": 13.87,
+            "end": 14.09,
+            "word": "void"
+          },
+          {
+            "start": 14.09,
+            "end": 14.27,
+            "word": "the"
+          },
+          {
+            "start": 14.27,
+            "end": 14.61,
+            "word": "biofury"
+          },
+          {
+            "start": 14.61,
+            "end": 14.85,
+            "word": "doesn't"
+          },
+          {
+            "start": 14.85,
+            "end": 15.03,
+            "word": "work"
+          },
+          {
+            "start": 15.03,
+            "end": 15.15,
+            "word": "is"
+          },
+          {
+            "start": 15.15,
+            "end": 15.29,
+            "word": "because"
+          },
+          {
+            "start": 15.29,
+            "end": 15.43,
+            "word": "it's"
+          },
+          {
+            "start": 15.43,
+            "end": 15.57,
+            "word": "too"
+          },
+          {
+            "start": 15.57,
+            "end": 15.77,
+            "word": "slow"
+          },
+          {
+            "start": 15.77,
+            "end": 16.03,
+            "word": "against"
+          },
+          {
+            "start": 16.03,
+            "end": 16.27,
+            "word": "whist"
+          },
+          {
+            "start": 16.27,
+            "end": 16.51,
+            "word": "bags"
+          },
+          {
+            "start": 16.51,
+            "end": 17.39,
+            "word": "and"
+          },
+          {
+            "start": 17.39,
+            "end": 17.63,
+            "word": "plus"
+          },
+          {
+            "start": 17.63,
+            "end": 18.07,
+            "word": "battlefury"
+          },
+          {
+            "start": 18.07,
+            "end": 18.27,
+            "word": "build"
+          }
+        ]
+      },
+      {
+        "start": 18.27,
+        "end": 21.15,
+        "text": "It's usually better if you can't get bursted because you want to play for eggs, right?",
+        "words": [
+          {
+            "start": 18.27,
+            "end": 18.43,
+            "word": "It's"
+          },
+          {
+            "start": 18.43,
+            "end": 18.65,
+            "word": "usually"
+          },
+          {
+            "start": 18.65,
+            "end": 18.95,
+            "word": "better"
+          },
+          {
+            "start": 18.95,
+            "end": 19.15,
+            "word": "if"
+          },
+          {
+            "start": 19.15,
+            "end": 19.23,
+            "word": "you"
+          },
+          {
+            "start": 19.23,
+            "end": 19.45,
+            "word": "can't"
+          },
+          {
+            "start": 19.45,
+            "end": 19.53,
+            "word": "get"
+          },
+          {
+            "start": 19.53,
+            "end": 19.91,
+            "word": "bursted"
+          },
+          {
+            "start": 19.91,
+            "end": 20.05,
+            "word": "because"
+          },
+          {
+            "start": 20.05,
+            "end": 20.15,
+            "word": "you"
+          },
+          {
+            "start": 20.15,
+            "end": 20.25,
+            "word": "want"
+          },
+          {
+            "start": 20.25,
+            "end": 20.31,
+            "word": "to"
+          },
+          {
+            "start": 20.31,
+            "end": 20.45,
+            "word": "play"
+          },
+          {
+            "start": 20.45,
+            "end": 20.59,
+            "word": "for"
+          },
+          {
+            "start": 20.59,
+            "end": 20.87,
+            "word": "eggs,"
+          },
+          {
+            "start": 20.97,
+            "end": 21.15,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 21.63,
+        "end": 25.57,
+        "text": "So you want to you want to skip BKB in that build as well, but I can't skip BKB this game because they have",
+        "words": [
+          {
+            "start": 21.63,
+            "end": 21.77,
+            "word": "So"
+          },
+          {
+            "start": 21.77,
+            "end": 21.85,
+            "word": "you"
+          },
+          {
+            "start": 21.85,
+            "end": 21.95,
+            "word": "want"
+          },
+          {
+            "start": 21.95,
+            "end": 22.03,
+            "word": "to"
+          },
+          {
+            "start": 22.03,
+            "end": 22.19,
+            "word": "you"
+          },
+          {
+            "start": 22.19,
+            "end": 22.33,
+            "word": "want"
+          },
+          {
+            "start": 22.33,
+            "end": 22.39,
+            "word": "to"
+          },
+          {
+            "start": 22.39,
+            "end": 22.53,
+            "word": "skip"
+          },
+          {
+            "start": 22.53,
+            "end": 22.97,
+            "word": "BKB"
+          },
+          {
+            "start": 22.97,
+            "end": 23.07,
+            "word": "in"
+          },
+          {
+            "start": 23.07,
+            "end": 23.19,
+            "word": "that"
+          },
+          {
+            "start": 23.19,
+            "end": 23.33,
+            "word": "build"
+          },
+          {
+            "start": 23.33,
+            "end": 23.51,
+            "word": "as"
+          },
+          {
+            "start": 23.51,
+            "end": 23.73,
+            "word": "well,"
+          },
+          {
+            "start": 23.73,
+            "end": 23.89,
+            "word": "but"
+          },
+          {
+            "start": 23.89,
+            "end": 23.99,
+            "word": "I"
+          },
+          {
+            "start": 23.99,
+            "end": 24.31,
+            "word": "can't"
+          },
+          {
+            "start": 24.31,
+            "end": 24.41,
+            "word": "skip"
+          },
+          {
+            "start": 24.41,
+            "end": 24.73,
+            "word": "BKB"
+          },
+          {
+            "start": 24.73,
+            "end": 24.87,
+            "word": "this"
+          },
+          {
+            "start": 24.87,
+            "end": 25.03,
+            "word": "game"
+          },
+          {
+            "start": 25.03,
+            "end": 25.23,
+            "word": "because"
+          },
+          {
+            "start": 25.23,
+            "end": 25.37,
+            "word": "they"
+          },
+          {
+            "start": 25.37,
+            "end": 25.57,
+            "word": "have"
+          }
+        ]
+      },
+      {
+        "start": 26.61,
+        "end": 26.97,
+        "text": "Yeah",
+        "words": [
+          {
+            "start": 26.61,
+            "end": 26.97,
+            "word": "Yeah"
+          }
+        ]
+      },
+      {
+        "start": 34.75,
+        "end": 37.03,
+        "text": "Yeah, I'm gonna get a tank my points",
+        "words": [
+          {
+            "start": 34.75,
+            "end": 34.95,
+            "word": "Yeah,"
+          },
+          {
+            "start": 34.99,
+            "end": 35.05,
+            "word": "I'm"
+          },
+          {
+            "start": 35.05,
+            "end": 35.15,
+            "word": "gonna"
+          },
+          {
+            "start": 35.15,
+            "end": 35.17,
+            "word": "get"
+          },
+          {
+            "start": 35.17,
+            "end": 35.51,
+            "word": "a"
+          },
+          {
+            "start": 35.51,
+            "end": 35.57,
+            "word": "tank"
+          },
+          {
+            "start": 35.57,
+            "end": 35.77,
+            "word": "my"
+          },
+          {
+            "start": 35.77,
+            "end": 37.03,
+            "word": "points"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "LaconicFurryBibimbapItsBoshyTime--Qm07v5HB6WL2MtT",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-20",
+      "title": "STREAMER TOUR WARMUP - PLAYING AGAINST GPK OR COOMAN STACK",
+      "views": 368,
+      "duration": 60,
+      "created_at": "2026-12-20T18:13:00Z",
+      "url": "https://www.twitch.tv/gorgc/clip/LaconicFurryBibimbapItsBoshyTime--Qm07v5HB6WL2MtT",
+      "language": "en",
+      "score": 6.32
+    }
   }
 }

@@ -2963,14 +2963,16 @@
         "post_id": "6b288fb496fd3e1adc370a09",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-21T11:30:00.000Z"
+        "due": "2026-12-21T11:30:00.000Z",
+        "metrics_at": "2026-12-21T11:31:15.325697+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b288fb64e8a046452c2b992",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-21T11:30:00.000Z"
+        "due": "2026-12-21T11:30:00.000Z",
+        "metrics_at": "2026-12-21T11:31:15.325697+00:00"
       }
     }
   },
@@ -3018,6 +3020,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-21T15:00:00.000Z"
+      }
+    }
+  },
+  "PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj": {
+    "meta": {
+      "clip_id": "PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj",
+      "clip_url": "https://www.twitch.tv/ghostik/clip/PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj",
+      "streamer": "Ghostik",
+      "twitch": "https://twitch.tv/ghostik",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/PowerfulQuaintShallotOMGScoots-6Rs8cmXrVbpgFCkj.mp4",
+      "hook": "Коли помер, але тіммейти затягнули",
+      "caption": "Ghostik упав за крок до перемоги, але команда дотиснула боса. А ви вже пройшли цю подію?",
+      "seo_line": "Ghostik Kunkka помер на босі перед перемогою | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#ghostik",
+        "#дота2українською"
+      ],
+      "hero": "Kunkka",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Ghostik раптово помирає у фіналі битви з босом Crownfall, але його команда добиває боса та здобуває перемогу.",
+      "reason": "Кумедний фейл зі смертю за кілька секунд до перемоги на босі, проте івентовий PvE-режим викликає значно менше інтересу в TikTok, ніж рейтингові пабліки чи драма.",
+      "window": [
+        2.5,
+        21.0
+      ],
+      "length_s": 21.0,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-21T11:33:11.645013+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b290e7a6211edb02942d642",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-21T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b290e7c29496dad7bd6ccb2",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-21T18:00:00.000Z"
       }
     }
   }
