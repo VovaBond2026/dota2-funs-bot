@@ -18415,6 +18415,217 @@
    ],
    "language": "English",
    "who": "Miracle-"
+  },
+  "ZC5E9Bg3MsM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=ZC5E9Bg3MsM",
+   "channel": "Dota Labyrinth",
+   "title": "This Trees Is What Can Outplay Even Topson in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-16T11:00:21+00:00",
+   "views": 2025,
+   "ratio": 0.28,
+   "analysed_at": "2026-12-21T00:33:04+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 16.0,
+   "content_type": "pro fail",
+   "first_2s_visual": "Topson on Razor farming and trading attacks with Snapfire in mid lane, facecam at the top with 'TOPSON' overlay banner.",
+   "first_2s_audio": "In-game Dota 2 combat sound effects (Razor attacks, creep hits) and quiet background keyboard clicking.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Topson plays mid Razor pushing towards Dire tier 1 tower against Snapfire."
+    },
+    {
+     "t": 2.0,
+     "what": "Snapfire retreats toward trees; Topson pursues aggressively past the creep wave."
+    },
+    {
+     "t": 4.0,
+     "what": "Topson dives near the Dire tower attempting to secure a kill on Snapfire."
+    },
+    {
+     "t": 5.0,
+     "what": "A massive intrusive animated sponsor banner (TastyDrop / Xmas Loot Express) appears, completely covering the middle of the screen."
+    },
+    {
+     "t": 6.0,
+     "what": "Loud Russian promo voiceover plays over the blocked gameplay as an enemy Primal Beast appears to counter-gank."
+    },
+    {
+     "t": 8.0,
+     "what": "Sponsor banner stays on screen, fully obscuring the crucial turn of the fight."
+    },
+    {
+     "t": 9.0,
+     "what": "Sponsor ad disappears to reveal Topson being hammered by Primal Beast, showing 'No Target' click errors around trees."
+    },
+    {
+     "t": 12.0,
+     "what": "Topson drops to critical HP under tower and Primal Beast hits."
+    },
+    {
+     "t": 14.0,
+     "what": "Topson mutters 'Oh well' in a flat tone as Razor flees toward the river stairs at low HP."
+    },
+    {
+     "t": 16.0,
+     "what": "Video abruptly cuts as Topson runs down river steps."
+    }
+   ],
+   "payoff_at_s": 11.0,
+   "ending": "Abrupt cut mid-run down the river steps right after Topson quietly says 'Oh well'.",
+   "loops": false,
+   "layout": "9:16 vertical crop, Topson facecam occupying the top third with a stylized border, cropped mid-lane gameplay in the lower two-thirds.",
+   "editing": "Raw clip crop with a large 4-second animated commercial pop-up overlay covering the central action between 0:05 and 0:08; no zoom-ins, meme edits, or highlights.",
+   "subtitles": "None",
+   "sound": "Game sound effects and quiet streamer murmur, interrupted at 0:05 by a jarring, loud Russian voiceover advertising a skin gambling site.",
+   "emotion": "annoyance",
+   "context_needed": true,
+   "title_analysis": "Grammatically broken clickbait ('This Trees Is What Can Outplay...') promising a high-skill juke involving Topson, but fails to deliver clear context.",
+   "why": "The video flopped severely (0.28x median) primarily because a massive 4-second intrusive casino/lootbox banner at 0:05-0:08 completely hid the screen right when the gank and tree interaction happened. Furthermore, Topson's reaction was completely flat ('Oh well'), the ending cut abruptly before any clear conclusion, and the title had bad grammar that failed to hook viewers.",
+   "copy_for_us": "Never place fullscreen or centered commercial sponsor overlays in the middle of a short, especially during the action climax—it destroys watch time and retention instantly.",
+   "replicable": 4,
+   "heroes": [
+    "Razor",
+    "Snapfire",
+    "Primal Beast"
+   ],
+   "language": "en",
+   "who": "Topson"
+  },
+  "_YaqUfQ1JOg": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=_YaqUfQ1JOg",
+   "channel": "Pirate (dota shorts)",
+   "title": "Win first bro, then pause xd 😅 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-17T21:07:01+00:00",
+   "views": 20007,
+   "ratio": 3.19,
+   "analysed_at": "2026-12-21T00:34:48+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 17.5,
+   "content_type": "premature celebration",
+   "first_2s_visual": "Vertical crop of a chaotic Dota 2 midlane fight where Snapfire is chasing down a low-HP Shadow Fiend.",
+   "first_2s_audio": "In-game battle sound effects, spell casting, and basic attack sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Intense fight in mid river between Snapfire and low-health Shadow Fiend."
+    },
+    {
+     "t": 4,
+     "what": "Snapfire hits tactical pause right before finishing the kill to BM."
+    },
+    {
+     "t": 5,
+     "what": "Camera zooms in on chat: Snapfire types ')' and Shadow Fiend quotes a meme pasta."
+    },
+    {
+     "t": 7,
+     "what": "Unpause countdown begins, Ukrainian chat wheel voice line plays ('Оце потужно!')."
+    },
+    {
+     "t": 8,
+     "what": "Game unpauses; Snapfire jumps in to finish Shadow Fiend."
+    },
+    {
+     "t": 12,
+     "what": "Shadow Fiend survives on 50 HP and lands razes in point-blank range."
+    },
+    {
+     "t": 14,
+     "what": "Shadow Fiend gets a double kill on Snapfire and ally."
+    },
+    {
+     "t": 15,
+     "what": "Shadow Fiend instantly counter-pauses the game."
+    },
+    {
+     "t": 16,
+     "what": "Camera zooms into chat showing Shadow Fiend typing '?' accompanied by goofy laughing SFX."
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Hard cut while zoomed into the chat log where Shadow Fiend hits '?' with a meme laugh track playing.",
+   "loops": false,
+   "layout": "9:16 vertical crop tracking the hero, HUD elements placed at the bottom, dynamic camera punch-ins on the chat box during pause sequences.",
+   "editing": "2 punch-in zooms to highlight in-game chat messages, meme laugh SFX layered at the punchline, no external cuts.",
+   "subtitles": "Built-in game chat translation subtitles for the chat wheel line, no custom streamer subtitles.",
+   "sound": "In-game fight sounds, localized voice line audio, followed by high-pitched laughing meme sound effect.",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "Irony and warning ('Win first bro, then pause xd') that directly frames the classic premature celebration fail.",
+   "why": "Instant karma format is universally understood without dialogue. The 4s premature BM pause sets up clear stakes, the 12s survival at 50 HP creates peak excitement, and the 15s counter-pause '?' delivers the ultimate satisfying payoff.",
+   "copy_for_us": "Clip moments where an opponent pauses/tips prematurely and the streamer turns the fight around; punch zoom straight into the chat box when the streamer counter-pauses and types '?'.",
+   "replicable": 4,
+   "heroes": [
+    "Shadow Fiend",
+    "Snapfire"
+   ],
+   "language": "ru",
+   "who": "unknown"
+  },
+  "tLharwWL6_8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=tLharwWL6_8",
+   "channel": "Mr. ABC Dota 2",
+   "title": "My heart almost stopped there 😂 #dota2 #shorts",
+   "published": "2026-12-19T22:30:18+00:00",
+   "views": 23490,
+   "ratio": 3.1,
+   "analysed_at": "2026-12-21T00:35:52+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 27.6,
+   "content_type": "outplay",
+   "first_2s_visual": "Phantom Lancer running in the river chased by enemy heroes",
+   "first_2s_audio": "game background sound and announcer voice",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Phantom Lancer is running along the river, multiple enemies closing in."
+    },
+    {
+     "t": 2.5,
+     "what": "Enemies initiate teamfight with spells and illusions attacking PL."
+    },
+    {
+     "t": 7.0,
+     "what": "PL fights back amidst chaotic spell effects and low health."
+    },
+    {
+     "t": 14.0,
+     "what": "PL uses illusions and precise dodging to survive heavy burst damage."
+    },
+    {
+     "t": 22.0,
+     "what": "Enemies fail to secure the kill as PL turns the tables and escapes/clears."
+    },
+    {
+     "t": 26.5,
+     "what": "Clip fades out to show 'SHOW FIGHT RECAP' button."
+    }
+   ],
+   "payoff_at_s": 22.5,
+   "ending": "fades to fight recap screen",
+   "loops": false,
+   "layout": "9:16 vertical crop of top-down Dota 2 gameplay with channel branding at the top and bottom",
+   "editing": "standard gameplay capture without extra zoom-ins or meme sound effects, featuring standard Dota voice lines and text subtitles",
+   "subtitles": "in-game chat wheel and voice captions appearing in the middle of the screen in Russian",
+   "sound": "standard Dota 2 in-game sound effects, spell casting sounds, announcer, and localized voice lines",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "humorous expression of intense emotion making viewers curious about how close the escape was",
+   "why": "The clip performs well because it captures a high-stakes, chaotic teamfight escape where a core carry hero miraculously survives against multiple enemies, creating strong suspense that keeps viewers watching until the 22-second payoff.",
+   "copy_for_us": "Add a punchy hook text at the very top of the screen in the first second to immediately frame the intense situation for viewers.",
+   "replicable": 4,
+   "heroes": [
+    "Phantom Lancer"
+   ],
+   "language": "Russian",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-20T12:32:35+00:00",
