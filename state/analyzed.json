@@ -59686,5 +59686,613 @@
       "language": "en",
       "score": 6.32
     }
+  },
+  "vod2964836709-6661": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді коментує підбір гри у лобі та розмірковує про штучний інтелект у мачмейкінгу.",
+    "reason": "Це просто розмова у меню в очікуванні гри без будь-якого геймплею, екшену чи яскравого моменту, що робить кліп нецікавим для TikTok.",
+    "best_start": 15.0,
+    "best_end": 35.0,
+    "peak_time": 21.5,
+    "hook": "Денді не витримав пошуку гри",
+    "seo_line": "Dendi грає в Dota 2 та обговорює штучний інтелект | Dota 2",
+    "caption": "ШІ вже обирає вам матчі чи просто знущається? Що думаєте про підбір у Денді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ха"
+      },
+      {
+        "i": 1,
+        "text": "Цікаво, чому я шукав гру так довго"
+      },
+      {
+        "i": 2,
+        "text": "Схоже,"
+      },
+      {
+        "i": 3,
+        "text": "Дота, знаєте, отакий підбір каже: ха-ха, він виграв дві гри поспіль на"
+      },
+      {
+        "i": 4,
+        "text": "стрімі,"
+      },
+      {
+        "i": 5,
+        "text": "давайте пошукаємо, знаєте, через ШІ, типу що це за новий GPT Astra AI, він такий"
+      },
+      {
+        "i": 6,
+        "text": "суперінтелектуальний,"
+      },
+      {
+        "i": 7,
+        "text": "окей, давайте закинемо його в команду, типу цей хлопець не користується мишкою, цей хлопець грає без монітора"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 15.44,
+        "end": 15.9,
+        "text": "Huh",
+        "words": [
+          {
+            "start": 15.44,
+            "end": 15.9,
+            "word": "Huh"
+          }
+        ]
+      },
+      {
+        "start": 20.66,
+        "end": 23.0,
+        "text": "Interesting why I searched for game for so long",
+        "words": [
+          {
+            "start": 20.66,
+            "end": 21.32,
+            "word": "Interesting"
+          },
+          {
+            "start": 21.32,
+            "end": 21.62,
+            "word": "why"
+          },
+          {
+            "start": 21.62,
+            "end": 21.76,
+            "word": "I"
+          },
+          {
+            "start": 21.76,
+            "end": 21.94,
+            "word": "searched"
+          },
+          {
+            "start": 21.94,
+            "end": 22.12,
+            "word": "for"
+          },
+          {
+            "start": 22.12,
+            "end": 22.26,
+            "word": "game"
+          },
+          {
+            "start": 22.26,
+            "end": 22.42,
+            "word": "for"
+          },
+          {
+            "start": 22.42,
+            "end": 22.54,
+            "word": "so"
+          },
+          {
+            "start": 22.54,
+            "end": 23.0,
+            "word": "long"
+          }
+        ]
+      },
+      {
+        "start": 23.7,
+        "end": 24.52,
+        "text": "Looks like",
+        "words": [
+          {
+            "start": 23.7,
+            "end": 24.18,
+            "word": "Looks"
+          },
+          {
+            "start": 24.18,
+            "end": 24.52,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 24.52,
+        "end": 31.76,
+        "text": "Dota is you know, like Dota much making is like ha ha he won two games in a row on",
+        "words": [
+          {
+            "start": 24.52,
+            "end": 25.3,
+            "word": "Dota"
+          },
+          {
+            "start": 25.3,
+            "end": 26.2,
+            "word": "is"
+          },
+          {
+            "start": 26.2,
+            "end": 26.46,
+            "word": "you"
+          },
+          {
+            "start": 26.46,
+            "end": 26.7,
+            "word": "know,"
+          },
+          {
+            "start": 26.7,
+            "end": 27.04,
+            "word": "like"
+          },
+          {
+            "start": 27.04,
+            "end": 27.22,
+            "word": "Dota"
+          },
+          {
+            "start": 27.22,
+            "end": 27.44,
+            "word": "much"
+          },
+          {
+            "start": 27.44,
+            "end": 27.64,
+            "word": "making"
+          },
+          {
+            "start": 27.64,
+            "end": 27.8,
+            "word": "is"
+          },
+          {
+            "start": 27.8,
+            "end": 27.94,
+            "word": "like"
+          },
+          {
+            "start": 27.94,
+            "end": 28.22,
+            "word": "ha"
+          },
+          {
+            "start": 28.22,
+            "end": 28.7,
+            "word": "ha"
+          },
+          {
+            "start": 28.7,
+            "end": 29.06,
+            "word": "he"
+          },
+          {
+            "start": 29.06,
+            "end": 29.42,
+            "word": "won"
+          },
+          {
+            "start": 29.42,
+            "end": 29.84,
+            "word": "two"
+          },
+          {
+            "start": 29.84,
+            "end": 30.34,
+            "word": "games"
+          },
+          {
+            "start": 30.34,
+            "end": 30.72,
+            "word": "in"
+          },
+          {
+            "start": 30.72,
+            "end": 30.88,
+            "word": "a"
+          },
+          {
+            "start": 30.88,
+            "end": 31.2,
+            "word": "row"
+          },
+          {
+            "start": 31.2,
+            "end": 31.76,
+            "word": "on"
+          }
+        ]
+      },
+      {
+        "start": 31.76,
+        "end": 32.24,
+        "text": "stream",
+        "words": [
+          {
+            "start": 31.76,
+            "end": 32.24,
+            "word": "stream"
+          }
+        ]
+      },
+      {
+        "start": 34.1,
+        "end": 39.7,
+        "text": "Let's search you know an AI like what is this astra new GPT astra AI is like",
+        "words": [
+          {
+            "start": 34.1,
+            "end": 34.76,
+            "word": "Let's"
+          },
+          {
+            "start": 34.76,
+            "end": 35.2,
+            "word": "search"
+          },
+          {
+            "start": 35.2,
+            "end": 35.6,
+            "word": "you"
+          },
+          {
+            "start": 35.6,
+            "end": 35.76,
+            "word": "know"
+          },
+          {
+            "start": 35.76,
+            "end": 35.92,
+            "word": "an"
+          },
+          {
+            "start": 35.92,
+            "end": 36.26,
+            "word": "AI"
+          },
+          {
+            "start": 36.26,
+            "end": 36.9,
+            "word": "like"
+          },
+          {
+            "start": 36.9,
+            "end": 37.14,
+            "word": "what"
+          },
+          {
+            "start": 37.14,
+            "end": 37.28,
+            "word": "is"
+          },
+          {
+            "start": 37.28,
+            "end": 37.42,
+            "word": "this"
+          },
+          {
+            "start": 37.42,
+            "end": 37.98,
+            "word": "astra"
+          },
+          {
+            "start": 37.98,
+            "end": 38.18,
+            "word": "new"
+          },
+          {
+            "start": 38.18,
+            "end": 38.7,
+            "word": "GPT"
+          },
+          {
+            "start": 38.7,
+            "end": 39.12,
+            "word": "astra"
+          },
+          {
+            "start": 39.12,
+            "end": 39.38,
+            "word": "AI"
+          },
+          {
+            "start": 39.38,
+            "end": 39.6,
+            "word": "is"
+          },
+          {
+            "start": 39.6,
+            "end": 39.7,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 40.58,
+        "end": 41.68,
+        "text": "Super intelligent",
+        "words": [
+          {
+            "start": 40.58,
+            "end": 41.24,
+            "word": "Super"
+          },
+          {
+            "start": 41.24,
+            "end": 41.68,
+            "word": "intelligent"
+          }
+        ]
+      },
+      {
+        "start": 41.68,
+        "end": 49.72,
+        "text": "Okay, let's put it in the energy team like this guy he doesn't use mouse good this guy plays without monitor",
+        "words": [
+          {
+            "start": 41.68,
+            "end": 42.72,
+            "word": "Okay,"
+          },
+          {
+            "start": 43.48,
+            "end": 43.74,
+            "word": "let's"
+          },
+          {
+            "start": 43.74,
+            "end": 43.9,
+            "word": "put"
+          },
+          {
+            "start": 43.9,
+            "end": 44.04,
+            "word": "it"
+          },
+          {
+            "start": 44.04,
+            "end": 44.3,
+            "word": "in"
+          },
+          {
+            "start": 44.3,
+            "end": 44.46,
+            "word": "the"
+          },
+          {
+            "start": 44.46,
+            "end": 44.62,
+            "word": "energy"
+          },
+          {
+            "start": 44.62,
+            "end": 44.86,
+            "word": "team"
+          },
+          {
+            "start": 44.86,
+            "end": 45.04,
+            "word": "like"
+          },
+          {
+            "start": 45.04,
+            "end": 45.24,
+            "word": "this"
+          },
+          {
+            "start": 45.24,
+            "end": 45.52,
+            "word": "guy"
+          },
+          {
+            "start": 45.52,
+            "end": 46.02,
+            "word": "he"
+          },
+          {
+            "start": 46.02,
+            "end": 46.72,
+            "word": "doesn't"
+          },
+          {
+            "start": 46.72,
+            "end": 47.0,
+            "word": "use"
+          },
+          {
+            "start": 47.0,
+            "end": 47.4,
+            "word": "mouse"
+          },
+          {
+            "start": 47.4,
+            "end": 47.82,
+            "word": "good"
+          },
+          {
+            "start": 47.82,
+            "end": 48.56,
+            "word": "this"
+          },
+          {
+            "start": 48.56,
+            "end": 48.76,
+            "word": "guy"
+          },
+          {
+            "start": 48.76,
+            "end": 49.02,
+            "word": "plays"
+          },
+          {
+            "start": 49.02,
+            "end": 49.32,
+            "word": "without"
+          },
+          {
+            "start": 49.32,
+            "end": 49.72,
+            "word": "monitor"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2964836709-6661",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "EARLY DOTA - EARLY WINS - super P M A (family friendly)",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-21T11:31:51Z",
+      "url": "https://www.twitch.tv/videos/2964836709?t=1h51m1s",
+      "login": "dendi",
+      "language": "en",
+      "score": 32.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2964836709-6661.mp4"
+    }
+  },
+  "RoundProudBoarSoBayed-oziqn239JFGgnRjR": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер AdmiralBulldog грає у Dota 2 та обговорює паузу в грі.",
+    "reason": "Кліп містить лише паузу та розмову без яскравого екшену чи емоційного моменту, що не підходить для вірусного тіктоку.",
+    "best_start": 2.0,
+    "best_end": 10.0,
+    "peak_time": 5.0,
+    "hook": "AdmiralBulldog зупинив гру?",
+    "seo_line": "AdmiralBulldog пауза в грі Dota 2",
+    "caption": "Як часто вам ставлять паузи у найнепідходятніший момент? Напишіть у коментарях!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#admiralbulldog"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Отримай це, насолоджуйся, бо його ім'я Насолоджуйся!"
+      },
+      {
+        "i": 1,
+        "text": "Насолоджуйтесь, насолоджуйтесь, насолоджуйтесь!"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 4.27,
+        "end": 6.31,
+        "text": "Get it enjoy because his name is enjoy",
+        "words": [
+          {
+            "start": 4.27,
+            "end": 4.77,
+            "word": "Get"
+          },
+          {
+            "start": 4.77,
+            "end": 4.93,
+            "word": "it"
+          },
+          {
+            "start": 4.93,
+            "end": 5.35,
+            "word": "enjoy"
+          },
+          {
+            "start": 5.35,
+            "end": 5.61,
+            "word": "because"
+          },
+          {
+            "start": 5.61,
+            "end": 5.73,
+            "word": "his"
+          },
+          {
+            "start": 5.73,
+            "end": 5.85,
+            "word": "name"
+          },
+          {
+            "start": 5.85,
+            "end": 5.97,
+            "word": "is"
+          },
+          {
+            "start": 5.97,
+            "end": 6.31,
+            "word": "enjoy"
+          }
+        ]
+      },
+      {
+        "start": 17.54,
+        "end": 19.56,
+        "text": "Enjoy enjoy enjoy",
+        "words": [
+          {
+            "start": 17.54,
+            "end": 18.22,
+            "word": "Enjoy"
+          },
+          {
+            "start": 18.22,
+            "end": 18.9,
+            "word": "enjoy"
+          },
+          {
+            "start": 18.9,
+            "end": 19.56,
+            "word": "enjoy"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "RoundProudBoarSoBayed-oziqn239JFGgnRjR",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "last 7 days",
+      "title": "🔴24/7 STREAM 👉 @admiralbulldog247 🔴PRIME 🔴YOUNG 🔴SHREDDED 🔴LUSCIOUS HAIR 🔴",
+      "views": 22,
+      "duration": 30,
+      "created_at": "2026-12-21T09:39:38Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/RoundProudBoarSoBayed-oziqn239JFGgnRjR",
+      "language": "en",
+      "score": 1.98
+    }
   }
 }
