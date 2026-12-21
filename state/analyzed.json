@@ -58871,5 +58871,171 @@
       "language": "en",
       "score": 1.09
     }
+  },
+  "SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Necrophos",
+    "hero_source": "hud",
+    "what_happens": "Gorgc не зміг вчасно використати ультимейт Necrophos у замісі через лаги та виправдовується пакетлоссом.",
+    "reason": "Момент із фейлом ультимейта та виправданнями стрімера, але без сильного конфлікту чи яскравого вибуху емоцій.",
+    "best_start": 5.0,
+    "best_end": 20.5,
+    "peak_time": 8.5,
+    "hook": "Gorgc: лаги чи виправдання?",
+    "seo_line": "Gorgc не встиг дати ультимейт на Necrophos через пакетлосс | Dota 2",
+    "caption": "Gorgc не зміг натиснути ультимейт у найважливіший момент замісу. Справді пакетлосс чи просто виправдання?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не можу дати Ріпер! Чорт!"
+      },
+      {
+        "i": 1,
+        "text": "Вибачте, моя вина."
+      },
+      {
+        "i": 2,
+        "text": "У мене був пакетлосс, здається. Чи це просто..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.78,
+        "end": 9.64,
+        "text": "I can't reaper. Fuck.",
+        "words": [
+          {
+            "start": 7.78,
+            "end": 8.3,
+            "word": "I"
+          },
+          {
+            "start": 8.3,
+            "end": 8.82,
+            "word": "can't"
+          },
+          {
+            "start": 8.82,
+            "end": 9.1,
+            "word": "reaper."
+          },
+          {
+            "start": 9.32,
+            "end": 9.64,
+            "word": "Fuck."
+          }
+        ]
+      },
+      {
+        "start": 10.32,
+        "end": 10.6,
+        "text": "I'm sorry.",
+        "words": [
+          {
+            "start": 10.32,
+            "end": 10.6,
+            "word": "I'm"
+          },
+          {
+            "start": 10.6,
+            "end": 10.6,
+            "word": "sorry."
+          }
+        ]
+      },
+      {
+        "start": 14.52,
+        "end": 20.62,
+        "text": "I have packet. I had packet loss, I think. Or is it just...",
+        "words": [
+          {
+            "start": 14.52,
+            "end": 15.04,
+            "word": "I"
+          },
+          {
+            "start": 15.04,
+            "end": 15.56,
+            "word": "have"
+          },
+          {
+            "start": 15.56,
+            "end": 18.02,
+            "word": "packet."
+          },
+          {
+            "start": 18.22,
+            "end": 18.28,
+            "word": "I"
+          },
+          {
+            "start": 18.28,
+            "end": 18.38,
+            "word": "had"
+          },
+          {
+            "start": 18.38,
+            "end": 18.62,
+            "word": "packet"
+          },
+          {
+            "start": 18.62,
+            "end": 18.82,
+            "word": "loss,"
+          },
+          {
+            "start": 18.96,
+            "end": 18.98,
+            "word": "I"
+          },
+          {
+            "start": 18.98,
+            "end": 19.12,
+            "word": "think."
+          },
+          {
+            "start": 19.74,
+            "end": 20.24,
+            "word": "Or"
+          },
+          {
+            "start": 20.24,
+            "end": 20.34,
+            "word": "is"
+          },
+          {
+            "start": 20.34,
+            "end": 20.44,
+            "word": "it"
+          },
+          {
+            "start": 20.44,
+            "end": 20.62,
+            "word": "just..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-20",
+      "title": "paket = lost",
+      "views": 139,
+      "duration": 20.6,
+      "created_at": "2026-12-20T23:19:08Z",
+      "url": "https://www.twitch.tv/gorgc/clip/SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr",
+      "language": "en",
+      "score": 5.33
+    }
   }
 }

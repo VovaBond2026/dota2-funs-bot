@@ -2910,14 +2910,16 @@
         "post_id": "6b28632123312a6b0015ba98",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-21T08:00:00.000Z"
+        "due": "2026-12-21T08:00:00.000Z",
+        "metrics_at": "2026-12-21T08:01:31.832741+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b28632312c10411f08b8823",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-21T08:00:00.000Z"
+        "due": "2026-12-21T08:00:00.000Z",
+        "metrics_at": "2026-12-21T08:01:31.832741+00:00"
       }
     }
   },
@@ -2965,6 +2967,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-21T11:30:00.000Z"
+      }
+    }
+  },
+  "SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr": {
+    "meta": {
+      "clip_id": "SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr",
+      "clip_url": "https://www.twitch.tv/gorgc/clip/SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr",
+      "streamer": "Gorgc",
+      "twitch": "https://twitch.tv/gorgc",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/SquareSweetHabaneroOSkomodo-rLjiJCRGRgi-V1Rr.mp4",
+      "hook": "Gorgc: лаги чи виправдання?",
+      "caption": "Gorgc не зміг натиснути ультимейт у найважливіший момент замісу. Справді пакетлосс чи просто виправдання?",
+      "seo_line": "Gorgc не встиг дати ультимейт на Necrophos через пакетлосс | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#gorgc"
+      ],
+      "hero": "Necrophos",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Gorgc не зміг вчасно використати ультимейт Necrophos у замісі через лаги та виправдовується пакетлоссом.",
+      "reason": "Момент із фейлом ультимейта та виправданнями стрімера, але без сильного конфлікту чи яскравого вибуху емоцій.",
+      "window": [
+        4.5,
+        20.6
+      ],
+      "length_s": 18.6,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-21T08:06:54.855139+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b28de21002500c714cc2b89",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-21T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b28de23aac54c4269f0c97b",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-21T15:00:00.000Z"
       }
     }
   }
