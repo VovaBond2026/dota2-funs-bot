@@ -92,6 +92,8 @@ class Zernio:
                     "allowDuet": True, "allowStitch": True,
                     "contentPreviewConfirmed": True, "expressConsentGiven": True,
                     "videoCoverTimestampMs": int(cover_ms)}
+            if os.environ.get("MADE_WITH_AI") == "1":
+                opts["videoMadeWithAi"] = True  # TikTok AI-generated content label
         elif platform == "instagram":
             opts = {"shareToFeed": True, "thumbOffset": int(cover_ms)}
             if trial is None:

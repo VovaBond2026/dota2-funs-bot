@@ -25,6 +25,14 @@ on:
         description: "Hashtags separated by spaces (max 4 used)"
         required: false
         default: "#dota2 #РґРѕС‚Р°2"
+      ai:
+        description: "AI-generated video (adds TikTok's AI-generated content label)"
+        type: boolean
+        default: false
+      label:
+        description: "Label for learn.py stats (meta.streamer)"
+        required: false
+        default: "Гайд"
       now:
         description: "Publish now (otherwise add to the Buffer queue)"
         type: boolean
@@ -73,9 +81,11 @@ jobs:
           IN_TAGS: ${{ inputs.tags }}
           IN_ASSET: ${{ inputs.asset }}
           IN_DUE: ${{ inputs.due }}
+          IN_LABEL: ${{ inputs.label }}
+          MADE_WITH_AI: ${{ inputs.ai && '1' || '0' }}
         run: |
           python bot/publish_file.py --video "out/$IN_ASSET" --id "$IN_ID" \
-            --seo "$IN_SEO" --caption "$IN_CAPTION" --tags "$IN_TAGS" \
+            --seo "$IN_SEO" --caption "$IN_CAPTION" --tags "$IN_TAGS" --label "${IN_LABEL:-Гайд}" \
             ${{ inputs.now && '--now' || '' }} ${IN_DUE:+--due "$IN_DUE"}
 
       - name: Save bot memory
