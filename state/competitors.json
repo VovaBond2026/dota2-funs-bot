@@ -16550,7 +16550,7 @@
     ]
    ],
    "ratio": 3.52,
-   "fails": 1
+   "fails": 2
   },
   "FchFXu2sWX0": {
    "channel": "Gorgc Clips",
@@ -20644,6 +20644,62 @@
     "Primal Beast"
    ],
    "language": "en",
+   "who": "unknown"
+  },
+  "4OtoMMkCKeA": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=4OtoMMkCKeA",
+   "channel": "Rampage Clip TV",
+   "title": "Sven ONE SHOT Rampage #dota2 #дота2",
+   "published": "2026-12-20T21:00:12+00:00",
+   "views": 28213,
+   "ratio": 5.37,
+   "analysed_at": "2026-12-22T01:02:10+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 16.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Sven activates his BKB and God's Strength in the dire jungle, leaping onto enemies with Storm Hammer.",
+   "first_2s_audio": "Epic caster shouting and intense teamfight sounds starting immediately.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Sven leaps into the fight with God's Strength activated."
+    },
+    {
+     "t": 1.5,
+     "what": "Sven starts hitting multiple enemy heroes with massive cleave damage."
+    },
+    {
+     "t": 5.0,
+     "what": "Double kill announcement pops up as Sven eliminates heroes rapidly."
+    },
+    {
+     "t": 8.5,
+     "what": "Ultra kill announcement with Sven continuing the rampage."
+    },
+    {
+     "t": 15.0,
+     "what": "Rampage announcement and final kill secures the clip."
+    }
+   ],
+   "payoff_at_s": 15.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop with standard spectator interface and channel watermark at the bottom.",
+   "editing": "Clean gameplay capture with in-game announcer audio and visual kill streaks displayed.",
+   "subtitles": "none",
+   "sound": "In-game announcer shouting kill streaks, chaotic teamfight spell sounds, epic background battle audio.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and name drop of the hero and achievement",
+   "why": "The video performs well because it instantly starts with high-stakes action at 0.0 seconds without any dead intro, capturing viewers with an instant Sven rampage that has broad appeal and high visual clarity.",
+   "copy_for_us": "Cut clips starting immediately at the moment a hero jumps in or initiates a fight, avoiding any slow camera pans or setup.",
+   "replicable": 5,
+   "heroes": [
+    "Sven"
+   ],
+   "language": "English",
    "who": "unknown"
   }
  },
