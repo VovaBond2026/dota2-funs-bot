@@ -70218,5 +70218,382 @@
       "language": "uk",
       "score": 1.0
     }
+  },
+  "QuaintNastyMinkKlappa-c-j5azKNvjmg_HVe": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер перебуває на стадії вибору героїв перед початком матчу.",
+    "reason": "Кліп містить лише екран вибору героя та стандартні репліки аннонсера без геймплею, екшену чи реакцій.",
+    "best_start": 5.0,
+    "best_end": 25.0,
+    "peak_time": 24.0,
+    "hook": "Коли не знаєш кого обрати",
+    "seo_line": "qojqva стадія вибору героя Dota 2",
+    "caption": "Стадія драфту перед початком рейтингового матчу. Кого б пікнули в такій ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Залишилося 10 секунд, 5 секунд, ваша черга обирати."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 13.39,
+        "end": 25.82,
+        "text": "Ten seconds remaining, five seconds remaining, your turn to pick.",
+        "words": [
+          {
+            "start": 13.39,
+            "end": 13.91,
+            "word": "Ten"
+          },
+          {
+            "start": 13.91,
+            "end": 14.39,
+            "word": "seconds"
+          },
+          {
+            "start": 14.39,
+            "end": 14.97,
+            "word": "remaining,"
+          },
+          {
+            "start": 18.69,
+            "end": 18.99,
+            "word": "five"
+          },
+          {
+            "start": 18.99,
+            "end": 19.53,
+            "word": "seconds"
+          },
+          {
+            "start": 19.53,
+            "end": 20.13,
+            "word": "remaining,"
+          },
+          {
+            "start": 24.54,
+            "end": 24.88,
+            "word": "your"
+          },
+          {
+            "start": 24.88,
+            "end": 25.32,
+            "word": "turn"
+          },
+          {
+            "start": 25.32,
+            "end": 25.58,
+            "word": "to"
+          },
+          {
+            "start": 25.58,
+            "end": 25.82,
+            "word": "pick."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "QuaintNastyMinkKlappa-c-j5azKNvjmg_HVe",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-22",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 31,
+      "duration": 30,
+      "created_at": "2026-12-22T13:03:28Z",
+      "url": "https://www.twitch.tv/qojqva/clip/QuaintNastyMinkKlappa-c-j5azKNvjmg_HVe",
+      "language": "en",
+      "score": 1.12
+    }
+  },
+  "RoundElatedStinkbugShadyLulu-eKNLO551Zclnp5EL": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді помиляється під час початкового бодіблоку кріпів та переходить до звичайного лейнінгу на міді проти Дума.",
+    "reason": "Звичайний початок матчу без убивств, конфлікту чи яскравих емоцій — такий контент не має кульмінації та не зацікавить випадкового глядача.",
+    "best_start": 13.0,
+    "best_end": 28.0,
+    "peak_time": 17.0,
+    "hook": "Денді зафейлив стартовий блок кріпів",
+    "seo_line": "Dendi Queen of Pain невдалий бодіблок кріпів Dota 2",
+    "caption": "Навіть легенди інколи руїнять найпростіший бодіблок на старті матчу. А ви завжди ідеально стопите пачку кріпів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "подивимося, бо я"
+      },
+      {
+        "i": 1,
+        "text": "Не згоден із багатьма темами, я ж сам про це казав ще до статистики, розумієте"
+      },
+      {
+        "i": 2,
+        "text": "Ви самі це побачите"
+      },
+      {
+        "i": 3,
+        "text": "Обговоримо пізніше. Ой"
+      },
+      {
+        "i": 4,
+        "text": "Я зафакапив бодіблок"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.18,
+        "end": 2.18,
+        "text": "to see because I",
+        "words": [
+          {
+            "start": 0.18,
+            "end": 0.66,
+            "word": "to"
+          },
+          {
+            "start": 0.66,
+            "end": 0.9,
+            "word": "see"
+          },
+          {
+            "start": 0.9,
+            "end": 1.2,
+            "word": "because"
+          },
+          {
+            "start": 1.2,
+            "end": 2.18,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 2.94,
+        "end": 9.96,
+        "text": "Can't agree on many topics and I told you about those many topics myself before the stats, you know",
+        "words": [
+          {
+            "start": 2.94,
+            "end": 3.18,
+            "word": "Can't"
+          },
+          {
+            "start": 3.18,
+            "end": 3.38,
+            "word": "agree"
+          },
+          {
+            "start": 3.38,
+            "end": 3.6,
+            "word": "on"
+          },
+          {
+            "start": 3.6,
+            "end": 4.14,
+            "word": "many"
+          },
+          {
+            "start": 4.14,
+            "end": 4.6,
+            "word": "topics"
+          },
+          {
+            "start": 4.6,
+            "end": 5.04,
+            "word": "and"
+          },
+          {
+            "start": 5.04,
+            "end": 5.2,
+            "word": "I"
+          },
+          {
+            "start": 5.2,
+            "end": 5.56,
+            "word": "told"
+          },
+          {
+            "start": 5.56,
+            "end": 5.78,
+            "word": "you"
+          },
+          {
+            "start": 5.78,
+            "end": 6.04,
+            "word": "about"
+          },
+          {
+            "start": 6.04,
+            "end": 6.28,
+            "word": "those"
+          },
+          {
+            "start": 6.28,
+            "end": 6.6,
+            "word": "many"
+          },
+          {
+            "start": 6.6,
+            "end": 6.9,
+            "word": "topics"
+          },
+          {
+            "start": 6.9,
+            "end": 7.52,
+            "word": "myself"
+          },
+          {
+            "start": 7.52,
+            "end": 8.26,
+            "word": "before"
+          },
+          {
+            "start": 8.26,
+            "end": 8.82,
+            "word": "the"
+          },
+          {
+            "start": 8.82,
+            "end": 9.2,
+            "word": "stats,"
+          },
+          {
+            "start": 9.32,
+            "end": 9.8,
+            "word": "you"
+          },
+          {
+            "start": 9.8,
+            "end": 9.96,
+            "word": "know"
+          }
+        ]
+      },
+      {
+        "start": 9.96,
+        "end": 11.76,
+        "text": "You will see it",
+        "words": [
+          {
+            "start": 9.96,
+            "end": 10.8,
+            "word": "You"
+          },
+          {
+            "start": 10.8,
+            "end": 10.96,
+            "word": "will"
+          },
+          {
+            "start": 10.96,
+            "end": 11.2,
+            "word": "see"
+          },
+          {
+            "start": 11.2,
+            "end": 11.76,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 13.16,
+        "end": 15.54,
+        "text": "You'll discuss it later. Oh",
+        "words": [
+          {
+            "start": 13.16,
+            "end": 13.9,
+            "word": "You'll"
+          },
+          {
+            "start": 13.9,
+            "end": 14.18,
+            "word": "discuss"
+          },
+          {
+            "start": 14.18,
+            "end": 14.44,
+            "word": "it"
+          },
+          {
+            "start": 14.44,
+            "end": 14.9,
+            "word": "later."
+          },
+          {
+            "start": 15.2,
+            "end": 15.54,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 16.26,
+        "end": 18.3,
+        "text": "I fucked up body block",
+        "words": [
+          {
+            "start": 16.26,
+            "end": 16.94,
+            "word": "I"
+          },
+          {
+            "start": 16.94,
+            "end": 17.12,
+            "word": "fucked"
+          },
+          {
+            "start": 17.12,
+            "end": 17.38,
+            "word": "up"
+          },
+          {
+            "start": 17.38,
+            "end": 17.82,
+            "word": "body"
+          },
+          {
+            "start": 17.82,
+            "end": 18.3,
+            "word": "block"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "RoundElatedStinkbugShadyLulu-eKNLO551Zclnp5EL",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-22",
+      "title": "trying to win some games",
+      "views": 7,
+      "duration": 60,
+      "created_at": "2026-12-22T17:26:58Z",
+      "url": "https://www.twitch.tv/dendi/clip/RoundElatedStinkbugShadyLulu-eKNLO551Zclnp5EL",
+      "language": "en",
+      "score": 0.98
+    }
   }
 }
