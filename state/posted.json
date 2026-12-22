@@ -3484,5 +3484,52 @@
         "due": "2026-12-22T15:00:00.000Z"
       }
     }
+  },
+  "vod2965767483-3568": {
+    "meta": {
+      "clip_id": "vod2965767483-3568",
+      "clip_url": "https://www.twitch.tv/videos/2965767483?t=0h59m28s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2965767483-3568.mp4",
+      "hook": "Денді не зміг врятувати трон",
+      "caption": "Денді зробив байбек, щоб врятувати трон, але ворожий хекс зіпсував усі плани. Часто потрапляєте на такі моменти у пабліку?",
+      "seo_line": "Dendi Tinker епічно програє вирішальний файт на базі | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Tinker",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді на Tinker купує викуп задля захисту трону, але потрапляє під хекс і панічно благає про допомогу, поки вороги зносять базу.",
+      "reason": "Емоційна крикова реакція Денді під час втрати трону чудово заходить аудиторії каналу та провокує обговорення в коментарях.",
+      "window": [
+        25.5,
+        45.5
+      ],
+      "length_s": 22.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-22T13:07:30.230963+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2a7615ee1a96e397e59a7a",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-22T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2a7617771a8a32f113583f",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-22T18:00:00.000Z"
+      }
+    }
   }
 }
