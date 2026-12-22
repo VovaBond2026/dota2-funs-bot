@@ -69241,5 +69241,982 @@
       "language": "en",
       "score": 1.03
     }
+  },
+  "vod2965798947-12666": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Qojqva сидить на стадії драфту та розчаровано лається через невдалий пік тіммейтів ще до початку матчу.",
+    "reason": "Це звичайний екран драфту без ігрового процесу, без екшену та з мінімальною реакцією стрімера, що не підходить для вірусного шортсу.",
+    "best_start": 21.0,
+    "best_end": 41.0,
+    "peak_time": 36.0,
+    "hook": "Койква згорів ще на драфті",
+    "seo_line": "Qojqva згорів під час драфту в Dota 2",
+    "caption": "Коли гра ще навіть не почалася, а драфт уже повністю заруїнили. Як часто у вас луз стається ще на стадії піків?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хотілося б бути за Dire"
+      },
+      {
+        "i": 1,
+        "text": "Radiant виглядає як повний цирк. Відчуваю, він зараз візьме... блін!"
+      },
+      {
+        "i": 2,
+        "text": "У вас немає керрі і..."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 18.13,
+        "end": 19.49,
+        "text": "Kind of want to be on dire",
+        "words": [
+          {
+            "start": 18.13,
+            "end": 18.63,
+            "word": "Kind"
+          },
+          {
+            "start": 18.63,
+            "end": 18.73,
+            "word": "of"
+          },
+          {
+            "start": 18.73,
+            "end": 18.85,
+            "word": "want"
+          },
+          {
+            "start": 18.85,
+            "end": 18.93,
+            "word": "to"
+          },
+          {
+            "start": 18.93,
+            "end": 19.01,
+            "word": "be"
+          },
+          {
+            "start": 19.01,
+            "end": 19.13,
+            "word": "on"
+          },
+          {
+            "start": 19.13,
+            "end": 19.49,
+            "word": "dire"
+          }
+        ]
+      },
+      {
+        "start": 21.77,
+        "end": 36.09,
+        "text": "Radiant looks like a shit show easy. I feel like he's gonna pick fuck",
+        "words": [
+          {
+            "start": 21.77,
+            "end": 22.21,
+            "word": "Radiant"
+          },
+          {
+            "start": 22.21,
+            "end": 22.41,
+            "word": "looks"
+          },
+          {
+            "start": 22.41,
+            "end": 22.63,
+            "word": "like"
+          },
+          {
+            "start": 22.63,
+            "end": 22.79,
+            "word": "a"
+          },
+          {
+            "start": 22.79,
+            "end": 22.93,
+            "word": "shit"
+          },
+          {
+            "start": 22.93,
+            "end": 23.23,
+            "word": "show"
+          },
+          {
+            "start": 23.23,
+            "end": 24.35,
+            "word": "easy."
+          },
+          {
+            "start": 34.23,
+            "end": 34.27,
+            "word": "I"
+          },
+          {
+            "start": 34.27,
+            "end": 34.49,
+            "word": "feel"
+          },
+          {
+            "start": 34.49,
+            "end": 34.61,
+            "word": "like"
+          },
+          {
+            "start": 34.61,
+            "end": 34.71,
+            "word": "he's"
+          },
+          {
+            "start": 34.71,
+            "end": 34.87,
+            "word": "gonna"
+          },
+          {
+            "start": 34.87,
+            "end": 35.09,
+            "word": "pick"
+          },
+          {
+            "start": 35.09,
+            "end": 36.09,
+            "word": "fuck"
+          }
+        ]
+      },
+      {
+        "start": 47.27,
+        "end": 49.61,
+        "text": "You don't have a carry and the",
+        "words": [
+          {
+            "start": 47.27,
+            "end": 47.71,
+            "word": "You"
+          },
+          {
+            "start": 47.71,
+            "end": 48.15,
+            "word": "don't"
+          },
+          {
+            "start": 48.15,
+            "end": 48.35,
+            "word": "have"
+          },
+          {
+            "start": 48.35,
+            "end": 48.51,
+            "word": "a"
+          },
+          {
+            "start": 48.51,
+            "end": 48.91,
+            "word": "carry"
+          },
+          {
+            "start": 48.91,
+            "end": 49.39,
+            "word": "and"
+          },
+          {
+            "start": 49.39,
+            "end": 49.61,
+            "word": "the"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2965798947-12666",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-22T13:02:23Z",
+      "url": "https://www.twitch.tv/videos/2965798947?t=3h31m6s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 26.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2965798947-12666.mp4"
+    }
+  },
+  "WildNimbleDotterelTBTacoLeft-EcMRu7JYbzDYwIBQ": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Mars",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva грає за Марса та аналізує ситуацію в матчі під час ранньої гри.",
+    "reason": "Кліп складається з довгих роздумів стрімера про ігрову ситуацію без яскравого екшену чи смішної реакції, тому він не зацікавить випадкового глядача.",
+    "best_start": 41.0,
+    "best_end": 59.0,
+    "peak_time": 48.0,
+    "hook": "qojqva аналізує помилки команди",
+    "seo_line": "qojqva Mars розбір гри та моментів у Dota 2",
+    "caption": "А що б ви зробили в такій ситуації на Марсі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Бо якщо мене дисконектне, просто пограйте з моїм героєм."
+      },
+      {
+        "i": 1,
+        "text": "Гаразд, якщо мене дисконектне, просто пограйте з моїм героєм."
+      },
+      {
+        "i": 2,
+        "text": "Це бойове зіткнення."
+      },
+      {
+        "i": 3,
+        "text": "Ви щойно здобули першу кров."
+      },
+      {
+        "i": 4,
+        "text": "Дякую і гарної гри."
+      },
+      {
+        "i": 5,
+        "text": "Це насправді дуже погано."
+      },
+      {
+        "i": 6,
+        "text": "Мені здається, нам слід було кинути гранату в рінгмастера і просто битися."
+      },
+      {
+        "i": 7,
+        "text": "Ніби він б'ється з Рікі, так?"
+      },
+      {
+        "i": 8,
+        "text": "Щоб його не зарізали в спину."
+      },
+      {
+        "i": 9,
+        "text": "Я реально відчуваю, що ми це виграємо. Без байки."
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 2.42,
+        "end": 6.36,
+        "text": "Because if I get disconnected, just play with my hero.",
+        "words": [
+          {
+            "start": 2.42,
+            "end": 2.94,
+            "word": "Because"
+          },
+          {
+            "start": 2.94,
+            "end": 3.1,
+            "word": "if"
+          },
+          {
+            "start": 3.1,
+            "end": 3.24,
+            "word": "I"
+          },
+          {
+            "start": 3.24,
+            "end": 3.42,
+            "word": "get"
+          },
+          {
+            "start": 3.42,
+            "end": 5.1,
+            "word": "disconnected,"
+          },
+          {
+            "start": 5.46,
+            "end": 5.74,
+            "word": "just"
+          },
+          {
+            "start": 5.74,
+            "end": 5.9,
+            "word": "play"
+          },
+          {
+            "start": 5.9,
+            "end": 6.04,
+            "word": "with"
+          },
+          {
+            "start": 6.04,
+            "end": 6.22,
+            "word": "my"
+          },
+          {
+            "start": 6.22,
+            "end": 6.36,
+            "word": "hero."
+          }
+        ]
+      },
+      {
+        "start": 6.56,
+        "end": 9.34,
+        "text": "Okay, if I get disconnected, just play with my hero.",
+        "words": [
+          {
+            "start": 6.56,
+            "end": 7.0,
+            "word": "Okay,"
+          },
+          {
+            "start": 7.14,
+            "end": 7.3,
+            "word": "if"
+          },
+          {
+            "start": 7.3,
+            "end": 7.46,
+            "word": "I"
+          },
+          {
+            "start": 7.46,
+            "end": 7.58,
+            "word": "get"
+          },
+          {
+            "start": 7.58,
+            "end": 8.02,
+            "word": "disconnected,"
+          },
+          {
+            "start": 8.4,
+            "end": 8.5,
+            "word": "just"
+          },
+          {
+            "start": 8.5,
+            "end": 8.76,
+            "word": "play"
+          },
+          {
+            "start": 8.76,
+            "end": 8.9,
+            "word": "with"
+          },
+          {
+            "start": 8.9,
+            "end": 8.98,
+            "word": "my"
+          },
+          {
+            "start": 8.98,
+            "end": 9.34,
+            "word": "hero."
+          }
+        ]
+      },
+      {
+        "start": 22.16,
+        "end": 32.27,
+        "text": "This is a combat engagement.",
+        "words": [
+          {
+            "start": 22.16,
+            "end": 22.72,
+            "word": "This"
+          },
+          {
+            "start": 31.01,
+            "end": 31.57,
+            "word": "is"
+          },
+          {
+            "start": 31.57,
+            "end": 31.69,
+            "word": "a"
+          },
+          {
+            "start": 31.69,
+            "end": 31.95,
+            "word": "combat"
+          },
+          {
+            "start": 31.95,
+            "end": 32.27,
+            "word": "engagement."
+          }
+        ]
+      },
+      {
+        "start": 32.81,
+        "end": 34.55,
+        "text": "You've just achieved first blood.",
+        "words": [
+          {
+            "start": 32.81,
+            "end": 33.33,
+            "word": "You've"
+          },
+          {
+            "start": 33.33,
+            "end": 33.53,
+            "word": "just"
+          },
+          {
+            "start": 33.53,
+            "end": 33.85,
+            "word": "achieved"
+          },
+          {
+            "start": 33.85,
+            "end": 34.21,
+            "word": "first"
+          },
+          {
+            "start": 34.21,
+            "end": 34.55,
+            "word": "blood."
+          }
+        ]
+      },
+      {
+        "start": 35.05,
+        "end": 35.93,
+        "text": "Thanks and have fun.",
+        "words": [
+          {
+            "start": 35.05,
+            "end": 35.23,
+            "word": "Thanks"
+          },
+          {
+            "start": 35.23,
+            "end": 35.51,
+            "word": "and"
+          },
+          {
+            "start": 35.51,
+            "end": 35.69,
+            "word": "have"
+          },
+          {
+            "start": 35.69,
+            "end": 35.93,
+            "word": "fun."
+          }
+        ]
+      },
+      {
+        "start": 36.85,
+        "end": 38.33,
+        "text": "That's really bad actually.",
+        "words": [
+          {
+            "start": 36.85,
+            "end": 37.41,
+            "word": "That's"
+          },
+          {
+            "start": 37.41,
+            "end": 37.59,
+            "word": "really"
+          },
+          {
+            "start": 37.59,
+            "end": 37.95,
+            "word": "bad"
+          },
+          {
+            "start": 37.95,
+            "end": 38.33,
+            "word": "actually."
+          }
+        ]
+      },
+      {
+        "start": 42.25,
+        "end": 49.25,
+        "text": "I feel like what we should do there is he should throw the blood grain at the ringmaster and then we just fight.",
+        "words": [
+          {
+            "start": 42.25,
+            "end": 42.73,
+            "word": "I"
+          },
+          {
+            "start": 42.73,
+            "end": 43.21,
+            "word": "feel"
+          },
+          {
+            "start": 43.21,
+            "end": 43.45,
+            "word": "like"
+          },
+          {
+            "start": 43.45,
+            "end": 43.61,
+            "word": "what"
+          },
+          {
+            "start": 43.61,
+            "end": 43.81,
+            "word": "we"
+          },
+          {
+            "start": 43.81,
+            "end": 44.01,
+            "word": "should"
+          },
+          {
+            "start": 44.01,
+            "end": 44.21,
+            "word": "do"
+          },
+          {
+            "start": 44.21,
+            "end": 44.41,
+            "word": "there"
+          },
+          {
+            "start": 44.41,
+            "end": 44.59,
+            "word": "is"
+          },
+          {
+            "start": 44.59,
+            "end": 44.73,
+            "word": "he"
+          },
+          {
+            "start": 44.73,
+            "end": 44.91,
+            "word": "should"
+          },
+          {
+            "start": 44.91,
+            "end": 45.27,
+            "word": "throw"
+          },
+          {
+            "start": 45.27,
+            "end": 45.47,
+            "word": "the"
+          },
+          {
+            "start": 45.47,
+            "end": 45.77,
+            "word": "blood"
+          },
+          {
+            "start": 45.77,
+            "end": 46.09,
+            "word": "grain"
+          },
+          {
+            "start": 46.09,
+            "end": 46.67,
+            "word": "at"
+          },
+          {
+            "start": 46.67,
+            "end": 46.93,
+            "word": "the"
+          },
+          {
+            "start": 46.93,
+            "end": 48.33,
+            "word": "ringmaster"
+          },
+          {
+            "start": 48.33,
+            "end": 48.57,
+            "word": "and"
+          },
+          {
+            "start": 48.57,
+            "end": 48.65,
+            "word": "then"
+          },
+          {
+            "start": 48.65,
+            "end": 48.77,
+            "word": "we"
+          },
+          {
+            "start": 48.77,
+            "end": 48.91,
+            "word": "just"
+          },
+          {
+            "start": 48.91,
+            "end": 49.25,
+            "word": "fight."
+          }
+        ]
+      },
+      {
+        "start": 49.55,
+        "end": 51.33,
+        "text": "Like he fights the Riki, right?",
+        "words": [
+          {
+            "start": 49.55,
+            "end": 49.67,
+            "word": "Like"
+          },
+          {
+            "start": 49.67,
+            "end": 49.81,
+            "word": "he"
+          },
+          {
+            "start": 49.81,
+            "end": 50.17,
+            "word": "fights"
+          },
+          {
+            "start": 50.17,
+            "end": 50.39,
+            "word": "the"
+          },
+          {
+            "start": 50.39,
+            "end": 50.63,
+            "word": "Riki,"
+          },
+          {
+            "start": 51.07,
+            "end": 51.33,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 51.89,
+        "end": 53.87,
+        "text": "So he doesn't get backstabbed.",
+        "words": [
+          {
+            "start": 51.89,
+            "end": 52.35,
+            "word": "So"
+          },
+          {
+            "start": 52.35,
+            "end": 52.43,
+            "word": "he"
+          },
+          {
+            "start": 52.43,
+            "end": 52.61,
+            "word": "doesn't"
+          },
+          {
+            "start": 52.61,
+            "end": 52.69,
+            "word": "get"
+          },
+          {
+            "start": 52.69,
+            "end": 53.87,
+            "word": "backstabbed."
+          }
+        ]
+      },
+      {
+        "start": 55.43,
+        "end": 58.03,
+        "text": "I actually feel like we win that. Like no cap.",
+        "words": [
+          {
+            "start": 55.43,
+            "end": 55.91,
+            "word": "I"
+          },
+          {
+            "start": 55.91,
+            "end": 56.03,
+            "word": "actually"
+          },
+          {
+            "start": 56.03,
+            "end": 56.19,
+            "word": "feel"
+          },
+          {
+            "start": 56.19,
+            "end": 56.29,
+            "word": "like"
+          },
+          {
+            "start": 56.29,
+            "end": 56.45,
+            "word": "we"
+          },
+          {
+            "start": 56.45,
+            "end": 56.71,
+            "word": "win"
+          },
+          {
+            "start": 56.71,
+            "end": 56.97,
+            "word": "that."
+          },
+          {
+            "start": 57.35,
+            "end": 57.57,
+            "word": "Like"
+          },
+          {
+            "start": 57.57,
+            "end": 57.77,
+            "word": "no"
+          },
+          {
+            "start": 57.77,
+            "end": 58.03,
+            "word": "cap."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "WildNimbleDotterelTBTacoLeft-EcMRu7JYbzDYwIBQ",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-22",
+      "title": "chill stream +short(seeing dune later) !youtube !ig",
+      "views": 52,
+      "duration": 60,
+      "created_at": "2026-12-22T14:01:30Z",
+      "url": "https://www.twitch.tv/qojqva/clip/WildNimbleDotterelTBTacoLeft-EcMRu7JYbzDYwIBQ",
+      "language": "en",
+      "score": 2.14
+    }
+  },
+  "SpoopyStormyHawkKeyboardCat-rxFgYhGwcMk7els2": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Гостік просить глядачів у чаті зробити кліп і залити в ТікТок баг, який щойно стався.",
+    "reason": "У ролику немає ігрового екшену або розв'язки — стрімер просто просить чат вирізати попередній момент із багом.",
+    "best_start": 0.0,
+    "best_end": 10.5,
+    "peak_time": 4.5,
+    "hook": "Гостік терміново просить кліп",
+    "seo_line": "Ghostik просить чат зробити кліп з багом | Dota 2",
+    "caption": "Гостік помітив дивний баг і просить глядачів злити кліп. А які найдивніші баги траплялися вам у Доті?",
+    "hashtags": [
+      "#dota2 logic",
+      "#дота2",
+      "#дота2українською",
+      "#ghostik"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чат, зробіть хтось кліп, будь ласка, повний."
+      },
+      {
+        "i": 1,
+        "text": "Будь ласка, зробіть повний кліп, я в ТікТок залю цей баг."
+      },
+      {
+        "i": 2,
+        "text": "Зробіть, будь ласка, кліп все, що зараз було."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.49,
+        "end": 3.57,
+        "text": "Час, зробіть хтось кліп, будь ласка, повний.",
+        "words": [
+          {
+            "start": 1.49,
+            "end": 2.03,
+            "word": "Час,"
+          },
+          {
+            "start": 2.13,
+            "end": 2.33,
+            "word": "зробіть"
+          },
+          {
+            "start": 2.33,
+            "end": 2.51,
+            "word": "хтось"
+          },
+          {
+            "start": 2.51,
+            "end": 2.71,
+            "word": "кліп,"
+          },
+          {
+            "start": 2.77,
+            "end": 2.91,
+            "word": "будь"
+          },
+          {
+            "start": 2.91,
+            "end": 3.17,
+            "word": "ласка,"
+          },
+          {
+            "start": 3.19,
+            "end": 3.57,
+            "word": "повний."
+          }
+        ]
+      },
+      {
+        "start": 4.01,
+        "end": 6.61,
+        "text": "Будь ласка, зробіть повний кліп, я втяг тільки залий у цей бах.",
+        "words": [
+          {
+            "start": 4.01,
+            "end": 4.37,
+            "word": "Будь"
+          },
+          {
+            "start": 4.37,
+            "end": 4.59,
+            "word": "ласка,"
+          },
+          {
+            "start": 4.65,
+            "end": 4.83,
+            "word": "зробіть"
+          },
+          {
+            "start": 4.83,
+            "end": 5.13,
+            "word": "повний"
+          },
+          {
+            "start": 5.13,
+            "end": 5.37,
+            "word": "кліп,"
+          },
+          {
+            "start": 5.39,
+            "end": 5.45,
+            "word": "я"
+          },
+          {
+            "start": 5.45,
+            "end": 5.59,
+            "word": "втяг"
+          },
+          {
+            "start": 5.59,
+            "end": 5.75,
+            "word": "тільки"
+          },
+          {
+            "start": 5.75,
+            "end": 6.03,
+            "word": "залий"
+          },
+          {
+            "start": 6.03,
+            "end": 6.15,
+            "word": "у"
+          },
+          {
+            "start": 6.15,
+            "end": 6.43,
+            "word": "цей"
+          },
+          {
+            "start": 6.43,
+            "end": 6.61,
+            "word": "бах."
+          }
+        ]
+      },
+      {
+        "start": 8.11,
+        "end": 10.49,
+        "text": "Зробіть, будь ласка, кліп, все, що зараз було.",
+        "words": [
+          {
+            "start": 8.11,
+            "end": 8.47,
+            "word": "Зробіть,"
+          },
+          {
+            "start": 8.53,
+            "end": 8.63,
+            "word": "будь"
+          },
+          {
+            "start": 8.63,
+            "end": 8.93,
+            "word": "ласка,"
+          },
+          {
+            "start": 9.27,
+            "end": 9.65,
+            "word": "кліп,"
+          },
+          {
+            "start": 9.77,
+            "end": 9.91,
+            "word": "все,"
+          },
+          {
+            "start": 9.99,
+            "end": 10.09,
+            "word": "що"
+          },
+          {
+            "start": 10.09,
+            "end": 10.29,
+            "word": "зараз"
+          },
+          {
+            "start": 10.29,
+            "end": 10.49,
+            "word": "було."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SpoopyStormyHawkKeyboardCat-rxFgYhGwcMk7els2",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "last stream 2026-12-22",
+      "title": "Алхімік Баг",
+      "views": 25,
+      "duration": 10.7,
+      "created_at": "2026-12-22T15:11:33Z",
+      "url": "https://www.twitch.tv/ghostik/clip/SpoopyStormyHawkKeyboardCat-rxFgYhGwcMk7els2",
+      "language": "uk",
+      "score": 1.0
+    }
   }
 }
