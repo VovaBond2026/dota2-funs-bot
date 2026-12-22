@@ -63667,5 +63667,43 @@
       "language": "en",
       "score": 1.81
     }
+  },
+  "vod2965759587-582": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер дивиться меню профілю та статистику ігор у Dota 2.",
+    "reason": "Кліп містить лише перегляд меню та статистики без жодного ігрового моменту чи екшену.",
+    "best_start": 0,
+    "best_end": 5,
+    "peak_time": 1,
+    "hook": "Нульовий контент",
+    "seo_line": "Ghostik дивиться статистику профілю Dota 2",
+    "caption": "Хто теж постійно перевіряє свій профіль після серії поразок?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "ghostik"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [],
+    "candidate": {
+      "id": "vod2965759587-582",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "stream recording",
+      "title": "🫪НАРЕШТІ ДОТА 2 Пабліки 🫪Граємо паті з @dendi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-22T11:46:18Z",
+      "url": "https://www.twitch.tv/videos/2965759587?t=0h9m42s",
+      "login": "ghostik",
+      "language": "uk",
+      "score": 13.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2965759587-582.mp4"
+    }
   }
 }
