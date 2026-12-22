@@ -63631,5 +63631,41 @@
       "language": "en",
       "score": 0.87
     }
+  },
+  "PrettyZealousBobaCoolStoryBob-_Je9hLGsQ0snCvP0": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Lone Druid",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva робить вибір героя Lone Druid на стадії драфту та чекає початку матчу.",
+    "reason": "Це звичайний екран вибору героя та очікування стратегічної фази без жодних активних дій, файтів чи емоційних реакцій.",
+    "best_start": 12.0,
+    "best_end": 16.0,
+    "peak_time": 13.5,
+    "hook": "qojqva обирає Lone Druid у грі",
+    "seo_line": "qojqva Lone Druid вибір героя Dota 2",
+    "caption": "Як вам такий пік від qojqva у пабліку? Часто берете цього героя?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "qojqva"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [],
+    "candidate": {
+      "id": "PrettyZealousBobaCoolStoryBob-_Je9hLGsQ0snCvP0",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-21",
+      "title": "PUBS ALL DAY ROAD TO RANK 99 !YOUTUBE !IG",
+      "views": 92,
+      "duration": 60,
+      "created_at": "2026-12-21T14:41:35Z",
+      "url": "https://www.twitch.tv/qojqva/clip/PrettyZealousBobaCoolStoryBob-_Je9hLGsQ0snCvP0",
+      "language": "en",
+      "score": 1.81
+    }
   }
 }
