@@ -167,3 +167,17 @@
 * **Focus 95% of optimization efforts on TikTok**: Optimize content specifically for TikTok metrics. *(Evidence: Strong. TikTok drove 99%+ of channel reach [up to 35.3k per video]. Instagram Reels reach is hard-capped by the algorithm at 100–140 reach per post regardless of video performance; n=40 clips).*
 * **Use a consistent 4-hashtag stack**: Use `#dota2 #дота2 #дота2українською #[streamer_name]`. Avoid diluting with random hero tags. *(Evidence: Used in top 2 performing clips).*
 * **Treat static patch guides as low-priority filler**: Text/slide guides (e.g., Pudge, Abaddon, WR 7.42a) get high engagement rates (3.0%–4.2% TikTok ER) but remain view-capped at 500–850 views. Use only when low on clip inventory. *(Evidence: n=6 guide videos).*
+
+## 2026-12-23 00:01 — 48 videos
+
+* **Prioritize Dendi clips for viral scale**: Focus at least 70% of content on Dendi. *Evidence: Strong (N=2 mega virals >34k views were both Dendi clips; no other streamer exceeded 3.7k views).*
+* **Select vocal conflict and team drama over high-skill plays**: Choose clips featuring live voice chat screaming, intense streamer tilt, or team flame rather than farming or clean kills. *Evidence: Moderate (Top 2 videos involved loud team conflict/rage, outperforming chill/skill plays by 10x–40x).*
+* **Avoid Demo Mode, minigames, and Ability Draft**: Completely filter out hero testing, Crownfall event clips, and casual modes. *Evidence: Strong (N=6 testing/minigame clips all flopped under 1.1k views).*
+* **Use Name + Emotional Rage Trigger in hooks**: Frame text hooks around high emotion, broken patience, or team flame. Use formulas like `[Streamer] + [Rage Action]` (e.g., *"Денді не витримав гри союзників"*, *"Тіммейт жорстко згорів на Денді"*). Avoid neutral hooks like *"Топсон показує клас"*.
+* **Keep hook text under 7 words**: Limit on-screen text to 4–7 words (15–35 characters) so it can be read in under 1.5 seconds.
+* **Target video duration between 18 and 23 seconds**: Trim clips strictly to this window. *Evidence: Strong (Virals peaked at 19.5s and 23.0s with high completion rates ~38-46%; clips <12s or >25s stalled below 1k views).*
+* **Frame captions around relatable pub frustration**: End captions with questions about handling bad teammates or tilt (e.g., *"А як ви реагуєте на подібних тиммейтів?"*).
+* **Optimize for TikTok Shares, not Instagram**: Focus all clip selection on shareability (relatable rage people send to friends). *Evidence: Strong (Top video had 1,122 TikTok shares. Instagram reach is soft-locked at 110–140 views across 95% of posts regardless of clip performance).*
+* **Use a strict 4-hashtag stack**: Standardize tags to `#dota2`, `#дота2`, `#дота2українською`, plus `#[streamer_name]` (e.g., `#dendi`). Avoid overloading generic meme tags.
+* **Post during weekday late afternoon or mid-morning**: Schedule uploads around 17:00–20:00 Kyiv time or Friday 10:00. *Evidence: Tentative (N=2 virals posted Thu 17:02 and Fri 10:02; low sample size).*
+* **Restrict AI guides and cinematics**: Do not rely on synthesized guides or cinematics for channel reach. *Evidence: Moderate (N=6 guide/cinematic posts averaged under 650 views despite high save rates).*
