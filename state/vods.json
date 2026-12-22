@@ -429,20 +429,26 @@
  },
  "2965672863": {
   "streamer": "AdmiralBulldog",
-  "scanned": 14420,
+  "scanned": 16320,
   "cut": []
  },
  "2965759587": {
   "streamer": "Ghostik",
-  "scanned": 886,
+  "scanned": 2710,
   "cut": [
-   617
+   617,
+   1939,
+   1038
   ],
   "title": "🫪НАРЕШТІ ДОТА 2 Пабліки 🫪Граємо паті з @dendi"
  },
  "2965767483": {
   "streamer": "Dendi",
-  "scanned": 0,
-  "cut": []
+  "scanned": 1835,
+  "cut": [
+   1198,
+   1361
+  ],
+  "title": "PARTY WITH GHOSTIK dota action"
  }
 }

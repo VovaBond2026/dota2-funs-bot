@@ -3365,17 +3365,21 @@
         "via": "zernio",
         "post_id": "6b29a9a187c1d99b75ca4910",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-22T11:30:00.000Z",
-        "metrics_at": "2026-12-22T11:31:30.286550+00:00"
+        "metrics_at": "2026-12-22T12:31:39.206459+00:00",
+        "sent_at": "2026-12-22T11:32:03.174Z",
+        "link": "https://www.instagram.com/reel/DhP85wnhOY4/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b29a9a213ddef9d9bf13f65",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-22T11:30:00.000Z",
-        "metrics_at": "2026-12-22T11:31:30.286550+00:00"
+        "metrics_at": "2026-12-22T12:31:39.206459+00:00",
+        "sent_at": "2026-12-22T11:35:26.327Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7722089556220103942"
       }
     }
   },
@@ -3431,6 +3435,53 @@
         "metrics_at": "2026-12-22T10:01:32.576253+00:00",
         "metrics": {},
         "metrics_src_at": "2026-12-22T10:31:14.890313+00:00"
+      }
+    }
+  },
+  "FrigidSuccessfulButterMrDestructoid-Ei3VOdCny2qqhsSC": {
+    "meta": {
+      "clip_id": "FrigidSuccessfulButterMrDestructoid-Ei3VOdCny2qqhsSC",
+      "clip_url": "https://www.twitch.tv/dendi/clip/FrigidSuccessfulButterMrDestructoid-Ei3VOdCny2qqhsSC",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/FrigidSuccessfulButterMrDestructoid-Ei3VOdCny2qqhsSC.mp4",
+      "hook": "Денді жорстко згорів на тіммейта",
+      "caption": "Денді не стримав емоцій через соло-гру союзника. Часто потрапляєте на таких тіммейтів у пабліку?",
+      "seo_line": "Dendi Kunkka згорів на союзника у пабліку | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Kunkka",
+      "hero_source": "hud",
+      "score": 9,
+      "what_happens": "Денді жорстко згоряє на союзника через відсутність комбінацій та командної гри.",
+      "reason": "Емоційний рейдж Денді на тіммейта — це один із найпопулярніших форматів на каналі, який збирає максимум переглядів та коментарів.",
+      "window": [
+        0.0,
+        12.0
+      ],
+      "length_s": 14.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-22T12:46:17.963419+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2a711d3f6a34d1ab10be19",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-22T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2a711fdabb1cfee62e701e",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-22T15:00:00.000Z"
       }
     }
   }
