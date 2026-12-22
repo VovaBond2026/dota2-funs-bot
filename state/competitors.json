@@ -15638,7 +15638,8 @@
      37243
     ]
    ],
-   "ratio": 7.7
+   "ratio": 7.7,
+   "fails": 1
   },
   "s_DDTuuYXkY": {
    "channel": "Rampage Clip TV",
@@ -19929,6 +19930,136 @@
     "Phantom Lancer"
    ],
    "language": "Russian",
+   "who": "unknown"
+  },
+  "iILcS5zyYkM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=iILcS5zyYkM",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Устроил БИТВУ СТРИМЕРОВ! #dota2 #дота2",
+   "published": "2026-12-17T08:08:02+00:00",
+   "views": 22404,
+   "ratio": 0.22,
+   "analysed_at": "2026-12-22T00:03:25+00:00",
+   "model": "gemini-flash-lite-latest",
+   "duration_s": 51.68,
+   "content_type": "streamer rage",
+   "first_2s_visual": "A streamer (Travoman) with glasses looking surprised while a Twitch donation popup with text and money appears on screen over gameplay footage.",
+   "first_2s_audio": "I-to men zadonatil mne na stnime...",
+   "hook_text": "задонатил мне",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Donation popup appears, Travoman reads chat message about him being a bot in Mobile Legends and Dota."
+    },
+    {
+     "t": 10,
+     "what": "Travoman explains he organized his own MLBB tournament with a 500,000 ruble prize pool."
+    },
+    {
+     "t": 18,
+     "what": "Ramzes666 appears on screen, mentioning big Dota streamers invited to the event."
+    },
+    {
+     "t": 21,
+     "what": "Stray's gameplay and reaction shown as he struggles to win a single map in MLBB."
+    },
+    {
+     "t": 35,
+     "what": "Travoman talks about advancing in the tournament and facing Ramzes in the semifinals."
+    },
+    {
+     "t": 39,
+     "what": "Ramzes talks trash about Techies and prepares to ambush Travoman in MLBB."
+    },
+    {
+     "t": 45,
+     "what": "Ramzes waits in a bush for Travoman, coordinates with teammates, and ambushes him."
+    },
+    {
+     "t": 50,
+     "what": "Travoman respawns and says 'Nu chto, Rom, ya vernulsya'."
+    }
+   ],
+   "payoff_at_s": 47.5,
+   "ending": "cut right after Travoman returns and speaks",
+   "loops": false,
+   "layout": "9:16 vertical crop with split-screen showing webcam and gameplay simultaneously",
+   "editing": "frequent cuts between multiple streamers (Travoman, Ramzes, Stray), gameplay footage, zoom-ins, large centered subtitles word-by-word",
+   "subtitles": "large yellow and white captions in the center of the screen, changing word by word",
+   "sound": "multiple streamer voices speaking Russian, game audio, donation alert sounds",
+   "emotion": "rage",
+   "context_needed": true,
+   "title_analysis": "curiosity / event announcement format",
+   "why": "The video flopped because it is a lengthy, cinematic mini-documentary (51 seconds) about a complex tournament crossover between Dota and Mobile Legends streamers, requiring too much context and attention span compared to quick punchy meme clips.",
+   "copy_for_us": "Keep clips under 20 seconds and focus on a single funny reaction or outplay rather than trying to tell a multi-streamer tournament story.",
+   "replicable": 2,
+   "heroes": [
+    "Techies"
+   ],
+   "language": "Russian",
+   "who": "Travoman, Ramzes, Stray"
+  },
+  "n0QRkcDjXaM": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=n0QRkcDjXaM",
+   "channel": "Dota Watafak (WTF moments)",
+   "title": "This... Is Perfection... #dota2 #dotawtf #dota",
+   "published": "2026-12-14T17:45:48+00:00",
+   "views": 140435,
+   "ratio": 3.25,
+   "analysed_at": "2026-12-22T00:09:23+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 13,
+   "content_type": "meme edit",
+   "first_2s_visual": "Vertical split screen: top half shows Cillian Murphy putting on his hat in Oppenheimer; bottom half shows an overpowered Dota item tooltip 'Trident Antique' with stacked augment bonuses and a red curved arrow pointing down.",
+   "first_2s_audio": "Cinematic ambient score from Oppenheimer building up tension.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Top shows Oppenheimer putting on hat; bottom shows custom game Trident Antique tooltip with +132% all stats and a red arrow pointing down."
+    },
+    {
+     "t": 2,
+     "what": "Top switches to close-up of Oppenheimer as dialogue begins: 'You are the man who gave them the power...'"
+    },
+    {
+     "t": 4,
+     "what": "Lewis Strauss (Robert Downey Jr.) speaks on top: '...to destroy themselves.'"
+    },
+    {
+     "t": 6,
+     "what": "Oppenheimer waving hat amidst blinding white nuclear blast flash."
+    },
+    {
+     "t": 8,
+     "what": "Close-up of Oppenheimer's face: 'They won't fear it...'"
+    },
+    {
+     "t": 10,
+     "what": "Shot of the atomic bomb mechanism being hoisted onto the tower: '...until they understand it.'"
+    },
+    {
+     "t": 12,
+     "what": "Audio line finishes on dramatic drone and the clip abruptly cuts off."
+    }
+   ],
+   "payoff_at_s": 11,
+   "ending": "cut right after the quote finishes",
+   "loops": false,
+   "layout": "9:16 split screen: top half is 16:9 movie clip montage, bottom half is Dota 2 item tooltip with a red arrow graphic",
+   "editing": "Split-screen edit, movie cuts synced to dialogue, static highlight on bottom custom game tooltip",
+   "subtitles": "White uppercase cinematic subtitles centered in the top video window matching the dialogue",
+   "sound": "Oppenheimer movie dialogue and Ludwig Göransson dramatic soundtrack, no game audio",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Curiosity and hype ('This... Is Perfection...') teasing an ultimate min-maxed item build",
+   "why": "It leveraged the viral Oppenheimer meme format to dramatize an absurdly broken item in a custom Dota mode (+132% stats, 100% bonus augments). The extreme contrast between deadly serious high cinema and a ridiculously min-maxed Dota weapon created instant comedic awe, prompting viewers to freeze-frame and inspect every augment line.",
+   "copy_for_us": "When a streamer builds a completely ridiculous, unstoppable one-shot item build, overlay iconic cinematic speech/music (like Oppenheimer or Interstellar) to create a comedic mock-serious tone.",
+   "replicable": 4,
+   "heroes": [],
+   "language": "en",
    "who": "unknown"
   }
  },
