@@ -3365,15 +3365,17 @@
         "via": "zernio",
         "post_id": "6b29a9a187c1d99b75ca4910",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-22T11:30:00.000Z"
+        "status": "sending",
+        "due": "2026-12-22T11:30:00.000Z",
+        "metrics_at": "2026-12-22T11:31:30.286550+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b29a9a213ddef9d9bf13f65",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-22T11:30:00.000Z"
+        "status": "sending",
+        "due": "2026-12-22T11:30:00.000Z",
+        "metrics_at": "2026-12-22T11:31:30.286550+00:00"
       }
     }
   },
