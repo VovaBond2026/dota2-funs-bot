@@ -481,10 +481,12 @@
  },
  "2966818462": {
   "streamer": "Dendi",
-  "scanned": 1524,
+  "scanned": 2860,
   "cut": [
    1093,
-   844
+   844,
+   2304,
+   1993
   ],
   "title": "MISSED SOME FARMING?"
  },
@@ -493,5 +495,11 @@
   "scanned": 26690,
   "cut": [],
   "title": "REROLLING RITUALIST SWORD - NO SMURF ITEMS EXCEPT BOOTS"
+ },
+ "2966854884": {
+  "streamer": "Dendi",
+  "scanned": 690,
+  "cut": [],
+  "title": "MISSED SOME FARMING?"
  }
 }
