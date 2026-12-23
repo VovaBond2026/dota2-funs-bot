@@ -3892,5 +3892,52 @@
         "due": "2026-12-23T20:30:00.000Z"
       }
     }
+  },
+  "vod2966854884-5636": {
+    "meta": {
+      "clip_id": "vod2966854884-5636",
+      "clip_url": "https://www.twitch.tv/videos/2966854884?t=1h33m56s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2966854884-5636.mp4",
+      "hook": "Денді не витримав тильту тіммейта",
+      "caption": "Денді нагадує, що Доктор Хаус у Доту не грає. А як ви заспокоюєте тильтуючих союзників?",
+      "seo_line": "Dendi Silencer тролить тіммейта Magnus | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Silencer",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Dendi тролить союзника на Magnus, питаючи, чи не потрібен йому Доктор Хаус.",
+      "reason": "Кумедний розмовний момент з Денді, який гарно заходить під формат ролик-мемів.",
+      "window": [
+        32.0,
+        48.5
+      ],
+      "length_s": 19.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-23T18:34:23.608668+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2c14311cbbb322446956e6",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2c14344deb489c682284d1",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T08:00:00.000Z"
+      }
+    }
   }
 }

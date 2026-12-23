@@ -72985,5 +72985,646 @@
       "score": 30.5,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-5419.mp4"
     }
+  },
+  "vod2966854884-5636": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Dendi тролить союзника на Magnus, питаючи, чи не потрібен йому Доктор Хаус.",
+    "reason": "Кумедний розмовний момент з Денді, який гарно заходить під формат ролик-мемів.",
+    "best_start": 32.5,
+    "best_end": 48.0,
+    "peak_time": 45.0,
+    "hook": "Денді не витримав тильту тіммейта",
+    "seo_line": "Dendi Silencer тролить тіммейта Magnus | Dota 2",
+    "caption": "Денді нагадує, що Доктор Хаус у Доту не грає. А як ви заспокоюєте тильтуючих союзників?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Та ладно вам, хлопці, досить промахуватись, благаю."
+      },
+      {
+        "i": 1,
+        "text": "Що відбувається?"
+      },
+      {
+        "i": 2,
+        "text": "Це Магнус."
+      },
+      {
+        "i": 3,
+        "text": "Він незадоволений."
+      },
+      {
+        "i": 4,
+        "text": "Ми можемо розслабитися й грати, чи в тебе припадок і потрібен лікар?"
+      },
+      {
+        "i": 5,
+        "text": "Доктор Хаус тобі тут не допоможе, йо."
+      },
+      {
+        "i": 6,
+        "text": "Розслабся, Магнус."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 11.92,
+        "end": 14.74,
+        "text": "Come on, you guys, please, stop missing, like I beg you.",
+        "words": [
+          {
+            "start": 11.92,
+            "end": 12.32,
+            "word": "Come"
+          },
+          {
+            "start": 12.32,
+            "end": 12.5,
+            "word": "on,"
+          },
+          {
+            "start": 12.52,
+            "end": 12.62,
+            "word": "you"
+          },
+          {
+            "start": 12.62,
+            "end": 12.8,
+            "word": "guys,"
+          },
+          {
+            "start": 12.9,
+            "end": 13.06,
+            "word": "please,"
+          },
+          {
+            "start": 13.2,
+            "end": 13.36,
+            "word": "stop"
+          },
+          {
+            "start": 13.36,
+            "end": 13.72,
+            "word": "missing,"
+          },
+          {
+            "start": 13.98,
+            "end": 14.18,
+            "word": "like"
+          },
+          {
+            "start": 14.18,
+            "end": 14.34,
+            "word": "I"
+          },
+          {
+            "start": 14.34,
+            "end": 14.52,
+            "word": "beg"
+          },
+          {
+            "start": 14.52,
+            "end": 14.74,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 28.98,
+        "end": 29.68,
+        "text": "What's going on?",
+        "words": [
+          {
+            "start": 28.98,
+            "end": 29.38,
+            "word": "What's"
+          },
+          {
+            "start": 29.38,
+            "end": 29.5,
+            "word": "going"
+          },
+          {
+            "start": 29.5,
+            "end": 29.68,
+            "word": "on?"
+          }
+        ]
+      },
+      {
+        "start": 32.7,
+        "end": 33.28,
+        "text": "It's Magnus.",
+        "words": [
+          {
+            "start": 32.7,
+            "end": 32.9,
+            "word": "It's"
+          },
+          {
+            "start": 32.9,
+            "end": 33.28,
+            "word": "Magnus."
+          }
+        ]
+      },
+      {
+        "start": 33.52,
+        "end": 33.98,
+        "text": "He's unhappy.",
+        "words": [
+          {
+            "start": 33.52,
+            "end": 33.72,
+            "word": "He's"
+          },
+          {
+            "start": 33.72,
+            "end": 33.98,
+            "word": "unhappy."
+          }
+        ]
+      },
+      {
+        "start": 38.35,
+        "end": 43.25,
+        "text": "Can we relax and play the game, or you have some pre-paddock and need a big doctor?",
+        "words": [
+          {
+            "start": 38.35,
+            "end": 38.75,
+            "word": "Can"
+          },
+          {
+            "start": 38.75,
+            "end": 38.89,
+            "word": "we"
+          },
+          {
+            "start": 38.89,
+            "end": 39.23,
+            "word": "relax"
+          },
+          {
+            "start": 39.23,
+            "end": 39.41,
+            "word": "and"
+          },
+          {
+            "start": 39.41,
+            "end": 39.55,
+            "word": "play"
+          },
+          {
+            "start": 39.55,
+            "end": 39.69,
+            "word": "the"
+          },
+          {
+            "start": 39.69,
+            "end": 39.91,
+            "word": "game,"
+          },
+          {
+            "start": 39.97,
+            "end": 40.07,
+            "word": "or"
+          },
+          {
+            "start": 40.07,
+            "end": 40.21,
+            "word": "you"
+          },
+          {
+            "start": 40.21,
+            "end": 40.41,
+            "word": "have"
+          },
+          {
+            "start": 40.41,
+            "end": 40.63,
+            "word": "some"
+          },
+          {
+            "start": 40.63,
+            "end": 40.91,
+            "word": "pre"
+          },
+          {
+            "start": 40.91,
+            "end": 41.33,
+            "word": "-paddock"
+          },
+          {
+            "start": 41.33,
+            "end": 42.45,
+            "word": "and"
+          },
+          {
+            "start": 42.45,
+            "end": 42.71,
+            "word": "need"
+          },
+          {
+            "start": 42.71,
+            "end": 42.81,
+            "word": "a"
+          },
+          {
+            "start": 42.81,
+            "end": 42.97,
+            "word": "big"
+          },
+          {
+            "start": 42.97,
+            "end": 43.25,
+            "word": "doctor?"
+          }
+        ]
+      },
+      {
+        "start": 44.35,
+        "end": 46.37,
+        "text": "Doctor House is not here to help you, yo.",
+        "words": [
+          {
+            "start": 44.35,
+            "end": 44.75,
+            "word": "Doctor"
+          },
+          {
+            "start": 44.75,
+            "end": 45.07,
+            "word": "House"
+          },
+          {
+            "start": 45.07,
+            "end": 45.31,
+            "word": "is"
+          },
+          {
+            "start": 45.31,
+            "end": 45.45,
+            "word": "not"
+          },
+          {
+            "start": 45.45,
+            "end": 45.67,
+            "word": "here"
+          },
+          {
+            "start": 45.67,
+            "end": 45.81,
+            "word": "to"
+          },
+          {
+            "start": 45.81,
+            "end": 46.01,
+            "word": "help"
+          },
+          {
+            "start": 46.01,
+            "end": 46.19,
+            "word": "you,"
+          },
+          {
+            "start": 46.23,
+            "end": 46.37,
+            "word": "yo."
+          }
+        ]
+      },
+      {
+        "start": 47.05,
+        "end": 47.89,
+        "text": "Relax, Magnus.",
+        "words": [
+          {
+            "start": 47.05,
+            "end": 47.45,
+            "word": "Relax,"
+          },
+          {
+            "start": 47.55,
+            "end": 47.89,
+            "word": "Magnus."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966854884-5636",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T16:27:26Z",
+      "url": "https://www.twitch.tv/videos/2966854884?t=1h33m56s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-5636.mp4"
+    }
+  },
+  "vod2966854884-6144": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Денді грає на Silencer і здивовано намагається зрозуміти, як він затильтив ворожого Магнуса.",
+    "reason": "Низький динамізм і відсутність яскравого ігрового моменту чи емоційної вибухової реакції.",
+    "best_start": 23.0,
+    "best_end": 42.0,
+    "peak_time": 37.0,
+    "hook": "Денді випадково затильтив суперника",
+    "seo_line": "Dendi Silencer не розуміє як затильтив Магнуса | Dota 2",
+    "caption": "Денді щиро здивований тим, що ворожий Магнус згорів. А ви часто затильтовуєте ворогів без жодних зусиль?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ані шепоту"
+      },
+      {
+        "i": 1,
+        "text": "Куди він іде?"
+      },
+      {
+        "i": 2,
+        "text": "Якщо я скажу, що ми в тому ж самому байбеку, це флейм?"
+      },
+      {
+        "i": 3,
+        "text": "Чи це правда? Він затильтив Магнуса? Я затильтив Магнуса? Що я зробив?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.49,
+        "end": 2.77,
+        "text": "Not a whisper",
+        "words": [
+          {
+            "start": 1.49,
+            "end": 2.11,
+            "word": "Not"
+          },
+          {
+            "start": 2.11,
+            "end": 2.39,
+            "word": "a"
+          },
+          {
+            "start": 2.39,
+            "end": 2.77,
+            "word": "whisper"
+          }
+        ]
+      },
+      {
+        "start": 4.55,
+        "end": 5.43,
+        "text": "Where's he going?",
+        "words": [
+          {
+            "start": 4.55,
+            "end": 5.05,
+            "word": "Where's"
+          },
+          {
+            "start": 5.05,
+            "end": 5.17,
+            "word": "he"
+          },
+          {
+            "start": 5.17,
+            "end": 5.43,
+            "word": "going?"
+          }
+        ]
+      },
+      {
+        "start": 16.52,
+        "end": 25.69,
+        "text": "Yes, if I say that we are in same old biopsie is it a flame with quickness",
+        "words": [
+          {
+            "start": 16.52,
+            "end": 17.02,
+            "word": "Yes,"
+          },
+          {
+            "start": 19.55,
+            "end": 20.05,
+            "word": "if"
+          },
+          {
+            "start": 20.05,
+            "end": 20.25,
+            "word": "I"
+          },
+          {
+            "start": 20.25,
+            "end": 20.77,
+            "word": "say"
+          },
+          {
+            "start": 20.77,
+            "end": 22.51,
+            "word": "that"
+          },
+          {
+            "start": 22.51,
+            "end": 22.67,
+            "word": "we"
+          },
+          {
+            "start": 22.67,
+            "end": 22.83,
+            "word": "are"
+          },
+          {
+            "start": 22.83,
+            "end": 22.97,
+            "word": "in"
+          },
+          {
+            "start": 22.97,
+            "end": 23.15,
+            "word": "same"
+          },
+          {
+            "start": 23.15,
+            "end": 23.33,
+            "word": "old"
+          },
+          {
+            "start": 23.33,
+            "end": 23.79,
+            "word": "biopsie"
+          },
+          {
+            "start": 23.79,
+            "end": 23.85,
+            "word": "is"
+          },
+          {
+            "start": 23.85,
+            "end": 23.97,
+            "word": "it"
+          },
+          {
+            "start": 23.97,
+            "end": 24.05,
+            "word": "a"
+          },
+          {
+            "start": 24.05,
+            "end": 24.29,
+            "word": "flame"
+          },
+          {
+            "start": 24.29,
+            "end": 24.95,
+            "word": "with"
+          },
+          {
+            "start": 24.95,
+            "end": 25.69,
+            "word": "quickness"
+          }
+        ]
+      },
+      {
+        "start": 31.92,
+        "end": 46.87,
+        "text": "Or true he killed it Magnus I killed it Magnus. What did I do? What did I do?",
+        "words": [
+          {
+            "start": 31.92,
+            "end": 32.42,
+            "word": "Or"
+          },
+          {
+            "start": 32.42,
+            "end": 32.92,
+            "word": "true"
+          },
+          {
+            "start": 32.92,
+            "end": 34.72,
+            "word": "he"
+          },
+          {
+            "start": 34.72,
+            "end": 34.92,
+            "word": "killed"
+          },
+          {
+            "start": 34.92,
+            "end": 35.06,
+            "word": "it"
+          },
+          {
+            "start": 35.06,
+            "end": 35.48,
+            "word": "Magnus"
+          },
+          {
+            "start": 35.48,
+            "end": 36.5,
+            "word": "I"
+          },
+          {
+            "start": 36.5,
+            "end": 36.72,
+            "word": "killed"
+          },
+          {
+            "start": 36.72,
+            "end": 36.88,
+            "word": "it"
+          },
+          {
+            "start": 36.88,
+            "end": 37.42,
+            "word": "Magnus."
+          },
+          {
+            "start": 37.9,
+            "end": 38.4,
+            "word": "What"
+          },
+          {
+            "start": 38.4,
+            "end": 38.54,
+            "word": "did"
+          },
+          {
+            "start": 38.54,
+            "end": 38.66,
+            "word": "I"
+          },
+          {
+            "start": 38.66,
+            "end": 38.86,
+            "word": "do?"
+          },
+          {
+            "start": 45.95,
+            "end": 46.45,
+            "word": "What"
+          },
+          {
+            "start": 46.45,
+            "end": 46.59,
+            "word": "did"
+          },
+          {
+            "start": 46.59,
+            "end": 46.69,
+            "word": "I"
+          },
+          {
+            "start": 46.69,
+            "end": 46.87,
+            "word": "do?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966854884-6144",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T16:27:26Z",
+      "url": "https://www.twitch.tv/videos/2966854884?t=1h42m24s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-6144.mp4"
+    }
   }
 }
