@@ -73626,5 +73626,2068 @@
       "score": 26.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-6144.mp4"
     }
+  },
+  "vod2966854884-8063": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає на Clockwerk та палає через помилки союзного Pudge, після чого вмирає від ворожої команди.",
+    "reason": "Емоційний тілт Денді через союзника та його іронічні поради щодо гри на Pudge завжди збирають високий залучення аудиторії.",
+    "best_start": 16.0,
+    "best_end": 38.0,
+    "peak_time": 33.5,
+    "hook": "Денді не витримав тупості Паджа",
+    "seo_line": "Dendi на Clockwerk палає через союзного Pudge в Dota 2",
+    "caption": "Денді жорстко згоряє через союзного Паджа, який не може влучити хуком навіть по стану. А як часто у вашій команді трапляються такі гравці?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це не моя провина, хлопці."
+      },
+      {
+        "i": 1,
+        "text": "Це просто Пудж тупить."
+      },
+      {
+        "i": 2,
+        "text": "Це не моя провина, він просто капець який тупий."
+      },
+      {
+        "i": 3,
+        "text": "Ви це розумієте?"
+      },
+      {
+        "i": 4,
+        "text": "Чувак, ти бл*ть..."
+      },
+      {
+        "i": 5,
+        "text": "Ні, це не моя провина."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 45.32,
+        "end": 46.8,
+        "text": "But that's the only thing I'm thinking about",
+        "words": [
+          {
+            "start": 45.32,
+            "end": 45.68,
+            "word": "But"
+          },
+          {
+            "start": 45.68,
+            "end": 45.8,
+            "word": "that's"
+          },
+          {
+            "start": 45.8,
+            "end": 45.88,
+            "word": "the"
+          },
+          {
+            "start": 45.88,
+            "end": 45.96,
+            "word": "only"
+          },
+          {
+            "start": 45.96,
+            "end": 46.12,
+            "word": "thing"
+          },
+          {
+            "start": 46.12,
+            "end": 46.32,
+            "word": "I'm"
+          },
+          {
+            "start": 46.32,
+            "end": 46.54,
+            "word": "thinking"
+          },
+          {
+            "start": 46.54,
+            "end": 46.8,
+            "word": "about"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966854884-8063",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T16:27:26Z",
+      "url": "https://www.twitch.tv/videos/2966854884?t=2h14m23s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-8063.mp4"
+    }
+  },
+  "vod2966854884-7613": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Earthshaker",
+    "hero_source": "hud",
+    "what_happens": "Денді на Earthshaker спостерігає за втратою першої крові командою на руні та налаштовує себе не тільтувати на міді.",
+    "reason": "Рутинний початок матчу: звичайна втрата FB на руні без участі стрімера та спокійна реакція, бракує вибухового екшену чи яскравого рейдж-моменту.",
+    "best_start": 17.0,
+    "best_end": 35.0,
+    "peak_time": 27.5,
+    "hook": "Денді бачить першу кров",
+    "seo_line": "Dendi Earthshaker реакція на першу кров | Dota 2",
+    "caption": "Тільки почалася гра, а тіммейти вже фі Korkують FB на рунах. Як часто у вас так починаються катки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Послухай."
+      },
+      {
+        "i": 1,
+        "text": "Сталося."
+      },
+      {
+        "i": 2,
+        "text": "Ого."
+      },
+      {
+        "i": 3,
+        "text": "Хай щастить, гарної гри."
+      },
+      {
+        "i": 4,
+        "text": "Ого."
+      },
+      {
+        "i": 5,
+        "text": "Скільки рун баунті?"
+      },
+      {
+        "i": 6,
+        "text": "Тільки одна."
+      },
+      {
+        "i": 7,
+        "text": "Непогано."
+      },
+      {
+        "i": 8,
+        "text": "Більше, ніж треба."
+      },
+      {
+        "i": 9,
+        "text": "Так що так."
+      },
+      {
+        "i": 10,
+        "text": "Снепфайр на міді."
+      },
+      {
+        "i": 11,
+        "text": "І ми віддаємо першу кров."
+      },
+      {
+        "i": 12,
+        "text": "Чи ні?"
+      },
+      {
+        "i": 13,
+        "text": "Так, віддаємо."
+      },
+      {
+        "i": 14,
+        "text": "Віддаємо."
+      },
+      {
+        "i": 15,
+        "text": "Овва."
+      },
+      {
+        "i": 16,
+        "text": "Овва."
+      },
+      {
+        "i": 17,
+        "text": "Вона серйозно?"
+      },
+      {
+        "i": 18,
+        "text": "Овва."
+      },
+      {
+        "i": 19,
+        "text": "Андерсон."
+      },
+      {
+        "i": 20,
+        "text": "Не тільтуй."
+      },
+      {
+        "i": 21,
+        "text": "Не тільтуй."
+      },
+      {
+        "i": 22,
+        "text": "Не тільтуй."
+      },
+      {
+        "i": 23,
+        "text": "Не тільтуй."
+      },
+      {
+        "i": 24,
+        "text": "Ніякого зла."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.14,
+        "text": "Listen.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "Listen."
+          }
+        ]
+      },
+      {
+        "start": 1.32,
+        "end": 1.96,
+        "text": "Happen.",
+        "words": [
+          {
+            "start": 1.32,
+            "end": 1.96,
+            "word": "Happen."
+          }
+        ]
+      },
+      {
+        "start": 6.7,
+        "end": 7.34,
+        "text": "Sheesh.",
+        "words": [
+          {
+            "start": 6.7,
+            "end": 7.34,
+            "word": "Sheesh."
+          }
+        ]
+      },
+      {
+        "start": 7.38,
+        "end": 7.98,
+        "text": "Good luck, have fun.",
+        "words": [
+          {
+            "start": 7.38,
+            "end": 7.46,
+            "word": "Good"
+          },
+          {
+            "start": 7.46,
+            "end": 7.66,
+            "word": "luck,"
+          },
+          {
+            "start": 7.8,
+            "end": 7.82,
+            "word": "have"
+          },
+          {
+            "start": 7.82,
+            "end": 7.98,
+            "word": "fun."
+          }
+        ]
+      },
+      {
+        "start": 8.94,
+        "end": 9.58,
+        "text": "Sheesh.",
+        "words": [
+          {
+            "start": 8.94,
+            "end": 9.58,
+            "word": "Sheesh."
+          }
+        ]
+      },
+      {
+        "start": 10.2,
+        "end": 11.32,
+        "text": "How many bounties?",
+        "words": [
+          {
+            "start": 10.2,
+            "end": 10.84,
+            "word": "How"
+          },
+          {
+            "start": 10.84,
+            "end": 10.96,
+            "word": "many"
+          },
+          {
+            "start": 10.96,
+            "end": 11.32,
+            "word": "bounties?"
+          }
+        ]
+      },
+      {
+        "start": 11.86,
+        "end": 12.26,
+        "text": "Just one.",
+        "words": [
+          {
+            "start": 11.86,
+            "end": 12.06,
+            "word": "Just"
+          },
+          {
+            "start": 12.06,
+            "end": 12.26,
+            "word": "one."
+          }
+        ]
+      },
+      {
+        "start": 12.94,
+        "end": 13.56,
+        "text": "Not bad.",
+        "words": [
+          {
+            "start": 12.94,
+            "end": 13.32,
+            "word": "Not"
+          },
+          {
+            "start": 13.32,
+            "end": 13.56,
+            "word": "bad."
+          }
+        ]
+      },
+      {
+        "start": 14.18,
+        "end": 15.0,
+        "text": "More than we need.",
+        "words": [
+          {
+            "start": 14.18,
+            "end": 14.56,
+            "word": "More"
+          },
+          {
+            "start": 14.56,
+            "end": 14.68,
+            "word": "than"
+          },
+          {
+            "start": 14.68,
+            "end": 14.8,
+            "word": "we"
+          },
+          {
+            "start": 14.8,
+            "end": 15.0,
+            "word": "need."
+          }
+        ]
+      },
+      {
+        "start": 15.72,
+        "end": 16.14,
+        "text": "So, yeah.",
+        "words": [
+          {
+            "start": 15.72,
+            "end": 16.04,
+            "word": "So,"
+          },
+          {
+            "start": 16.08,
+            "end": 16.14,
+            "word": "yeah."
+          }
+        ]
+      },
+      {
+        "start": 16.24,
+        "end": 16.82,
+        "text": "Snapefire middle.",
+        "words": [
+          {
+            "start": 16.24,
+            "end": 16.58,
+            "word": "Snapefire"
+          },
+          {
+            "start": 16.58,
+            "end": 16.82,
+            "word": "middle."
+          }
+        ]
+      },
+      {
+        "start": 17.44,
+        "end": 19.12,
+        "text": "And we're giving away first blood.",
+        "words": [
+          {
+            "start": 17.44,
+            "end": 17.74,
+            "word": "And"
+          },
+          {
+            "start": 17.74,
+            "end": 17.96,
+            "word": "we're"
+          },
+          {
+            "start": 17.96,
+            "end": 18.06,
+            "word": "giving"
+          },
+          {
+            "start": 18.06,
+            "end": 18.28,
+            "word": "away"
+          },
+          {
+            "start": 18.28,
+            "end": 18.56,
+            "word": "first"
+          },
+          {
+            "start": 18.56,
+            "end": 19.12,
+            "word": "blood."
+          }
+        ]
+      },
+      {
+        "start": 20.08,
+        "end": 20.4,
+        "text": "Are we?",
+        "words": [
+          {
+            "start": 20.08,
+            "end": 20.28,
+            "word": "Are"
+          },
+          {
+            "start": 20.28,
+            "end": 20.4,
+            "word": "we?"
+          }
+        ]
+      },
+      {
+        "start": 23.06,
+        "end": 23.96,
+        "text": "We are.",
+        "words": [
+          {
+            "start": 23.06,
+            "end": 23.7,
+            "word": "We"
+          },
+          {
+            "start": 23.7,
+            "end": 23.96,
+            "word": "are."
+          }
+        ]
+      },
+      {
+        "start": 26.85,
+        "end": 27.71,
+        "text": "We are.",
+        "words": [
+          {
+            "start": 26.85,
+            "end": 27.39,
+            "word": "We"
+          },
+          {
+            "start": 27.39,
+            "end": 27.71,
+            "word": "are."
+          }
+        ]
+      },
+      {
+        "start": 33.04,
+        "end": 33.36,
+        "text": "Sheesh.",
+        "words": [
+          {
+            "start": 33.04,
+            "end": 33.36,
+            "word": "Sheesh."
+          }
+        ]
+      },
+      {
+        "start": 33.8,
+        "end": 33.88,
+        "text": "Sheesh.",
+        "words": [
+          {
+            "start": 33.8,
+            "end": 33.88,
+            "word": "Sheesh."
+          }
+        ]
+      },
+      {
+        "start": 34.24,
+        "end": 34.6,
+        "text": "Did she?",
+        "words": [
+          {
+            "start": 34.24,
+            "end": 34.42,
+            "word": "Did"
+          },
+          {
+            "start": 34.42,
+            "end": 34.6,
+            "word": "she?"
+          }
+        ]
+      },
+      {
+        "start": 35.16,
+        "end": 35.6,
+        "text": "Sheesh.",
+        "words": [
+          {
+            "start": 35.16,
+            "end": 35.6,
+            "word": "Sheesh."
+          }
+        ]
+      },
+      {
+        "start": 36.1,
+        "end": 36.66,
+        "text": "Anderson.",
+        "words": [
+          {
+            "start": 36.1,
+            "end": 36.66,
+            "word": "Anderson."
+          }
+        ]
+      },
+      {
+        "start": 38.74,
+        "end": 39.26,
+        "text": "Don't kill.",
+        "words": [
+          {
+            "start": 38.74,
+            "end": 39.14,
+            "word": "Don't"
+          },
+          {
+            "start": 39.14,
+            "end": 39.26,
+            "word": "kill."
+          }
+        ]
+      },
+      {
+        "start": 39.38,
+        "end": 39.7,
+        "text": "Don't kill.",
+        "words": [
+          {
+            "start": 39.38,
+            "end": 39.6,
+            "word": "Don't"
+          },
+          {
+            "start": 39.6,
+            "end": 39.7,
+            "word": "kill."
+          }
+        ]
+      },
+      {
+        "start": 39.84,
+        "end": 40.14,
+        "text": "Don't kill.",
+        "words": [
+          {
+            "start": 39.84,
+            "end": 40.02,
+            "word": "Don't"
+          },
+          {
+            "start": 40.02,
+            "end": 40.14,
+            "word": "kill."
+          }
+        ]
+      },
+      {
+        "start": 40.2,
+        "end": 40.56,
+        "text": "Don't kill.",
+        "words": [
+          {
+            "start": 40.2,
+            "end": 40.42,
+            "word": "Don't"
+          },
+          {
+            "start": 40.42,
+            "end": 40.56,
+            "word": "kill."
+          }
+        ]
+      },
+      {
+        "start": 48.9,
+        "end": 49.76,
+        "text": "That no evil.",
+        "words": [
+          {
+            "start": 48.9,
+            "end": 49.3,
+            "word": "That"
+          },
+          {
+            "start": 49.3,
+            "end": 49.52,
+            "word": "no"
+          },
+          {
+            "start": 49.52,
+            "end": 49.76,
+            "word": "evil."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966854884-7613",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T16:27:26Z",
+      "url": "https://www.twitch.tv/videos/2966854884?t=2h6m53s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966854884-7613.mp4"
+    }
+  },
+  "vod2966778160-18354": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "qojqva розмірковує про відсутність BKB у Storm Spirit під час паузи, після чого починається звичайна командна бійка.",
+    "reason": "У кліпі немає яскравого моменту, гучних реакцій чи фейлів — лише спокійний аналіз стрімера під час паузи.",
+    "best_start": 0.0,
+    "best_end": 20.0,
+    "peak_time": 7.0,
+    "hook": "Грати без БКБ це божевілля",
+    "seo_line": "qojqva про збірку Storm Spirit без BKB в Dota 2",
+    "caption": "qojqva дивується гравцю, який вирішив грати на Storm Spirit без BKB. А ви часто ризикуєте купувати арт замість БКБ?",
+    "hashtags": [
+      "#dota2 offer me your soul! Wait hero name in hashtag strictly rules check: no hero hashtag if unknown hero source! standard tags: dota2, дота2, дота2українською, qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я маю на увазі, ні, без BKB на Storm — це божевілля в цій грі."
+      },
+      {
+        "i": 1,
+        "text": "Він має вмирати за стан, розумієте?"
+      },
+      {
+        "i": 2,
+        "text": "Має."
+      },
+      {
+        "i": 3,
+        "text": "Вашу центральну вежу атакують."
+      },
+      {
+        "i": 4,
+        "text": "Ваша центральна вежа впала."
+      },
+      {
+        "i": 5,
+        "text": "Вашу центральну вежу атакують."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.43,
+        "end": 8.67,
+        "text": "I mean nope, no PQP on Storm is crazy this game.",
+        "words": [
+          {
+            "start": 0.43,
+            "end": 1.15,
+            "word": "I"
+          },
+          {
+            "start": 1.15,
+            "end": 3.05,
+            "word": "mean"
+          },
+          {
+            "start": 6.67,
+            "end": 6.81,
+            "word": "nope,"
+          },
+          {
+            "start": 6.93,
+            "end": 7.03,
+            "word": "no"
+          },
+          {
+            "start": 7.03,
+            "end": 7.33,
+            "word": "PQP"
+          },
+          {
+            "start": 7.33,
+            "end": 7.43,
+            "word": "on"
+          },
+          {
+            "start": 7.43,
+            "end": 7.61,
+            "word": "Storm"
+          },
+          {
+            "start": 7.61,
+            "end": 7.89,
+            "word": "is"
+          },
+          {
+            "start": 7.89,
+            "end": 8.25,
+            "word": "crazy"
+          },
+          {
+            "start": 8.25,
+            "end": 8.49,
+            "word": "this"
+          },
+          {
+            "start": 8.49,
+            "end": 8.67,
+            "word": "game."
+          }
+        ]
+      },
+      {
+        "start": 11.38,
+        "end": 12.98,
+        "text": "He should die, you know what I'm saying?",
+        "words": [
+          {
+            "start": 11.38,
+            "end": 11.84,
+            "word": "He"
+          },
+          {
+            "start": 11.84,
+            "end": 12.14,
+            "word": "should"
+          },
+          {
+            "start": 12.14,
+            "end": 12.52,
+            "word": "die,"
+          },
+          {
+            "start": 12.66,
+            "end": 12.68,
+            "word": "you"
+          },
+          {
+            "start": 12.68,
+            "end": 12.72,
+            "word": "know"
+          },
+          {
+            "start": 12.72,
+            "end": 12.84,
+            "word": "what"
+          },
+          {
+            "start": 12.84,
+            "end": 12.98,
+            "word": "I'm"
+          },
+          {
+            "start": 12.98,
+            "end": 12.98,
+            "word": "saying?"
+          }
+        ]
+      },
+      {
+        "start": 16.04,
+        "end": 16.58,
+        "text": "Should.",
+        "words": [
+          {
+            "start": 16.04,
+            "end": 16.58,
+            "word": "Should."
+          }
+        ]
+      },
+      {
+        "start": 29.88,
+        "end": 32.02,
+        "text": "Your middle tower is under attack.",
+        "words": [
+          {
+            "start": 29.88,
+            "end": 30.38,
+            "word": "Your"
+          },
+          {
+            "start": 30.38,
+            "end": 30.72,
+            "word": "middle"
+          },
+          {
+            "start": 30.72,
+            "end": 31.12,
+            "word": "tower"
+          },
+          {
+            "start": 31.12,
+            "end": 31.44,
+            "word": "is"
+          },
+          {
+            "start": 31.44,
+            "end": 31.64,
+            "word": "under"
+          },
+          {
+            "start": 31.64,
+            "end": 32.02,
+            "word": "attack."
+          }
+        ]
+      },
+      {
+        "start": 33.14,
+        "end": 35.44,
+        "text": "Your middle tower has fallen.",
+        "words": [
+          {
+            "start": 33.14,
+            "end": 33.86,
+            "word": "Your"
+          },
+          {
+            "start": 33.86,
+            "end": 34.24,
+            "word": "middle"
+          },
+          {
+            "start": 34.24,
+            "end": 34.7,
+            "word": "tower"
+          },
+          {
+            "start": 34.7,
+            "end": 35.06,
+            "word": "has"
+          },
+          {
+            "start": 35.06,
+            "end": 35.44,
+            "word": "fallen."
+          }
+        ]
+      },
+      {
+        "start": 39.12,
+        "end": 41.28,
+        "text": "Your middle tower is under attack.",
+        "words": [
+          {
+            "start": 39.12,
+            "end": 39.56,
+            "word": "Your"
+          },
+          {
+            "start": 39.56,
+            "end": 39.92,
+            "word": "middle"
+          },
+          {
+            "start": 39.92,
+            "end": 40.3,
+            "word": "tower"
+          },
+          {
+            "start": 40.3,
+            "end": 40.62,
+            "word": "is"
+          },
+          {
+            "start": 40.62,
+            "end": 40.82,
+            "word": "under"
+          },
+          {
+            "start": 40.82,
+            "end": 41.28,
+            "word": "attack."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966778160-18354",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "chill stream +short(seeing dune later) !youtube !ig",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T14:34:00Z",
+      "url": "https://www.twitch.tv/videos/2966778160?t=5h5m54s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 27.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966778160-18354.mp4"
+    }
+  },
+  "vod2966778160-13740": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер qojqva розглядає предмети та інтерфейс гри в меню Dota 2.",
+    "reason": "Це звичайне переглядання меню та предметів без ігрового моменту чи емоцій, що не підходить для вірусного короткого ролика.",
+    "best_start": 31.0,
+    "best_end": 45.0,
+    "peak_time": 35.0,
+    "hook": "Дивний баг чи фіча у грі?",
+    "seo_line": "qojqva аналізує предмети в меню Dota 2",
+    "caption": "Хто теж постійно вивчає оновлення в компендіумі? А як ви збираєте цих героїв?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "50 уроку в бліжньому бою"
+      },
+      {
+        "i": 1,
+        "text": "Тоді чому не логічний герой Ліна чи Гіро або я щось пропускаю?"
+      },
+      {
+        "i": 2,
+        "text": "Тож якщо ви купуєте брасер, нуль чи брейсер, ви просто отримуєте Vambrace"
+      },
+      {
+        "i": 3,
+        "text": "Запропоновано — це так працює?"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 7.63,
+        "end": 9.15,
+        "text": "50 damage melee",
+        "words": [
+          {
+            "start": 7.63,
+            "end": 8.27,
+            "word": "50"
+          },
+          {
+            "start": 8.27,
+            "end": 8.59,
+            "word": "damage"
+          },
+          {
+            "start": 8.59,
+            "end": 9.15,
+            "word": "melee"
+          }
+        ]
+      },
+      {
+        "start": 10.05,
+        "end": 18.12,
+        "text": "Then why isn't a legible hero Lina and gyro or am I missing something here?",
+        "words": [
+          {
+            "start": 10.05,
+            "end": 10.61,
+            "word": "Then"
+          },
+          {
+            "start": 10.61,
+            "end": 10.85,
+            "word": "why"
+          },
+          {
+            "start": 10.85,
+            "end": 11.13,
+            "word": "isn't"
+          },
+          {
+            "start": 11.13,
+            "end": 11.29,
+            "word": "a"
+          },
+          {
+            "start": 11.29,
+            "end": 11.61,
+            "word": "legible"
+          },
+          {
+            "start": 11.61,
+            "end": 11.87,
+            "word": "hero"
+          },
+          {
+            "start": 11.87,
+            "end": 12.77,
+            "word": "Lina"
+          },
+          {
+            "start": 12.77,
+            "end": 13.83,
+            "word": "and"
+          },
+          {
+            "start": 15.78,
+            "end": 16.28,
+            "word": "gyro"
+          },
+          {
+            "start": 16.28,
+            "end": 16.82,
+            "word": "or"
+          },
+          {
+            "start": 16.82,
+            "end": 17.1,
+            "word": "am"
+          },
+          {
+            "start": 17.1,
+            "end": 17.22,
+            "word": "I"
+          },
+          {
+            "start": 17.22,
+            "end": 17.46,
+            "word": "missing"
+          },
+          {
+            "start": 17.46,
+            "end": 17.82,
+            "word": "something"
+          },
+          {
+            "start": 17.82,
+            "end": 18.12,
+            "word": "here?"
+          }
+        ]
+      },
+      {
+        "start": 32.2,
+        "end": 37.1,
+        "text": "so if you buy a brace or a null or a wraith band you just get Vambrace like",
+        "words": [
+          {
+            "start": 32.2,
+            "end": 32.62,
+            "word": "so"
+          },
+          {
+            "start": 32.62,
+            "end": 32.78,
+            "word": "if"
+          },
+          {
+            "start": 32.78,
+            "end": 32.88,
+            "word": "you"
+          },
+          {
+            "start": 32.88,
+            "end": 33.08,
+            "word": "buy"
+          },
+          {
+            "start": 33.08,
+            "end": 33.2,
+            "word": "a"
+          },
+          {
+            "start": 33.2,
+            "end": 33.44,
+            "word": "brace"
+          },
+          {
+            "start": 33.44,
+            "end": 33.72,
+            "word": "or"
+          },
+          {
+            "start": 33.72,
+            "end": 33.96,
+            "word": "a"
+          },
+          {
+            "start": 33.96,
+            "end": 34.12,
+            "word": "null"
+          },
+          {
+            "start": 34.12,
+            "end": 34.38,
+            "word": "or"
+          },
+          {
+            "start": 34.38,
+            "end": 34.72,
+            "word": "a"
+          },
+          {
+            "start": 34.72,
+            "end": 35.18,
+            "word": "wraith"
+          },
+          {
+            "start": 35.18,
+            "end": 35.38,
+            "word": "band"
+          },
+          {
+            "start": 35.38,
+            "end": 35.6,
+            "word": "you"
+          },
+          {
+            "start": 35.6,
+            "end": 35.8,
+            "word": "just"
+          },
+          {
+            "start": 35.8,
+            "end": 36.1,
+            "word": "get"
+          },
+          {
+            "start": 36.1,
+            "end": 36.8,
+            "word": "Vambrace"
+          },
+          {
+            "start": 36.8,
+            "end": 37.1,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 42.0,
+        "end": 43.68,
+        "text": "Suggested is that how it works",
+        "words": [
+          {
+            "start": 42.0,
+            "end": 42.56,
+            "word": "Suggested"
+          },
+          {
+            "start": 42.56,
+            "end": 43.12,
+            "word": "is"
+          },
+          {
+            "start": 43.12,
+            "end": 43.22,
+            "word": "that"
+          },
+          {
+            "start": 43.22,
+            "end": 43.34,
+            "word": "how"
+          },
+          {
+            "start": 43.34,
+            "end": 43.42,
+            "word": "it"
+          },
+          {
+            "start": 43.42,
+            "end": 43.68,
+            "word": "works"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966778160-13740",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "chill stream +short(seeing dune later) !youtube !ig",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T14:34:00Z",
+      "url": "https://www.twitch.tv/videos/2966778160?t=3h49m0s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 27.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966778160-13740.mp4"
+    }
+  },
+  "RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Денді жахливо тисне Force Staff у файті та погрожує баном кожному, хто це заклипає.",
+    "reason": "Епічний фейл від легендарного про-гравця з кумедною реакцією та погрозою бану чудово заходить аудиторії.",
+    "best_start": 2.0,
+    "best_end": 16.5,
+    "peak_time": 11.5,
+    "hook": "Денді погрожує баном за фейл",
+    "seo_line": "Dendi на Silencer зафейлив Force Staff | Dota 2",
+    "caption": "Денді видав легендарний Форс Стафф і пообіцяв бан усім кліперам. А у вас бувають такі міскліки?",
+    "hashtags": [
+      "#дота2",
+      "#dota2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О ні... Жахливий Форс Стафф, ніхто цього не бачив."
+      },
+      {
+        "i": 1,
+        "text": "Хлопці, ніхто цього не бачив, повторюю: хто це заклипає — бан, реально, ніхто"
+      },
+      {
+        "i": 2,
+        "text": "цього не бачив, ясно?"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 3.12,
+        "end": 7.1,
+        "text": "Oh, no, 4x4 stuff, nobody saw that.",
+        "words": [
+          {
+            "start": 3.12,
+            "end": 3.72,
+            "word": "Oh,"
+          },
+          {
+            "start": 3.78,
+            "end": 3.86,
+            "word": "no,"
+          },
+          {
+            "start": 4.16,
+            "end": 5.44,
+            "word": "4x4"
+          },
+          {
+            "start": 5.44,
+            "end": 5.68,
+            "word": "stuff,"
+          },
+          {
+            "start": 6.18,
+            "end": 6.68,
+            "word": "nobody"
+          },
+          {
+            "start": 6.68,
+            "end": 6.9,
+            "word": "saw"
+          },
+          {
+            "start": 6.9,
+            "end": 7.1,
+            "word": "that."
+          }
+        ]
+      },
+      {
+        "start": 8.36,
+        "end": 14.88,
+        "text": "Guys, nobody saw that, I repeat, whoever gonna fucking clip it's a ban, for real, nobody",
+        "words": [
+          {
+            "start": 8.36,
+            "end": 8.96,
+            "word": "Guys,"
+          },
+          {
+            "start": 8.96,
+            "end": 9.56,
+            "word": "nobody"
+          },
+          {
+            "start": 9.56,
+            "end": 9.9,
+            "word": "saw"
+          },
+          {
+            "start": 9.9,
+            "end": 10.16,
+            "word": "that,"
+          },
+          {
+            "start": 10.22,
+            "end": 10.3,
+            "word": "I"
+          },
+          {
+            "start": 10.3,
+            "end": 10.6,
+            "word": "repeat,"
+          },
+          {
+            "start": 10.92,
+            "end": 11.2,
+            "word": "whoever"
+          },
+          {
+            "start": 11.2,
+            "end": 11.56,
+            "word": "gonna"
+          },
+          {
+            "start": 11.56,
+            "end": 11.92,
+            "word": "fucking"
+          },
+          {
+            "start": 11.92,
+            "end": 12.24,
+            "word": "clip"
+          },
+          {
+            "start": 12.24,
+            "end": 12.56,
+            "word": "it's"
+          },
+          {
+            "start": 12.56,
+            "end": 12.64,
+            "word": "a"
+          },
+          {
+            "start": 12.64,
+            "end": 12.9,
+            "word": "ban,"
+          },
+          {
+            "start": 13.62,
+            "end": 13.86,
+            "word": "for"
+          },
+          {
+            "start": 13.86,
+            "end": 14.08,
+            "word": "real,"
+          },
+          {
+            "start": 14.4,
+            "end": 14.88,
+            "word": "nobody"
+          }
+        ]
+      },
+      {
+        "start": 14.88,
+        "end": 15.76,
+        "text": "saw that, okay?",
+        "words": [
+          {
+            "start": 14.88,
+            "end": 15.22,
+            "word": "saw"
+          },
+          {
+            "start": 15.22,
+            "end": 15.46,
+            "word": "that,"
+          },
+          {
+            "start": 15.54,
+            "end": 15.76,
+            "word": "okay?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-23",
+      "title": "nice force (I am deaf.)",
+      "views": 24,
+      "duration": 20.3,
+      "created_at": "2026-12-23T18:19:53Z",
+      "url": "https://www.twitch.tv/dendi/clip/RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c",
+      "language": "en",
+      "score": 4.46
+    }
+  },
+  "TiredPunchyRamenPeteZaroll-WPsATI-OCsaXV76j": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає на Magnus, фармить лінію та уникає потенційної небезпеки.",
+    "reason": "Звичайний рутинний фарм крипів без кілів, смертей, бійок чи яскравих емоцій, що не зацікавить аудиторію.",
+    "best_start": 21.0,
+    "best_end": 41.0,
+    "peak_time": 36.0,
+    "hook": "Денді читає гру наперед",
+    "seo_line": "Dendi Magnus контролює складну лінію | Dota 2",
+    "caption": "Dendi на Magnus обережно відпушує лінію та виманює ворогів. А який ваш улюблений білд на Магнуса?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ріг кличе до рогу, і все починається!"
+      },
+      {
+        "i": 1,
+        "text": "Відійдіть убік!"
+      },
+      {
+        "i": 2,
+        "text": "Ха-ха-ха-ха-ха-ха!"
+      },
+      {
+        "i": 3,
+        "text": "Їм не сховатися!"
+      },
+      {
+        "i": 4,
+        "text": "Без хуків?"
+      },
+      {
+        "i": 5,
+        "text": "Дякую!"
+      },
+      {
+        "i": 6,
+        "text": "У вас був шанс!"
+      },
+      {
+        "i": 7,
+        "text": "Обережно з рогом!"
+      },
+      {
+        "i": 8,
+        "text": "Не треба!"
+      },
+      {
+        "i": 9,
+        "text": "Ваша верхня вежа під атакою!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.17,
+        "end": 3.87,
+        "text": "Horn calls to horn, and it begins!",
+        "words": [
+          {
+            "start": 1.17,
+            "end": 1.77,
+            "word": "Horn"
+          },
+          {
+            "start": 1.77,
+            "end": 2.21,
+            "word": "calls"
+          },
+          {
+            "start": 2.21,
+            "end": 2.43,
+            "word": "to"
+          },
+          {
+            "start": 2.43,
+            "end": 2.77,
+            "word": "horn,"
+          },
+          {
+            "start": 3.03,
+            "end": 3.25,
+            "word": "and"
+          },
+          {
+            "start": 3.25,
+            "end": 3.41,
+            "word": "it"
+          },
+          {
+            "start": 3.41,
+            "end": 3.87,
+            "word": "begins!"
+          }
+        ]
+      },
+      {
+        "start": 5.01,
+        "end": 6.33,
+        "text": "Stand aside!",
+        "words": [
+          {
+            "start": 5.01,
+            "end": 5.83,
+            "word": "Stand"
+          },
+          {
+            "start": 5.83,
+            "end": 6.33,
+            "word": "aside!"
+          }
+        ]
+      },
+      {
+        "start": 7.53,
+        "end": 9.75,
+        "text": "Ha ha ha ha ha ha!",
+        "words": [
+          {
+            "start": 7.53,
+            "end": 7.69,
+            "word": "Ha"
+          },
+          {
+            "start": 7.69,
+            "end": 8.15,
+            "word": "ha"
+          },
+          {
+            "start": 8.15,
+            "end": 8.57,
+            "word": "ha"
+          },
+          {
+            "start": 8.57,
+            "end": 9.01,
+            "word": "ha"
+          },
+          {
+            "start": 9.01,
+            "end": 9.69,
+            "word": "ha"
+          },
+          {
+            "start": 9.69,
+            "end": 9.75,
+            "word": "ha!"
+          }
+        ]
+      },
+      {
+        "start": 10.11,
+        "end": 11.77,
+        "text": "They cannot hide!",
+        "words": [
+          {
+            "start": 10.11,
+            "end": 10.93,
+            "word": "They"
+          },
+          {
+            "start": 10.93,
+            "end": 11.33,
+            "word": "cannot"
+          },
+          {
+            "start": 11.33,
+            "end": 11.77,
+            "word": "hide!"
+          }
+        ]
+      },
+      {
+        "start": 18.13,
+        "end": 18.49,
+        "text": "No hooks?",
+        "words": [
+          {
+            "start": 18.13,
+            "end": 18.31,
+            "word": "No"
+          },
+          {
+            "start": 18.31,
+            "end": 18.49,
+            "word": "hooks?"
+          }
+        ]
+      },
+      {
+        "start": 19.35,
+        "end": 19.79,
+        "text": "Thank you!",
+        "words": [
+          {
+            "start": 19.35,
+            "end": 19.61,
+            "word": "Thank"
+          },
+          {
+            "start": 19.61,
+            "end": 19.79,
+            "word": "you!"
+          }
+        ]
+      },
+      {
+        "start": 20.65,
+        "end": 22.15,
+        "text": "You had your chance!",
+        "words": [
+          {
+            "start": 20.65,
+            "end": 21.03,
+            "word": "You"
+          },
+          {
+            "start": 21.03,
+            "end": 21.43,
+            "word": "had"
+          },
+          {
+            "start": 21.43,
+            "end": 21.67,
+            "word": "your"
+          },
+          {
+            "start": 21.67,
+            "end": 22.15,
+            "word": "chance!"
+          }
+        ]
+      },
+      {
+        "start": 34.32,
+        "end": 35.74,
+        "text": "Watch out for the horn!",
+        "words": [
+          {
+            "start": 34.32,
+            "end": 34.5,
+            "word": "Watch"
+          },
+          {
+            "start": 34.5,
+            "end": 35.38,
+            "word": "out"
+          },
+          {
+            "start": 35.38,
+            "end": 35.38,
+            "word": "for"
+          },
+          {
+            "start": 35.38,
+            "end": 35.38,
+            "word": "the"
+          },
+          {
+            "start": 35.38,
+            "end": 35.74,
+            "word": "horn!"
+          }
+        ]
+      },
+      {
+        "start": 36.34,
+        "end": 37.38,
+        "text": "No need!",
+        "words": [
+          {
+            "start": 36.34,
+            "end": 37.16,
+            "word": "No"
+          },
+          {
+            "start": 37.16,
+            "end": 37.38,
+            "word": "need!"
+          }
+        ]
+      },
+      {
+        "start": 50.83,
+        "end": 52.95,
+        "text": "Your top tower is under attack!",
+        "words": [
+          {
+            "start": 50.83,
+            "end": 51.39,
+            "word": "Your"
+          },
+          {
+            "start": 51.39,
+            "end": 51.67,
+            "word": "top"
+          },
+          {
+            "start": 51.67,
+            "end": 52.11,
+            "word": "tower"
+          },
+          {
+            "start": 52.11,
+            "end": 52.39,
+            "word": "is"
+          },
+          {
+            "start": 52.39,
+            "end": 52.57,
+            "word": "under"
+          },
+          {
+            "start": 52.57,
+            "end": 52.95,
+            "word": "attack!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TiredPunchyRamenPeteZaroll-WPsATI-OCsaXV76j",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-23",
+      "title": "MISSED SOME FARMING?",
+      "views": 16,
+      "duration": 60,
+      "created_at": "2026-12-23T19:15:17Z",
+      "url": "https://www.twitch.tv/dendi/clip/TiredPunchyRamenPeteZaroll-WPsATI-OCsaXV76j",
+      "language": "en",
+      "score": 3.63
+    }
+  },
+  "BadResourcefulSnakeFutureMan-Li53A93sKd0JUonK": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Койква збирає паті в головному меню та квапить тіммейтів швидше прийняти кастомну гру.",
+    "reason": "У відео немає жодного геймплею, це звичайне очікування пошуку кастомки в головному меню.",
+    "best_start": 12.0,
+    "best_end": 24.5,
+    "peak_time": 20.5,
+    "hook": "Коли треба зіграти кастомку дуже швидко",
+    "seo_line": "qojqva збирає паті на кастомку Midway of Madness | Dota 2",
+    "caption": "Койква квапить друзів швидше залетіти в гру. А ви граєте в кастомки під час івентів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Де всі інші? Хтось узагалі ще грає в цю гру чи як?"
+      },
+      {
+        "i": 1,
+        "text": "Треба зробити це швидко, окей? Ви троє в паті, маємо зробити це капець як швидко."
+      },
+      {
+        "i": 2,
+        "text": "Прям дуже швидко."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.88,
+        "end": 12.98,
+        "text": "Where's there on else anyone still play this game or what gee",
+        "words": [
+          {
+            "start": 0.88,
+            "end": 1.44,
+            "word": "Where's"
+          },
+          {
+            "start": 1.44,
+            "end": 1.54,
+            "word": "there"
+          },
+          {
+            "start": 1.54,
+            "end": 1.68,
+            "word": "on"
+          },
+          {
+            "start": 1.68,
+            "end": 1.94,
+            "word": "else"
+          },
+          {
+            "start": 1.94,
+            "end": 3.4,
+            "word": "anyone"
+          },
+          {
+            "start": 3.4,
+            "end": 3.72,
+            "word": "still"
+          },
+          {
+            "start": 3.72,
+            "end": 3.92,
+            "word": "play"
+          },
+          {
+            "start": 3.92,
+            "end": 4.06,
+            "word": "this"
+          },
+          {
+            "start": 4.06,
+            "end": 4.26,
+            "word": "game"
+          },
+          {
+            "start": 4.26,
+            "end": 4.46,
+            "word": "or"
+          },
+          {
+            "start": 4.46,
+            "end": 4.82,
+            "word": "what"
+          },
+          {
+            "start": 12.18,
+            "end": 12.98,
+            "word": "gee"
+          }
+        ]
+      },
+      {
+        "start": 14.5,
+        "end": 20.42,
+        "text": "When you do this quick, okay guys you three in this party right now. We have to do this fucking quick",
+        "words": [
+          {
+            "start": 14.5,
+            "end": 15.02,
+            "word": "When"
+          },
+          {
+            "start": 15.02,
+            "end": 15.12,
+            "word": "you"
+          },
+          {
+            "start": 15.12,
+            "end": 15.22,
+            "word": "do"
+          },
+          {
+            "start": 15.22,
+            "end": 15.36,
+            "word": "this"
+          },
+          {
+            "start": 15.36,
+            "end": 15.66,
+            "word": "quick,"
+          },
+          {
+            "start": 15.76,
+            "end": 16.02,
+            "word": "okay"
+          },
+          {
+            "start": 16.02,
+            "end": 16.4,
+            "word": "guys"
+          },
+          {
+            "start": 16.4,
+            "end": 16.7,
+            "word": "you"
+          },
+          {
+            "start": 16.7,
+            "end": 17.1,
+            "word": "three"
+          },
+          {
+            "start": 17.1,
+            "end": 17.34,
+            "word": "in"
+          },
+          {
+            "start": 17.34,
+            "end": 17.46,
+            "word": "this"
+          },
+          {
+            "start": 17.46,
+            "end": 17.72,
+            "word": "party"
+          },
+          {
+            "start": 17.72,
+            "end": 17.98,
+            "word": "right"
+          },
+          {
+            "start": 17.98,
+            "end": 18.2,
+            "word": "now."
+          },
+          {
+            "start": 18.32,
+            "end": 18.84,
+            "word": "We"
+          },
+          {
+            "start": 18.84,
+            "end": 19.04,
+            "word": "have"
+          },
+          {
+            "start": 19.04,
+            "end": 19.18,
+            "word": "to"
+          },
+          {
+            "start": 19.18,
+            "end": 19.32,
+            "word": "do"
+          },
+          {
+            "start": 19.32,
+            "end": 19.46,
+            "word": "this"
+          },
+          {
+            "start": 19.46,
+            "end": 19.78,
+            "word": "fucking"
+          },
+          {
+            "start": 19.78,
+            "end": 20.42,
+            "word": "quick"
+          }
+        ]
+      },
+      {
+        "start": 22.47,
+        "end": 23.69,
+        "text": "like quick quick",
+        "words": [
+          {
+            "start": 22.47,
+            "end": 22.99,
+            "word": "like"
+          },
+          {
+            "start": 22.99,
+            "end": 23.35,
+            "word": "quick"
+          },
+          {
+            "start": 23.35,
+            "end": 23.69,
+            "word": "quick"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "BadResourcefulSnakeFutureMan-Li53A93sKd0JUonK",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-23",
+      "title": "axes",
+      "views": 9,
+      "duration": 25.5,
+      "created_at": "2026-12-23T19:56:26Z",
+      "url": "https://www.twitch.tv/qojqva/clip/BadResourcefulSnakeFutureMan-Li53A93sKd0JUonK",
+      "language": "en",
+      "score": 1.08
+    }
   }
 }

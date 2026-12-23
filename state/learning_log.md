@@ -181,3 +181,16 @@
 * **Use a strict 4-hashtag stack**: Standardize tags to `#dota2`, `#дота2`, `#дота2українською`, plus `#[streamer_name]` (e.g., `#dendi`). Avoid overloading generic meme tags.
 * **Post during weekday late afternoon or mid-morning**: Schedule uploads around 17:00–20:00 Kyiv time or Friday 10:00. *Evidence: Tentative (N=2 virals posted Thu 17:02 and Fri 10:02; low sample size).*
 * **Restrict AI guides and cinematics**: Do not rely on synthesized guides or cinematics for channel reach. *Evidence: Moderate (N=6 guide/cinematic posts averaged under 650 views despite high save rates).*
+
+## 2026-12-24 00:01 — 52 videos
+
+* **Streamer focus:** Dendi dominates our top-performing videos (accounting for nearly 40k views on top clips like `VainExpensiveNarwhalNononoCat-QPrtnK89Zeuu0049`), while Topson and Ghostik perform well only with high-action moments. **Rule:** Prioritize Dendi clips whenever available; use Topson only for clean outplays. *(Evidence: 2 viral Dendi clips vs. dozens of low-view Topson/Gorgc clips).*
+* **Moment type:** Emotional outbursts, rage, or tilt ("Денді жорстко згоряє") outperform neutral gameplay highlights by 10x–30x in views and shares. **Rule:** Select clips where streamers yell, panic, or flame teammates. Avoid standard solo-kills.
+* **Hook style & wording:** Use emotional statements or conflict-driven hooks featuring the streamer's name (e.g., *“Денді не витримав гри союзників”*). **Rule:** Frame the hook around a negative emotion, failure, or shock rather than a neutral description.
+* **Hook length:** Short, punchy hooks under 6 words perform best. **Rule:** Keep on-screen hooks concise so viewers can read them instantly while the action starts.
+* **Video length:** The top-performing videos range between 19 and 23 seconds (`length_s`). **Rule:** Trim clips to 15–23 seconds to maintain a high completion rate (~35%–46%) without cutting off the punchline.
+* **Caption style & CTA:** Use conversational Ukrainian captions ending with an engaging question inviting the audience to share their own pain (e.g., *“А як ви реагуєте на подібних тиммейтів?”*). **Rule:** Always include a relatable community question to drive comments.
+* **Hashtags:** Consistently mix broad and localized tags: `#dota2`, `#дота2`, `#дота2українською`, and the streamer's name (e.g., `#dendi`). **Rule:** Stick to 4 targeted hashtags per post, always including `#дота2українською`.
+* **Platform split (TikTok vs Instagram):** TikTok is currently our primary organic driver (generating 35k–40k views per viral hit), whereas Instagram Reels is severely underperforming (stuck at ~100–200 views). **Rule:** Focus optimization efforts entirely on TikTok’s algorithm while treating Instagram as a secondary mirror upload.
+* **Posting time:** The highest-viewed video (`VainExpensiveNarwhalNononoCat`) was posted around 17:02, and another top hit at 10:02. **Rule:** Schedule key drops during peak evening hours (approx. 17:00–20:00 Kyiv time) or late morning (10:00).
+* **Data limitation warning:** With a sample size of ~40 videos—many of which have zero views due to recent publishing—these rules are tentative and must be re-evaluated as view counts stabilize.

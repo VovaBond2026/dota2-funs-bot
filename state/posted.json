@@ -3910,17 +3910,21 @@
         "via": "zernio",
         "post_id": "6b2bfb02eee500f07267248e",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-23T20:30:00.000Z",
-        "metrics_at": "2026-12-23T20:31:19.758161+00:00"
+        "metrics_at": "2026-12-23T22:01:34.987150+00:00",
+        "sent_at": "2026-12-23T20:32:12.726Z",
+        "link": "https://www.instagram.com/reel/DhTffosvyh7/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2bfb0310d22561a6797d99",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-23T20:30:00.000Z",
-        "metrics_at": "2026-12-23T20:31:19.758161+00:00"
+        "metrics_at": "2026-12-23T22:01:34.987150+00:00",
+        "sent_at": "2026-12-23T20:35:26.161Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7722599767506799893"
       }
     }
   },
@@ -3968,6 +3972,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-24T08:00:00.000Z"
+      }
+    }
+  },
+  "RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c": {
+    "meta": {
+      "clip_id": "RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c",
+      "clip_url": "https://www.twitch.tv/dendi/clip/RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/RamshackleCovertLEDRaccAttack-L9evvBmCitmSsn2c.mp4",
+      "hook": "Денді погрожує баном за фейл",
+      "caption": "Денді видав легендарний Форс Стафф і пообіцяв бан усім кліперам. А у вас бувають такі міскліки?",
+      "seo_line": "Dendi на Silencer зафейлив Force Staff | Dota 2",
+      "hashtags": [
+        "#дота2",
+        "#dota2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Silencer",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді жахливо тисне Force Staff у файті та погрожує баном кожному, хто це заклипає.",
+      "reason": "Епічний фейл від легендарного про-гравця з кумедною реакцією та погрозою бану чудово заходить аудиторії.",
+      "window": [
+        1.5,
+        17.0
+      ],
+      "length_s": 18.0,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-23T22:39:41.818993+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2c4db16b0f4adbb1242d64",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2c4db311a61f10cd474575",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T11:30:00.000Z"
       }
     }
   }
