@@ -17253,7 +17253,7 @@
     ]
    ],
    "ratio": 24.62,
-   "fails": 1
+   "fails": 2
   },
   "BLebNG_gxqQ": {
    "channel": "Mr. ABC Dota 2",
@@ -21943,6 +21943,127 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "fgXBcP3h6OM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=fgXBcP3h6OM",
+   "channel": "Rampage Clip TV",
+   "title": "Magnus WTF Perpect RP #dota2 #дота2",
+   "published": "2026-12-14T11:00:04+00:00",
+   "views": 1390,
+   "ratio": 0.25,
+   "analysed_at": "2026-12-23T00:31:55+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 14,
+   "content_type": "outplay",
+   "first_2s_visual": "Magnus blinking towards the Radiant high ground during a teamfight near the base.",
+   "first_2s_audio": "In-game combat audio, spell sounds, and kill announcer voice.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Magnus blinks towards Radiant base high ground."
+    },
+    {
+     "t": 2,
+     "what": "Magnus casts Reverse Polarity, catching multiple enemy heroes."
+    },
+    {
+     "t": 4,
+     "what": "Allies follow up with damage, triggering multi-kill announcements."
+    },
+    {
+     "t": 7,
+     "what": "Triple kill announcer banner triggers on screen."
+    },
+    {
+     "t": 10,
+     "what": "Ultra kill and Rampage announcements sound as team fight concludes."
+    },
+    {
+     "t": 13,
+     "what": "Video cuts right after the enemy team wipe."
+    }
+   ],
+   "payoff_at_s": 3,
+   "ending": "cut right after team wipe",
+   "loops": false,
+   "layout": "9:16 crop of landscape gameplay with top and bottom black bars",
+   "editing": "raw gameplay recording with a clown mask sticker over hero portrait",
+   "subtitles": "none",
+   "sound": "in-game spell effects and hero announcer audio",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "uses hero name and descriptive keywords with standard hashtags",
+   "why": "Lacks immediate visual hook or narrative framing in first 2 seconds. standard uncropped replay footage without streamer reactions leads to lower viewer retention.",
+   "copy_for_us": "Always crop gameplay to fill vertical frame and include captions or facecam reaction.",
+   "replicable": 3,
+   "heroes": [
+    "Magnus"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "5Pi3fwOeg8s": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=5Pi3fwOeg8s",
+   "channel": "Dota ClipStorm",
+   "title": "Gorgc: \"Thank you Skem\"... 😳",
+   "published": "2026-12-17T10:05:58+00:00",
+   "views": 65843,
+   "ratio": 3.88,
+   "analysed_at": "2026-12-23T00:36:10+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 17,
+   "content_type": "streamer reaction",
+   "first_2s_visual": "Gorgc facecam on top; bottom shows Anti-Mage fighting near Radiant fountain with text 'THANK YOU SKEM' overlayed.",
+   "first_2s_audio": "In-game combat sound effects and hero voicelines.",
+   "hook_text": "THANK YOU SKEM",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Anti-Mage takes fountain aggro while Gorgc watches intently; bold text 'THANK YOU SKEM' appears."
+    },
+    {
+     "t": 3,
+     "what": "Anti-Mage takes heavy damage while trying to retreat from the base."
+    },
+    {
+     "t": 7,
+     "what": "Anti-Mage blinks out with 75 HP, Gorgc breathes a sigh of relief and says 'Thank you Skem'."
+    },
+    {
+     "t": 9,
+     "what": "Subtitles appear as Gorgc asks 'Can he be... dead?' while AM walks in jungle."
+    },
+    {
+     "t": 13,
+     "what": "AM dies unexpectedly to damage in the jungle; kill banner pops up."
+    },
+    {
+     "t": 16,
+     "what": "Gorgc leans back in despair, saying 'Damn, my bad'."
+    }
+   ],
+   "payoff_at_s": 13,
+   "ending": "Cut right after Gorgc leans back in his chair and admits 'Damn, my bad'.",
+   "loops": false,
+   "layout": "9:16 vertical crop. Top half: webcam frame of Gorgc. Bottom half: gameplay centered on Anti-Mage.",
+   "editing": "On-screen hook text at start, word-by-word animated captions during speech, smooth cut right after streamer reaction.",
+   "subtitles": "White animated captions with black outline centered over gameplay, synced word-by-word.",
+   "sound": "Streamer microphone audio, game sound effects, and hero voice lines.",
+   "emotion": "Amusement, irony, schadenfreude at premature celebration.",
+   "context_needed": false,
+   "title_analysis": "Direct quote with an emoji ('Thank you Skem'... 😳) teasing the ironic turn of events.",
+   "why": "The short succeeds because of a classic jinx structure: Anti-Mage makes a narrow escape at 00:07, Gorgc thanks his teammate, only for the hero to die seconds later at 00:13. The emotional shift from relief to sudden defeat keeps viewer retention high throughout the 17 seconds.",
+   "copy_for_us": "Place a prominent text hook featuring the streamer's commentary during close-call moments to set up ironic pay-offs.",
+   "replicable": 5,
+   "heroes": [
+    "Anti-Mage",
+    "Keeper of the Light"
+   ],
+   "language": "English",
+   "who": "Gorgc"
   }
  },
  "synth_at": "2026-12-22T05:34:02+00:00",
