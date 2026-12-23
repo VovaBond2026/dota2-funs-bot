@@ -71708,5 +71708,644 @@
       "language": "en",
       "score": 0.64
     }
+  },
+  "vod2966818462-1058": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Shadow Shaman",
+    "hero_source": "hud",
+    "what_happens": "Денді кумедно співає під час тривалого контролю сіткою на Shadow Shaman і флексить після вбивства.",
+    "reason": "Емоційний та кумедний момент з фірмовим гумором Денді, де він співає та радіє легкій розправі.",
+    "best_start": 31.0,
+    "best_end": 49.0,
+    "peak_time": 41.0,
+    "hook": "Денді співає під час сольного кіла",
+    "seo_line": "Dendi Shadow Shaman співає під час сітки | Dota 2",
+    "caption": "Фірмовий флекс від Денді після ідеального контролю! Як вам його співи? 👇",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що?"
+      },
+      {
+        "i": 1,
+        "text": "Легко для Баті, чувак! Так круто, так круто!"
+      },
+      {
+        "i": 2,
+        "text": "А-ха!"
+      },
+      {
+        "i": 3,
+        "text": "Куди це ти зібрався?"
+      },
+      {
+        "i": 4,
+        "text": "Куди ти йдеш?"
+      },
+      {
+        "i": 5,
+        "text": "Батя тут! Як ви зупините цю машину? Як?"
+      },
+      {
+        "i": 6,
+        "text": "О!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 2.22,
+        "end": 2.82,
+        "text": "What",
+        "words": [
+          {
+            "start": 2.22,
+            "end": 2.82,
+            "word": "What"
+          }
+        ]
+      },
+      {
+        "start": 19.17,
+        "end": 23.23,
+        "text": "Easy for Papa dude, so good so good",
+        "words": [
+          {
+            "start": 19.17,
+            "end": 19.97,
+            "word": "Easy"
+          },
+          {
+            "start": 19.97,
+            "end": 20.41,
+            "word": "for"
+          },
+          {
+            "start": 20.41,
+            "end": 20.71,
+            "word": "Papa"
+          },
+          {
+            "start": 20.71,
+            "end": 21.09,
+            "word": "dude,"
+          },
+          {
+            "start": 21.35,
+            "end": 21.73,
+            "word": "so"
+          },
+          {
+            "start": 21.73,
+            "end": 22.23,
+            "word": "good"
+          },
+          {
+            "start": 22.23,
+            "end": 22.83,
+            "word": "so"
+          },
+          {
+            "start": 22.83,
+            "end": 23.23,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 30.93,
+        "end": 31.73,
+        "text": "Ah",
+        "words": [
+          {
+            "start": 30.93,
+            "end": 31.73,
+            "word": "Ah"
+          }
+        ]
+      },
+      {
+        "start": 31.73,
+        "end": 34.59,
+        "text": "How are you going?",
+        "words": [
+          {
+            "start": 31.73,
+            "end": 32.91,
+            "word": "How"
+          },
+          {
+            "start": 32.91,
+            "end": 33.85,
+            "word": "are"
+          },
+          {
+            "start": 33.85,
+            "end": 33.95,
+            "word": "you"
+          },
+          {
+            "start": 33.95,
+            "end": 34.59,
+            "word": "going?"
+          }
+        ]
+      },
+      {
+        "start": 37.57,
+        "end": 39.89,
+        "text": "Where are you going?",
+        "words": [
+          {
+            "start": 37.57,
+            "end": 38.37,
+            "word": "Where"
+          },
+          {
+            "start": 38.37,
+            "end": 38.81,
+            "word": "are"
+          },
+          {
+            "start": 38.81,
+            "end": 39.07,
+            "word": "you"
+          },
+          {
+            "start": 39.07,
+            "end": 39.89,
+            "word": "going?"
+          }
+        ]
+      },
+      {
+        "start": 44.39,
+        "end": 48.31,
+        "text": "Papa is here. You cannot you cannot how can you stop this machine?",
+        "words": [
+          {
+            "start": 44.39,
+            "end": 45.05,
+            "word": "Papa"
+          },
+          {
+            "start": 45.05,
+            "end": 45.27,
+            "word": "is"
+          },
+          {
+            "start": 45.27,
+            "end": 45.47,
+            "word": "here."
+          },
+          {
+            "start": 45.59,
+            "end": 45.69,
+            "word": "You"
+          },
+          {
+            "start": 45.69,
+            "end": 45.97,
+            "word": "cannot"
+          },
+          {
+            "start": 45.97,
+            "end": 46.39,
+            "word": "you"
+          },
+          {
+            "start": 46.39,
+            "end": 46.59,
+            "word": "cannot"
+          },
+          {
+            "start": 46.59,
+            "end": 47.29,
+            "word": "how"
+          },
+          {
+            "start": 47.29,
+            "end": 47.45,
+            "word": "can"
+          },
+          {
+            "start": 47.45,
+            "end": 47.53,
+            "word": "you"
+          },
+          {
+            "start": 47.53,
+            "end": 47.73,
+            "word": "stop"
+          },
+          {
+            "start": 47.73,
+            "end": 47.93,
+            "word": "this"
+          },
+          {
+            "start": 47.93,
+            "end": 48.31,
+            "word": "machine?"
+          }
+        ]
+      },
+      {
+        "start": 48.45,
+        "end": 49.29,
+        "text": "Oh",
+        "words": [
+          {
+            "start": 48.45,
+            "end": 49.29,
+            "word": "Oh"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966818462-1058",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T15:36:04Z",
+      "url": "https://www.twitch.tv/videos/2966818462?t=0h17m38s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966818462-1058.mp4"
+    }
+  },
+  "vod2966818462-809": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді скаржиться на баги під час гри та гігантські лаги.",
+    "reason": "Кліп має кумедну реакцію стрімера та розгубленість від лагів, але це звичайний розмовний момент у грі без яскравої кіберспортивної кульмінації чи вбивств.",
+    "best_start": 0.0,
+    "best_end": 22.5,
+    "peak_time": 2.0,
+    "hook": "Денді зловив гігантські лаги у грі",
+    "seo_line": "Dendi грає з лагами та дивними багами в Dota 2",
+    "caption": "А як часто ви лагаєте в матчах? Напишіть у коментарях!",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "дропнув два предмети, чуваки, ці слимаки такі божевільні"
+      },
+      {
+        "i": 1,
+        "text": "я кажу... Гіга лаги."
+      },
+      {
+        "i": 2,
+        "text": "Шо за хуйня? типу що, що?"
+      },
+      {
+        "i": 3,
+        "text": "Що це таке?"
+      },
+      {
+        "i": 4,
+        "text": "О, боже мій."
+      },
+      {
+        "i": 5,
+        "text": "Ой, ну ж бо, ману, ну ж бо, будь ласка, дото, що з тобою не так?"
+      },
+      {
+        "i": 6,
+        "text": "Це не круто!"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.26,
+        "text": "drop two items, dude, those slugs are crazy, like, what am I supposed to do with those slugs?",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "drop"
+          },
+          {
+            "start": 0.14,
+            "end": 0.3,
+            "word": "two"
+          },
+          {
+            "start": 0.3,
+            "end": 0.54,
+            "word": "items,"
+          },
+          {
+            "start": 0.74,
+            "end": 0.92,
+            "word": "dude,"
+          },
+          {
+            "start": 1.02,
+            "end": 1.16,
+            "word": "those"
+          },
+          {
+            "start": 1.16,
+            "end": 1.42,
+            "word": "slugs"
+          },
+          {
+            "start": 1.42,
+            "end": 1.62,
+            "word": "are"
+          },
+          {
+            "start": 1.62,
+            "end": 2.24,
+            "word": "crazy,"
+          },
+          {
+            "start": 2.42,
+            "end": 2.56,
+            "word": "like,"
+          },
+          {
+            "start": 2.68,
+            "end": 2.94,
+            "word": "what"
+          },
+          {
+            "start": 2.94,
+            "end": 3.06,
+            "word": "am"
+          },
+          {
+            "start": 3.06,
+            "end": 3.18,
+            "word": "I"
+          },
+          {
+            "start": 3.18,
+            "end": 3.4,
+            "word": "supposed"
+          },
+          {
+            "start": 3.4,
+            "end": 3.62,
+            "word": "to"
+          },
+          {
+            "start": 3.62,
+            "end": 3.76,
+            "word": "do"
+          },
+          {
+            "start": 3.76,
+            "end": 3.9,
+            "word": "with"
+          },
+          {
+            "start": 3.9,
+            "end": 4.06,
+            "word": "those"
+          },
+          {
+            "start": 4.06,
+            "end": 4.26,
+            "word": "slugs?"
+          }
+        ]
+      },
+      {
+        "start": 5.98,
+        "end": 7.58,
+        "text": "I come... Giga lagging.",
+        "words": [
+          {
+            "start": 5.98,
+            "end": 6.38,
+            "word": "I"
+          },
+          {
+            "start": 6.38,
+            "end": 6.72,
+            "word": "come..."
+          },
+          {
+            "start": 6.72,
+            "end": 7.08,
+            "word": "Giga"
+          },
+          {
+            "start": 7.08,
+            "end": 7.58,
+            "word": "lagging."
+          }
+        ]
+      },
+      {
+        "start": 19.22,
+        "end": 20.82,
+        "text": "What the fuck? Like, what, what?",
+        "words": [
+          {
+            "start": 19.22,
+            "end": 19.62,
+            "word": "What"
+          },
+          {
+            "start": 19.62,
+            "end": 19.78,
+            "word": "the"
+          },
+          {
+            "start": 19.78,
+            "end": 19.98,
+            "word": "fuck?"
+          },
+          {
+            "start": 20.2,
+            "end": 20.34,
+            "word": "Like,"
+          },
+          {
+            "start": 20.4,
+            "end": 20.54,
+            "word": "what,"
+          },
+          {
+            "start": 20.66,
+            "end": 20.82,
+            "word": "what?"
+          }
+        ]
+      },
+      {
+        "start": 21.72,
+        "end": 22.46,
+        "text": "What is that?",
+        "words": [
+          {
+            "start": 21.72,
+            "end": 22.12,
+            "word": "What"
+          },
+          {
+            "start": 22.12,
+            "end": 22.24,
+            "word": "is"
+          },
+          {
+            "start": 22.24,
+            "end": 22.46,
+            "word": "that?"
+          }
+        ]
+      },
+      {
+        "start": 33.86,
+        "end": 35.06,
+        "text": "Oh, my God.",
+        "words": [
+          {
+            "start": 33.86,
+            "end": 34.26,
+            "word": "Oh,"
+          },
+          {
+            "start": 34.44,
+            "end": 34.58,
+            "word": "my"
+          },
+          {
+            "start": 34.58,
+            "end": 35.06,
+            "word": "God."
+          }
+        ]
+      },
+      {
+        "start": 39.19,
+        "end": 42.65,
+        "text": "Oh, come on, man, come on, please, Dota, what's wrong with you?",
+        "words": [
+          {
+            "start": 39.19,
+            "end": 39.51,
+            "word": "Oh,"
+          },
+          {
+            "start": 39.61,
+            "end": 39.75,
+            "word": "come"
+          },
+          {
+            "start": 39.75,
+            "end": 40.37,
+            "word": "on,"
+          },
+          {
+            "start": 40.43,
+            "end": 40.57,
+            "word": "man,"
+          },
+          {
+            "start": 40.77,
+            "end": 40.91,
+            "word": "come"
+          },
+          {
+            "start": 40.91,
+            "end": 41.17,
+            "word": "on,"
+          },
+          {
+            "start": 41.27,
+            "end": 41.43,
+            "word": "please,"
+          },
+          {
+            "start": 41.63,
+            "end": 41.71,
+            "word": "Dota,"
+          },
+          {
+            "start": 41.91,
+            "end": 42.15,
+            "word": "what's"
+          },
+          {
+            "start": 42.15,
+            "end": 42.27,
+            "word": "wrong"
+          },
+          {
+            "start": 42.27,
+            "end": 42.49,
+            "word": "with"
+          },
+          {
+            "start": 42.49,
+            "end": 42.65,
+            "word": "you?"
+          }
+        ]
+      },
+      {
+        "start": 45.36,
+        "end": 46.1,
+        "text": "That's not cool!",
+        "words": [
+          {
+            "start": 45.36,
+            "end": 45.6,
+            "word": "That's"
+          },
+          {
+            "start": 45.6,
+            "end": 45.74,
+            "word": "not"
+          },
+          {
+            "start": 45.74,
+            "end": 46.1,
+            "word": "cool!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2966818462-809",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MISSED SOME FARMING?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-23T15:36:04Z",
+      "url": "https://www.twitch.tv/videos/2966818462?t=0h13m29s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2966818462-809.mp4"
+    }
   }
 }

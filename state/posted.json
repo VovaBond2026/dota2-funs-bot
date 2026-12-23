@@ -3796,5 +3796,52 @@
         "metrics_src_at": "2026-12-23T15:01:34.864368+00:00"
       }
     }
+  },
+  "vod2966818462-1058": {
+    "meta": {
+      "clip_id": "vod2966818462-1058",
+      "clip_url": "https://www.twitch.tv/videos/2966818462?t=0h17m38s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2966818462-1058.mp4",
+      "hook": "Денді співає під час сольного кіла",
+      "caption": "Фірмовий флекс від Денді після ідеального контролю! Як вам його співи? 👇",
+      "seo_line": "Dendi Shadow Shaman співає під час сітки | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Shadow Shaman",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді кумедно співає під час тривалого контролю сіткою на Shadow Shaman і флексить після вбивства.",
+      "reason": "Емоційний та кумедний момент з фірмовим гумором Денді, де він співає та радіє легкій розправі.",
+      "window": [
+        30.5,
+        49.5
+      ],
+      "length_s": 21.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.6-flash",
+      "created": "2026-12-23T16:06:58.314463+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2bf1a6bbc75c5900ffdef8",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-23T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2bf1a730e48780d2f6a550",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-23T18:00:00.000Z"
+      }
+    }
   }
 }
