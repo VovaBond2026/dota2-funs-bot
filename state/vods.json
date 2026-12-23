@@ -498,8 +498,11 @@
  },
  "2966854884": {
   "streamer": "Dendi",
-  "scanned": 690,
-  "cut": [],
+  "scanned": 5632,
+  "cut": [
+   5454,
+   4284
+  ],
   "title": "MISSED SOME FARMING?"
  }
 }
