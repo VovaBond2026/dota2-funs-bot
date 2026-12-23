@@ -17252,7 +17252,8 @@
      136906
     ]
    ],
-   "ratio": 24.62
+   "ratio": 24.62,
+   "fails": 1
   },
   "BLebNG_gxqQ": {
    "channel": "Mr. ABC Dota 2",
@@ -21808,6 +21809,137 @@
    "replicable": 2,
    "heroes": [
     "Nature's Prophet"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "V_UNzoYsD64": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=V_UNzoYsD64",
+   "channel": "Rampage Clip TV",
+   "title": "Sven INSANE Cleave Rampage #dota2 #дота2",
+   "published": "2026-12-18T21:00:07+00:00",
+   "views": 480,
+   "ratio": 0.09,
+   "analysed_at": "2026-12-23T00:01:54+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 25,
+   "content_type": "outplay",
+   "first_2s_visual": "Sven initiating a late-game teamfight with Black King Bar active.",
+   "first_2s_audio": "In-game combat sound effects and announcer commentary.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Sven enters the fight with BKB activated."
+    },
+    {
+     "t": 5,
+     "what": "Multiple AoE spells ignite in the center of the clash."
+    },
+    {
+     "t": 10,
+     "what": "Sven delivers heavy cleave damage to grouped enemies."
+    },
+    {
+     "t": 17,
+     "what": "Double and Triple Kill announcements trigger."
+    },
+    {
+     "t": 22,
+     "what": "Rampage banner displays after the final hit."
+    }
+   ],
+   "payoff_at_s": 22,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on teamfight visual area",
+   "editing": "Raw clip vertical crop with basic zoom on teamfight, no added meme inserts",
+   "subtitles": "none",
+   "sound": "Game audio and default announcer lines only",
+   "emotion": "satisfaction",
+   "context_needed": false,
+   "title_analysis": "Uses generic hype keywords and hero name to target search queries.",
+   "why": "The clip lacks an immediate visual hook in the first 2 seconds, leading to drop-offs before the 22-second payoff.",
+   "copy_for_us": "Trim setup time so high-impact teamfight action starts immediately in the opening seconds.",
+   "replicable": 3,
+   "heroes": [
+    "Sven"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "vKGv3NEztJ8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=vKGv3NEztJ8",
+   "channel": "Pirate (dota shorts)",
+   "title": "Lmao 🐻 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-21T10:54:44+00:00",
+   "views": 27211,
+   "ratio": 4.34,
+   "analysed_at": "2026-12-23T00:05:22+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 18,
+   "content_type": "outplay",
+   "first_2s_visual": "Vertical gameplay crop of a Dota 2 teamfight in the Radiant forest with Ursa HUD visible at the bottom.",
+   "first_2s_audio": "In-game spell cast sounds and combat audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Teamfight starts in the jungle as players group up."
+    },
+    {
+     "t": 2,
+     "what": "Axe lands a multi-hero Berserker's Call."
+    },
+    {
+     "t": 3,
+     "what": "Shadow Fiend channels Requiem of Souls in the middle of the caught heroes."
+    },
+    {
+     "t": 4,
+     "what": "Requiem of Souls detonates, dealing massive area damage."
+    },
+    {
+     "t": 8,
+     "what": "Camera perspective shifts to Shadow Fiend during the eruption."
+    },
+    {
+     "t": 12,
+     "what": "Camera perspective shifts to Magnus."
+    },
+    {
+     "t": 13,
+     "what": "Magnus casts Reverse Polarity on remaining trapped enemies."
+    },
+    {
+     "t": 15,
+     "what": "Killstreak announcer triggers Double Kill, Triple Kill, and Ultra Kill."
+    },
+    {
+     "t": 18,
+     "what": "Clip ends as the teamfight resolves."
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Cut right after the Ultra Kill announcer notification.",
+   "loops": false,
+   "layout": "9:16 vertical crop focusing on the middle of the fight with dynamic hero HUD at the bottom.",
+   "editing": "Cuts between hero perspectives during key ultimate ability casts to keep action focused.",
+   "subtitles": "none",
+   "sound": "In-game audio, spell sound effects, combat noise, and killstreak announcer.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Simple reaction title ('Lmao 🐻') combined with high-volume Dota hashtags.",
+   "why": "Instant combat engagement at 0s prevents swiping. The clip delivers strong viewer satisfaction by executing a flawless teamfight combo (Axe Call into SF Requiem into Magnus RP). Switching perspectives at 8s and 12s maintains momentum up to the 15s Ultra Kill payoff.",
+   "copy_for_us": "For big teamfight moments, switch player camera views to match each ultimate ability as it lands to heighten dramatic payoff.",
+   "replicable": 4,
+   "heroes": [
+    "Ursa",
+    "Shadow Fiend",
+    "Magnus",
+    "Axe"
    ],
    "language": "English",
    "who": "unknown"
