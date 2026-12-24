@@ -75808,5 +75808,312 @@
       "language": "en",
       "score": 1.53
     }
+  },
+  "vod2967601813-467": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді починає гру на Pudge та дякує сабскрайберу за 10 подарованих підписок.",
+    "reason": "У кліпі відсутній геймплейний екшен, вбивства чи яскраві емоції: стрімер просто заходить у гру та дякує за донат.",
+    "best_start": 28.0,
+    "best_end": 42.0,
+    "peak_time": 33.0,
+    "hook": "Денді починає матч на Pudge",
+    "seo_line": "Dendi Pudge початок матчу та подяка за саби Dota 2",
+    "caption": "Денді готується до нової катки на Pudge та дякує глядачам за підтримку. А ви часто підтримуєте стрімерів підписками?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Поїхали, хо-хо-хо!"
+      },
+      {
+        "i": 1,
+        "text": "Окей."
+      },
+      {
+        "i": 2,
+        "text": "Почуваюся чудово. Почуваюся чудово!"
+      },
+      {
+        "i": 3,
+        "text": "Завтра стриму не буде."
+      },
+      {
+        "i": 4,
+        "text": "Йоу, велике дякую! Як справи?"
+      },
+      {
+        "i": 5,
+        "text": "Derbauer3, дякую за 10 подарованих сабів, дуже ціную! Дякую!"
+      },
+      {
+        "i": 6,
+        "text": "Дякую."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.85,
+        "end": 2.35,
+        "text": "Let's go Ho Ho Ho",
+        "words": [
+          {
+            "start": 0.85,
+            "end": 1.47,
+            "word": "Let's"
+          },
+          {
+            "start": 1.47,
+            "end": 1.65,
+            "word": "go"
+          },
+          {
+            "start": 1.65,
+            "end": 1.91,
+            "word": "Ho"
+          },
+          {
+            "start": 1.91,
+            "end": 2.11,
+            "word": "Ho"
+          },
+          {
+            "start": 2.11,
+            "end": 2.35,
+            "word": "Ho"
+          }
+        ]
+      },
+      {
+        "start": 15.39,
+        "end": 16.01,
+        "text": "Okay",
+        "words": [
+          {
+            "start": 15.39,
+            "end": 16.01,
+            "word": "Okay"
+          }
+        ]
+      },
+      {
+        "start": 17.01,
+        "end": 20.27,
+        "text": "Feeling good. I'm feeling feeling good",
+        "words": [
+          {
+            "start": 17.01,
+            "end": 17.63,
+            "word": "Feeling"
+          },
+          {
+            "start": 17.63,
+            "end": 17.95,
+            "word": "good."
+          },
+          {
+            "start": 18.19,
+            "end": 18.65,
+            "word": "I'm"
+          },
+          {
+            "start": 18.65,
+            "end": 18.87,
+            "word": "feeling"
+          },
+          {
+            "start": 18.87,
+            "end": 19.61,
+            "word": "feeling"
+          },
+          {
+            "start": 19.61,
+            "end": 20.27,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 27.72,
+        "end": 28.98,
+        "text": "Tomorrow no stream",
+        "words": [
+          {
+            "start": 27.72,
+            "end": 28.34,
+            "word": "Tomorrow"
+          },
+          {
+            "start": 28.34,
+            "end": 28.64,
+            "word": "no"
+          },
+          {
+            "start": 28.64,
+            "end": 28.98,
+            "word": "stream"
+          }
+        ]
+      },
+      {
+        "start": 31.52,
+        "end": 35.0,
+        "text": "Yo, thank you so much. What's up?",
+        "words": [
+          {
+            "start": 31.52,
+            "end": 32.14,
+            "word": "Yo,"
+          },
+          {
+            "start": 32.14,
+            "end": 32.76,
+            "word": "thank"
+          },
+          {
+            "start": 32.76,
+            "end": 32.92,
+            "word": "you"
+          },
+          {
+            "start": 32.92,
+            "end": 33.1,
+            "word": "so"
+          },
+          {
+            "start": 33.1,
+            "end": 33.58,
+            "word": "much."
+          },
+          {
+            "start": 33.9,
+            "end": 34.52,
+            "word": "What's"
+          },
+          {
+            "start": 34.52,
+            "end": 35.0,
+            "word": "up?"
+          }
+        ]
+      },
+      {
+        "start": 35.46,
+        "end": 40.58,
+        "text": "That bower free. Thank you for 10 gift subs appreciate. Thank you. Thank you",
+        "words": [
+          {
+            "start": 35.46,
+            "end": 35.88,
+            "word": "That"
+          },
+          {
+            "start": 35.88,
+            "end": 36.48,
+            "word": "bower"
+          },
+          {
+            "start": 36.48,
+            "end": 37.0,
+            "word": "free."
+          },
+          {
+            "start": 37.14,
+            "end": 37.58,
+            "word": "Thank"
+          },
+          {
+            "start": 37.58,
+            "end": 37.72,
+            "word": "you"
+          },
+          {
+            "start": 37.72,
+            "end": 37.96,
+            "word": "for"
+          },
+          {
+            "start": 37.96,
+            "end": 38.24,
+            "word": "10"
+          },
+          {
+            "start": 38.24,
+            "end": 38.46,
+            "word": "gift"
+          },
+          {
+            "start": 38.46,
+            "end": 38.76,
+            "word": "subs"
+          },
+          {
+            "start": 38.76,
+            "end": 39.42,
+            "word": "appreciate."
+          },
+          {
+            "start": 39.7,
+            "end": 39.92,
+            "word": "Thank"
+          },
+          {
+            "start": 39.92,
+            "end": 40.04,
+            "word": "you."
+          },
+          {
+            "start": 40.08,
+            "end": 40.18,
+            "word": "Thank"
+          },
+          {
+            "start": 40.18,
+            "end": 40.58,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 41.3,
+        "end": 41.94,
+        "text": "Thank you",
+        "words": [
+          {
+            "start": 41.3,
+            "end": 41.78,
+            "word": "Thank"
+          },
+          {
+            "start": 41.78,
+            "end": 41.94,
+            "word": "you"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-467",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=0h7m47s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-467.mp4"
+    }
   }
 }
