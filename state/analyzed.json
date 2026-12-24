@@ -82390,5 +82390,603 @@
       "language": "en",
       "score": 8.25
     }
+  },
+  "vod2967601813-21431": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спостерігає за фіналом мінігри Hook Royale, де гравець на ім'я Dakota ухиляється від хуків та перемагає.",
+    "reason": "Це не стандартний геймплей Dota 2, а спостереження за казуальною 2D мінігрою, без яскравих емоцій чи шаленого рейв-контенту.",
+    "best_start": 18.0,
+    "best_end": 38.0,
+    "peak_time": 36.5,
+    "hook": "Денді в шоці від цього гравця",
+    "seo_line": "Денді дивиться на шалені хуки в мінігрі | Dota 2",
+    "caption": "Цей хлопець доджить кожен хук так, ніби бачить майбутнє. А ви грали в цю мінігру?",
+    "hashtags": [
+      "#дота2",
+      "#дота2українською",
+      "#dendi",
+      "#dota2"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Дакота знову перемагає?"
+      },
+      {
+        "i": 1,
+        "text": "О, думаю, цього разу його фокусять."
+      },
+      {
+        "i": 2,
+        "text": "Але подивіться, він регениться."
+      },
+      {
+        "i": 3,
+        "text": "Дакота знову може виграти."
+      },
+      {
+        "i": 4,
+        "text": "Гляньте, він ухиляється від двох хуків."
+      },
+      {
+        "i": 5,
+        "text": "Цей хлопець просто щось з чимось."
+      },
+      {
+        "i": 6,
+        "text": "Чи зможе він це зробити?"
+      },
+      {
+        "i": 7,
+        "text": "Подивіться на нього."
+      },
+      {
+        "i": 8,
+        "text": "Гарний хук."
+      },
+      {
+        "i": 9,
+        "text": "Його стратегія дуже підступна."
+      },
+      {
+        "i": 10,
+        "text": "Коло вже дуже мале."
+      },
+      {
+        "i": 11,
+        "text": "Залишилося лише двоє гравців."
+      },
+      {
+        "i": 12,
+        "text": "Ледженд і Дакота."
+      },
+      {
+        "i": 13,
+        "text": "Що тут можна зробити, щоб його зупинити?"
+      },
+      {
+        "i": 14,
+        "text": "Нічого."
+      },
+      {
+        "i": 15,
+        "text": "Нічого."
+      },
+      {
+        "i": 16,
+        "text": "Це репорт."
+      },
+      {
+        "i": 17,
+        "text": "Це бан."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 11.68,
+        "end": 13.06,
+        "text": "Is Dakota winning again?",
+        "words": [
+          {
+            "start": 11.68,
+            "end": 12.24,
+            "word": "Is"
+          },
+          {
+            "start": 12.24,
+            "end": 12.5,
+            "word": "Dakota"
+          },
+          {
+            "start": 12.5,
+            "end": 12.74,
+            "word": "winning"
+          },
+          {
+            "start": 12.74,
+            "end": 13.06,
+            "word": "again?"
+          }
+        ]
+      },
+      {
+        "start": 14.66,
+        "end": 16.8,
+        "text": "Oh, I think he's getting focused this time.",
+        "words": [
+          {
+            "start": 14.66,
+            "end": 15.08,
+            "word": "Oh,"
+          },
+          {
+            "start": 15.22,
+            "end": 15.36,
+            "word": "I"
+          },
+          {
+            "start": 15.36,
+            "end": 15.5,
+            "word": "think"
+          },
+          {
+            "start": 15.5,
+            "end": 15.72,
+            "word": "he's"
+          },
+          {
+            "start": 15.72,
+            "end": 15.88,
+            "word": "getting"
+          },
+          {
+            "start": 15.88,
+            "end": 16.22,
+            "word": "focused"
+          },
+          {
+            "start": 16.22,
+            "end": 16.52,
+            "word": "this"
+          },
+          {
+            "start": 16.52,
+            "end": 16.8,
+            "word": "time."
+          }
+        ]
+      },
+      {
+        "start": 17.46,
+        "end": 18.68,
+        "text": "But look, he's reasoning.",
+        "words": [
+          {
+            "start": 17.46,
+            "end": 17.9,
+            "word": "But"
+          },
+          {
+            "start": 17.9,
+            "end": 18.06,
+            "word": "look,"
+          },
+          {
+            "start": 18.2,
+            "end": 18.34,
+            "word": "he's"
+          },
+          {
+            "start": 18.34,
+            "end": 18.68,
+            "word": "reasoning."
+          }
+        ]
+      },
+      {
+        "start": 19.68,
+        "end": 20.66,
+        "text": "Dakota can win again.",
+        "words": [
+          {
+            "start": 19.68,
+            "end": 20.06,
+            "word": "Dakota"
+          },
+          {
+            "start": 20.06,
+            "end": 20.3,
+            "word": "can"
+          },
+          {
+            "start": 20.3,
+            "end": 20.42,
+            "word": "win"
+          },
+          {
+            "start": 20.42,
+            "end": 20.66,
+            "word": "again."
+          }
+        ]
+      },
+      {
+        "start": 20.8,
+        "end": 22.0,
+        "text": "Look, he's dodging double hooks.",
+        "words": [
+          {
+            "start": 20.8,
+            "end": 20.88,
+            "word": "Look,"
+          },
+          {
+            "start": 21.02,
+            "end": 21.14,
+            "word": "he's"
+          },
+          {
+            "start": 21.14,
+            "end": 21.38,
+            "word": "dodging"
+          },
+          {
+            "start": 21.38,
+            "end": 21.68,
+            "word": "double"
+          },
+          {
+            "start": 21.68,
+            "end": 22.0,
+            "word": "hooks."
+          }
+        ]
+      },
+      {
+        "start": 22.66,
+        "end": 24.4,
+        "text": "This guy is something else.",
+        "words": [
+          {
+            "start": 22.66,
+            "end": 22.94,
+            "word": "This"
+          },
+          {
+            "start": 22.94,
+            "end": 23.24,
+            "word": "guy"
+          },
+          {
+            "start": 23.24,
+            "end": 23.6,
+            "word": "is"
+          },
+          {
+            "start": 23.6,
+            "end": 23.98,
+            "word": "something"
+          },
+          {
+            "start": 23.98,
+            "end": 24.4,
+            "word": "else."
+          }
+        ]
+      },
+      {
+        "start": 25.22,
+        "end": 26.18,
+        "text": "Can he do it?",
+        "words": [
+          {
+            "start": 25.22,
+            "end": 25.5,
+            "word": "Can"
+          },
+          {
+            "start": 25.5,
+            "end": 25.76,
+            "word": "he"
+          },
+          {
+            "start": 25.76,
+            "end": 25.98,
+            "word": "do"
+          },
+          {
+            "start": 25.98,
+            "end": 26.18,
+            "word": "it?"
+          }
+        ]
+      },
+      {
+        "start": 27.0,
+        "end": 27.74,
+        "text": "Look at him.",
+        "words": [
+          {
+            "start": 27.0,
+            "end": 27.4,
+            "word": "Look"
+          },
+          {
+            "start": 27.4,
+            "end": 27.56,
+            "word": "at"
+          },
+          {
+            "start": 27.56,
+            "end": 27.74,
+            "word": "him."
+          }
+        ]
+      },
+      {
+        "start": 28.16,
+        "end": 28.94,
+        "text": "Beautiful hook.",
+        "words": [
+          {
+            "start": 28.16,
+            "end": 28.54,
+            "word": "Beautiful"
+          },
+          {
+            "start": 28.54,
+            "end": 28.94,
+            "word": "hook."
+          }
+        ]
+      },
+      {
+        "start": 29.8,
+        "end": 31.54,
+        "text": "His strategy is very sneaky.",
+        "words": [
+          {
+            "start": 29.8,
+            "end": 30.04,
+            "word": "His"
+          },
+          {
+            "start": 30.04,
+            "end": 30.56,
+            "word": "strategy"
+          },
+          {
+            "start": 30.56,
+            "end": 30.9,
+            "word": "is"
+          },
+          {
+            "start": 30.9,
+            "end": 31.16,
+            "word": "very"
+          },
+          {
+            "start": 31.16,
+            "end": 31.54,
+            "word": "sneaky."
+          }
+        ]
+      },
+      {
+        "start": 32.88,
+        "end": 34.06,
+        "text": "The circle is very small.",
+        "words": [
+          {
+            "start": 32.88,
+            "end": 33.14,
+            "word": "The"
+          },
+          {
+            "start": 33.14,
+            "end": 33.36,
+            "word": "circle"
+          },
+          {
+            "start": 33.36,
+            "end": 33.54,
+            "word": "is"
+          },
+          {
+            "start": 33.54,
+            "end": 33.74,
+            "word": "very"
+          },
+          {
+            "start": 33.74,
+            "end": 34.06,
+            "word": "small."
+          }
+        ]
+      },
+      {
+        "start": 34.38,
+        "end": 35.24,
+        "text": "It's only two people left.",
+        "words": [
+          {
+            "start": 34.38,
+            "end": 34.42,
+            "word": "It's"
+          },
+          {
+            "start": 34.42,
+            "end": 34.58,
+            "word": "only"
+          },
+          {
+            "start": 34.58,
+            "end": 34.74,
+            "word": "two"
+          },
+          {
+            "start": 34.74,
+            "end": 34.94,
+            "word": "people"
+          },
+          {
+            "start": 34.94,
+            "end": 35.24,
+            "word": "left."
+          }
+        ]
+      },
+      {
+        "start": 35.66,
+        "end": 36.32,
+        "text": "Legend and Dakota.",
+        "words": [
+          {
+            "start": 35.66,
+            "end": 35.72,
+            "word": "Legend"
+          },
+          {
+            "start": 35.72,
+            "end": 36.0,
+            "word": "and"
+          },
+          {
+            "start": 36.0,
+            "end": 36.32,
+            "word": "Dakota."
+          }
+        ]
+      },
+      {
+        "start": 37.7,
+        "end": 41.94,
+        "text": "What can you do to stop him?",
+        "words": [
+          {
+            "start": 37.7,
+            "end": 38.62,
+            "word": "What"
+          },
+          {
+            "start": 38.62,
+            "end": 39.12,
+            "word": "can"
+          },
+          {
+            "start": 39.12,
+            "end": 39.6,
+            "word": "you"
+          },
+          {
+            "start": 39.6,
+            "end": 40.06,
+            "word": "do"
+          },
+          {
+            "start": 40.06,
+            "end": 41.38,
+            "word": "to"
+          },
+          {
+            "start": 41.38,
+            "end": 41.68,
+            "word": "stop"
+          },
+          {
+            "start": 41.68,
+            "end": 41.94,
+            "word": "him?"
+          }
+        ]
+      },
+      {
+        "start": 42.76,
+        "end": 43.1,
+        "text": "Nothing.",
+        "words": [
+          {
+            "start": 42.76,
+            "end": 43.1,
+            "word": "Nothing."
+          }
+        ]
+      },
+      {
+        "start": 43.94,
+        "end": 44.38,
+        "text": "Nothing.",
+        "words": [
+          {
+            "start": 43.94,
+            "end": 44.38,
+            "word": "Nothing."
+          }
+        ]
+      },
+      {
+        "start": 45.46,
+        "end": 46.32,
+        "text": "It's a report.",
+        "words": [
+          {
+            "start": 45.46,
+            "end": 45.92,
+            "word": "It's"
+          },
+          {
+            "start": 45.92,
+            "end": 45.98,
+            "word": "a"
+          },
+          {
+            "start": 45.98,
+            "end": 46.32,
+            "word": "report."
+          }
+        ]
+      },
+      {
+        "start": 46.94,
+        "end": 47.46,
+        "text": "It's a ban.",
+        "words": [
+          {
+            "start": 46.94,
+            "end": 47.12,
+            "word": "It's"
+          },
+          {
+            "start": 47.12,
+            "end": 47.22,
+            "word": "a"
+          },
+          {
+            "start": 47.22,
+            "end": 47.46,
+            "word": "ban."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-21431",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=5h57m11s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-21431.mp4"
+    }
   }
 }
