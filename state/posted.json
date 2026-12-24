@@ -4280,5 +4280,52 @@
         "metrics_at": "2026-12-24T18:01:37.314552+00:00"
       }
     }
+  },
+  "BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2": {
+    "meta": {
+      "clip_id": "BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2",
+      "clip_url": "https://www.twitch.tv/dendi/clip/BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2.mp4",
+      "hook": "Денді скаржиться на фокус від суперників",
+      "caption": "Денді поскаржився, що суперники в пабліках думають лише про те, як вбити саме його. А вас теж часто фокусують у кожній грі?",
+      "seo_line": "Dendi Magnus скаржиться на фокус ворогів у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Magnus",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Денді скаржиться на те, що вороги полюють лише на нього в кожному матчі, поки його знову вбивають у замісі.",
+      "reason": "Роздуми Денді про надмірну увагу з боку суперників досить іронічні, але геймплейний момент і загальна емоція стримані.",
+      "window": [
+        21.5,
+        46.5
+      ],
+      "length_s": 27.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-24T18:32:12.196171+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2d6530729d68428010a647",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2d653137f23ea12ec87e6a",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T20:30:00.000Z"
+      }
+    }
   }
 }
