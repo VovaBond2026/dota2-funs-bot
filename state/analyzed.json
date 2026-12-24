@@ -79675,5 +79675,201 @@
       "score": 30.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-11942.mp4"
     }
+  },
+  "vod2967601813-12582": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Денді ходить картою на Silencer, розмірковує над збіркою предметів суперника та фармить нейтралів.",
+    "reason": "Кліп містить лише спокійні роздуми стрімера та звичайний фарм нейтральних кріпів без будь-яких екшен-моментів чи яскравіх емоцій.",
+    "best_start": 13.0,
+    "best_end": 28.0,
+    "peak_time": 15.0,
+    "hook": "Денді дивується дивним білдам",
+    "seo_line": "Dendi Silencer розмірковує про збірки предметів Dota 2",
+    "caption": "Денді не розуміє, навіщо купувати Yasha and Kaya. А ви часто бачите дивні білди у своїх катках?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Бро"
+      },
+      {
+        "i": 1,
+        "text": " Божевілля"
+      },
+      {
+        "i": 2,
+        "text": "З Різдвом і тебе"
+      },
+      {
+        "i": 3,
+        "text": "Паразман, я в шоці, чому Яша-Кая?"
+      },
+      {
+        "i": 4,
+        "text": "Для чого?"
+      },
+      {
+        "i": 5,
+        "text": "Це для інтелекту?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.24,
+        "text": "Bro",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.24,
+            "word": "Bro"
+          }
+        ]
+      },
+      {
+        "start": 1.74,
+        "end": 2.34,
+        "text": "Crazy",
+        "words": [
+          {
+            "start": 1.74,
+            "end": 2.34,
+            "word": "Crazy"
+          }
+        ]
+      },
+      {
+        "start": 8.78,
+        "end": 10.26,
+        "text": "Happy Christmas, you too",
+        "words": [
+          {
+            "start": 8.78,
+            "end": 9.38,
+            "word": "Happy"
+          },
+          {
+            "start": 9.38,
+            "end": 9.74,
+            "word": "Christmas,"
+          },
+          {
+            "start": 9.86,
+            "end": 9.94,
+            "word": "you"
+          },
+          {
+            "start": 9.94,
+            "end": 10.26,
+            "word": "too"
+          }
+        ]
+      },
+      {
+        "start": 13.81,
+        "end": 15.41,
+        "text": "Parasman, I'm shocked, why am I shocked?",
+        "words": [
+          {
+            "start": 13.81,
+            "end": 14.15,
+            "word": "Parasman,"
+          },
+          {
+            "start": 14.25,
+            "end": 14.47,
+            "word": "I'm"
+          },
+          {
+            "start": 14.47,
+            "end": 14.67,
+            "word": "shocked,"
+          },
+          {
+            "start": 14.83,
+            "end": 14.97,
+            "word": "why"
+          },
+          {
+            "start": 14.97,
+            "end": 15.11,
+            "word": "am"
+          },
+          {
+            "start": 15.11,
+            "end": 15.11,
+            "word": "I"
+          },
+          {
+            "start": 15.11,
+            "end": 15.41,
+            "word": "shocked?"
+          }
+        ]
+      },
+      {
+        "start": 23.11,
+        "end": 24.01,
+        "text": "What for?",
+        "words": [
+          {
+            "start": 23.11,
+            "end": 23.71,
+            "word": "What"
+          },
+          {
+            "start": 23.71,
+            "end": 24.01,
+            "word": "for?"
+          }
+        ]
+      },
+      {
+        "start": 25.19,
+        "end": 26.11,
+        "text": "As for him?",
+        "words": [
+          {
+            "start": 25.19,
+            "end": 25.79,
+            "word": "As"
+          },
+          {
+            "start": 25.79,
+            "end": 25.97,
+            "word": "for"
+          },
+          {
+            "start": 25.97,
+            "end": 26.11,
+            "word": "him?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-12582",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=3h29m42s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-12582.mp4"
+    }
   }
 }
