@@ -75689,5 +75689,124 @@
       "language": "en",
       "score": 1.08
     }
+  },
+  "TameWonderfulPastaPupper-m3sflViHO_us5WIW": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "У відео показано лише стадію драфту команд у меню Dota 2 без ігрового процесу.",
+    "reason": "Це звичайне меню вибору команд без геймплею, реакцій стрімера чи цікавих подій.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 5.0,
+    "hook": "Стадія драфту в Dota 2",
+    "seo_line": "qojqva стадія драфту команд Dota 2",
+    "caption": "Звичайна стадія вибору команд у Dota 2. Яку позицію ви найчастіше обираєте під час драфту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вибір команди Radiant. Залишилося 10 секунд. Залишилося 5 секунд."
+      },
+      {
+        "i": 1,
+        "text": "Вибір команди Dire."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 5.49,
+        "end": 19.3,
+        "text": "Radiant team pick, 10 seconds remaining, 5 seconds remaining.",
+        "words": [
+          {
+            "start": 5.49,
+            "end": 6.41,
+            "word": "Radiant"
+          },
+          {
+            "start": 6.41,
+            "end": 6.73,
+            "word": "team"
+          },
+          {
+            "start": 6.73,
+            "end": 7.17,
+            "word": "pick,"
+          },
+          {
+            "start": 12.72,
+            "end": 13.06,
+            "word": "10"
+          },
+          {
+            "start": 13.06,
+            "end": 13.5,
+            "word": "seconds"
+          },
+          {
+            "start": 13.5,
+            "end": 14.06,
+            "word": "remaining,"
+          },
+          {
+            "start": 17.68,
+            "end": 18.14,
+            "word": "5"
+          },
+          {
+            "start": 18.14,
+            "end": 18.64,
+            "word": "seconds"
+          },
+          {
+            "start": 18.64,
+            "end": 19.3,
+            "word": "remaining."
+          }
+        ]
+      },
+      {
+        "start": 23.55,
+        "end": 24.93,
+        "text": "Dire team pick.",
+        "words": [
+          {
+            "start": 23.55,
+            "end": 24.11,
+            "word": "Dire"
+          },
+          {
+            "start": 24.11,
+            "end": 24.57,
+            "word": "team"
+          },
+          {
+            "start": 24.57,
+            "end": 24.93,
+            "word": "pick."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TameWonderfulPastaPupper-m3sflViHO_us5WIW",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-23",
+      "title": "chill stream +short(seeing dune later) !youtube !ig",
+      "views": 76,
+      "duration": 30,
+      "created_at": "2026-12-23T14:35:09Z",
+      "url": "https://www.twitch.tv/qojqva/clip/TameWonderfulPastaPupper-m3sflViHO_us5WIW",
+      "language": "en",
+      "score": 1.53
+    }
   }
 }
