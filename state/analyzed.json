@@ -81478,5 +81478,917 @@
       "score": 32.5,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-18244.mp4"
     }
+  },
+  "vod2967601813-20640": {
+    "highlight_score": 4,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді грає в браузерну 2D-аркаду Rosh Royale, здійснює вбивство та емоційно вигукує.",
+    "reason": "Це не стандартний геймплей Dota 2, а браузерна 2D міні-гра, тому кліп має низький потенціал для вірусного охоплення.",
+    "best_start": 36.0,
+    "best_end": 48.5,
+    "peak_time": 41.0,
+    "hook": "Денді видав епічну реакцію",
+    "seo_line": "Dendi грає в 2D аркаду Rosh Royale | Dota 2",
+    "caption": "Денді вирішив затестити 2D-аркаду по Доті та видав яскраву емоцію! Як вам такий формат?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О боже, де я? Під вежею, чувак? Цей хлопець дійсно крутий"
+      },
+      {
+        "i": 1,
+        "text": "У мене проблеми в цій грі... Хедшот. Що? О боже, це crazy dendi"
+      },
+      {
+        "i": 2,
+        "text": "Гей, о, бля! Бам, йопта!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 15.79,
+        "text": "Oh my god, where am I under tower dude? This guy is so good",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.44,
+            "word": "Oh"
+          },
+          {
+            "start": 0.44,
+            "end": 0.72,
+            "word": "my"
+          },
+          {
+            "start": 0.72,
+            "end": 1.02,
+            "word": "god,"
+          },
+          {
+            "start": 1.6,
+            "end": 2.04,
+            "word": "where"
+          },
+          {
+            "start": 2.04,
+            "end": 2.16,
+            "word": "am"
+          },
+          {
+            "start": 2.16,
+            "end": 2.3,
+            "word": "I"
+          },
+          {
+            "start": 12.28,
+            "end": 13.34,
+            "word": "under"
+          },
+          {
+            "start": 13.34,
+            "end": 13.82,
+            "word": "tower"
+          },
+          {
+            "start": 13.82,
+            "end": 14.22,
+            "word": "dude?"
+          },
+          {
+            "start": 14.46,
+            "end": 14.74,
+            "word": "This"
+          },
+          {
+            "start": 14.74,
+            "end": 15.02,
+            "word": "guy"
+          },
+          {
+            "start": 15.02,
+            "end": 15.2,
+            "word": "is"
+          },
+          {
+            "start": 15.2,
+            "end": 15.46,
+            "word": "so"
+          },
+          {
+            "start": 15.46,
+            "end": 15.79,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 17.28,
+        "end": 35.64,
+        "text": "I'm having problems this game headshot. What? Oh my god, it's crazy dandy",
+        "words": [
+          {
+            "start": 17.28,
+            "end": 17.94,
+            "word": "I'm"
+          },
+          {
+            "start": 17.94,
+            "end": 18.12,
+            "word": "having"
+          },
+          {
+            "start": 18.12,
+            "end": 18.48,
+            "word": "problems"
+          },
+          {
+            "start": 18.48,
+            "end": 18.76,
+            "word": "this"
+          },
+          {
+            "start": 18.76,
+            "end": 18.98,
+            "word": "game"
+          },
+          {
+            "start": 21.86,
+            "end": 23.0,
+            "word": "headshot."
+          },
+          {
+            "start": 29.41,
+            "end": 30.07,
+            "word": "What?"
+          },
+          {
+            "start": 33.6,
+            "end": 34.26,
+            "word": "Oh"
+          },
+          {
+            "start": 34.26,
+            "end": 34.48,
+            "word": "my"
+          },
+          {
+            "start": 34.48,
+            "end": 34.66,
+            "word": "god,"
+          },
+          {
+            "start": 34.66,
+            "end": 34.82,
+            "word": "it's"
+          },
+          {
+            "start": 34.82,
+            "end": 35.1,
+            "word": "crazy"
+          },
+          {
+            "start": 35.1,
+            "end": 35.64,
+            "word": "dandy"
+          }
+        ]
+      },
+      {
+        "start": 44.26,
+        "end": 47.52,
+        "text": "Hey, oh, bled bomb. Yopta",
+        "words": [
+          {
+            "start": 44.26,
+            "end": 44.92,
+            "word": "Hey,"
+          },
+          {
+            "start": 44.92,
+            "end": 45.58,
+            "word": "oh,"
+          },
+          {
+            "start": 45.6,
+            "end": 46.08,
+            "word": "bled"
+          },
+          {
+            "start": 46.08,
+            "end": 46.98,
+            "word": "bomb."
+          },
+          {
+            "start": 47.14,
+            "end": 47.52,
+            "word": "Yopta"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-20640",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=5h44m0s",
+      "login": "dendi",
+      "language": "en",
+      "score": 35.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-20640.mp4"
+    }
+  },
+  "vod2967601813-21161": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "appearance",
+    "what_happens": "Денді грає у сторонню 2D-гру за персонажа з хуком та дивується дії ворожого скіла.",
+    "reason": "Це не стандартний геймплей Dota 2, а стороння 2D-аркада без яскравого чи вірусного моменту.",
+    "best_start": 12.0,
+    "best_end": 21.0,
+    "peak_time": 18.0,
+    "hook": "Денді не зрозумів механіку гри",
+    "seo_line": "Dendi грає в 2D гру з хуками | Dota 2",
+    "caption": "Денді вирішив протестувати незвичну аркаду з механіками хука. Грали коли-небудь у подібні кастомки?",
+    "hashtags": [
+      "#дота2",
+      "#dota2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що? Як? Я натиснув те саме! Як він це заскасував?!"
+      },
+      {
+        "i": 1,
+        "text": "А, це був Blade Mail! Йоу, це Blade Mail!"
+      },
+      {
+        "i": 2,
+        "text": "Це реально Blade Mail, йоу, це так круто! А, це блейдмейл, бро, глімер..."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.46,
+        "end": 20.48,
+        "text": "What how what I clicked the same how how he canceled my shit",
+        "words": [
+          {
+            "start": 1.46,
+            "end": 2.06,
+            "word": "What"
+          },
+          {
+            "start": 2.06,
+            "end": 2.8,
+            "word": "how"
+          },
+          {
+            "start": 2.8,
+            "end": 3.88,
+            "word": "what"
+          },
+          {
+            "start": 13.03,
+            "end": 13.27,
+            "word": "I"
+          },
+          {
+            "start": 13.27,
+            "end": 13.47,
+            "word": "clicked"
+          },
+          {
+            "start": 13.47,
+            "end": 13.65,
+            "word": "the"
+          },
+          {
+            "start": 13.65,
+            "end": 13.85,
+            "word": "same"
+          },
+          {
+            "start": 17.24,
+            "end": 18.34,
+            "word": "how"
+          },
+          {
+            "start": 18.34,
+            "end": 19.36,
+            "word": "how"
+          },
+          {
+            "start": 19.36,
+            "end": 19.54,
+            "word": "he"
+          },
+          {
+            "start": 19.54,
+            "end": 19.9,
+            "word": "canceled"
+          },
+          {
+            "start": 19.9,
+            "end": 20.18,
+            "word": "my"
+          },
+          {
+            "start": 20.18,
+            "end": 20.48,
+            "word": "shit"
+          }
+        ]
+      },
+      {
+        "start": 30.61,
+        "end": 33.59,
+        "text": "Hi, it was blade mail. Yo, it's blade mail",
+        "words": [
+          {
+            "start": 30.61,
+            "end": 31.09,
+            "word": "Hi,"
+          },
+          {
+            "start": 31.11,
+            "end": 31.25,
+            "word": "it"
+          },
+          {
+            "start": 31.25,
+            "end": 31.37,
+            "word": "was"
+          },
+          {
+            "start": 31.37,
+            "end": 31.59,
+            "word": "blade"
+          },
+          {
+            "start": 31.59,
+            "end": 31.93,
+            "word": "mail."
+          },
+          {
+            "start": 32.03,
+            "end": 32.51,
+            "word": "Yo,"
+          },
+          {
+            "start": 32.55,
+            "end": 32.73,
+            "word": "it's"
+          },
+          {
+            "start": 32.73,
+            "end": 32.93,
+            "word": "blade"
+          },
+          {
+            "start": 32.93,
+            "end": 33.59,
+            "word": "mail"
+          }
+        ]
+      },
+      {
+        "start": 34.69,
+        "end": 48.04,
+        "text": "It's actually blade mail. Yo, that's so cool. Hi, it's blade mail man glimmer",
+        "words": [
+          {
+            "start": 34.69,
+            "end": 35.17,
+            "word": "It's"
+          },
+          {
+            "start": 35.17,
+            "end": 35.37,
+            "word": "actually"
+          },
+          {
+            "start": 35.37,
+            "end": 35.59,
+            "word": "blade"
+          },
+          {
+            "start": 35.59,
+            "end": 36.03,
+            "word": "mail."
+          },
+          {
+            "start": 36.25,
+            "end": 36.49,
+            "word": "Yo,"
+          },
+          {
+            "start": 36.51,
+            "end": 37.25,
+            "word": "that's"
+          },
+          {
+            "start": 37.25,
+            "end": 37.41,
+            "word": "so"
+          },
+          {
+            "start": 37.41,
+            "end": 37.89,
+            "word": "cool."
+          },
+          {
+            "start": 45.64,
+            "end": 46.12,
+            "word": "Hi,"
+          },
+          {
+            "start": 46.22,
+            "end": 46.36,
+            "word": "it's"
+          },
+          {
+            "start": 46.36,
+            "end": 46.58,
+            "word": "blade"
+          },
+          {
+            "start": 46.58,
+            "end": 47.1,
+            "word": "mail"
+          },
+          {
+            "start": 47.1,
+            "end": 47.44,
+            "word": "man"
+          },
+          {
+            "start": 47.44,
+            "end": 48.04,
+            "word": "glimmer"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-21161",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=5h52m41s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-21161.mp4"
+    }
+  },
+  "BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді скаржиться на те, що вороги полюють лише на нього в кожному матчі, поки його знову вбивають у замісі.",
+    "reason": "Роздуми Денді про надмірну увагу з боку суперників досить іронічні, але геймплейний момент і загальна емоція стримані.",
+    "best_start": 15.0,
+    "best_end": 42.0,
+    "peak_time": 36.5,
+    "hook": "Денді скаржиться на фокус від суперників",
+    "seo_line": "Dendi Magnus скаржиться на фокус ворогів у Dota 2",
+    "caption": "Денді поскаржився, що суперники в пабліках думають лише про те, як вбити саме його. А вас теж часто фокусують у кожній грі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вашу нижню вежу атакують"
+      },
+      {
+        "i": 1,
+        "text": "Будівлі тьми зміцнено"
+      },
+      {
+        "i": 2,
+        "text": "Тим часом"
+      },
+      {
+        "i": 3,
+        "text": "Хотілося б, щоб люди не думали лише про мене в катки, коли я граю в Доту"
+      },
+      {
+        "i": 4,
+        "text": "Але схоже, він більше нічого не бачить у грі. Бачите?"
+      },
+      {
+        "i": 5,
+        "text": "Це єдине, про що він думає, і він так задоволений собою. Оу"
+      },
+      {
+        "i": 6,
+        "text": "Знову звичайна"
+      },
+      {
+        "i": 7,
+        "text": "Ситуація"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.5,
+        "end": 2.78,
+        "text": "Your bottom tower is under attack",
+        "words": [
+          {
+            "start": 0.5,
+            "end": 0.98,
+            "word": "Your"
+          },
+          {
+            "start": 0.98,
+            "end": 1.38,
+            "word": "bottom"
+          },
+          {
+            "start": 1.38,
+            "end": 1.82,
+            "word": "tower"
+          },
+          {
+            "start": 1.82,
+            "end": 2.1,
+            "word": "is"
+          },
+          {
+            "start": 2.1,
+            "end": 2.3,
+            "word": "under"
+          },
+          {
+            "start": 2.3,
+            "end": 2.78,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 4.62,
+        "end": 6.8,
+        "text": "Dias structures are fortified",
+        "words": [
+          {
+            "start": 4.62,
+            "end": 5.18,
+            "word": "Dias"
+          },
+          {
+            "start": 5.18,
+            "end": 5.62,
+            "word": "structures"
+          },
+          {
+            "start": 5.62,
+            "end": 6.12,
+            "word": "are"
+          },
+          {
+            "start": 6.12,
+            "end": 6.8,
+            "word": "fortified"
+          }
+        ]
+      },
+      {
+        "start": 9.76,
+        "end": 10.88,
+        "text": "My time",
+        "words": [
+          {
+            "start": 9.76,
+            "end": 10.32,
+            "word": "My"
+          },
+          {
+            "start": 10.32,
+            "end": 10.88,
+            "word": "time"
+          }
+        ]
+      },
+      {
+        "start": 13.12,
+        "end": 20.58,
+        "text": "I wish people not only thinking about me in games and I can play Dota",
+        "words": [
+          {
+            "start": 13.12,
+            "end": 13.68,
+            "word": "I"
+          },
+          {
+            "start": 16.14,
+            "end": 16.7,
+            "word": "wish"
+          },
+          {
+            "start": 16.7,
+            "end": 17.02,
+            "word": "people"
+          },
+          {
+            "start": 17.02,
+            "end": 17.52,
+            "word": "not"
+          },
+          {
+            "start": 17.52,
+            "end": 17.86,
+            "word": "only"
+          },
+          {
+            "start": 17.86,
+            "end": 18.14,
+            "word": "thinking"
+          },
+          {
+            "start": 18.14,
+            "end": 18.48,
+            "word": "about"
+          },
+          {
+            "start": 18.48,
+            "end": 18.74,
+            "word": "me"
+          },
+          {
+            "start": 18.74,
+            "end": 18.92,
+            "word": "in"
+          },
+          {
+            "start": 18.92,
+            "end": 19.28,
+            "word": "games"
+          },
+          {
+            "start": 19.28,
+            "end": 19.82,
+            "word": "and"
+          },
+          {
+            "start": 19.82,
+            "end": 19.94,
+            "word": "I"
+          },
+          {
+            "start": 19.94,
+            "end": 20.04,
+            "word": "can"
+          },
+          {
+            "start": 20.04,
+            "end": 20.3,
+            "word": "play"
+          },
+          {
+            "start": 20.3,
+            "end": 20.58,
+            "word": "Dota"
+          }
+        ]
+      },
+      {
+        "start": 20.58,
+        "end": 35.48,
+        "text": "But it looks like he don't see anything else in a game. Yeah, you see",
+        "words": [
+          {
+            "start": 20.58,
+            "end": 21.46,
+            "word": "But"
+          },
+          {
+            "start": 26.96,
+            "end": 27.06,
+            "word": "it"
+          },
+          {
+            "start": 27.06,
+            "end": 27.2,
+            "word": "looks"
+          },
+          {
+            "start": 27.2,
+            "end": 27.48,
+            "word": "like"
+          },
+          {
+            "start": 27.48,
+            "end": 27.68,
+            "word": "he"
+          },
+          {
+            "start": 27.68,
+            "end": 28.2,
+            "word": "don't"
+          },
+          {
+            "start": 28.2,
+            "end": 28.36,
+            "word": "see"
+          },
+          {
+            "start": 28.36,
+            "end": 28.56,
+            "word": "anything"
+          },
+          {
+            "start": 28.56,
+            "end": 28.92,
+            "word": "else"
+          },
+          {
+            "start": 28.92,
+            "end": 29.08,
+            "word": "in"
+          },
+          {
+            "start": 29.08,
+            "end": 29.16,
+            "word": "a"
+          },
+          {
+            "start": 29.16,
+            "end": 29.4,
+            "word": "game."
+          },
+          {
+            "start": 34.7,
+            "end": 35.14,
+            "word": "Yeah,"
+          },
+          {
+            "start": 35.18,
+            "end": 35.3,
+            "word": "you"
+          },
+          {
+            "start": 35.3,
+            "end": 35.48,
+            "word": "see"
+          }
+        ]
+      },
+      {
+        "start": 37.72,
+        "end": 43.46,
+        "text": "That's what only think he's thinking about and he's happy about himself. Oh",
+        "words": [
+          {
+            "start": 37.72,
+            "end": 38.82,
+            "word": "That's"
+          },
+          {
+            "start": 38.82,
+            "end": 38.92,
+            "word": "what"
+          },
+          {
+            "start": 38.92,
+            "end": 39.14,
+            "word": "only"
+          },
+          {
+            "start": 39.14,
+            "end": 39.36,
+            "word": "think"
+          },
+          {
+            "start": 39.36,
+            "end": 39.6,
+            "word": "he's"
+          },
+          {
+            "start": 39.6,
+            "end": 39.82,
+            "word": "thinking"
+          },
+          {
+            "start": 39.82,
+            "end": 40.2,
+            "word": "about"
+          },
+          {
+            "start": 40.2,
+            "end": 40.44,
+            "word": "and"
+          },
+          {
+            "start": 40.44,
+            "end": 40.72,
+            "word": "he's"
+          },
+          {
+            "start": 40.72,
+            "end": 40.96,
+            "word": "happy"
+          },
+          {
+            "start": 40.96,
+            "end": 41.72,
+            "word": "about"
+          },
+          {
+            "start": 41.72,
+            "end": 42.16,
+            "word": "himself."
+          },
+          {
+            "start": 42.9,
+            "end": 43.46,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 43.46,
+        "end": 44.74,
+        "text": "Yeah, you can show",
+        "words": [
+          {
+            "start": 43.46,
+            "end": 43.98,
+            "word": "Yeah,"
+          },
+          {
+            "start": 44.1,
+            "end": 44.1,
+            "word": "you"
+          },
+          {
+            "start": 44.1,
+            "end": 44.5,
+            "word": "can"
+          },
+          {
+            "start": 44.5,
+            "end": 44.74,
+            "word": "show"
+          }
+        ]
+      },
+      {
+        "start": 46.3,
+        "end": 46.7,
+        "text": "Situation",
+        "words": [
+          {
+            "start": 46.3,
+            "end": 46.7,
+            "word": "Situation"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Dendi kokkinos apo darkyy pinei tsagaki",
+      "views": 11,
+      "duration": 51.5,
+      "created_at": "2026-12-24T16:54:19Z",
+      "url": "https://www.twitch.tv/dendi/clip/BelovedSpicyFalconFailFish-Lyc3RDot-zLEsEI2",
+      "language": "en",
+      "score": 8.25
+    }
   }
 }
