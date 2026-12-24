@@ -194,3 +194,21 @@
 * **Platform split (TikTok vs Instagram):** TikTok is currently our primary organic driver (generating 35k–40k views per viral hit), whereas Instagram Reels is severely underperforming (stuck at ~100–200 views). **Rule:** Focus optimization efforts entirely on TikTok’s algorithm while treating Instagram as a secondary mirror upload.
 * **Posting time:** The highest-viewed video (`VainExpensiveNarwhalNononoCat`) was posted around 17:02, and another top hit at 10:02. **Rule:** Schedule key drops during peak evening hours (approx. 17:00–20:00 Kyiv time) or late morning (10:00).
 * **Data limitation warning:** With a sample size of ~40 videos—many of which have zero views due to recent publishing—these rules are tentative and must be re-evaluated as view counts stabilize.
+
+## 2026-12-25 00:01 — 58 videos
+
+* **Prioritize Streamer Conflict & Toxicity:** Choose clips featuring **Dendi** experiencing intense team rage or severe teammate voice-chat drama. (Strong evidence: The top 2 videos with 40.2k and 35.5k views were centered around teammate rage, while routine gameplay averaged <1k views).
+* **Secondary Priority — Exploits & Game-Breaking Bugs:** Select clips highlighting gold abuses, exploits, or severe bugs (e.g., Ghostik explaining 5300g at 1 min). (Moderate evidence: Ghostik's bug clip hit 3.1k views, outperforming 90% of regular gameplay clips).
+* **Avoid Demo Mode, Ability Draft & Standard Kills:** Do NOT post demo hero testing, Ability Draft memes, or routine line solo-kills. (Strong evidence: ~15 clips of Topson/Dendi testing heroes or getting standard First Bloods stalled at 500–1.1k views).
+* **Optimal Video Length (18–23s):** Select clips strictly between **18 and 23 seconds**. Avoid clips shorter than 12 seconds or longer than 25 seconds. (Strong evidence: Top 2 videos were 19.5s and 23.0s, achieving 37.7% and 46.5% TikTok completion rates).
+* **Hook Formula (Emotional Conflict):** Write hooks focused on extreme emotional reactions and player conflict rather than hero mechanics. (Do: *"Тіммейт жорстко згорів на Денді"*, *"Денді не витримав гри союзників"*).
+* **Avoid Passive Descriptive Hooks:** Never use plain, generic statements that lack drama. (Avoid: *"Перша кров від Topson на лінії"*, *"Топсон тестує нового героя"*, *"Денді забирає First Blood"*).
+* **Hook Length (4–7 Words):** Keep on-screen text hooks punchy and between **4 to 7 words** so viewers can process them within the first 1.5 seconds.
+* **Caption Question (Pub Life Relatability):** End every caption with a direct question asking viewers about their own pub match experiences to drive comments. (Do: *"А як ви реагуєте на подібних тіммейтів у пабліку?"*).
+* **Standardized Hashtag Stack (3–5 Tags):** Consistently use `#dota2 #дота2 #дота2українською` + Streamer Tag (e.g., `#dendi`). Do not overload with redundant hero tags.
+* **Optimize Exclusively for TikTok Algorithm:** Treat TikTok as the primary viral driver (accounts for 95%+ of total channel reach). Instagram Reels are currently capped at ~110–140 reach per post regardless of clip quality, so evaluate success using TikTok watch metrics.
+* **Target TikTok Completion Rate >35%:** Filter and trim videos to ensure TikTok `completionRate` stays above 35%. Drop clips if the average time watched drops below 10 seconds.
+* **Optimal Posting Window (Kyiv Time):** Schedule posts between **17:00–22:00** or morning at **10:00**. (Moderate evidence: #1 clip posted Thu 17:02; #2 clip posted Fri 10:02).
+* **Differentiate Guide Content:** Keep patch guides under 60s and explicitly prompt for saves and shares (*"Збережи щоб не загубити"*), as they drive steady engagements (saves/shares) rather than algorithmic view spikes.
+* **Prioritize Voice Audio Over Gameplay Sounds:** Ensure stream clips have high-volume, clear streamer/teammate voice chat. Game sound alone without emotional voice commentary consistently leads to low retention.
+* **Raise Automation Quality Threshold:** Set the bot selection filter to only auto-approve clips with a score of **>= 8** if the clip tag contains *rage, flame, bug, or exploit*. Tentatively hold generic clips (score <=7) unless content queue is empty.

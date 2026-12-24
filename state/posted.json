@@ -4387,5 +4387,52 @@
         "metrics_src_at": "2026-12-24T20:31:22.742417+00:00"
       }
     }
+  },
+  "BloodyBlightedDragonDBstyle-fYAQ0D_CAZl6O1-U": {
+    "meta": {
+      "clip_id": "BloodyBlightedDragonDBstyle-fYAQ0D_CAZl6O1-U",
+      "clip_url": "https://www.twitch.tv/ghostik/clip/BloodyBlightedDragonDBstyle-fYAQ0D_CAZl6O1-U",
+      "streamer": "Ghostik",
+      "twitch": "https://twitch.tv/ghostik",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/BloodyBlightedDragonDBstyle-fYAQ0D_CAZl6O1-U.mp4",
+      "hook": "Ghostik згорів з про гравця",
+      "caption": "Смерть від нейтралів — це рівень кіберспорту? Ghostik просто не зміг стримати іронію від такої гри. А у вас бувають такі фейли у пабліку?",
+      "seo_line": "Ghostik реагує на смерть від нейтралів у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#ghostik",
+        "#дота2українською"
+      ],
+      "hero": "unknown",
+      "hero_source": "unknown",
+      "score": 8,
+      "what_happens": "Гравець про-команди ганебно помирає від нейтральних кріпів, викликаючи сміх у Ghostik.",
+      "reason": "Епічний фейл із загибеллю від нейтралів та чудовою іронічною реакцією Гостіка, що ідеально підходить для короткого ролику.",
+      "window": [
+        8.0,
+        22.3
+      ],
+      "length_s": 16.8,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-24T22:10:58.343105+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2d98756b9c23c340258bb5",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-25T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2d98773964f74ac2814aa2",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-25T08:00:00.000Z"
+      }
+    }
   }
 }
