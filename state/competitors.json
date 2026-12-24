@@ -15054,7 +15054,8 @@
      1227
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.2,
+   "fails": 1
   },
   "3ubpzuShDzg": {
    "channel": "Dota Labyrinth",
@@ -19213,7 +19214,8 @@
      30651
     ]
    ],
-   "ratio": 4.84
+   "ratio": 4.84,
+   "fails": 1
   },
   "kPEQjVCLd3U": {
    "channel": "Pirate (dota shorts)",
@@ -23798,8 +23800,90 @@
    ],
    "language": "English",
    "who": "Bex & Bogg"
+  },
+  "STBjpAgFZBA": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=STBjpAgFZBA",
+   "channel": "Dota ClipStorm",
+   "title": "Topson still can't stop with Bex & Bogg 😳",
+   "published": "2026-12-13T09:18:02+00:00",
+   "views": 64727,
+   "ratio": 4.34,
+   "analysed_at": "2026-12-24T00:39:21+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 59.9,
+   "content_type": "pro fail",
+   "first_2s_visual": "Topson webcam at the top; Dota 2 gameplay below showing Bex & Bogg attacking in mid lane; big bold hook text reading 'BEX & BOGG STILL BROKEN?' centered.",
+   "first_2s_audio": "In-game combat sound effects and Topson clicking.",
+   "hook_text": "BEX & BOGG STILL BROKEN?",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Webcam and gameplay show Topson playing custom hero Bex & Bogg with hook text 'BEX & BOGG STILL BROKEN?'"
+    },
+    {
+     "t": 3,
+     "what": "Topson says 'One more hit and he's dead' as he attacks under creep wave"
+    },
+    {
+     "t": 7,
+     "what": "Topson secures First Blood; announcer and hero voiceline trigger"
+    },
+    {
+     "t": 11,
+     "what": "Cut to radiant river encounter; Topson targets Hoodwink saying 'Or we just kill this guy'"
+    },
+    {
+     "t": 15,
+     "what": "Topson says 'Let's test it out guys, let's see what happens' and casts his monster ability onto Hoodwink"
+    },
+    {
+     "t": 20,
+     "what": "Spirit Breaker counter-initiates and stuns Topson while channeling"
+    },
+    {
+     "t": 26,
+     "what": "Skirmish continues; Topson comments 'I wonder if it works if I'm missing this... probably not'"
+    },
+    {
+     "t": 38,
+     "what": "Cut to another fight near lane tower against Void Spirit"
+    },
+    {
+     "t": 43,
+     "what": "Topson whiffs skillshot and complains: 'No, I missed... No, I missed my first spell'"
+    },
+    {
+     "t": 51,
+     "what": "Allied and enemy abilities erupt; Topson gets cornered near the river at low HP"
+    },
+    {
+     "t": 56,
+     "what": "Topson dies to enemy team; sighs 'No, I fucked up this... that was a free kill' and drops his head"
+    }
+   ],
+   "payoff_at_s": 56,
+   "ending": "Cut right after Topson laments 'That was a free kill' and facepalms in disappointment.",
+   "loops": false,
+   "layout": "Vertical 9:16 layout split in two: top ~35% contains Topson's facecam with Twitch handle watermark, bottom ~65% shows cropped gameplay with hero HUD visible.",
+   "editing": "Several rapid jump cuts linking different test moments and skirmishes together; fast-paced compilation structure.",
+   "subtitles": "Dynamic bottom-centered captions with black outline and yellow highlighting on key spoken words.",
+   "sound": "Streamer voice commentary clearly audible over standard Dota 2 combat audio, hero responses, and announcer voicelines; no external music.",
+   "emotion": "Curiosity turning into amusement and relatable schadenfreude as a pro player messes up an easy play.",
+   "context_needed": true,
+   "title_analysis": "Combines curiosity and pro name recognition ('Topson') with an unusual/custom hero ('Bex & Bogg') to trigger intrigue about a hidden or broken meta pick.",
+   "why": "The video succeeded because it taps into curiosity around an unfamiliar hero/mod ('Bex & Bogg') right from the 0:01 hook text, paired with Topson's methodical experimentation commentary. The multiple jump cuts maintain momentum, delivering a satisfying comedic resolution at 56s where the pro streamer makes a blatant mechanical misplay and admits it.",
+   "copy_for_us": "Clip sequences where a popular streamer tests a meme or niche mechanic and ends up fumbling an obvious kill—the shift from confident theorycrafting to sudden blunder creates the strongest engagement.",
+   "replicable": 4,
+   "heroes": [
+    "Hoodwink",
+    "Void Spirit",
+    "Spirit Breaker"
+   ],
+   "language": "en",
+   "who": "Topson"
   }
  },
- "synth_at": "2026-12-23T02:31:52+00:00",
- "synth_count": 60
+ "synth_at": "2026-12-24T00:31:40+00:00",
+ "synth_count": 63
 }
