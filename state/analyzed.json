@@ -77954,5 +77954,1292 @@
       "score": 28.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-8134.mp4"
     }
+  },
+  "vod2967601813-10667": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді сидить у меню лобі та висловлює свою думку щодо бану токсичних гравців.",
+    "reason": "У кліпі відсутній геймплей Dota 2, стрімер лише спілкується з чатом у меню лобі.",
+    "best_start": 33.5,
+    "best_end": 47.0,
+    "peak_time": 37.0,
+    "hook": "Денді про бан токсичних гравців",
+    "seo_line": "Dendi про токсичних гравців та бани | Dota 2",
+    "caption": "Денді переконаний, що токсичних гравців потрібно жорстко банити з гри. Згодні з його позицією?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "І коли вони побачать, що їхня поведінка веде до бану, вони перестануть це робити."
+      },
+      {
+        "i": 1,
+        "text": "Це просто собака, чуваче, не виходь на лід."
+      },
+      {
+        "i": 2,
+        "text": "Добре, добре, це просто собака. Мені байдуже до цього хлопця."
+      },
+      {
+        "i": 3,
+        "text": "Мені байдуже. Добре, ви готові, хлопці?"
+      },
+      {
+        "i": 4,
+        "text": "Поїхали, починаємо матч."
+      },
+      {
+        "i": 5,
+        "text": "До нас приєдналася 21 людина. Добре, урок з минулого разу."
+      },
+      {
+        "i": 6,
+        "text": "Не плачте, що не хотіли грати."
+      },
+      {
+        "i": 7,
+        "text": "Забанені гравці можуть не повернутися?"
+      },
+      {
+        "i": 8,
+        "text": "Байдуже, викидайте їх під три чорти з гри, якщо вони токсичні покидьки чи гріфери."
+      },
+      {
+        "i": 9,
+        "text": "Мені байдуже. Навіть якщо це зашкодить бізнесу, начхати."
+      },
+      {
+        "i": 10,
+        "text": "Краще мати супер приємну..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.66,
+        "end": 5.48,
+        "text": "And when they see that their behavior leads to banning, they're gonna stop doing that.",
+        "words": [
+          {
+            "start": 0.66,
+            "end": 1.16,
+            "word": "And"
+          },
+          {
+            "start": 1.16,
+            "end": 1.3,
+            "word": "when"
+          },
+          {
+            "start": 1.3,
+            "end": 1.48,
+            "word": "they"
+          },
+          {
+            "start": 1.48,
+            "end": 1.82,
+            "word": "see"
+          },
+          {
+            "start": 1.82,
+            "end": 2.18,
+            "word": "that"
+          },
+          {
+            "start": 2.18,
+            "end": 2.34,
+            "word": "their"
+          },
+          {
+            "start": 2.34,
+            "end": 2.78,
+            "word": "behavior"
+          },
+          {
+            "start": 2.78,
+            "end": 3.16,
+            "word": "leads"
+          },
+          {
+            "start": 3.16,
+            "end": 3.36,
+            "word": "to"
+          },
+          {
+            "start": 3.36,
+            "end": 3.96,
+            "word": "banning,"
+          },
+          {
+            "start": 4.12,
+            "end": 4.52,
+            "word": "they're"
+          },
+          {
+            "start": 4.52,
+            "end": 4.64,
+            "word": "gonna"
+          },
+          {
+            "start": 4.64,
+            "end": 4.9,
+            "word": "stop"
+          },
+          {
+            "start": 4.9,
+            "end": 5.16,
+            "word": "doing"
+          },
+          {
+            "start": 5.16,
+            "end": 5.48,
+            "word": "that."
+          }
+        ]
+      },
+      {
+        "start": 12.0,
+        "end": 13.7,
+        "text": "It's just a dog, man, don't come on ice.",
+        "words": [
+          {
+            "start": 12.0,
+            "end": 12.4,
+            "word": "It's"
+          },
+          {
+            "start": 12.4,
+            "end": 12.56,
+            "word": "just"
+          },
+          {
+            "start": 12.56,
+            "end": 12.72,
+            "word": "a"
+          },
+          {
+            "start": 12.72,
+            "end": 12.94,
+            "word": "dog,"
+          },
+          {
+            "start": 13.0,
+            "end": 13.1,
+            "word": "man,"
+          },
+          {
+            "start": 13.2,
+            "end": 13.36,
+            "word": "don't"
+          },
+          {
+            "start": 13.36,
+            "end": 13.48,
+            "word": "come"
+          },
+          {
+            "start": 13.48,
+            "end": 13.56,
+            "word": "on"
+          },
+          {
+            "start": 13.56,
+            "end": 13.7,
+            "word": "ice."
+          }
+        ]
+      },
+      {
+        "start": 13.76,
+        "end": 16.48,
+        "text": "Okay, okay, it's just a dog. I don't care about this, I have a guy.",
+        "words": [
+          {
+            "start": 13.76,
+            "end": 14.0,
+            "word": "Okay,"
+          },
+          {
+            "start": 14.04,
+            "end": 14.24,
+            "word": "okay,"
+          },
+          {
+            "start": 14.3,
+            "end": 14.42,
+            "word": "it's"
+          },
+          {
+            "start": 14.42,
+            "end": 14.58,
+            "word": "just"
+          },
+          {
+            "start": 14.58,
+            "end": 14.78,
+            "word": "a"
+          },
+          {
+            "start": 14.78,
+            "end": 14.96,
+            "word": "dog."
+          },
+          {
+            "start": 15.14,
+            "end": 15.24,
+            "word": "I"
+          },
+          {
+            "start": 15.24,
+            "end": 15.42,
+            "word": "don't"
+          },
+          {
+            "start": 15.42,
+            "end": 15.56,
+            "word": "care"
+          },
+          {
+            "start": 15.56,
+            "end": 15.8,
+            "word": "about"
+          },
+          {
+            "start": 15.8,
+            "end": 16.06,
+            "word": "this,"
+          },
+          {
+            "start": 16.2,
+            "end": 16.22,
+            "word": "I"
+          },
+          {
+            "start": 16.22,
+            "end": 16.32,
+            "word": "have"
+          },
+          {
+            "start": 16.32,
+            "end": 16.36,
+            "word": "a"
+          },
+          {
+            "start": 16.36,
+            "end": 16.48,
+            "word": "guy."
+          }
+        ]
+      },
+      {
+        "start": 18.04,
+        "end": 19.76,
+        "text": "I don't care. Okay, you ready, guys?",
+        "words": [
+          {
+            "start": 18.04,
+            "end": 18.4,
+            "word": "I"
+          },
+          {
+            "start": 18.4,
+            "end": 18.58,
+            "word": "don't"
+          },
+          {
+            "start": 18.58,
+            "end": 18.76,
+            "word": "care."
+          },
+          {
+            "start": 18.94,
+            "end": 19.12,
+            "word": "Okay,"
+          },
+          {
+            "start": 19.2,
+            "end": 19.32,
+            "word": "you"
+          },
+          {
+            "start": 19.32,
+            "end": 19.5,
+            "word": "ready,"
+          },
+          {
+            "start": 19.56,
+            "end": 19.76,
+            "word": "guys?"
+          }
+        ]
+      },
+      {
+        "start": 21.12,
+        "end": 22.46,
+        "text": "Let's go, starting the match.",
+        "words": [
+          {
+            "start": 21.12,
+            "end": 21.52,
+            "word": "Let's"
+          },
+          {
+            "start": 21.52,
+            "end": 21.66,
+            "word": "go,"
+          },
+          {
+            "start": 21.78,
+            "end": 22.06,
+            "word": "starting"
+          },
+          {
+            "start": 22.06,
+            "end": 22.26,
+            "word": "the"
+          },
+          {
+            "start": 22.26,
+            "end": 22.46,
+            "word": "match."
+          }
+        ]
+      },
+      {
+        "start": 22.68,
+        "end": 25.42,
+        "text": "We have 21 people joining. Okay, lesson last time.",
+        "words": [
+          {
+            "start": 22.68,
+            "end": 22.76,
+            "word": "We"
+          },
+          {
+            "start": 22.76,
+            "end": 22.88,
+            "word": "have"
+          },
+          {
+            "start": 22.88,
+            "end": 23.26,
+            "word": "21"
+          },
+          {
+            "start": 23.26,
+            "end": 23.58,
+            "word": "people"
+          },
+          {
+            "start": 23.58,
+            "end": 23.92,
+            "word": "joining."
+          },
+          {
+            "start": 24.08,
+            "end": 24.26,
+            "word": "Okay,"
+          },
+          {
+            "start": 24.5,
+            "end": 24.82,
+            "word": "lesson"
+          },
+          {
+            "start": 24.82,
+            "end": 25.08,
+            "word": "last"
+          },
+          {
+            "start": 25.08,
+            "end": 25.42,
+            "word": "time."
+          }
+        ]
+      },
+      {
+        "start": 25.64,
+        "end": 26.96,
+        "text": "Don't cry that you didn't wanna play.",
+        "words": [
+          {
+            "start": 25.64,
+            "end": 25.86,
+            "word": "Don't"
+          },
+          {
+            "start": 25.86,
+            "end": 26.06,
+            "word": "cry"
+          },
+          {
+            "start": 26.06,
+            "end": 26.24,
+            "word": "that"
+          },
+          {
+            "start": 26.24,
+            "end": 26.36,
+            "word": "you"
+          },
+          {
+            "start": 26.36,
+            "end": 26.52,
+            "word": "didn't"
+          },
+          {
+            "start": 26.52,
+            "end": 26.68,
+            "word": "wanna"
+          },
+          {
+            "start": 26.68,
+            "end": 26.96,
+            "word": "play."
+          }
+        ]
+      },
+      {
+        "start": 33.6,
+        "end": 35.06,
+        "text": "Band players might not return.",
+        "words": [
+          {
+            "start": 33.6,
+            "end": 34.0,
+            "word": "Band"
+          },
+          {
+            "start": 34.0,
+            "end": 34.24,
+            "word": "players"
+          },
+          {
+            "start": 34.24,
+            "end": 34.48,
+            "word": "might"
+          },
+          {
+            "start": 34.48,
+            "end": 34.66,
+            "word": "not"
+          },
+          {
+            "start": 34.66,
+            "end": 35.06,
+            "word": "return."
+          }
+        ]
+      },
+      {
+        "start": 35.48,
+        "end": 40.42,
+        "text": "Whatever, get them the fuck out of this game if they are toxic assholes or griefers.",
+        "words": [
+          {
+            "start": 35.48,
+            "end": 35.86,
+            "word": "Whatever,"
+          },
+          {
+            "start": 36.32,
+            "end": 36.5,
+            "word": "get"
+          },
+          {
+            "start": 36.5,
+            "end": 36.74,
+            "word": "them"
+          },
+          {
+            "start": 36.74,
+            "end": 36.98,
+            "word": "the"
+          },
+          {
+            "start": 36.98,
+            "end": 37.22,
+            "word": "fuck"
+          },
+          {
+            "start": 37.22,
+            "end": 37.6,
+            "word": "out"
+          },
+          {
+            "start": 37.6,
+            "end": 37.78,
+            "word": "of"
+          },
+          {
+            "start": 37.78,
+            "end": 37.98,
+            "word": "this"
+          },
+          {
+            "start": 37.98,
+            "end": 38.18,
+            "word": "game"
+          },
+          {
+            "start": 38.18,
+            "end": 38.38,
+            "word": "if"
+          },
+          {
+            "start": 38.38,
+            "end": 38.48,
+            "word": "they"
+          },
+          {
+            "start": 38.48,
+            "end": 38.58,
+            "word": "are"
+          },
+          {
+            "start": 38.58,
+            "end": 38.88,
+            "word": "toxic"
+          },
+          {
+            "start": 38.88,
+            "end": 39.48,
+            "word": "assholes"
+          },
+          {
+            "start": 39.48,
+            "end": 39.96,
+            "word": "or"
+          },
+          {
+            "start": 39.96,
+            "end": 40.42,
+            "word": "griefers."
+          }
+        ]
+      },
+      {
+        "start": 40.42,
+        "end": 45.44,
+        "text": "I don't care. Even if it's gonna hurt business, whatever.",
+        "words": [
+          {
+            "start": 40.42,
+            "end": 41.3,
+            "word": "I"
+          },
+          {
+            "start": 41.3,
+            "end": 41.5,
+            "word": "don't"
+          },
+          {
+            "start": 41.5,
+            "end": 41.72,
+            "word": "care."
+          },
+          {
+            "start": 42.28,
+            "end": 42.64,
+            "word": "Even"
+          },
+          {
+            "start": 42.64,
+            "end": 42.88,
+            "word": "if"
+          },
+          {
+            "start": 42.88,
+            "end": 44.32,
+            "word": "it's"
+          },
+          {
+            "start": 44.32,
+            "end": 44.48,
+            "word": "gonna"
+          },
+          {
+            "start": 44.48,
+            "end": 44.72,
+            "word": "hurt"
+          },
+          {
+            "start": 44.72,
+            "end": 45.02,
+            "word": "business,"
+          },
+          {
+            "start": 45.2,
+            "end": 45.44,
+            "word": "whatever."
+          }
+        ]
+      },
+      {
+        "start": 46.28,
+        "end": 49.9,
+        "text": "It's better to have super enjoy...",
+        "words": [
+          {
+            "start": 46.28,
+            "end": 46.88,
+            "word": "It's"
+          },
+          {
+            "start": 46.88,
+            "end": 47.1,
+            "word": "better"
+          },
+          {
+            "start": 47.1,
+            "end": 47.42,
+            "word": "to"
+          },
+          {
+            "start": 47.42,
+            "end": 47.76,
+            "word": "have"
+          },
+          {
+            "start": 47.76,
+            "end": 49.66,
+            "word": "super"
+          },
+          {
+            "start": 49.66,
+            "end": 49.9,
+            "word": "enjoy..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-10667",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=2h57m47s",
+      "login": "dendi",
+      "language": "en",
+      "score": 34.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-10667.mp4"
+    }
+  },
+  "vod2967601813-10444": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Денді закінчує матч у Dota 2 та запрошує глядачів приєднатися до лобі Pudge Wars.",
+    "reason": "У кліпі відсутній геймплейний екшен: показано лише фінальний екран гри та перехід до меню створення лобі.",
+    "best_start": 31.0,
+    "best_end": 49.0,
+    "peak_time": 33.0,
+    "hook": "Денді збирає лобі для глядачів",
+    "seo_line": "Dendi Kunkka запрошує фанатів зіграти Pudge Wars | Dota 2",
+    "caption": "Денді створює лобі Pudge Wars і чекає на глядачів стриму. Хотіли б зіграти кастомку разом із легендою?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Окей, зіграємо ще в Pudge Wars, хлопці. Поїхали!"
+      },
+      {
+        "i": 1,
+        "text": "Поїхали, заходьте, лобі створено! Чекаю на вас."
+      },
+      {
+        "i": 2,
+        "text": "Усі, хто хоче зіграти, можна навіть із телефону."
+      },
+      {
+        "i": 3,
+        "text": "Як приєднатися? Просто заходьте на сайт і тисніть «Join»."
+      },
+      {
+        "i": 4,
+        "text": "Чекаю на вас, хлопці, поїхали!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.59,
+        "end": 20.5,
+        "text": "Okay, you're gonna play another patch worse and now a patch worse guys. Let's go",
+        "words": [
+          {
+            "start": 4.59,
+            "end": 5.25,
+            "word": "Okay,"
+          },
+          {
+            "start": 5.35,
+            "end": 5.87,
+            "word": "you're"
+          },
+          {
+            "start": 5.87,
+            "end": 5.97,
+            "word": "gonna"
+          },
+          {
+            "start": 5.97,
+            "end": 6.19,
+            "word": "play"
+          },
+          {
+            "start": 6.19,
+            "end": 6.37,
+            "word": "another"
+          },
+          {
+            "start": 6.37,
+            "end": 6.65,
+            "word": "patch"
+          },
+          {
+            "start": 6.65,
+            "end": 6.93,
+            "word": "worse"
+          },
+          {
+            "start": 6.93,
+            "end": 8.07,
+            "word": "and"
+          },
+          {
+            "start": 19.08,
+            "end": 19.2,
+            "word": "now"
+          },
+          {
+            "start": 19.2,
+            "end": 19.3,
+            "word": "a"
+          },
+          {
+            "start": 19.3,
+            "end": 19.48,
+            "word": "patch"
+          },
+          {
+            "start": 19.48,
+            "end": 19.72,
+            "word": "worse"
+          },
+          {
+            "start": 19.72,
+            "end": 19.96,
+            "word": "guys."
+          },
+          {
+            "start": 20.08,
+            "end": 20.3,
+            "word": "Let's"
+          },
+          {
+            "start": 20.3,
+            "end": 20.5,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 32.03,
+        "end": 35.15,
+        "text": "Let's go join lobby is up. I'm waiting for you",
+        "words": [
+          {
+            "start": 32.03,
+            "end": 32.49,
+            "word": "Let's"
+          },
+          {
+            "start": 32.49,
+            "end": 32.65,
+            "word": "go"
+          },
+          {
+            "start": 32.65,
+            "end": 33.03,
+            "word": "join"
+          },
+          {
+            "start": 33.03,
+            "end": 33.61,
+            "word": "lobby"
+          },
+          {
+            "start": 33.61,
+            "end": 33.77,
+            "word": "is"
+          },
+          {
+            "start": 33.77,
+            "end": 33.97,
+            "word": "up."
+          },
+          {
+            "start": 34.05,
+            "end": 34.51,
+            "word": "I'm"
+          },
+          {
+            "start": 34.51,
+            "end": 34.67,
+            "word": "waiting"
+          },
+          {
+            "start": 34.67,
+            "end": 34.91,
+            "word": "for"
+          },
+          {
+            "start": 34.91,
+            "end": 35.15,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 35.65,
+        "end": 37.99,
+        "text": "Everybody who wanna play you can play it from phone to",
+        "words": [
+          {
+            "start": 35.65,
+            "end": 36.11,
+            "word": "Everybody"
+          },
+          {
+            "start": 36.11,
+            "end": 36.37,
+            "word": "who"
+          },
+          {
+            "start": 36.37,
+            "end": 36.55,
+            "word": "wanna"
+          },
+          {
+            "start": 36.55,
+            "end": 36.79,
+            "word": "play"
+          },
+          {
+            "start": 36.79,
+            "end": 36.91,
+            "word": "you"
+          },
+          {
+            "start": 36.91,
+            "end": 37.05,
+            "word": "can"
+          },
+          {
+            "start": 37.05,
+            "end": 37.23,
+            "word": "play"
+          },
+          {
+            "start": 37.23,
+            "end": 37.31,
+            "word": "it"
+          },
+          {
+            "start": 37.31,
+            "end": 37.47,
+            "word": "from"
+          },
+          {
+            "start": 37.47,
+            "end": 37.75,
+            "word": "phone"
+          },
+          {
+            "start": 37.75,
+            "end": 37.99,
+            "word": "to"
+          }
+        ]
+      },
+      {
+        "start": 39.55,
+        "end": 45.85,
+        "text": "Let's go guys how to join just go website and click join it's gonna be here like join and",
+        "words": [
+          {
+            "start": 39.55,
+            "end": 40.01,
+            "word": "Let's"
+          },
+          {
+            "start": 40.01,
+            "end": 40.17,
+            "word": "go"
+          },
+          {
+            "start": 40.17,
+            "end": 40.53,
+            "word": "guys"
+          },
+          {
+            "start": 40.53,
+            "end": 41.31,
+            "word": "how"
+          },
+          {
+            "start": 41.31,
+            "end": 41.45,
+            "word": "to"
+          },
+          {
+            "start": 41.45,
+            "end": 41.67,
+            "word": "join"
+          },
+          {
+            "start": 41.67,
+            "end": 41.91,
+            "word": "just"
+          },
+          {
+            "start": 41.91,
+            "end": 42.09,
+            "word": "go"
+          },
+          {
+            "start": 42.09,
+            "end": 42.43,
+            "word": "website"
+          },
+          {
+            "start": 42.43,
+            "end": 42.69,
+            "word": "and"
+          },
+          {
+            "start": 42.69,
+            "end": 42.87,
+            "word": "click"
+          },
+          {
+            "start": 42.87,
+            "end": 43.47,
+            "word": "join"
+          },
+          {
+            "start": 43.47,
+            "end": 44.41,
+            "word": "it's"
+          },
+          {
+            "start": 44.41,
+            "end": 44.53,
+            "word": "gonna"
+          },
+          {
+            "start": 44.53,
+            "end": 44.67,
+            "word": "be"
+          },
+          {
+            "start": 44.67,
+            "end": 44.91,
+            "word": "here"
+          },
+          {
+            "start": 44.91,
+            "end": 45.11,
+            "word": "like"
+          },
+          {
+            "start": 45.11,
+            "end": 45.49,
+            "word": "join"
+          },
+          {
+            "start": 45.49,
+            "end": 45.85,
+            "word": "and"
+          }
+        ]
+      },
+      {
+        "start": 46.97,
+        "end": 49.37,
+        "text": "You got it waiting for you guys. Let's go",
+        "words": [
+          {
+            "start": 46.97,
+            "end": 47.09,
+            "word": "You"
+          },
+          {
+            "start": 47.09,
+            "end": 47.35,
+            "word": "got"
+          },
+          {
+            "start": 47.35,
+            "end": 47.59,
+            "word": "it"
+          },
+          {
+            "start": 47.59,
+            "end": 48.27,
+            "word": "waiting"
+          },
+          {
+            "start": 48.27,
+            "end": 48.49,
+            "word": "for"
+          },
+          {
+            "start": 48.49,
+            "end": 48.59,
+            "word": "you"
+          },
+          {
+            "start": 48.59,
+            "end": 48.85,
+            "word": "guys."
+          },
+          {
+            "start": 48.91,
+            "end": 49.19,
+            "word": "Let's"
+          },
+          {
+            "start": 49.19,
+            "end": 49.37,
+            "word": "go"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-10444",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=2h54m4s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-10444.mp4"
+    }
+  },
+  "CrowdedFaithfulLampBlargNaut-hHLwsUiNrdyET-He": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "appearance",
+    "what_happens": "Денді грає в браузерну міні-гру Hook Royale і намагається влучити хуками по суперниках.",
+    "reason": "Це браузерна міні-гра Hook Royale, а не повноцінний геймплей Dota 2, тому моменту бракує видовищності.",
+    "best_start": 3.5,
+    "best_end": 22.0,
+    "peak_time": 9.0,
+    "hook": "Денді тестує браузерний Hook Royale",
+    "seo_line": "Dendi грає в міні-гру Hook Royale | Dota 2",
+    "caption": "Денді випробовує свої навички хука у браузерній грі Hook Royale. А ви вже пробували грати в це?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Стріла для огляду, він ховається"
+      },
+      {
+        "i": 1,
+        "text": "Чувак, ці хлопці... о, він танкує! Ні! Ні-і!"
+      },
+      {
+        "i": 2,
+        "text": "Тікай... я можу полікуватися? Цей чувак такий величезний!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.88,
+        "text": "Arrow for vision he's hiding",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.54,
+            "word": "Arrow"
+          },
+          {
+            "start": 0.54,
+            "end": 1.76,
+            "word": "for"
+          },
+          {
+            "start": 1.76,
+            "end": 2.06,
+            "word": "vision"
+          },
+          {
+            "start": 2.06,
+            "end": 2.64,
+            "word": "he's"
+          },
+          {
+            "start": 2.64,
+            "end": 2.88,
+            "word": "hiding"
+          }
+        ]
+      },
+      {
+        "start": 4.62,
+        "end": 8.6,
+        "text": "Dude these guys, oh, this guy's tanking. No",
+        "words": [
+          {
+            "start": 4.62,
+            "end": 5.56,
+            "word": "Dude"
+          },
+          {
+            "start": 5.56,
+            "end": 5.92,
+            "word": "these"
+          },
+          {
+            "start": 5.92,
+            "end": 6.18,
+            "word": "guys,"
+          },
+          {
+            "start": 6.24,
+            "end": 6.66,
+            "word": "oh,"
+          },
+          {
+            "start": 6.7,
+            "end": 7.48,
+            "word": "this"
+          },
+          {
+            "start": 7.48,
+            "end": 7.76,
+            "word": "guy's"
+          },
+          {
+            "start": 7.76,
+            "end": 8.08,
+            "word": "tanking."
+          },
+          {
+            "start": 8.08,
+            "end": 8.6,
+            "word": "No"
+          }
+        ]
+      },
+      {
+        "start": 13.1,
+        "end": 20.14,
+        "text": "Get out can I heal this sinking dude is so huge",
+        "words": [
+          {
+            "start": 13.1,
+            "end": 14.04,
+            "word": "Get"
+          },
+          {
+            "start": 14.04,
+            "end": 14.98,
+            "word": "out"
+          },
+          {
+            "start": 14.98,
+            "end": 15.7,
+            "word": "can"
+          },
+          {
+            "start": 15.7,
+            "end": 15.82,
+            "word": "I"
+          },
+          {
+            "start": 15.82,
+            "end": 16.14,
+            "word": "heal"
+          },
+          {
+            "start": 16.14,
+            "end": 18.0,
+            "word": "this"
+          },
+          {
+            "start": 18.0,
+            "end": 18.52,
+            "word": "sinking"
+          },
+          {
+            "start": 18.52,
+            "end": 18.78,
+            "word": "dude"
+          },
+          {
+            "start": 18.78,
+            "end": 19.04,
+            "word": "is"
+          },
+          {
+            "start": 19.04,
+            "end": 19.6,
+            "word": "so"
+          },
+          {
+            "start": 19.6,
+            "end": 20.14,
+            "word": "huge"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CrowdedFaithfulLampBlargNaut-hHLwsUiNrdyET-He",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "nooouuu",
+      "views": 10,
+      "duration": 23.2,
+      "created_at": "2026-12-24T13:40:30Z",
+      "url": "https://www.twitch.tv/dendi/clip/CrowdedFaithfulLampBlargNaut-hHLwsUiNrdyET-He",
+      "language": "en",
+      "score": 6.55
+    }
   }
 }
