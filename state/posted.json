@@ -4045,17 +4045,21 @@
         "via": "zernio",
         "post_id": "6b2c4db16b0f4adbb1242d64",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-24T11:30:00.000Z",
-        "metrics_at": "2026-12-24T11:31:20.202925+00:00"
+        "metrics_at": "2026-12-24T13:01:36.978368+00:00",
+        "sent_at": "2026-12-24T11:32:39.488Z",
+        "link": "https://www.instagram.com/reel/DhVGeArI6W4/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2c4db311a61f10cd474575",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-24T11:30:00.000Z",
-        "metrics_at": "2026-12-24T11:31:20.202925+00:00"
+        "metrics_at": "2026-12-24T13:01:36.978368+00:00",
+        "sent_at": "2026-12-24T11:35:26.192Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7722831642791922964"
       }
     }
   },
@@ -4097,6 +4101,53 @@
         "sent_at": "2026-12-24T11:05:54.806Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7722825125011180808",
         "metrics_at": "2026-12-24T11:31:20.202925+00:00"
+      }
+    }
+  },
+  "vod2967601813-3342": {
+    "meta": {
+      "clip_id": "vod2967601813-3342",
+      "clip_url": "https://www.twitch.tv/videos/2967601813?t=0h55m42s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2967601813-3342.mp4",
+      "hook": "Денді нахабно втік прямо з-під носа",
+      "caption": "Денді показав майстер-клас із нахабного телепорту додому прямо під носом у ворогів. А ви ризикуєте так ТПшитися під час бійки?",
+      "seo_line": "Dendi Silencer нахабний телепорт під руною регенерації Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Silencer",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді підбирає руну регенерації прямо під час бою і нахабно тікає на ТП перед лицем ворога.",
+      "reason": "Чудовий кумедний момент із Денді: короткий хронометраж, нахабне ТП під руною регенерації та фірмова жартівлива реакція.",
+      "window": [
+        32.5,
+        47.5
+      ],
+      "length_s": 17.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-24T13:04:59.278945+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2d187dff63b09a929ba99f",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2d187f39f4cf6027047bdc",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T15:00:00.000Z"
       }
     }
   }
