@@ -4056,5 +4056,40 @@
         "due": "2026-12-24T11:30:00.000Z"
       }
     }
+  },
+  "fight-pa-meepo-20261224": {
+    "meta": {
+      "clip_id": "fight-pa-meepo-20261224",
+      "streamer": "Cinematic",
+      "kind": "manual",
+      "video": "out/pa_vs_meepo_v2.mp4",
+      "hook": "Phantom Assassin vs Meepo | Dota 2 Cinematic ⚔️",
+      "caption": "Один крит проти п'яти Міпо. Хто наступний? Пиши в коментарях 👇",
+      "seo_line": "Phantom Assassin vs Meepo | Dota 2 Cinematic ⚔️",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#phantomassassin",
+        "#meepo"
+      ],
+      "cover_ms": 1000,
+      "created": "2026-12-24T11:04:17.593705+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2cfc354de82cdcbad08616",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T11:04:21.308Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2cfc3804842305cd333c56",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T11:04:24.145Z"
+      }
+    }
   }
 }
