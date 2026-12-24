@@ -23611,6 +23611,193 @@
    ],
    "language": "English",
    "who": "Topson"
+  },
+  "3ubpzuShDzg": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=3ubpzuShDzg",
+   "channel": "Dota Labyrinth",
+   "title": "When Topson on Earth Spirit Outplays Everyone Mid in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-19T16:44:10+00:00",
+   "views": 104,
+   "ratio": 0.02,
+   "analysed_at": "2026-12-24T00:03:02+00:00",
+   "model": "gemini-3.6-flash",
+   "duration_s": 20,
+   "content_type": "pro play",
+   "first_2s_visual": "Split screen layout with Topson facecam at the top and Earth Spirit gameplay mid lane at the bottom.",
+   "first_2s_audio": "Dota 2 gameplay sounds and the announcer stating First Blood.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson plays Earth Spirit mid lane, First Blood announcement triggers."
+    },
+    {
+     "t": 4,
+     "what": "Topson maneuvers Earth Spirit near the river bank."
+    },
+    {
+     "t": 8,
+     "what": "A full-width sponsor ad banner for Tasty Drop pops up with Russian voiceover promo audio."
+    },
+    {
+     "t": 12,
+     "what": "Sponsor banner disappears as Topson engages enemy Lina mid."
+    },
+    {
+     "t": 16,
+     "what": "Topson uses Earth Spirit abilities to lock down and attack Lina."
+    },
+    {
+     "t": 19,
+     "what": "Topson secures the kill on Lina."
+    }
+   ],
+   "payoff_at_s": 19,
+   "ending": "Cuts abruptly immediately after the kill.",
+   "loops": false,
+   "layout": "9:16 vertical split frame with webcam top and 16:9 gameplay cropped bottom.",
+   "editing": "Minimal video edits, clean cut layout, with an intrusive 3-second sponsor banner pop-up overlay in the middle.",
+   "subtitles": "none",
+   "sound": "In-game audio combined with Earth Spirit voice lines and a sudden Russian promo voiceover ad overlay.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Descriptive title aiming for search visibility using hero name, streamer name, and relevant hashtags.",
+   "why": "The video flopped heavily because it lacks an engaging visual or text hook in the first 2 seconds, and includes a disruptive 3-second sponsor ad right in the middle (00:08-00:11) with loud Russian voiceover that kills viewer retention. Additionally, the payoff kill at second 19 is underwhelming for an outplay clip.",
+   "copy_for_us": "Avoid inserting intrusive mid-clip sponsor ads or promo pop-ups, as they instantly cause viewers to swipe away.",
+   "replicable": 5,
+   "heroes": [
+    "Earth Spirit",
+    "Lina"
+   ],
+   "language": "English, Russian",
+   "who": "Topson"
+  },
+  "_CWil8wHXzw": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=_CWil8wHXzw",
+   "channel": "Pirate (dota shorts)",
+   "title": "Lmao Hoodwink 😂 ft. @twitch_xakoh  #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-22T15:18:07+00:00",
+   "views": 47031,
+   "ratio": 7.43,
+   "analysed_at": "2026-12-24T00:03:49+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 32,
+   "content_type": "outplay",
+   "first_2s_visual": "Monkey King walking near tree line in lane, getting stunned by Hoodwink under tree cover with /DOTA_PIRATE logo at bottom",
+   "first_2s_audio": "In-game attack sounds and First Blood announcer voice",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Monkey King approaches lane near the trees."
+    },
+    {
+     "t": 2,
+     "what": "Hoodwink stuns Monkey King and First Blood announcer voice plays."
+    },
+    {
+     "t": 5,
+     "what": "Hoodwink voice line plays while trading attacks in lane."
+    },
+    {
+     "t": 11,
+     "what": "Monkey King and Hoodwink trade auto-attacks down the lane."
+    },
+    {
+     "t": 18,
+     "what": "Pudge arrives to assist and attack Hoodwink."
+    },
+    {
+     "t": 24,
+     "what": "Monkey King casts Boundless Strike stun onto Hoodwink."
+    },
+    {
+     "t": 28,
+     "what": "Monkey King jumps into tree top canopy at critically low health and channels Teleport Scroll."
+    },
+    {
+     "t": 31,
+     "what": "Teleport completes safely in fog of war before enemies can find him."
+    }
+   ],
+   "payoff_at_s": 28,
+   "ending": "Cuts right as the TP finishes and vision shifts to Pudge",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on action with hero hud visible",
+   "editing": "Vertical format crop, watermarked channel handle, clean clip without extra visual clutter",
+   "subtitles": "none",
+   "sound": "In-game Dota 2 sounds, hero voice lines, and announcer callouts",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Uses simple casual reaction text ('Lmao Hoodwink') combined with streamer tag (@twitch_xakoh) and high-volume Dota 2 hashtags.",
+   "why": "The clip hooks instantly with a First Blood action at 00:02. The core draw is a clever high-level Dota 2 mechanic (Monkey King jumping into tree fog right next to enemies to channel TP out), giving a satisfying payoff at 00:28 that prompts Dota players to rewatch and share.",
+   "copy_for_us": "Clip slick mechanical outplays and sneaky escapes (like tree-TPs or dodge plays) from pro streamers, keeping full gameplay audio and clean vertical focus on the play.",
+   "replicable": 4,
+   "heroes": [
+    "Monkey King",
+    "Hoodwink",
+    "Pudge"
+   ],
+   "language": "English",
+   "who": "Xakoh"
+  },
+  "bjF4krhHfYM": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=bjF4krhHfYM",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg INSANE Rampage #dota2 #дота2",
+   "published": "2026-12-22T16:00:29+00:00",
+   "views": 30498,
+   "ratio": 5.3,
+   "analysed_at": "2026-12-24T00:06:19+00:00",
+   "model": "gemini-3.6-flash",
+   "duration_s": 11,
+   "content_type": "outplay",
+   "first_2s_visual": "Snapfire swallows an allied hero with Gobble Up near the Dire mid tower region and prepares to spit them.",
+   "first_2s_audio": "In-game Dota 2 audio featuring Snapfire skill cast sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Snapfire casts Gobble Up on an allied hero."
+    },
+    {
+     "t": 2,
+     "what": "Snapfire launches the swallowed hero directly into five Radiant enemies clumped in the mid lane."
+    },
+    {
+     "t": 4,
+     "what": "Massive AoE damage and ultimate spells explode across the enemy team."
+    },
+    {
+     "t": 7,
+     "what": "Enemy health bars melt rapidly as kill notifications begin flashing."
+    },
+    {
+     "t": 10,
+     "what": "Red text banner RAMPAGE!! appears on screen as the last enemy dies."
+    }
+   ],
+   "payoff_at_s": 10,
+   "ending": "Cuts immediately after the final kill and Rampage text appear.",
+   "loops": false,
+   "layout": "9:16 vertical crop with game HUD element cropped to show top score bar and bottom Snapfire skill bar.",
+   "editing": "Continuous unedited gameplay footage with custom on-screen red text popup RAMPAGE!! added at the climax.",
+   "subtitles": "none",
+   "sound": "In-game abilities, combat sound effects, and default Dota 2 announcer kill callouts.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Uses channel brand names Bex & Bogg and sensational keyword INSANE Rampage alongside standard hashtags to attract Dota 2 search traffic.",
+   "why": "The clip performs well because it gets straight to the action within 2 seconds with Snapfire's gobble launch. The viewer stays tuned for the immediate outcome of the 5-man initiation, delivering a clean satisfying Rampage payoff at second 10 without filler.",
+   "copy_for_us": "Clip high-impact 5-man teamfight plays under 12 seconds that start directly at the initiation phase rather than showing long setups.",
+   "replicable": 4,
+   "heroes": [
+    "Snapfire"
+   ],
+   "language": "English",
+   "who": "Bex & Bogg"
   }
  },
  "synth_at": "2026-12-23T02:31:52+00:00",
