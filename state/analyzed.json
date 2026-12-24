@@ -76115,5 +76115,384 @@
       "score": 28.9,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-467.mp4"
     }
+  },
+  "vod2967601813-2111": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді захоплюється грою свого сокомандника Satanic, називаючи його справжньою машиною для вбивств.",
+    "reason": "Звичайний фрагмент із спокійними коментарями Денді про гру партнера по команді без видовищних моментів чи емоційного вибуху.",
+    "best_start": 24.0,
+    "best_end": 44.0,
+    "peak_time": 40.0,
+    "hook": "Денді у шоці від цього гравця",
+    "seo_line": "Dendi Pudge коментує гру Satanic | Dota 2",
+    "caption": "Денді оцінив гру свого сокомандника Satanic. А вам часто трапляються такі машини у пабліках?",
+    "hashtags": [
+      "#dota2 offer",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ще одна зупинка"
+      },
+      {
+        "i": 1,
+        "text": "Не фолловся, прилечу"
+      },
+      {
+        "i": 2,
+        "text": "Нікуди, блін... Ой, блін"
+      },
+      {
+        "i": 3,
+        "text": "Я не знаю цю машину, хлопці, ви знаєте його?"
+      },
+      {
+        "i": 4,
+        "text": "На Пуджі"
+      },
+      {
+        "i": 5,
+        "text": "Нестримний"
+      },
+      {
+        "i": 6,
+        "text": "Нестримна машина, вбивця"
+      },
+      {
+        "i": 7,
+        "text": "Фармить нубів"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 10.51,
+        "end": 11.45,
+        "text": "One more stop",
+        "words": [
+          {
+            "start": 10.51,
+            "end": 10.95,
+            "word": "One"
+          },
+          {
+            "start": 10.95,
+            "end": 11.09,
+            "word": "more"
+          },
+          {
+            "start": 11.09,
+            "end": 11.45,
+            "word": "stop"
+          }
+        ]
+      },
+      {
+        "start": 16.28,
+        "end": 17.24,
+        "text": "I'm going to fall over",
+        "words": [
+          {
+            "start": 16.28,
+            "end": 16.84,
+            "word": "I'm"
+          },
+          {
+            "start": 16.84,
+            "end": 16.98,
+            "word": "going"
+          },
+          {
+            "start": 16.98,
+            "end": 16.98,
+            "word": "to"
+          },
+          {
+            "start": 16.98,
+            "end": 17.06,
+            "word": "fall"
+          },
+          {
+            "start": 17.06,
+            "end": 17.24,
+            "word": "over"
+          }
+        ]
+      },
+      {
+        "start": 18.22,
+        "end": 21.86,
+        "text": "Where the fuck is he?",
+        "words": [
+          {
+            "start": 18.22,
+            "end": 18.78,
+            "word": "Where"
+          },
+          {
+            "start": 18.78,
+            "end": 19.34,
+            "word": "the"
+          },
+          {
+            "start": 19.34,
+            "end": 19.5,
+            "word": "fuck"
+          },
+          {
+            "start": 19.5,
+            "end": 21.86,
+            "word": "is"
+          },
+          {
+            "start": 21.86,
+            "end": 21.86,
+            "word": "he?"
+          }
+        ]
+      },
+      {
+        "start": 25.54,
+        "end": 36.17,
+        "text": "I don't know this whole machine guys, do you know this guy?",
+        "words": [
+          {
+            "start": 25.54,
+            "end": 26.1,
+            "word": "I"
+          },
+          {
+            "start": 26.1,
+            "end": 26.66,
+            "word": "don't"
+          },
+          {
+            "start": 33.67,
+            "end": 34.51,
+            "word": "know"
+          },
+          {
+            "start": 34.51,
+            "end": 34.71,
+            "word": "this"
+          },
+          {
+            "start": 34.71,
+            "end": 34.83,
+            "word": "whole"
+          },
+          {
+            "start": 34.83,
+            "end": 35.15,
+            "word": "machine"
+          },
+          {
+            "start": 35.15,
+            "end": 35.43,
+            "word": "guys,"
+          },
+          {
+            "start": 35.43,
+            "end": 35.55,
+            "word": "do"
+          },
+          {
+            "start": 35.55,
+            "end": 35.63,
+            "word": "you"
+          },
+          {
+            "start": 35.63,
+            "end": 35.69,
+            "word": "know"
+          },
+          {
+            "start": 35.69,
+            "end": 35.89,
+            "word": "this"
+          },
+          {
+            "start": 35.89,
+            "end": 36.17,
+            "word": "guy?"
+          }
+        ]
+      },
+      {
+        "start": 36.85,
+        "end": 37.35,
+        "text": "One patch",
+        "words": [
+          {
+            "start": 36.85,
+            "end": 37.01,
+            "word": "One"
+          },
+          {
+            "start": 37.01,
+            "end": 37.35,
+            "word": "patch"
+          }
+        ]
+      },
+      {
+        "start": 39.67,
+        "end": 40.23,
+        "text": "Unstopable",
+        "words": [
+          {
+            "start": 39.67,
+            "end": 40.23,
+            "word": "Unstopable"
+          }
+        ]
+      },
+      {
+        "start": 40.87,
+        "end": 42.41,
+        "text": "Unstopable machine, we killed",
+        "words": [
+          {
+            "start": 40.87,
+            "end": 41.43,
+            "word": "Unstopable"
+          },
+          {
+            "start": 41.43,
+            "end": 41.71,
+            "word": "machine,"
+          },
+          {
+            "start": 41.93,
+            "end": 42.17,
+            "word": "we"
+          },
+          {
+            "start": 42.17,
+            "end": 42.41,
+            "word": "killed"
+          }
+        ]
+      },
+      {
+        "start": 43.43,
+        "end": 44.27,
+        "text": "Farming noobs",
+        "words": [
+          {
+            "start": 43.43,
+            "end": 43.99,
+            "word": "Farming"
+          },
+          {
+            "start": 43.99,
+            "end": 44.27,
+            "word": "noobs"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-2111",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=0h35m11s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-2111.mp4"
+    }
+  },
+  "vod2967601813-2500": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Dendi приймає гру та чекає на завантаження всіх гравців у меню Dota 2.",
+    "reason": "У кліпі відсутній геймплей, показується лише пошук гри та екран підключення гравців.",
+    "best_start": 38.0,
+    "best_end": 50.0,
+    "peak_time": 44.0,
+    "hook": "Денді чекає на початок гри",
+    "seo_line": "Dendi шукає матч та чекає завантаження гравців | Dota 2",
+    "caption": "Dendi чекає на підключення всіх гравців у кастомці чи пабліку. Скільки часу у вас зазвичай займає пошук матчу?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Йо-хо-хо, і справді поетичні вайби."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 43.5,
+        "end": 46.44,
+        "text": "Yo ho ho, Poesy Vibes indeed.",
+        "words": [
+          {
+            "start": 43.5,
+            "end": 43.92,
+            "word": "Yo"
+          },
+          {
+            "start": 43.92,
+            "end": 44.16,
+            "word": "ho"
+          },
+          {
+            "start": 44.16,
+            "end": 44.44,
+            "word": "ho,"
+          },
+          {
+            "start": 45.02,
+            "end": 45.62,
+            "word": "Poesy"
+          },
+          {
+            "start": 45.62,
+            "end": 46.16,
+            "word": "Vibes"
+          },
+          {
+            "start": 46.16,
+            "end": 46.44,
+            "word": "indeed."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-2500",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=0h41m40s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-2500.mp4"
+    }
   }
 }
