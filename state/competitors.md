@@ -1,68 +1,35 @@
-<!-- competitor research 2026-12-24 00:31 UTC: 48 winners, 15 flops from 9 channels -->
+<!-- competitor research 2026-12-24 21:02 UTC: 50 winners, 16 flops from 9 channels -->
 ## Що повторювати
 
-* **Стартувати кліп за 0.5–1 секунду до ключової дії або ультимейту.** Перші 2 секунди мають показувати ініціацію (Блінк, Блекхол, Хроносфера, постріл), а не пересування чи фарм.  
-  *У 16 із 19 віннерів бій починається на 0–2 секунді, тоді як у флопах — довга підготовка (https://www.youtube.com/watch?v=4_cZ9VzSZ6g vs https://www.youtube.com/watch?v=t7S5aiuHw7o, https://www.youtube.com/watch?v=Ooa8Otfp5a4).*
-
-* **Тримати загальний хронометраж у межах 11–25 секунд.** Ролики довше 30 секунд без неперервного екшену різко просідають за утриманням, тоді як стислий таймінг дає високий відсоток доперегляду.  
-  *14 з 19 віннерів мають довжину ≤25 с (від 8 до 23 с); флопи часто затягнуті до 45–51 с (https://www.youtube.com/watch?v=npnHHPV9txs, https://www.youtube.com/watch?v=iILcS5zyYkM проти https://www.youtube.com/watch?v=BFQj1H57j2U, https://www.youtube.com/watch?v=bjF4krhHfYM).*
-
-* **Робити різкий обріз (hard cut) одразу після реакції або кульмінації.** Кліп має завершуватися в межах 1–2 секунд після Rampage, фрази диктора або вигуку стрімера — жодних післяігрових таблиць чи відходу героїв.  
-  *15 з 19 віннерів мають позначку "cut right after payoff/reaction", тоді як флопи продовжують показувати геймплей після кульмінації (https://www.youtube.com/watch?v=npnHHPV9txs vs https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=5Pi3fwOeg8s).*
-
-* **Зберігати оригінальний звук диктора мультікілів (Double Kill → Rampage) на повній гучності.** Природна ескалація голосу анонсера створює бездоганний ритм утримання уваги до останньої секунди.  
-  *Усі 9 Rampage-віннерів опираються на оригінальну доріжку диктора без перекриття музикою (https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=OteWCoUt-yg).*
-
-* **Вертикальний лейаут зі збереженням важливого UI або вебки.** Спліт-скрін: вебка стрімера зверху (35–45%), центрований геймплей знизу (55–65%); для чистого геймплею — закріплення панелі скілів/стаків унизу.  
-  *Усі стримерські віннери використовують чіткий vertical split, а геймплейні фіксують панель скілів/стаків унизу (https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=LXjhGQJKZec проти https://www.youtube.com/watch?v=fgXBcP3h6OM).*
-
-* **Фокусуватися на сюжетах «передчасне святкування / карма».** Пауза у грі, типси ворогу, символ «?» у чат, які миттєво обертаються поразкою кривдника. Динамічний зум у чат під час паузи посилює ефект.  
-  *3 віннери побудовані суто на кармі з високим ratio (https://www.youtube.com/watch?v=F5EHpz3vG_k, https://www.youtube.com/watch?v=VdHfEKA-4tA, https://www.youtube.com/watch?v=_YaqUfQ1JOg).*
-
-* **Використовувати візуальні аномалії або великі лічильники в перші 2 секунди.** Стрімке зростання золота, незвичні стаки чи абсурдні тултіпи миттєво викликають цікавість без потреби у словах.  
-  *3 віннери з високим співвідношенням переглядів (https://www.youtube.com/watch?v=oDbq0cB0cyE, https://www.youtube.com/watch?v=qc_M05xmR3k, https://www.youtube.com/watch?v=n0QRkcDjXaM).*
-
-* **Динамічні субтитри по центру з виділенням ключових слів кольором.** Якщо в кадрі є розмова стрімера, субтитри мають з'являтися по одному слову (біло-жовті).  
-  *Віннери зі спілкуванням завжди мають динамічний текст у центрі (https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=0FJQCJn4iWI).*
-
----
+1. **Ріж відео з першої ж секунди teamfight або ультимейту без довгого вступу.** *Показують усі 30/30 переможців і 0/8 флопів. Приклади: https://www.youtube.com/watch?v=_LkQgqsmyNw, https://www.youtube.com/watch?v=R0L5BWDxTog*
+2. **Додай обличчя стрімера (Topson, Gorgc, Travoman) у вертикальний спліт-сверху, якщо це реакція.** *Показують у 8/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=7pCxvUosbuw*
+3. **Використовуй ескалацію кілстріків від Анонсера (Double -> Triple -> Ultra -> Rampage) як невідворотний звуковий драйвер.** *Показують у 14/30 переможцях і 1/8 флопах. Приклади: https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=Ooa8Otfp5a4*
+4. **Виділяй інвентарні предмети або баги (наприклад, нереальне золото, зламаний предмет) на самому початку в перші 1–2 секунди.** *Показують у 5/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=lpNg0blvDhQ, https://www.youtube.com/watch?v=oDbq0cB0cyE*
+5. **Роби різкий стоп-кадр або зріз одразу після фінальної фрази або появи напису RAMPAGE / питання у чаті.** *Показують у 26/30 переможцях і 2/8 флопах. Приклади: https://www.youtube.com/watch?v=8b1Pq5gS4CI, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
+6. **Накладай великий, контрастний текст хука українською мовою на перші 1.5–2 секунди відео.** *Показують у 9/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=HMB8WO43b_E*
+7. **Збільшуй масштаб (zoom-in) на ультимативну здатність або напис "тупого" чату/паузи перед переворотом гри.** *Показують у 6/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=F5EHpz3vG_k, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
+8. **Використовуй трендову фонемо-музику або комічні звук-ефекти під час фатального місу чи факапу.** *Слабкий доказ: показують у 3/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=lpNg0blvDhQ, https://www.youtube.com/watch?v=Ooa8Otfp5a4*
 
 ## Чого уникати
 
-* **Жодних перебивок, банерів або рекламних плашок посеред екшену.** Інвазивні вставки розривають фокус глядача і знищують утримання в нуль.  
-  *3 флопи з мізерними переглядами постраждали саме через раптову плашку на 5–10 секунді (https://www.youtube.com/watch?v=G-R1liiycWg, https://www.youtube.com/watch?v=cpgaTdrSy3Q, https://www.youtube.com/watch?v=CnXCyyaVJf0).*
-
-* **Не публікувати сирий широкий спектаторський реплей без прив'язки до героя.** Кроп 5v5 без фокусу на конкретному персонажі розмиває картинку: глядач не розуміє, за ким стежити.  
-  *2 флопи демонструють хаотичну камеру без головного героя (https://www.youtube.com/watch?v=L3xRYyHMlCM, https://www.youtube.com/watch?v=QD2P2vXvsGo).*
-
-* **Уникати тривалого сетапу жарту (>10 с) до появи мем-елемента чи панчлайну.** Якщо жарт або звуковий ефект з'являється пізно, глядач свайпає задовго до розв'язки.  
-  *Флоп Gorgc Crazy Frog тримав сетап 19 секунд без дій (https://www.youtube.com/watch?v=4_cZ9VzSZ6g).*
-
-* **Не перекривати екран повноекранними стікерами, мемами чи SFM-анімаціями замість реальної гри.** Аудиторія шортсів очікує справжнього геймплею та емоцій стрімера, а не окремих рендерів чи тролфейсів поверх клатчу.  
-  *2 флопи втратили перегляди через заміну/перекриття геймплею графікою (https://www.youtube.com/watch?v=00oeTdtpCgc, https://www.youtube.com/watch?v=8Prn3gJ3yxU).*
-
-* **Не робити повчальних гайдів чи розборів помилок.** Формат сухого туторіалу на платформі розважального контенту показує найгірші цифри.  
-  *Слабкий доказ (1 відео): повноцінний гайд зазнав краху на тлі хайлайтів (https://www.youtube.com/watch?v=KuHvnNOdcRQ).*
-
----
+1. **Не вставляй інтегровані рекламні баннери казино/лотерей посеред кліпу (особливо на 7–10 секунді).** *Показують у 0/30 переможцях та 5/8 флопів. Приклади: https://www.youtube.com/watch?v=G-R1liiycWg, https://www.youtube.com/watch?v=ZC5E9Bg3MsM*
+2. **Не затягуй тривалість довше 30 секунд, якщо у відео немає стрімких щосекундних подій.** *Показують у 2/30 переможцях та 5/8 флопів. Приклади: https://www.youtube.com/watch?v=npnHHPV9txs, https://www.youtube.com/watch?v=KuHvnNOdcRQ*
+3. **Не публікуй нудні гайди або навчальні розбори на 40+ секунд без емоцій і нарізок.** *Слабкий доказ: показують у 0/30 переможцях та 2/8 флопів. Приклади: https://www.youtube.com/watch?v=KuHvnNOdcRQ*
+4. **Не роби сирої вертикальної нарізки повних командних бійок зі спостережної камери без фокусу на одному героєві.** *Показують у 0/30 переможцях та 3/8 флопів. Приклади: https://www.youtube.com/watch?v=L3xRYyHMlCM, https://www.youtube.com/watch?v=fgXBcP3h6OM*
+5. **Не використовуй складні сюжетні скетчі (SFM/3D моделі у стилі Spider-Man), які не пов'язані з реальним геймплеєм чи стрімерами.** *Слабкий доказ: показують у 0/30 переможцях та 2/8 флопів. Приклади: https://www.youtube.com/watch?v=8Prn3gJ3yxU*
 
 ## Що зараз в тренді
 
-* **Герой Kez:** Бурхливий сплеск інтересу до механік нового героя — розвороти у меншості, білди в керрі.  
-  *Джерела: https://www.youtube.com/watch?v=aVb3rxCWur4, https://www.youtube.com/watch?v=LB0Q_5PpLgA.*
-* **Баги патчу / золото з ілюзій:** Відео з кричущими багами нового оновлення (нескінченне золото, краші серверів).  
-  *Джерела: https://www.youtube.com/watch?v=oDbq0cB0cyE, https://www.youtube.com/watch?v=qc_M05xmR3k, https://www.youtube.com/watch?v=iGP3cDF8WAg.*
-* **Sven через Cleave та моментальні Rampage:** Швидкі кліпи (до 15 с), де Sven влітає з God's Strength і стирає пачку ворогів за секунди.  
-  *Джерела: https://www.youtube.com/watch?v=Ooa8Otfp5a4, https://www.youtube.com/watch?v=4OtoMMkCKeA.*
-* **Колаборації та взаємодії стрімерів (Topson, Gorgc, ATF):** Іронічні діалоги в пабліках та оцінки пулу героїв іншими про-гравцями.  
-  *Джерела: https://www.youtube.com/watch?v=6ls7AzfpugM, https://www.youtube.com/watch?v=EFtqKSdzjEo.*
-
----
+1. **Новий герой Bex та події навколо нього (імба-білди, баги з перетворенням у слиз/зелений блок).** *Приклади: https://www.youtube.com/watch?v=f24bpXZ2xMk, https://www.youtube.com/watch?v=bbkshL2FTgE, https://www.youtube.com/watch?v=HMB8WO43b_E*
+2. **Топові стрімери та їх взаємодія (Topson, Gorgc, Rostik, ATF).** *Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=6ls7AzfpugM, https://www.youtube.com/watch?v=EFtqKSdzjEo*
+3. **Епічні міси та карма-паузи з банером "?" у чаті.** *Приклади: https://www.youtube.com/watch?v=VdHfEKA-4tA, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
+4. **Зламанні баги патчу (продаж предметів через ілюзії, нескінчене золото).** *Приклади: https://www.youtube.com/watch?v=oDbq0cB0cyE, https://www.youtube.com/watch?v=qc_M05xmR3k*
+5. **Легендарні 1v5 камбеки на кері-героях (Windranger, Faceless Void, Sven, Rubick).** *Приклади: https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=_mtn6EOLDv0, https://www.youtube.com/watch?v=t7S5aiuHw7o*
 
 ## Формули хуків
 
-1. **[Герой] зламав цей патч!** *(адаптація з "TOPSON BROKE THE NEW HERO")*
-2. **Кожен [Герой] мріє про цей момент** *(адаптація з "Bro dreamed for this moment")*
-3. **Головне паузу вчасно натиснути...** *(адаптація з "Win first bro, then pause")*
-4. **Він вижив на 1 HP?!** *(адаптація з "1 HP UNSTOPPABLE / WTF Moment")*
-5. **Мій керрі в кожній грі:** *(адаптація з "My carry Void every game")*
+1. **КОЖЕН [ГЕРОЙ] МРІЄ ПРО ЦЕЙ МОМЕНТ**
+2. **ТОПСОН ЛАМАЄ НОВОГО ГЕРОЯ?!**
+3. **ВІН ПОСТАВИВ ПАУЗУ ДО ТОГО, ЯК ВИГРАВ**
+4. **ЯК СКОНТРИТИ ЦЕЙ ІМБОВИЙ БІЛД?**
+5. **ЦЕЙ КЕРИ КОШТУВАВ МЕНІ ВСІХ НЕРВІВ**
