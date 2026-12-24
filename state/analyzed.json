@@ -80313,5 +80313,516 @@
       "score": 36.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-14597.mp4"
     }
+  },
+  "vod2967601813-16389": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді фармить ліс за Магнуса та кумедно реагує на раптове вбивство ворога на іншій частині карти.",
+    "reason": "Більшість часу в кліпі займає рутинний фарм нейтральних кріпів, а єдиний цікавий момент — коротка вигукова реакція стрімера.",
+    "best_start": 36.0,
+    "best_end": 44.0,
+    "peak_time": 40.0,
+    "hook": "Денді та його несподіваний сюрприз",
+    "seo_line": "Dendi Magnus помічає раптовий кіл | Dota 2",
+    "caption": "Коли на карті відбувається щось несподіване, Денді одразу в курсі справ. А ви часто стежите за сусідніми лініями?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Можу отримати досвід, хлопці, просто ухиляйтеся."
+      },
+      {
+        "i": 1,
+        "text": "Сюрприз! Вуп-уп-уп!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 22.2,
+        "end": 42.55,
+        "text": "I might become an xp guys just dodge surprise whoop oop oop",
+        "words": [
+          {
+            "start": 22.2,
+            "end": 22.9,
+            "word": "I"
+          },
+          {
+            "start": 26.36,
+            "end": 27.06,
+            "word": "might"
+          },
+          {
+            "start": 27.06,
+            "end": 27.38,
+            "word": "become"
+          },
+          {
+            "start": 27.38,
+            "end": 27.54,
+            "word": "an"
+          },
+          {
+            "start": 27.54,
+            "end": 27.88,
+            "word": "xp"
+          },
+          {
+            "start": 27.88,
+            "end": 28.24,
+            "word": "guys"
+          },
+          {
+            "start": 28.24,
+            "end": 28.54,
+            "word": "just"
+          },
+          {
+            "start": 28.54,
+            "end": 28.86,
+            "word": "dodge"
+          },
+          {
+            "start": 38.9,
+            "end": 40.26,
+            "word": "surprise"
+          },
+          {
+            "start": 40.26,
+            "end": 41.94,
+            "word": "whoop"
+          },
+          {
+            "start": 41.94,
+            "end": 42.2,
+            "word": "oop"
+          },
+          {
+            "start": 42.2,
+            "end": 42.55,
+            "word": "oop"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-16389",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=4h33m9s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-16389.mp4"
+    }
+  },
+  "vod2967601813-16597": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді скаржиться на стилі гри опонентів у пабліках та розсудливість ворогів.",
+    "reason": "Кліп містить роздуми та скарги стрімера, але немає яскравого хайлайту чи факапу, що знижує вірусний потенціал.",
+    "best_start": 0.0,
+    "best_end": 17.5,
+    "peak_time": 6.0,
+    "hook": "Денді не витримав геймплею ворогів",
+    "seo_line": "Денді Magnus скаржиться на суперників у Dota 2",
+    "caption": "А як ви ставитесь до таких суперників у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ти бачиш?"
+      },
+      {
+        "i": 1,
+        "text": "Він навіть не думає, куди кидати скіл."
+      },
+      {
+        "i": 2,
+        "text": "Миттєво."
+      },
+      {
+        "i": 3,
+        "text": "Це все, що його хвилює."
+      },
+      {
+        "i": 4,
+        "text": "Ненавиджу грати проти таких людей, клянусь."
+      },
+      {
+        "i": 5,
+        "text": "Мені це не весело, бо гра 5 на 5."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 4.54,
+        "end": 7.62,
+        "text": "You see? He's not thinking twice where to use spell.",
+        "words": [
+          {
+            "start": 4.54,
+            "end": 5.0,
+            "word": "You"
+          },
+          {
+            "start": 5.0,
+            "end": 5.24,
+            "word": "see?"
+          },
+          {
+            "start": 5.78,
+            "end": 5.96,
+            "word": "He's"
+          },
+          {
+            "start": 5.96,
+            "end": 6.1,
+            "word": "not"
+          },
+          {
+            "start": 6.1,
+            "end": 6.38,
+            "word": "thinking"
+          },
+          {
+            "start": 6.38,
+            "end": 6.72,
+            "word": "twice"
+          },
+          {
+            "start": 6.72,
+            "end": 6.98,
+            "word": "where"
+          },
+          {
+            "start": 6.98,
+            "end": 7.16,
+            "word": "to"
+          },
+          {
+            "start": 7.16,
+            "end": 7.34,
+            "word": "use"
+          },
+          {
+            "start": 7.34,
+            "end": 7.62,
+            "word": "spell."
+          }
+        ]
+      },
+      {
+        "start": 9.42,
+        "end": 14.32,
+        "text": "Insta. That's all he cares about. I hate to play against people, I swear.",
+        "words": [
+          {
+            "start": 9.42,
+            "end": 9.88,
+            "word": "Insta."
+          },
+          {
+            "start": 11.08,
+            "end": 11.48,
+            "word": "That's"
+          },
+          {
+            "start": 11.48,
+            "end": 11.74,
+            "word": "all"
+          },
+          {
+            "start": 11.74,
+            "end": 11.92,
+            "word": "he"
+          },
+          {
+            "start": 11.92,
+            "end": 12.16,
+            "word": "cares"
+          },
+          {
+            "start": 12.16,
+            "end": 12.44,
+            "word": "about."
+          },
+          {
+            "start": 12.64,
+            "end": 12.74,
+            "word": "I"
+          },
+          {
+            "start": 12.74,
+            "end": 12.92,
+            "word": "hate"
+          },
+          {
+            "start": 12.92,
+            "end": 13.1,
+            "word": "to"
+          },
+          {
+            "start": 13.1,
+            "end": 13.26,
+            "word": "play"
+          },
+          {
+            "start": 13.26,
+            "end": 13.48,
+            "word": "against"
+          },
+          {
+            "start": 13.48,
+            "end": 13.74,
+            "word": "people,"
+          },
+          {
+            "start": 13.86,
+            "end": 13.94,
+            "word": "I"
+          },
+          {
+            "start": 13.94,
+            "end": 14.32,
+            "word": "swear."
+          }
+        ]
+      },
+      {
+        "start": 15.02,
+        "end": 17.38,
+        "text": "For me, it's not fun, because the game is 5v5.",
+        "words": [
+          {
+            "start": 15.02,
+            "end": 15.32,
+            "word": "For"
+          },
+          {
+            "start": 15.32,
+            "end": 15.48,
+            "word": "me,"
+          },
+          {
+            "start": 15.58,
+            "end": 15.64,
+            "word": "it's"
+          },
+          {
+            "start": 15.64,
+            "end": 15.78,
+            "word": "not"
+          },
+          {
+            "start": 15.78,
+            "end": 16.04,
+            "word": "fun,"
+          },
+          {
+            "start": 16.16,
+            "end": 16.3,
+            "word": "because"
+          },
+          {
+            "start": 16.3,
+            "end": 16.5,
+            "word": "the"
+          },
+          {
+            "start": 16.5,
+            "end": 16.68,
+            "word": "game"
+          },
+          {
+            "start": 16.68,
+            "end": 16.82,
+            "word": "is"
+          },
+          {
+            "start": 16.82,
+            "end": 17.38,
+            "word": "5v5."
+          }
+        ]
+      },
+      {
+        "start": 41.14,
+        "end": 45.08,
+        "text": "In his wet dreams, he's dueling me, you know? For him, it's 1v1.",
+        "words": [
+          {
+            "start": 41.14,
+            "end": 41.6,
+            "word": "In"
+          },
+          {
+            "start": 41.6,
+            "end": 41.78,
+            "word": "his"
+          },
+          {
+            "start": 41.78,
+            "end": 42.1,
+            "word": "wet"
+          },
+          {
+            "start": 42.1,
+            "end": 42.4,
+            "word": "dreams,"
+          },
+          {
+            "start": 42.62,
+            "end": 42.84,
+            "word": "he's"
+          },
+          {
+            "start": 42.84,
+            "end": 43.16,
+            "word": "dueling"
+          },
+          {
+            "start": 43.16,
+            "end": 43.44,
+            "word": "me,"
+          },
+          {
+            "start": 43.52,
+            "end": 43.58,
+            "word": "you"
+          },
+          {
+            "start": 43.58,
+            "end": 43.72,
+            "word": "know?"
+          },
+          {
+            "start": 44.08,
+            "end": 44.18,
+            "word": "For"
+          },
+          {
+            "start": 44.18,
+            "end": 44.36,
+            "word": "him,"
+          },
+          {
+            "start": 44.44,
+            "end": 44.56,
+            "word": "it's"
+          },
+          {
+            "start": 44.56,
+            "end": 45.08,
+            "word": "1v1."
+          }
+        ]
+      },
+      {
+        "start": 45.68,
+        "end": 48.38,
+        "text": "But it's not. I'm surrounded by people who grieve.",
+        "words": [
+          {
+            "start": 45.68,
+            "end": 45.88,
+            "word": "But"
+          },
+          {
+            "start": 45.88,
+            "end": 46.08,
+            "word": "it's"
+          },
+          {
+            "start": 46.08,
+            "end": 46.24,
+            "word": "not."
+          },
+          {
+            "start": 46.66,
+            "end": 46.9,
+            "word": "I'm"
+          },
+          {
+            "start": 46.9,
+            "end": 47.22,
+            "word": "surrounded"
+          },
+          {
+            "start": 47.22,
+            "end": 47.54,
+            "word": "by"
+          },
+          {
+            "start": 47.54,
+            "end": 47.8,
+            "word": "people"
+          },
+          {
+            "start": 47.8,
+            "end": 48.02,
+            "word": "who"
+          },
+          {
+            "start": 48.02,
+            "end": 48.38,
+            "word": "grieve."
+          }
+        ]
+      },
+      {
+        "start": 48.96,
+        "end": 49.64,
+        "text": "I'm literally...",
+        "words": [
+          {
+            "start": 48.96,
+            "end": 49.1,
+            "word": "I'm"
+          },
+          {
+            "start": 49.1,
+            "end": 49.64,
+            "word": "literally..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-16597",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=4h36m37s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-16597.mp4"
+    }
   }
 }
