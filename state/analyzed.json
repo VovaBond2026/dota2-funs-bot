@@ -79241,5 +79241,439 @@
       "language": "en",
       "score": 6.55
     }
+  },
+  "vod2967601813-11096": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді виграє матч у Hook Royale та гучно флексить 85% точністю хуків і 30 кілами.",
+    "reason": "Емоційний вибух Денді після перемоги з вигуками та флексом чудово утримує увагу глядачів.",
+    "best_start": 22.5,
+    "best_end": 34.0,
+    "peak_time": 23.5,
+    "hook": "Денді знищує всіх на Пуджі",
+    "seo_line": "Dendi Pudge знищує всіх у Hook Royale | Dota 2",
+    "caption": "Легендарна точність хука від Денді! А який ваш рекорд точності на Pudge?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "ІЗІ-І-І!"
+      },
+      {
+        "i": 2,
+        "text": "85% точності!"
+      },
+      {
+        "i": 3,
+        "text": "30 кілів!"
+      },
+      {
+        "i": 4,
+        "text": "Бам-бам-бам-бам!"
+      },
+      {
+        "i": 5,
+        "text": "Знищені, малі!"
+      },
+      {
+        "i": 6,
+        "text": "Дві поспіль!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "vod2967601813-11096",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=3h4m56s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-11096.mp4"
+    }
+  },
+  "vod2967601813-11942": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Денді спокійно грає на Silencer, дякує глядачам за підписки та розмірковує про поразки.",
+    "reason": "У кліпі немає яскравих моментів, боїв чи яскравих емоцій — лише розмова стрімера з чатом.",
+    "best_start": 20.0,
+    "best_end": 36.0,
+    "peak_time": 32.0,
+    "hook": "Денді про поразки у Доті",
+    "seo_line": "Dendi Silencer розмірковує про поразки та перемоги в Dota 2",
+    "caption": "Денді нагадує, що поразки — це лише частина гри. А як ви реагуєте на лузстріки у Доті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Він такий: «о, вибачте, я не йду в ліс»."
+      },
+      {
+        "i": 1,
+        "text": "Перемога чи поразка, хлопці, це просто частина гри."
+      },
+      {
+        "i": 2,
+        "text": "Йо, MTSCZ, з поверненням!"
+      },
+      {
+        "i": 3,
+        "text": "Дякую за ще 5 подарованих підписок, дуже ціную!"
+      },
+      {
+        "i": 4,
+        "text": "Хлопці, перемога чи поразка — це просто частина гри,"
+      },
+      {
+        "i": 5,
+        "text": "але я жорстко знищив тебе в patch wars, чувак!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.74,
+        "text": "He's like, oh, so I'm sorry, I'm not going jungle.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.2,
+            "word": "He's"
+          },
+          {
+            "start": 0.2,
+            "end": 0.32,
+            "word": "like,"
+          },
+          {
+            "start": 0.38,
+            "end": 0.54,
+            "word": "oh,"
+          },
+          {
+            "start": 0.6,
+            "end": 0.68,
+            "word": "so"
+          },
+          {
+            "start": 0.68,
+            "end": 0.86,
+            "word": "I'm"
+          },
+          {
+            "start": 0.86,
+            "end": 0.98,
+            "word": "sorry,"
+          },
+          {
+            "start": 1.24,
+            "end": 1.36,
+            "word": "I'm"
+          },
+          {
+            "start": 1.36,
+            "end": 1.5,
+            "word": "not"
+          },
+          {
+            "start": 1.5,
+            "end": 1.76,
+            "word": "going"
+          },
+          {
+            "start": 1.76,
+            "end": 2.74,
+            "word": "jungle."
+          }
+        ]
+      },
+      {
+        "start": 11.08,
+        "end": 21.26,
+        "text": "Win or lose guys, it's just part of the game.",
+        "words": [
+          {
+            "start": 11.08,
+            "end": 11.56,
+            "word": "Win"
+          },
+          {
+            "start": 11.56,
+            "end": 11.56,
+            "word": "or"
+          },
+          {
+            "start": 15.47,
+            "end": 18.49,
+            "word": "lose"
+          },
+          {
+            "start": 19.96,
+            "end": 20.18,
+            "word": "guys,"
+          },
+          {
+            "start": 20.44,
+            "end": 20.48,
+            "word": "it's"
+          },
+          {
+            "start": 20.48,
+            "end": 20.6,
+            "word": "just"
+          },
+          {
+            "start": 20.6,
+            "end": 20.82,
+            "word": "part"
+          },
+          {
+            "start": 20.82,
+            "end": 20.98,
+            "word": "of"
+          },
+          {
+            "start": 20.98,
+            "end": 21.06,
+            "word": "the"
+          },
+          {
+            "start": 21.06,
+            "end": 21.26,
+            "word": "game."
+          }
+        ]
+      },
+      {
+        "start": 21.7,
+        "end": 24.16,
+        "text": "Yo, MTSCZ, welcome back.",
+        "words": [
+          {
+            "start": 21.7,
+            "end": 21.84,
+            "word": "Yo,"
+          },
+          {
+            "start": 22.1,
+            "end": 23.38,
+            "word": "MTSCZ,"
+          },
+          {
+            "start": 23.5,
+            "end": 23.74,
+            "word": "welcome"
+          },
+          {
+            "start": 23.74,
+            "end": 24.16,
+            "word": "back."
+          }
+        ]
+      },
+      {
+        "start": 24.34,
+        "end": 26.66,
+        "text": "Thank you for another 5 gifted, I appreciate it.",
+        "words": [
+          {
+            "start": 24.34,
+            "end": 24.44,
+            "word": "Thank"
+          },
+          {
+            "start": 24.44,
+            "end": 24.64,
+            "word": "you"
+          },
+          {
+            "start": 24.64,
+            "end": 24.86,
+            "word": "for"
+          },
+          {
+            "start": 24.86,
+            "end": 25.14,
+            "word": "another"
+          },
+          {
+            "start": 25.14,
+            "end": 25.52,
+            "word": "5"
+          },
+          {
+            "start": 25.52,
+            "end": 25.8,
+            "word": "gifted,"
+          },
+          {
+            "start": 25.94,
+            "end": 26.04,
+            "word": "I"
+          },
+          {
+            "start": 26.04,
+            "end": 26.28,
+            "word": "appreciate"
+          },
+          {
+            "start": 26.28,
+            "end": 26.66,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 28.0,
+        "end": 30.94,
+        "text": "Guys, win or lose, it's just part of the game,",
+        "words": [
+          {
+            "start": 28.0,
+            "end": 28.48,
+            "word": "Guys,"
+          },
+          {
+            "start": 28.8,
+            "end": 28.94,
+            "word": "win"
+          },
+          {
+            "start": 28.94,
+            "end": 29.1,
+            "word": "or"
+          },
+          {
+            "start": 29.1,
+            "end": 29.44,
+            "word": "lose,"
+          },
+          {
+            "start": 29.84,
+            "end": 30.2,
+            "word": "it's"
+          },
+          {
+            "start": 30.2,
+            "end": 30.26,
+            "word": "just"
+          },
+          {
+            "start": 30.26,
+            "end": 30.46,
+            "word": "part"
+          },
+          {
+            "start": 30.46,
+            "end": 30.62,
+            "word": "of"
+          },
+          {
+            "start": 30.62,
+            "end": 30.7,
+            "word": "the"
+          },
+          {
+            "start": 30.7,
+            "end": 30.94,
+            "word": "game,"
+          }
+        ]
+      },
+      {
+        "start": 31.02,
+        "end": 35.08,
+        "text": "but I destroyed you in patch wars, so badly, yo.",
+        "words": [
+          {
+            "start": 31.02,
+            "end": 31.18,
+            "word": "but"
+          },
+          {
+            "start": 31.18,
+            "end": 31.5,
+            "word": "I"
+          },
+          {
+            "start": 31.5,
+            "end": 32.06,
+            "word": "destroyed"
+          },
+          {
+            "start": 32.06,
+            "end": 32.42,
+            "word": "you"
+          },
+          {
+            "start": 32.42,
+            "end": 32.56,
+            "word": "in"
+          },
+          {
+            "start": 32.56,
+            "end": 32.86,
+            "word": "patch"
+          },
+          {
+            "start": 32.86,
+            "end": 33.2,
+            "word": "wars,"
+          },
+          {
+            "start": 33.46,
+            "end": 33.84,
+            "word": "so"
+          },
+          {
+            "start": 33.84,
+            "end": 34.32,
+            "word": "badly,"
+          },
+          {
+            "start": 34.72,
+            "end": 35.08,
+            "word": "yo."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-11942",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=3h19m2s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-11942.mp4"
+    }
   }
 }

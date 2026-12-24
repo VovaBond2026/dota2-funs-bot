@@ -4169,14 +4169,63 @@
         "post_id": "6b2d187dff63b09a929ba99f",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-24T15:00:00.000Z"
+        "due": "2026-12-24T15:00:00.000Z",
+        "metrics_at": "2026-12-24T15:01:32.742251+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2d187f39f4cf6027047bdc",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-24T15:00:00.000Z"
+        "due": "2026-12-24T15:00:00.000Z",
+        "metrics_at": "2026-12-24T15:01:32.742251+00:00"
+      }
+    }
+  },
+  "vod2967601813-11096": {
+    "meta": {
+      "clip_id": "vod2967601813-11096",
+      "clip_url": "https://www.twitch.tv/videos/2967601813?t=3h4m56s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2967601813-11096.mp4",
+      "hook": "Денді знищує всіх на Пуджі",
+      "caption": "Легендарна точність хука від Денді! А який ваш рекорд точності на Pudge?",
+      "seo_line": "Dendi Pudge знищує всіх у Hook Royale | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Pudge",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді виграє матч у Hook Royale та гучно флексить 85% точністю хуків і 30 кілами.",
+      "reason": "Емоційний вибух Денді після перемоги з вигуками та флексом чудово утримує увагу глядачів.",
+      "window": [
+        22.0,
+        34.5
+      ],
+      "length_s": 15.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-24T15:05:38.303840+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2d34c60fd5e38a7d046283",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-24T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2d34c80f5882d6cfb75f96",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-24T18:00:00.000Z"
       }
     }
   }
