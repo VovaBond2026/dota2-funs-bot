@@ -1416,7 +1416,7 @@
           "averageTimeWatched": 17871,
           "totalTimeWatched": 2019433
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1433,13 +1433,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 3,
-          "views": 519,
+          "views": 522,
           "engagementRate": 3.75,
-          "averageTimeWatched": 13440,
-          "totalTimeWatched": 8692000,
-          "completionRate": 0.017
+          "averageTimeWatched": 13380,
+          "totalTimeWatched": 8699000,
+          "completionRate": 0.0169
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1494,7 +1494,7 @@
           "averageTimeWatched": 14107,
           "totalTimeWatched": 1636481
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1507,17 +1507,17 @@
         "metrics_at": "2026-12-17T15:47:14.116429+00:00",
         "metrics": {
           "reach": 39524,
-          "reactions": 1266,
+          "reactions": 1267,
           "comments": 51,
-          "shares": 1130,
+          "shares": 1132,
           "saves": 126,
-          "views": 39889,
-          "engagementRate": 6.51,
+          "views": 39952,
+          "engagementRate": 6.52,
           "averageTimeWatched": 14610,
-          "totalTimeWatched": 711633000,
-          "completionRate": 0.377
+          "totalTimeWatched": 712728000,
+          "completionRate": 0.3769
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1572,7 +1572,7 @@
           "averageTimeWatched": 10497,
           "totalTimeWatched": 1406721
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1584,18 +1584,18 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7720335220146195732",
         "metrics_at": "2026-12-17T18:35:31.812717+00:00",
         "metrics": {
-          "reach": 762,
+          "reach": 767,
           "reactions": 10,
           "comments": 0,
           "shares": 3,
           "saves": 1,
-          "views": 777,
-          "engagementRate": 1.84,
-          "averageTimeWatched": 9860,
-          "totalTimeWatched": 8935000,
-          "completionRate": 0.3653
+          "views": 778,
+          "engagementRate": 1.83,
+          "averageTimeWatched": 9850,
+          "totalTimeWatched": 8937000,
+          "completionRate": 0.3649
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1650,7 +1650,7 @@
           "averageTimeWatched": 9366,
           "totalTimeWatched": 1133389
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1673,7 +1673,7 @@
           "totalTimeWatched": 9015000,
           "completionRate": 0.344
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1716,7 +1716,7 @@
           "averageTimeWatched": 10765,
           "totalTimeWatched": 1194980
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1733,13 +1733,13 @@
           "comments": 1,
           "shares": 0,
           "saves": 1,
-          "views": 434,
+          "views": 435,
           "engagementRate": 2.88,
-          "averageTimeWatched": 10510,
-          "totalTimeWatched": 5465000,
+          "averageTimeWatched": 10500,
+          "totalTimeWatched": 5468000,
           "completionRate": 0.0038
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1794,7 +1794,7 @@
           "averageTimeWatched": 17983,
           "totalTimeWatched": 2301911
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1807,17 +1807,17 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7720551397200039189",
         "metrics": {
           "reach": 34701,
-          "reactions": 849,
+          "reactions": 852,
           "comments": 56,
           "shares": 292,
           "saves": 60,
-          "views": 35099,
-          "engagementRate": 3.62,
+          "views": 35169,
+          "engagementRate": 3.63,
           "averageTimeWatched": 19380,
-          "totalTimeWatched": 830972000,
-          "completionRate": 0.4647
+          "totalTimeWatched": 832657000,
+          "completionRate": 0.4646
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1872,7 +1872,7 @@
           "averageTimeWatched": 8986,
           "totalTimeWatched": 1069405
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1895,7 +1895,7 @@
           "totalTimeWatched": 8700000,
           "completionRate": 0.2585
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -1950,7 +1950,7 @@
           "averageTimeWatched": 10487,
           "totalTimeWatched": 1195580
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -1962,7 +1962,7 @@
         "sent_at": "2026-12-18T11:31:25.111Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7720605165216222485",
         "metrics": {
-          "reach": 713,
+          "reach": 718,
           "reactions": 5,
           "comments": 0,
           "shares": 0,
@@ -1973,7 +1973,7 @@
           "totalTimeWatched": 9319000,
           "completionRate": 0.3085
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2016,7 +2016,7 @@
           "averageTimeWatched": 15618,
           "totalTimeWatched": 1780506
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2035,11 +2035,11 @@
           "saves": 1,
           "views": 429,
           "engagementRate": 2.21,
-          "averageTimeWatched": 8960,
-          "totalTimeWatched": 4428000,
+          "averageTimeWatched": 8950,
+          "totalTimeWatched": 4429000,
           "completionRate": 0.0162
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2082,7 +2082,7 @@
           "averageTimeWatched": 17425,
           "totalTimeWatched": 1916813
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2099,13 +2099,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 4,
-          "views": 490,
+          "views": 492,
           "engagementRate": 2.95,
-          "averageTimeWatched": 14400,
-          "totalTimeWatched": 8598000,
+          "averageTimeWatched": 14370,
+          "totalTimeWatched": 8604000,
           "completionRate": 0.0134
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2160,7 +2160,7 @@
           "averageTimeWatched": 12503,
           "totalTimeWatched": 1638012
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2182,7 +2182,7 @@
           "totalTimeWatched": 12285000,
           "completionRate": 0.3153
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2237,7 +2237,7 @@
           "averageTimeWatched": 6274,
           "totalTimeWatched": 727806
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2260,7 +2260,7 @@
           "totalTimeWatched": 1360000,
           "completionRate": 0.0482
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2315,7 +2315,7 @@
           "averageTimeWatched": 10519,
           "totalTimeWatched": 1472716
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2338,7 +2338,7 @@
           "totalTimeWatched": 12730000,
           "completionRate": 0.2546
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2393,7 +2393,7 @@
           "averageTimeWatched": 13419,
           "totalTimeWatched": 1583543
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2416,7 +2416,7 @@
           "totalTimeWatched": 13380000,
           "completionRate": 0.307
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2471,7 +2471,7 @@
           "averageTimeWatched": 7803,
           "totalTimeWatched": 959773
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2493,7 +2493,7 @@
           "totalTimeWatched": 2361000,
           "completionRate": 0.1538
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2548,7 +2548,7 @@
           "averageTimeWatched": 11635,
           "totalTimeWatched": 1489393
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2565,13 +2565,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 565,
+          "views": 566,
           "engagementRate": 0.53,
           "averageTimeWatched": 10550,
-          "totalTimeWatched": 7237000,
-          "completionRate": 0.2828
+          "totalTimeWatched": 7249000,
+          "completionRate": 0.2838
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2626,7 +2626,7 @@
           "averageTimeWatched": 7536,
           "totalTimeWatched": 881793
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2637,18 +2637,18 @@
         "sent_at": "2026-12-20T11:30:49.931Z",
         "metrics_at": "2026-12-20T11:31:15.461957+00:00",
         "metrics": {
-          "reach": 254,
+          "reach": 257,
           "reactions": 3,
           "comments": 0,
           "shares": 0,
           "saves": 0,
           "views": 258,
-          "engagementRate": 1.18,
+          "engagementRate": 1.17,
           "averageTimeWatched": 7300,
           "totalTimeWatched": 2314000,
           "completionRate": 0.1009
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2703,7 +2703,7 @@
           "averageTimeWatched": 10152,
           "totalTimeWatched": 1360372
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2726,7 +2726,7 @@
           "totalTimeWatched": 4523000,
           "completionRate": 0.3117
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2781,7 +2781,7 @@
           "averageTimeWatched": 9029,
           "totalTimeWatched": 1047424
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2798,13 +2798,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 1,
-          "views": 397,
+          "views": 398,
           "engagementRate": 1.26,
-          "averageTimeWatched": 9420,
-          "totalTimeWatched": 4530000,
-          "completionRate": 0.316
+          "averageTimeWatched": 9440,
+          "totalTimeWatched": 4548000,
+          "completionRate": 0.3174
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2847,7 +2847,7 @@
           "averageTimeWatched": 16783,
           "totalTimeWatched": 1930099
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2864,13 +2864,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 6,
-          "views": 539,
+          "views": 542,
           "engagementRate": 3.37,
-          "averageTimeWatched": 13770,
-          "totalTimeWatched": 9540000,
-          "completionRate": 0.0188
+          "averageTimeWatched": 13700,
+          "totalTimeWatched": 9563000,
+          "completionRate": 0.0186
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -2925,7 +2925,7 @@
           "averageTimeWatched": 13878,
           "totalTimeWatched": 1665438
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -2948,7 +2948,7 @@
           "totalTimeWatched": 3116000,
           "completionRate": 0.1346
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3003,7 +3003,7 @@
           "averageTimeWatched": 6644,
           "totalTimeWatched": 850542
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3026,7 +3026,7 @@
           "totalTimeWatched": 7857000,
           "completionRate": 0.3488
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3081,7 +3081,7 @@
           "averageTimeWatched": 7496,
           "totalTimeWatched": 869544
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3103,7 +3103,7 @@
           "totalTimeWatched": 2508000,
           "completionRate": 0.1525
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3158,7 +3158,7 @@
           "averageTimeWatched": 10382,
           "totalTimeWatched": 1339318
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3175,13 +3175,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 491,
+          "views": 492,
           "engagementRate": 1.03,
-          "averageTimeWatched": 11420,
-          "totalTimeWatched": 6427000,
-          "completionRate": 0.1616
+          "averageTimeWatched": 11400,
+          "totalTimeWatched": 6442000,
+          "completionRate": 0.1611
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3236,7 +3236,7 @@
           "averageTimeWatched": 12305,
           "totalTimeWatched": 1538232
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3253,13 +3253,13 @@
           "comments": 1,
           "shares": 2,
           "saves": 1,
-          "views": 1051,
+          "views": 1057,
           "engagementRate": 1.29,
-          "averageTimeWatched": 12090,
-          "totalTimeWatched": 15169000,
-          "completionRate": 0.2375
+          "averageTimeWatched": 12040,
+          "totalTimeWatched": 15195000,
+          "completionRate": 0.2361
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3314,7 +3314,7 @@
           "averageTimeWatched": 13489,
           "totalTimeWatched": 1578319
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3329,15 +3329,15 @@
           "reach": 524,
           "reactions": 15,
           "comments": 1,
-          "shares": 0,
+          "shares": 1,
           "saves": 1,
-          "views": 539,
-          "engagementRate": 3.24,
+          "views": 541,
+          "engagementRate": 3.44,
           "averageTimeWatched": 9090,
-          "totalTimeWatched": 6007000,
-          "completionRate": 0.1649
+          "totalTimeWatched": 6015000,
+          "completionRate": 0.1647
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3392,7 +3392,7 @@
           "averageTimeWatched": 12721,
           "totalTimeWatched": 1412031
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3409,13 +3409,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 1,
-          "views": 487,
+          "views": 497,
           "engagementRate": 1.45,
-          "averageTimeWatched": 12680,
-          "totalTimeWatched": 7368000,
-          "completionRate": 0.2616
+          "averageTimeWatched": 12620,
+          "totalTimeWatched": 7460000,
+          "completionRate": 0.2606
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3458,7 +3458,7 @@
           "averageTimeWatched": 14166,
           "totalTimeWatched": 1855787
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3475,13 +3475,13 @@
           "comments": 0,
           "shares": 1,
           "saves": 0,
-          "views": 141,
+          "views": 142,
           "engagementRate": 4.96,
-          "averageTimeWatched": 5070,
-          "totalTimeWatched": 974000,
-          "completionRate": 0.0469
+          "averageTimeWatched": 5060,
+          "totalTimeWatched": 976000,
+          "completionRate": 0.0466
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3536,7 +3536,7 @@
           "averageTimeWatched": 7575,
           "totalTimeWatched": 886379
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3549,17 +3549,17 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7722143612745583890",
         "metrics": {
           "reach": 325,
-          "reactions": 10,
+          "reactions": 11,
           "comments": 0,
-          "shares": 2,
+          "shares": 4,
           "saves": 1,
-          "views": 415,
-          "engagementRate": 4,
-          "averageTimeWatched": 7610,
-          "totalTimeWatched": 3605000,
-          "completionRate": 0.2511
+          "views": 420,
+          "engagementRate": 4.92,
+          "averageTimeWatched": 7560,
+          "totalTimeWatched": 3657000,
+          "completionRate": 0.2479
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3614,7 +3614,7 @@
           "averageTimeWatched": 11032,
           "totalTimeWatched": 1268780
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3631,13 +3631,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 1,
-          "views": 328,
+          "views": 330,
           "engagementRate": 3.09,
-          "averageTimeWatched": 9940,
-          "totalTimeWatched": 3827000,
-          "completionRate": 0.2104
+          "averageTimeWatched": 9930,
+          "totalTimeWatched": 3843000,
+          "completionRate": 0.2093
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3692,7 +3692,7 @@
           "averageTimeWatched": 10186,
           "totalTimeWatched": 1191799
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3705,17 +3705,17 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7722407113380695297",
         "metrics": {
           "reach": 0,
-          "reactions": 23,
+          "reactions": 25,
           "comments": 3,
-          "shares": 12,
-          "saves": 3,
-          "views": 2444,
-          "engagementRate": 1.68,
-          "averageTimeWatched": 13390,
-          "totalTimeWatched": 39223000,
-          "completionRate": 0.2397
+          "shares": 14,
+          "saves": 4,
+          "views": 2674,
+          "engagementRate": 1.72,
+          "averageTimeWatched": 13640,
+          "totalTimeWatched": 43686000,
+          "completionRate": 0.2427
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3770,7 +3770,7 @@
           "averageTimeWatched": 7370,
           "totalTimeWatched": 847555
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3787,13 +3787,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 239,
-          "engagementRate": 0.42,
-          "averageTimeWatched": 6870,
-          "totalTimeWatched": 1935000,
-          "completionRate": 0.1915
+          "views": 241,
+          "engagementRate": 0.41,
+          "averageTimeWatched": 6830,
+          "totalTimeWatched": 1939000,
+          "completionRate": 0.1901
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3838,17 +3838,17 @@
         "sent_at": "2026-12-23T18:04:16.047Z",
         "link": "https://www.instagram.com/reel/DhTOjPgBg1s/",
         "metrics": {
-          "reach": 106,
+          "reach": 107,
           "reactions": 0,
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 124,
+          "views": 125,
           "engagementRate": 0,
-          "averageTimeWatched": 9146,
-          "totalTimeWatched": 978633
+          "averageTimeWatched": 9106,
+          "totalTimeWatched": 983501
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3865,13 +3865,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 298,
-          "engagementRate": 3.02,
-          "averageTimeWatched": 10340,
-          "totalTimeWatched": 3505000,
-          "completionRate": 0.1386
+          "views": 311,
+          "engagementRate": 2.89,
+          "averageTimeWatched": 10060,
+          "totalTimeWatched": 3630000,
+          "completionRate": 0.133
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3916,17 +3916,17 @@
         "sent_at": "2026-12-23T20:32:12.726Z",
         "link": "https://www.instagram.com/reel/DhTffosvyh7/",
         "metrics": {
-          "reach": 112,
+          "reach": 113,
           "reactions": 1,
           "comments": 0,
           "shares": 0,
           "saves": 0,
-          "views": 129,
-          "engagementRate": 0.78,
-          "averageTimeWatched": 9541,
-          "totalTimeWatched": 1068682
+          "views": 133,
+          "engagementRate": 0.75,
+          "averageTimeWatched": 9791,
+          "totalTimeWatched": 1106462
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -3943,13 +3943,13 @@
           "comments": 0,
           "shares": 0,
           "saves": 1,
-          "views": 294,
-          "engagementRate": 2.72,
-          "averageTimeWatched": 8950,
-          "totalTimeWatched": 3160000,
-          "completionRate": 0.119
+          "views": 406,
+          "engagementRate": 1.97,
+          "averageTimeWatched": 8820,
+          "totalTimeWatched": 4363000,
+          "completionRate": 0.1051
         },
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -3993,8 +3993,18 @@
         "metrics_at": "2026-12-24T09:31:23.771571+00:00",
         "sent_at": "2026-12-24T08:03:38.474Z",
         "link": "https://www.instagram.com/reel/DhUui_rvKg2/",
-        "metrics": {},
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics": {
+          "reach": 116,
+          "reactions": 0,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "views": 163,
+          "engagementRate": 0,
+          "averageTimeWatched": 10611,
+          "totalTimeWatched": 1252163
+        },
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -4005,8 +4015,19 @@
         "metrics_at": "2026-12-24T09:31:23.771571+00:00",
         "sent_at": "2026-12-24T08:02:17.273Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7722777815875276050",
-        "metrics": {},
-        "metrics_src_at": "2026-12-24T10:31:33.347123+00:00"
+        "metrics": {
+          "reach": 0,
+          "reactions": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "views": 192,
+          "engagementRate": 1.56,
+          "averageTimeWatched": 12140,
+          "totalTimeWatched": 2828000,
+          "completionRate": 0.2489
+        },
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -4049,7 +4070,9 @@
         "due": "2026-12-24T11:30:00.000Z",
         "metrics_at": "2026-12-24T13:01:36.978368+00:00",
         "sent_at": "2026-12-24T11:32:39.488Z",
-        "link": "https://www.instagram.com/reel/DhVGeArI6W4/"
+        "link": "https://www.instagram.com/reel/DhVGeArI6W4/",
+        "metrics": {},
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -4059,7 +4082,9 @@
         "due": "2026-12-24T11:30:00.000Z",
         "metrics_at": "2026-12-24T13:01:36.978368+00:00",
         "sent_at": "2026-12-24T11:35:26.192Z",
-        "link": "https://www.tiktok.com/@dota2_funs/video/7722831642791922964"
+        "link": "https://www.tiktok.com/@dota2_funs/video/7722831642791922964",
+        "metrics": {},
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },
@@ -4090,7 +4115,9 @@
         "due": "2026-12-24T11:04:21.308Z",
         "sent_at": "2026-12-24T11:06:14.240Z",
         "link": "https://www.instagram.com/reel/DhVDjOAt6ES/",
-        "metrics_at": "2026-12-24T11:31:20.202925+00:00"
+        "metrics_at": "2026-12-24T11:31:20.202925+00:00",
+        "metrics": {},
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       },
       "tiktok": {
         "via": "zernio",
@@ -4100,7 +4127,9 @@
         "due": "2026-12-24T11:04:24.145Z",
         "sent_at": "2026-12-24T11:05:54.806Z",
         "link": "https://www.tiktok.com/@dota2_funs/video/7722825125011180808",
-        "metrics_at": "2026-12-24T11:31:20.202925+00:00"
+        "metrics_at": "2026-12-24T11:31:20.202925+00:00",
+        "metrics": {},
+        "metrics_src_at": "2026-12-24T14:01:31.626019+00:00"
       }
     }
   },

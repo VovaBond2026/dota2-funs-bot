@@ -77674,5 +77674,285 @@
       "score": 27.5,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-6139.mp4"
     }
+  },
+  "vod2967601813-8134": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Leshrac",
+    "hero_source": "hud",
+    "what_happens": "Денді на Leshrac вирішує заганкати ворожого керрі, але суперник помічає його і спокійно тікає.",
+    "reason": "Звичайна невдала спроба ганку без бійки чи яскравих емоцій, лише короткий іронічний коментар стрімера.",
+    "best_start": 25.0,
+    "best_end": 41.5,
+    "peak_time": 40.0,
+    "hook": "Денді пішов вбивати керрі",
+    "seo_line": "Dendi на Leshrac невдалий ганк ворожого керрі | Dota 2",
+    "caption": "Коли розпланував ідеальний ганк, але ворожий керрі щось запідозрив. Чи часто у вас зриваються такі вилазки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я"
+      },
+      {
+        "i": 1,
+        "text": "Так, мід і офлейн мертві, час вбивати керрі, так? Не лякайте його, йоу"
+      },
+      {
+        "i": 2,
+        "text": "Він мене спалив"
+      },
+      {
+        "i": 3,
+        "text": "Нічого ми не вб'ємо, ні"
+      },
+      {
+        "i": 4,
+        "text": "Твоя центральна вежа під атакою"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 25.3,
+        "end": 25.94,
+        "text": "I",
+        "words": [
+          {
+            "start": 25.3,
+            "end": 25.94,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 25.94,
+        "end": 34.62,
+        "text": "Okay, middle is that offline is that time to kill kitty right guys don't scare he me. Oh",
+        "words": [
+          {
+            "start": 25.94,
+            "end": 25.94,
+            "word": "Okay,"
+          },
+          {
+            "start": 26.02,
+            "end": 26.32,
+            "word": "middle"
+          },
+          {
+            "start": 26.32,
+            "end": 26.72,
+            "word": "is"
+          },
+          {
+            "start": 26.72,
+            "end": 26.98,
+            "word": "that"
+          },
+          {
+            "start": 26.98,
+            "end": 27.36,
+            "word": "offline"
+          },
+          {
+            "start": 27.36,
+            "end": 27.7,
+            "word": "is"
+          },
+          {
+            "start": 27.7,
+            "end": 27.9,
+            "word": "that"
+          },
+          {
+            "start": 27.9,
+            "end": 28.32,
+            "word": "time"
+          },
+          {
+            "start": 28.32,
+            "end": 28.46,
+            "word": "to"
+          },
+          {
+            "start": 28.46,
+            "end": 28.66,
+            "word": "kill"
+          },
+          {
+            "start": 28.66,
+            "end": 28.86,
+            "word": "kitty"
+          },
+          {
+            "start": 28.86,
+            "end": 29.1,
+            "word": "right"
+          },
+          {
+            "start": 29.1,
+            "end": 29.44,
+            "word": "guys"
+          },
+          {
+            "start": 31.14,
+            "end": 32.5,
+            "word": "don't"
+          },
+          {
+            "start": 32.5,
+            "end": 32.84,
+            "word": "scare"
+          },
+          {
+            "start": 32.84,
+            "end": 33.46,
+            "word": "he"
+          },
+          {
+            "start": 33.46,
+            "end": 33.82,
+            "word": "me."
+          },
+          {
+            "start": 33.98,
+            "end": 34.62,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 36.4,
+        "end": 38.06,
+        "text": "I saw me",
+        "words": [
+          {
+            "start": 36.4,
+            "end": 37.04,
+            "word": "I"
+          },
+          {
+            "start": 37.04,
+            "end": 37.3,
+            "word": "saw"
+          },
+          {
+            "start": 37.3,
+            "end": 38.06,
+            "word": "me"
+          }
+        ]
+      },
+      {
+        "start": 39.7,
+        "end": 41.16,
+        "text": "Not killing shit. No",
+        "words": [
+          {
+            "start": 39.7,
+            "end": 40.34,
+            "word": "Not"
+          },
+          {
+            "start": 40.34,
+            "end": 40.58,
+            "word": "killing"
+          },
+          {
+            "start": 40.58,
+            "end": 40.84,
+            "word": "shit."
+          },
+          {
+            "start": 41.04,
+            "end": 41.16,
+            "word": "No"
+          }
+        ]
+      },
+      {
+        "start": 42.6,
+        "end": 49.84,
+        "text": "My jib your middle tower is under attack a new fall",
+        "words": [
+          {
+            "start": 42.6,
+            "end": 43.28,
+            "word": "My"
+          },
+          {
+            "start": 43.28,
+            "end": 43.96,
+            "word": "jib"
+          },
+          {
+            "start": 45.46,
+            "end": 45.74,
+            "word": "your"
+          },
+          {
+            "start": 45.74,
+            "end": 46.08,
+            "word": "middle"
+          },
+          {
+            "start": 46.08,
+            "end": 46.48,
+            "word": "tower"
+          },
+          {
+            "start": 46.48,
+            "end": 46.78,
+            "word": "is"
+          },
+          {
+            "start": 46.78,
+            "end": 46.96,
+            "word": "under"
+          },
+          {
+            "start": 46.96,
+            "end": 47.4,
+            "word": "attack"
+          },
+          {
+            "start": 48.84,
+            "end": 49.32,
+            "word": "a"
+          },
+          {
+            "start": 49.32,
+            "end": 49.52,
+            "word": "new"
+          },
+          {
+            "start": 49.52,
+            "end": 49.84,
+            "word": "fall"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-8134",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=2h15m34s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-8134.mp4"
+    }
   }
 }
