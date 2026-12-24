@@ -23882,6 +23882,130 @@
    ],
    "language": "en",
    "who": "Topson"
+  },
+  "456KHoxIBXA": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=456KHoxIBXA",
+   "channel": "Dota Labyrinth",
+   "title": "When Roshan on Topson Live Decided To Steal the Kill in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-19T16:44:41+00:00",
+   "views": 1227,
+   "ratio": 0.2,
+   "analysed_at": "2026-12-24T01:01:50+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 16.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson webcam at top, Pangolier fighting in mid lane at bottom",
+   "first_2s_audio": "Dota 2 in-game combat sound effects",
+   "hook_text": "TOPSON",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Pangolier engages enemy heroes in lane"
+    },
+    {
+     "t": 4,
+     "what": "Pangolier activates Swashbuckle and Rolling Thunder"
+    },
+    {
+     "t": 8,
+     "what": "Sponsor ad overlay appears on screen with Russian audio narration"
+    },
+    {
+     "t": 12,
+     "what": "Ad disappears, fight continues near Roshan pit area"
+    },
+    {
+     "t": 15,
+     "what": "Roshan attacks and steals the final hit on Puck while hero laughs"
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Cuts abruptly after the enemy hero dies to Roshan with laugh audio",
+   "loops": false,
+   "layout": "Vertical 9:16 layout with webcam cropped top center and gameplay filling bottom",
+   "editing": "Minimal cuts with a intrusive mid-clip sponsor ad pop-up overlay",
+   "subtitles": "No subtitles for gameplay; promotional banner text visible during ad",
+   "sound": "Game audio mixed with Russian sponsor voiceover mid-video",
+   "emotion": "Amusement",
+   "context_needed": true,
+   "title_analysis": "Uses name recognition and describes the key event to spark curiosity",
+   "why": "Retention dropped heavily due to the intrusive sponsor ad inserted mid-fight at second 8. The actual payoff happens late with weak pacing.",
+   "copy_for_us": "Avoid interrupting the climax of gameplay clips with mid-roll promo overlays or sponsor pop-ups.",
+   "replicable": 3,
+   "heroes": [
+    "Pangolier",
+    "Puck",
+    "Invoker"
+   ],
+   "language": "Russian",
+   "who": "Topson"
+  },
+  "pEcZw0hLQaY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=pEcZw0hLQaY",
+   "channel": "Pirate (dota shorts)",
+   "title": "GG EZ AEGIS 🫪 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-22T21:42:40+00:00",
+   "views": 30651,
+   "ratio": 4.84,
+   "analysed_at": "2026-12-24T01:02:09+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 16,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 gameplay showing Juggernaut moving through the river near the Dire cliff during a fight.",
+   "first_2s_audio": "In-game combat sound effects and spell audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Juggernaut moves through the river near the Dire cliff area."
+    },
+    {
+     "t": 2,
+     "what": "Teamfight breaks out near the river rocks as heroes clash."
+    },
+    {
+     "t": 5,
+     "what": "Multiple spells illuminate the battle as several heroes trade damage."
+    },
+    {
+     "t": 8,
+     "what": "Camera zooms in tightly on the fight as Legion Commander named GG EZ enters the fray."
+    },
+    {
+     "t": 11,
+     "what": "Juggernaut is eliminated and goes on a 54-second death timer with no buyback."
+    },
+    {
+     "t": 13,
+     "what": "Perspective shifts to Weaver cleaning up remaining enemies."
+    },
+    {
+     "t": 15,
+     "what": "Weaver eliminates GG EZ to secure a double kill as the clip ends."
+    }
+   ],
+   "payoff_at_s": 15,
+   "ending": "Cut right after Weaver secures the double kill on GG EZ.",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on map action with dynamic zoom on hero clashes.",
+   "editing": "Vertical crop layout, dynamic zoom-in during the key fight at second 8, HUD overlay adjusted for vertical format.",
+   "subtitles": "none",
+   "sound": "Game sound effects and spell cast audio.",
+   "emotion": "schadenfreude",
+   "context_needed": true,
+   "title_analysis": "Uses ironic player name GG EZ in the title along with generic Dota 2 hashtags to drive search engagement.",
+   "why": "The clip succeeds by combining continuous high-tempo teamfight action with a clear narrative payoff. The dramatic zoom at second 8 draws viewer attention directly to the player named GG EZ, making their demise to Weaver at second 15 feel deeply satisfying.",
+   "copy_for_us": "Zoom in on key duel highlights or ironic player tags during chaotic teamfights to create instant viewer investment.",
+   "replicable": 4,
+   "heroes": [
+    "Juggernaut",
+    "Legion Commander",
+    "Weaver"
+   ],
+   "language": "none",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-24T00:31:40+00:00",
