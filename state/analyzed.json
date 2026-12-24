@@ -77451,5 +77451,228 @@
       "language": "en",
       "score": 4.01
     }
+  },
+  "vod2967601813-6139": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді грає на Magnus, хвалиться своєю фарм-машиною під час знесення бази та пропонує чату зіграти разом.",
+    "reason": "У кліпі відсутній яскравий ігровий момент, фейл чи бурхлива емоція — лише звичайна розмова стрімера під час спокійної гри.",
+    "best_start": 18.0,
+    "best_end": 27.0,
+    "peak_time": 22.0,
+    "hook": "Денді називає себе фарм машиною",
+    "seo_line": "Dendi на Magnus розказує про свій фарм у Dota 2",
+    "caption": "Денді впевнено забирає двіж на базі ворога та хвалиться фармом. А ви часто граєте зі стрімерами на трансляціях?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Тільки не нубіки. Зачекайте і ми спіймаємо його."
+      },
+      {
+        "i": 1,
+        "text": "Легко, хлопці. Я ж казав — фарм-машина. Тато робить це кожної гри, фарм-машина! Погнали."
+      },
+      {
+        "i": 2,
+        "text": "Бувай!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.5,
+        "end": 7.5,
+        "text": "Send no bikini. Just wait and we got him.",
+        "words": [
+          {
+            "start": 2.5,
+            "end": 3.52,
+            "word": "Send"
+          },
+          {
+            "start": 3.52,
+            "end": 3.7,
+            "word": "no"
+          },
+          {
+            "start": 3.7,
+            "end": 3.98,
+            "word": "bikini."
+          },
+          {
+            "start": 4.82,
+            "end": 5.42,
+            "word": "Just"
+          },
+          {
+            "start": 5.42,
+            "end": 5.66,
+            "word": "wait"
+          },
+          {
+            "start": 5.66,
+            "end": 6.52,
+            "word": "and"
+          },
+          {
+            "start": 6.52,
+            "end": 6.68,
+            "word": "we"
+          },
+          {
+            "start": 6.68,
+            "end": 6.84,
+            "word": "got"
+          },
+          {
+            "start": 6.84,
+            "end": 7.5,
+            "word": "him."
+          }
+        ]
+      },
+      {
+        "start": 18.06,
+        "end": 26.26,
+        "text": "Easy guys. I told you farm machine. Papa is doing it. Every game farm machine, farm machine. Let's go.",
+        "words": [
+          {
+            "start": 18.06,
+            "end": 18.66,
+            "word": "Easy"
+          },
+          {
+            "start": 18.66,
+            "end": 18.94,
+            "word": "guys."
+          },
+          {
+            "start": 19.7,
+            "end": 20.3,
+            "word": "I"
+          },
+          {
+            "start": 20.3,
+            "end": 20.46,
+            "word": "told"
+          },
+          {
+            "start": 20.46,
+            "end": 20.64,
+            "word": "you"
+          },
+          {
+            "start": 20.64,
+            "end": 20.96,
+            "word": "farm"
+          },
+          {
+            "start": 20.96,
+            "end": 21.58,
+            "word": "machine."
+          },
+          {
+            "start": 22.1,
+            "end": 22.36,
+            "word": "Papa"
+          },
+          {
+            "start": 22.36,
+            "end": 22.78,
+            "word": "is"
+          },
+          {
+            "start": 22.78,
+            "end": 23.0,
+            "word": "doing"
+          },
+          {
+            "start": 23.0,
+            "end": 23.22,
+            "word": "it."
+          },
+          {
+            "start": 23.32,
+            "end": 23.6,
+            "word": "Every"
+          },
+          {
+            "start": 23.6,
+            "end": 23.82,
+            "word": "game"
+          },
+          {
+            "start": 23.82,
+            "end": 24.14,
+            "word": "farm"
+          },
+          {
+            "start": 24.14,
+            "end": 24.5,
+            "word": "machine,"
+          },
+          {
+            "start": 24.64,
+            "end": 24.8,
+            "word": "farm"
+          },
+          {
+            "start": 24.8,
+            "end": 25.2,
+            "word": "machine."
+          },
+          {
+            "start": 25.92,
+            "end": 26.08,
+            "word": "Let's"
+          },
+          {
+            "start": 26.08,
+            "end": 26.26,
+            "word": "go."
+          }
+        ]
+      },
+      {
+        "start": 26.26,
+        "end": 27.02,
+        "text": "Bye bye.",
+        "words": [
+          {
+            "start": 26.26,
+            "end": 26.82,
+            "word": "Bye"
+          },
+          {
+            "start": 26.82,
+            "end": 27.02,
+            "word": "bye."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2967601813-6139",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Y o Ho Ho Ho",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-24T11:37:11Z",
+      "url": "https://www.twitch.tv/videos/2967601813?t=1h42m19s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2967601813-6139.mp4"
+    }
   }
 }
