@@ -85901,5 +85901,484 @@
       "language": "uk",
       "score": 0.98
     }
+  },
+  "vod2968469924-10205": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стример qojqva грає у вебвікторину під час пошуку гри в Dota 2.",
+    "reason": "Це не геймплей Dota 2, а вікторина в браузері. Ролик абсолютно не підходить для каналу.",
+    "best_start": 29.0,
+    "best_end": 37.0,
+    "peak_time": 33.5,
+    "hook": "Крінжова помилка на стрімі",
+    "seo_line": "qojqva грає у вікторину Dota 2",
+    "caption": "Коли відволікся на браузерну гру під час пошуку матчу. А як ви розважаєтесь у черзі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це неправильно"
+      },
+      {
+        "i": 1,
+        "text": "Ні, це точно... О, це правильно."
+      },
+      {
+        "i": 2,
+        "text": "Я не знаю, я виграв."
+      },
+      {
+        "i": 3,
+        "text": "Це було жахливо насправді!"
+      },
+      {
+        "i": 4,
+        "text": "Це не Індія. О мій бог!"
+      },
+      {
+        "i": 5,
+        "text": "Щойно я на це натиснув..."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.2,
+        "end": 2.14,
+        "text": "That's wrong",
+        "words": [
+          {
+            "start": 1.2,
+            "end": 1.8,
+            "word": "That's"
+          },
+          {
+            "start": 1.8,
+            "end": 2.14,
+            "word": "wrong"
+          }
+        ]
+      },
+      {
+        "start": 3.66,
+        "end": 19.03,
+        "text": "No, that's definitely. Oh, that's right. I don't know I won. I know it's not pretty though",
+        "words": [
+          {
+            "start": 3.66,
+            "end": 4.24,
+            "word": "No,"
+          },
+          {
+            "start": 4.24,
+            "end": 4.82,
+            "word": "that's"
+          },
+          {
+            "start": 4.82,
+            "end": 5.14,
+            "word": "definitely."
+          },
+          {
+            "start": 5.3,
+            "end": 5.42,
+            "word": "Oh,"
+          },
+          {
+            "start": 5.52,
+            "end": 5.68,
+            "word": "that's"
+          },
+          {
+            "start": 5.68,
+            "end": 5.88,
+            "word": "right."
+          },
+          {
+            "start": 12.1,
+            "end": 12.6,
+            "word": "I"
+          },
+          {
+            "start": 12.6,
+            "end": 13.4,
+            "word": "don't"
+          },
+          {
+            "start": 16.53,
+            "end": 16.53,
+            "word": "know"
+          },
+          {
+            "start": 16.53,
+            "end": 16.87,
+            "word": "I"
+          },
+          {
+            "start": 16.87,
+            "end": 17.13,
+            "word": "won."
+          },
+          {
+            "start": 17.47,
+            "end": 17.97,
+            "word": "I"
+          },
+          {
+            "start": 17.97,
+            "end": 18.17,
+            "word": "know"
+          },
+          {
+            "start": 18.17,
+            "end": 18.31,
+            "word": "it's"
+          },
+          {
+            "start": 18.31,
+            "end": 18.45,
+            "word": "not"
+          },
+          {
+            "start": 18.45,
+            "end": 18.77,
+            "word": "pretty"
+          },
+          {
+            "start": 18.77,
+            "end": 19.03,
+            "word": "though"
+          }
+        ]
+      },
+      {
+        "start": 19.03,
+        "end": 36.69,
+        "text": "That was fucking terrible actually. That's not India. Oh my fucking god. The moment I clicked it",
+        "words": [
+          {
+            "start": 19.03,
+            "end": 19.29,
+            "word": "That"
+          },
+          {
+            "start": 19.29,
+            "end": 19.53,
+            "word": "was"
+          },
+          {
+            "start": 19.53,
+            "end": 20.19,
+            "word": "fucking"
+          },
+          {
+            "start": 20.19,
+            "end": 20.73,
+            "word": "terrible"
+          },
+          {
+            "start": 20.73,
+            "end": 21.39,
+            "word": "actually."
+          },
+          {
+            "start": 32.57,
+            "end": 33.15,
+            "word": "That's"
+          },
+          {
+            "start": 33.15,
+            "end": 33.27,
+            "word": "not"
+          },
+          {
+            "start": 33.27,
+            "end": 33.53,
+            "word": "India."
+          },
+          {
+            "start": 33.67,
+            "end": 33.79,
+            "word": "Oh"
+          },
+          {
+            "start": 33.79,
+            "end": 33.97,
+            "word": "my"
+          },
+          {
+            "start": 33.97,
+            "end": 34.29,
+            "word": "fucking"
+          },
+          {
+            "start": 34.29,
+            "end": 34.79,
+            "word": "god."
+          },
+          {
+            "start": 34.85,
+            "end": 35.09,
+            "word": "The"
+          },
+          {
+            "start": 35.09,
+            "end": 35.55,
+            "word": "moment"
+          },
+          {
+            "start": 35.55,
+            "end": 35.79,
+            "word": "I"
+          },
+          {
+            "start": 35.79,
+            "end": 36.15,
+            "word": "clicked"
+          },
+          {
+            "start": 36.15,
+            "end": 36.69,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 40.05,
+        "end": 41.83,
+        "text": "Fuck it up. Okay",
+        "words": [
+          {
+            "start": 40.05,
+            "end": 40.93,
+            "word": "Fuck"
+          },
+          {
+            "start": 40.93,
+            "end": 41.07,
+            "word": "it"
+          },
+          {
+            "start": 41.07,
+            "end": 41.47,
+            "word": "up."
+          },
+          {
+            "start": 41.49,
+            "end": 41.83,
+            "word": "Okay"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2968469924-10205",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "at friends house for christmas; back tomorrow!",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-25T14:35:32Z",
+      "url": "https://www.twitch.tv/videos/2968469924?t=2h50m5s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 31.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2968469924-10205.mp4"
+    }
+  },
+  "vod2968469924-15603": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер qojqva спілкується з чатом на стадії піків і йде AFK до туалету.",
+    "reason": "Кліп містить лише стадію вибору героїв та відхід стрімера від комп'ютера, без геймплею чи цікавих моментів.",
+    "best_start": 33.0,
+    "best_end": 48.0,
+    "peak_time": 39.5,
+    "hook": "qojqva пішов AFK під час піків",
+    "seo_line": "qojqva пішов AFK під час вибору героїв | Dota 2",
+    "caption": "qojqva вирішив відлучитися прямо перед початком катки. А ви часто відходите AFK під час піків?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вам подобаються ігри з глядачами, чат, чи як? Вам подобається ця фігня?"
+      },
+      {
+        "i": 1,
+        "text": "Я відійду в туалет на секунду."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.67,
+        "end": 37.26,
+        "text": "Your turn to pick do you guys like the viewer games chat or what you like that shit?",
+        "words": [
+          {
+            "start": 18.67,
+            "end": 19.23,
+            "word": "Your"
+          },
+          {
+            "start": 19.23,
+            "end": 19.71,
+            "word": "turn"
+          },
+          {
+            "start": 19.71,
+            "end": 19.93,
+            "word": "to"
+          },
+          {
+            "start": 19.93,
+            "end": 20.21,
+            "word": "pick"
+          },
+          {
+            "start": 20.21,
+            "end": 21.17,
+            "word": "do"
+          },
+          {
+            "start": 33.94,
+            "end": 34.0,
+            "word": "you"
+          },
+          {
+            "start": 34.0,
+            "end": 34.12,
+            "word": "guys"
+          },
+          {
+            "start": 34.12,
+            "end": 34.3,
+            "word": "like"
+          },
+          {
+            "start": 34.3,
+            "end": 34.44,
+            "word": "the"
+          },
+          {
+            "start": 34.44,
+            "end": 34.62,
+            "word": "viewer"
+          },
+          {
+            "start": 34.62,
+            "end": 34.94,
+            "word": "games"
+          },
+          {
+            "start": 34.94,
+            "end": 35.26,
+            "word": "chat"
+          },
+          {
+            "start": 35.26,
+            "end": 35.46,
+            "word": "or"
+          },
+          {
+            "start": 35.46,
+            "end": 35.74,
+            "word": "what"
+          },
+          {
+            "start": 35.74,
+            "end": 36.48,
+            "word": "you"
+          },
+          {
+            "start": 36.48,
+            "end": 36.62,
+            "word": "like"
+          },
+          {
+            "start": 36.62,
+            "end": 36.8,
+            "word": "that"
+          },
+          {
+            "start": 36.8,
+            "end": 37.26,
+            "word": "shit?"
+          }
+        ]
+      },
+      {
+        "start": 38.56,
+        "end": 39.7,
+        "text": "I'm gonna take a piss one sec",
+        "words": [
+          {
+            "start": 38.56,
+            "end": 38.96,
+            "word": "I'm"
+          },
+          {
+            "start": 38.96,
+            "end": 39.0,
+            "word": "gonna"
+          },
+          {
+            "start": 39.0,
+            "end": 39.1,
+            "word": "take"
+          },
+          {
+            "start": 39.1,
+            "end": 39.22,
+            "word": "a"
+          },
+          {
+            "start": 39.22,
+            "end": 39.34,
+            "word": "piss"
+          },
+          {
+            "start": 39.34,
+            "end": 39.54,
+            "word": "one"
+          },
+          {
+            "start": 39.54,
+            "end": 39.7,
+            "word": "sec"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2968469924-15603",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "at friends house for christmas; back tomorrow!",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-25T14:35:32Z",
+      "url": "https://www.twitch.tv/videos/2968469924?t=4h20m3s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 29.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2968469924-15603.mp4"
+    }
   }
 }
