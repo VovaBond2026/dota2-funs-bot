@@ -25845,6 +25845,216 @@
    ],
    "language": "English",
    "who": "Miracle-"
+  },
+  "Dys-m-fGwUQ": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=Dys-m-fGwUQ",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Miracle Cheese Clutch Rampage 🔥 #dota2 #shorts",
+   "published": "2026-12-18T19:00:30+00:00",
+   "views": 1645,
+   "ratio": 0.25,
+   "analysed_at": "2026-12-25T00:32:13+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 23,
+   "content_type": "pro highlight",
+   "first_2s_visual": "Chaotic Dota 2 teamfight on Dire side; Shadow Fiend fighting around low health, SaberLight webcam visible in bottom-left corner with ABC Gaming banner on top",
+   "first_2s_audio": "Loud teamfight spell sounds, hero attack noises, and game announcer",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Chaotic teamfight starts with Shadow Fiend hitting heroes near Radiant top / Dire secret shop area"
+    },
+    {
+     "t": 2,
+     "what": "Shadow Fiend gets a double kill announcement while under heavy fire"
+    },
+    {
+     "t": 5,
+     "what": "Shadow Fiend drops low on HP, someone on team comms says 'I need Blink'"
+    },
+    {
+     "t": 7,
+     "what": "Triple kill notification pops up as SF continues right-clicking"
+    },
+    {
+     "t": 10,
+     "what": "SF drops under 200 HP and instantly pops Cheese back to full health"
+    },
+    {
+     "t": 12,
+     "what": "Ultra Kill secured, caster/streamer screams 'Holy shit bro'"
+    },
+    {
+     "t": 14,
+     "what": "Rampage announced on screen, SaberLight in webcam puts arms up in disbelief"
+    },
+    {
+     "t": 15,
+     "what": "Channel creator voiceover cuts in praising the Cheese usage: 'This guy is so good, he clicks the cheese like a boss'"
+    },
+    {
+     "t": 20,
+     "what": "Voiceover continues 'Classic Miracle balls bro, clicking cheese' while camera hovers over dead bodies"
+    },
+    {
+     "t": 23,
+     "what": "Video abruptly cuts out"
+    }
+   ],
+   "payoff_at_s": 14,
+   "ending": "Abrupt cut right as the creator's voiceover finishes praising Miracle's Cheese play",
+   "loops": false,
+   "layout": "9:16 vertical crop with large static 'ABC GAMING' banner on top and 'LIKE | SHARE | SUBSCRIBE' at bottom; game feed in middle with streamer cam inset",
+   "editing": "No zooms or dynamic camera tracking on the action; static 9:16 crop with creator voiceover added over the streamer's reaction",
+   "subtitles": "none",
+   "sound": "In-game sounds and team comms followed by an overdubbed voiceover from channel creator with Indian accent commenting on the clip",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Keywords 'Miracle Cheese Clutch Rampage' designed for search, but overdone and generic",
+   "why": "Massive visual clutter with huge static channel branding banners occupying 30% of vertical screen space. There is no hook text explaining what is happening, and the action in the first 2 seconds is an unrecognizable visual soup of spell effects cropped awkwardly. The awkward voiceover layered on top of SaberLight's reaction disconnects the viewer and feels amateurish.",
+   "copy_for_us": "Never paste static channel watermarks or banners that eat 30% of vertical space; use full-frame crop or clean blurred background, dynamic camera tracking for teamfight targets, and bold subtitles rather than voiceover dubbed over someone else's facecam.",
+   "replicable": 3,
+   "heroes": [
+    "Shadow Fiend",
+    "Vengeful Spirit",
+    "Centaur Warrunner",
+    "Primal Beast"
+   ],
+   "language": "en",
+   "who": "SaberLight"
+  },
+  "yypDp3A0FzY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=yypDp3A0FzY",
+   "channel": "Pirate (dota shorts)",
+   "title": "1st BB rule - don't hit his back, guys 🫩 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-23T09:58:32+00:00",
+   "views": 23828,
+   "ratio": 3.68,
+   "analysed_at": "2026-12-25T00:32:44+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 10.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Bristleback (Astro, lvl 16) is caught and attacked from behind by multiple enemy heroes near the Dire jungle steps, taking heavy burst damage.",
+   "first_2s_audio": "In-game teamfight sound effects: attacks landing, spell sounds, and Quill Spray triggers.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Bristleback is jumped by three enemy heroes at full HP near Dire stairs."
+    },
+    {
+     "t": 2.0,
+     "what": "Enemy heroes focus fire onto Bristleback's back, repeatedly triggering Quill Spray passive."
+    },
+    {
+     "t": 4.0,
+     "what": "Bristleback's HP plummets rapidly past half to around 695 HP under heavy disable and hits."
+    },
+    {
+     "t": 6.0,
+     "what": "HP critically drops down to 18 HP; Quill passive stacks reach critical mass."
+    },
+    {
+     "t": 7.0,
+     "what": "Quill Spray blast instantly obliterates all three attackers simultaneously; Bristleback levels up from 16 to 20 in a flash."
+    },
+    {
+     "t": 8.0,
+     "what": "On-screen banner displays 'Astro is on a KILLING SPREE with a TRIPLE KILL!' while BB survives with ~80 HP."
+    },
+    {
+     "t": 10.0,
+     "what": "Announcer shouts 'Triple Kill!' as Bristleback turns and trots away alive; clip ends."
+    }
+   ],
+   "payoff_at_s": 7.0,
+   "ending": "cut right after the triple kill announcer line as Bristleback survives and walks away",
+   "loops": false,
+   "layout": "9:16 vertical crop with the top match score header pinned at the top, gameplay centered, and Bristleback HUD/HP pinned at the bottom",
+   "editing": "Clean vertical UI rearrangement; no meme cuts or external sound effects; lets the pure clutch gameplay deliver the payoff",
+   "subtitles": "none",
+   "sound": "In-game sound effects (abilities, auto attacks) and official announcer voice lines ('Killing spree', 'Triple kill')",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "References the universally known community meme/rule ('don't hit Bristleback's back'), priming the viewer for an imminent backfire disaster.",
+   "why": "It is ultra-short (10s) with continuous, rising suspense: watching the HP bar tick down to an impossible 18 HP at 0:07 keeps viewer eyes locked on screen, followed by an instant triple kill and a 4-level jump. The viewer gets a dopamine hit in under 8 seconds with zero dead time.",
+   "copy_for_us": "Clip clutch <50 HP turnarounds (Bristleback passive, Huskar toggle, Satanic 1-hp lifesteal) from streamer games and place the streamer's live HP bar prominently on screen so the viewer feels the razor-thin margin of survival.",
+   "replicable": 4,
+   "heroes": [
+    "Bristleback",
+    "Slark",
+    "Lion",
+    "Shadow Fiend"
+   ],
+   "language": "English",
+   "who": "Astro"
+  },
+  "KnuDacWMdTQ": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=KnuDacWMdTQ",
+   "channel": "Mr. ABC Dota 2",
+   "title": "This Skill Deserves Its Own Movie #dota2 #shorts",
+   "published": "2026-12-14T06:00:34+00:00",
+   "views": 23435,
+   "ratio": 3.57,
+   "analysed_at": "2026-12-25T00:33:57+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 21,
+   "content_type": "outplay",
+   "first_2s_visual": "Tidehunter performing a massive teamfight ability combo in the top lane while green branding banners are shown at the top and bottom.",
+   "first_2s_audio": "Dota 2 in-game ability sound effects and announcer commentary.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Tidehunter initiates channeling ability near Radiant top lane, catching enemy heroes."
+    },
+    {
+     "t": 3,
+     "what": "Tidehunter continues channeling while locking down multiple targets."
+    },
+    {
+     "t": 6,
+     "what": "Announcer announces Godlike and Double Kill as enemies fall."
+    },
+    {
+     "t": 9,
+     "what": "Second clip starts showing Tidehunter engaging near Dire mid/base area."
+    },
+    {
+     "t": 12,
+     "what": "Tidehunter activates Digest/Pulverize ability on enemies."
+    },
+    {
+     "t": 16,
+     "what": "Massive damage and lockdown secures another Godlike double kill streak."
+    },
+    {
+     "t": 20,
+     "what": "Enemies are eliminated and clip concludes."
+    }
+   ],
+   "payoff_at_s": 6,
+   "ending": "Cuts right after the second clip's kill streak finishes.",
+   "loops": false,
+   "layout": "16:9 gameplay footage framed inside a 9:16 vertical layout with custom ABC GAMING green header and footer banners.",
+   "editing": "Simple sequence of 2 highlight clips, standard gameplay view, custom branding frame overlay.",
+   "subtitles": "none",
+   "sound": "Game audio with clear hero spell sound effects and multi-kill announcer callouts.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Uses hyperbolic hype ('Deserves Its Own Movie') to spark curiosity about a impressive skill showcase.",
+   "why": "The video delivers immediate high-action gameplay within the first second. Viewers stay to see the outcome of the big spell, leading to high watch time, while the double payoff structure at seconds 6 and 16 maintains strong retention.",
+   "copy_for_us": "Start clips immediately in the middle of chaotic teamfights or big ultimate casts rather than long buildups.",
+   "replicable": 5,
+   "heroes": [
+    "Tidehunter"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-24T21:02:53+00:00",
