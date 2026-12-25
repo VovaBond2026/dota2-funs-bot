@@ -4445,14 +4445,16 @@
         "post_id": "6b2d98756b9c23c340258bb5",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-25T08:00:00.000Z"
+        "due": "2026-12-25T08:00:00.000Z",
+        "metrics_at": "2026-12-25T08:01:40.498363+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b2d98773964f74ac2814aa2",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-25T08:00:00.000Z"
+        "due": "2026-12-25T08:00:00.000Z",
+        "metrics_at": "2026-12-25T08:01:40.498363+00:00"
       }
     }
   }
