@@ -1,35 +1,66 @@
-<!-- competitor research 2026-12-24 21:02 UTC: 50 winners, 16 flops from 9 channels -->
+<!-- competitor research 2026-12-25 17:32 UTC: 54 winners, 18 flops from 9 channels -->
 ## Що повторювати
 
-1. **Ріж відео з першої ж секунди teamfight або ультимейту без довгого вступу.** *Показують усі 30/30 переможців і 0/8 флопів. Приклади: https://www.youtube.com/watch?v=_LkQgqsmyNw, https://www.youtube.com/watch?v=R0L5BWDxTog*
-2. **Додай обличчя стрімера (Topson, Gorgc, Travoman) у вертикальний спліт-сверху, якщо це реакція.** *Показують у 8/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=7pCxvUosbuw*
-3. **Використовуй ескалацію кілстріків від Анонсера (Double -> Triple -> Ultra -> Rampage) як невідворотний звуковий драйвер.** *Показують у 14/30 переможцях і 1/8 флопах. Приклади: https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=Ooa8Otfp5a4*
-4. **Виділяй інвентарні предмети або баги (наприклад, нереальне золото, зламаний предмет) на самому початку в перші 1–2 секунди.** *Показують у 5/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=lpNg0blvDhQ, https://www.youtube.com/watch?v=oDbq0cB0cyE*
-5. **Роби різкий стоп-кадр або зріз одразу після фінальної фрази або появи напису RAMPAGE / питання у чаті.** *Показують у 26/30 переможцях і 2/8 флопах. Приклади: https://www.youtube.com/watch?v=8b1Pq5gS4CI, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
-6. **Накладай великий, контрастний текст хука українською мовою на перші 1.5–2 секунди відео.** *Показують у 9/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=HMB8WO43b_E*
-7. **Збільшуй масштаб (zoom-in) на ультимативну здатність або напис "тупого" чату/паузи перед переворотом гри.** *Показують у 6/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=F5EHpz3vG_k, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
-8. **Використовуй трендову фонемо-музику або комічні звук-ефекти під час фатального місу чи факапу.** *Слабкий доказ: показують у 3/30 переможцях і 0/8 флопах. Приклади: https://www.youtube.com/watch?v=lpNg0blvDhQ, https://www.youtube.com/watch?v=Ooa8Otfp5a4*
+* **Старт розрізу з моменту кульмінації або ініціації (0.0–1.0 сек):** Починайте відео безпосередньо за 0.5 секунди до блінку, касту головного ультимейту або стрибка у бійку. Жодного підходу до лінії чи розгону.
+  *28 переможців vs 8 провалів (наприклад, [Sven Rampage](https://www.youtube.com/watch?v=Ooa8Otfp5a4), [Enigma Black Hole](https://www.youtube.com/watch?v=IbOzuCiAFL0))*
+
+* **Великий текстовий хук у перші 1-2 секунди:** Накладайте контрастний плакатний текст у верхній або центральній частині екрана, який задає конфлікт або показує суть ролика.
+  *12 переможців vs 2 провали (наприклад, [Topson Broke Hero](https://www.youtube.com/watch?v=XocdwM-399A), [Travoman Highlight](https://www.youtube.com/watch?v=HMB8WO43b_E))*
+
+* **Динамічний зум на чат під час паузи або «?»:** Коли у грі ставлять пауз-БМ, пишуть «?» або надсилають типів, робіть різке наближення на віконце ігрового чату перед розв'язкою.
+  *4 переможці vs 0 провалів (наприклад, [Ammar Jinxed](https://www.youtube.com/watch?v=VdHfEKA-4tA), [Pause Turnaround](https://www.youtube.com/watch?v=_YaqUfQ1JOg))*
+
+* **Жорсткий хронометраж 10–18 секунд і обрізка одразу після кульмінації:** Завершуйте ролик на 1-й секунді після слова «Rampage» або емоції стримера, не залишайте кадрів, де герой просто відходить.
+  *18 переможців (довжиною <20с) vs 6 провалів (довжиною >30с) (наприклад, [Bristleback 10s](https://www.youtube.com/watch?v=yypDp3A0FzY), [Snapfire 11s](https://www.youtube.com/watch?v=bjF4krhHfYM))*
+
+* **Аномальний візуальний елемент у перші 2 секунди (баги, стаки, інвентар):** У роликах про баги чи нестандартні збірки показуйте лічильник золота/стаків або інвентар у перші 1.5 секунди для залучення уваги.
+  *5 переможців vs 0 провалів (наприклад, [Naga Gold Bug](https://www.youtube.com/watch?v=oDbq0cB0cyE), [Silencer Inventory Meme](https://www.youtube.com/watch?v=ng_dyT1wcOY))*
+
+* **Гучний нативний звук анонсера (Killstreak Announcer):** Зберігайте оригінальний аудіоряд диктора («Double Kill» -> «Rampage») на максимальній гучності — це головний тригер утримання в Dota Shorts.
+  *16 переможців vs 2 провали (наприклад, [Hoodwink Snipe Rampage](https://www.youtube.com/watch?v=OteWCoUt-yg), [Faceless Void Rampage](https://www.youtube.com/watch?v=t7S5aiuHw7o))*
+
+* **Вертикальний Split-Screen (Вебка стримера зверху / Геймплей знизу):** Зберігайте реакцію стримера у верхній третині екрана, а центр бійки — у нижній частині.
+  *11 переможців vs 3 провали (наприклад, [Topson Bex Misplay](https://www.youtube.com/watch?v=STBjpAgFZBA), [Gorgc Skem Jinx](https://www.youtube.com/watch?v=5Pi3fwOeg8s))*
+
+* **Жовто-білі анімовані субтитри по слову:** Використовуйте динамічні субтитри по центру нижнього блоку для озвучки реплік стримерів чи голосу в чаті (*слабкий доказ*).
+  *6 переможців vs 1 провал (наприклад, [Topson & Rostik](https://www.youtube.com/watch?v=6ls7AzfpugM), [ATF Interview](https://www.youtube.com/watch?v=EFtqKSdzjEo))*
 
 ## Чого уникати
 
-1. **Не вставляй інтегровані рекламні баннери казино/лотерей посеред кліпу (особливо на 7–10 секунді).** *Показують у 0/30 переможцях та 5/8 флопів. Приклади: https://www.youtube.com/watch?v=G-R1liiycWg, https://www.youtube.com/watch?v=ZC5E9Bg3MsM*
-2. **Не затягуй тривалість довше 30 секунд, якщо у відео немає стрімких щосекундних подій.** *Показують у 2/30 переможцях та 5/8 флопів. Приклади: https://www.youtube.com/watch?v=npnHHPV9txs, https://www.youtube.com/watch?v=KuHvnNOdcRQ*
-3. **Не публікуй нудні гайди або навчальні розбори на 40+ секунд без емоцій і нарізок.** *Слабкий доказ: показують у 0/30 переможцях та 2/8 флопів. Приклади: https://www.youtube.com/watch?v=KuHvnNOdcRQ*
-4. **Не роби сирої вертикальної нарізки повних командних бійок зі спостережної камери без фокусу на одному героєві.** *Показують у 0/30 переможцях та 3/8 флопів. Приклади: https://www.youtube.com/watch?v=L3xRYyHMlCM, https://www.youtube.com/watch?v=fgXBcP3h6OM*
-5. **Не використовуй складні сюжетні скетчі (SFM/3D моделі у стилі Spider-Man), які не пов'язані з реальним геймплеєм чи стрімерами.** *Слабкий доказ: показують у 0/30 переможцях та 2/8 флопів. Приклади: https://www.youtube.com/watch?v=8Prn3gJ3yxU*
+* **Спонсорські банери та плашки рулеток посеред хайлайту:** Не розміщуйте банери чи рекламні інтеграції, які перекривають ігровий центр під час бійки.
+  *0 переможців vs 6 провалів (наприклад, [Topson Deleted Flop](https://www.youtube.com/watch?v=G-R1liiycWg), [Topson Tusk Flop](https://www.youtube.com/watch?v=cpgaTdrSy3Q))*
+
+* **Довгий розгін (>5 секунд) до першої дії:** Не залишайте кадри, де стример просто ходить по лінії, розмовляє з чатом чи підходить до бійки.
+  *1 переможець vs 4 провали (наприклад, [Gorgc Crazy Frog Flop](https://www.youtube.com/watch?v=4_cZ9VzSZ6g), [Travoman MLBB Doc Flop](https://www.youtube.com/watch?v=iILcS5zyYkM))*
+
+* **Затягнутий хронометраж (>35–50 секунд) без повторних піків:** Не продовжуйте відео після першої кульмінації або розв'язки бійки.
+  *1 переможець vs 4 провали (наприклад, [w33ha TA Flop](https://www.youtube.com/watch?v=npnHHPV9txs), [Dendi Puck Legend Flop](https://www.youtube.com/watch?v=H9vQNJS1Qys))*
+
+* **Навчальні гайди та текстові туторіали:** Уникайте формату порад з розбором помилок та статичними діаграмами замість живих емоцій.
+  *0 переможців vs 1 провал (слабкий доказ: [Bex Coaching Mistakes Flop](https://www.youtube.com/watch?v=KuHvnNOdcRQ))*
+
+* **Масивні статичні рамки та чужа закадрова озвучка:** Не перекривайте екран баннерами каналу та не накладайте чужий голос поверх обличчя стримера.
+  *0 переможців vs 2 провали (слабкий доказ: [Miracle Cheese Flop](https://www.youtube.com/watch?v=Dys-m-fGwUQ), [Vengeful Silence Flop](https://www.youtube.com/watch?v=QD2P2vXvsGo))*
 
 ## Що зараз в тренді
 
-1. **Новий герой Bex та події навколо нього (імба-білди, баги з перетворенням у слиз/зелений блок).** *Приклади: https://www.youtube.com/watch?v=f24bpXZ2xMk, https://www.youtube.com/watch?v=bbkshL2FTgE, https://www.youtube.com/watch?v=HMB8WO43b_E*
-2. **Топові стрімери та їх взаємодія (Topson, Gorgc, Rostik, ATF).** *Приклади: https://www.youtube.com/watch?v=XocdwM-399A, https://www.youtube.com/watch?v=6ls7AzfpugM, https://www.youtube.com/watch?v=EFtqKSdzjEo*
-3. **Епічні міси та карма-паузи з банером "?" у чаті.** *Приклади: https://www.youtube.com/watch?v=VdHfEKA-4tA, https://www.youtube.com/watch?v=_YaqUfQ1JOg*
-4. **Зламанні баги патчу (продаж предметів через ілюзії, нескінчене золото).** *Приклади: https://www.youtube.com/watch?v=oDbq0cB0cyE, https://www.youtube.com/watch?v=qc_M05xmR3k*
-5. **Легендарні 1v5 камбеки на кері-героях (Windranger, Faceless Void, Sven, Rubick).** *Приклади: https://www.youtube.com/watch?v=BYrFLXcqsf8, https://www.youtube.com/watch?v=_mtn6EOLDv0, https://www.youtube.com/watch?v=t7S5aiuHw7o*
+* **Герої:** 
+  * **Sven, Bristleback, Crystal Maiden, Windranger:** Бійки з миттєвим розгромом ворогів та соло-рампейджами ([Sven Rampage](https://www.youtube.com/watch?v=Ooa8Otfp5a4), [Bristleback 18HP](https://www.youtube.com/watch?v=yypDp3A0FzY), [CM Carry](https://www.youtube.com/watch?v=Y7gpoT_Z3B0)).
+  * **Kez / Bex & Bogg:** Кастомні та нові герої у стримерських хайлайтах ([Bex & Bogg Broken](https://www.youtube.com/watch?v=STBjpAgFZBA), [Kez Gank Turnaround](https://www.youtube.com/watch?v=LB0Q_5PpLgA)).
+
+* **Стримери:**
+  * **Topson:** Тестування нових механік, розбір збірок та фейли під час експериментів ([Topson Bex Misplay](https://www.youtube.com/watch?v=STBjpAgFZBA), [Topson Windranger](https://www.youtube.com/watch?v=Ghqo0yJEjSY)).
+  * **Gorgc:** Сглаз бійок, передчасні радощі та реакції на про-гравців ([Gorgc Skem Jinx](https://www.youtube.com/watch?v=5Pi3fwOeg8s)).
+  * **Miracle-:** Легендарні перевертання хайлайтів та украдені Aegis ([Miracle TI7 Aegis Snatch](https://www.youtube.com/watch?v=ixaUUnysQ7Q), [Miracle Arc Warden](https://www.youtube.com/watch?v=jCU4YyZds5k)).
+
+* **Темы та баги:**
+  * **Критичні баги патчів:** Продаж предметів ілюзіями, дюп золота та краш серверів через комбінації здібностей ([Terrorblade Gold Bug](https://www.youtube.com/watch?v=qc_M05xmR3k), [Ringmaster Crash Bug](https://www.youtube.com/watch?v=iGP3cDF8WAg)).
+  * **Карма за паузу та «?»:** Перевертання бійки після того, як суперник передчасно поставив паузу або написав у чат ([Snapfire SF Pause Turnaround](https://www.youtube.com/watch?v=_YaqUfQ1JOg), [Ammar Enigma Jinx](https://www.youtube.com/watch?v=VdHfEKA-4tA)).
 
 ## Формули хуків
 
-1. **КОЖЕН [ГЕРОЙ] МРІЄ ПРО ЦЕЙ МОМЕНТ**
-2. **ТОПСОН ЛАМАЄ НОВОГО ГЕРОЯ?!**
-3. **ВІН ПОСТАВИВ ПАУЗУ ДО ТОГО, ЯК ВИГРАВ**
-4. **ЯК СКОНТРИТИ ЦЕЙ ІМБОВИЙ БІЛД?**
-5. **ЦЕЙ КЕРИ КОШТУВАВ МЕНІ ВСІХ НЕРВІВ**
+* **[ІМ'Я_СТРИМЕРА] ЗЛАМАВ НОВОГО ГЕРОЯ В ДОТІ?**
+* **ВІН НАПИСАВ «?» І ОДРАЗУ ПОЖАЛІВ**
+* **ГОЛОВНА ПОМИЛКА ПРИ ГАНКУ НА [ГЕРОЙ]**
+* **ПОДИВІТЬСЯ НА ЙОГО HP ПЕРЕД ТУРНОМ!**
+* **КОЛИ САПОРТ ЗМУШЕНИЙ ТАЩИТИ ЦЮ ГРУ**
