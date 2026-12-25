@@ -4486,5 +4486,52 @@
         "metrics_src_at": "2026-12-25T19:01:50.017888+00:00"
       }
     }
+  },
+  "PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX": {
+    "meta": {
+      "clip_id": "PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX",
+      "clip_url": "https://www.twitch.tv/qojqva/clip/PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX",
+      "streamer": "qojqva",
+      "twitch": "https://twitch.tv/qojqva",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX.mp4",
+      "hook": "1000 IQ сейв від qojqva",
+      "caption": "Qojqva вирішив перевірити, чи можна врятуватися від застрягання за допомогою Disruption. А ви потрапляли в такі безглузді ситуації в пабліках?",
+      "seo_line": "qojqva Shadow Demon застряг на скелі Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#qojqva",
+        "#дота2українською"
+      ],
+      "hero": "Shadow Demon",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "qojqva застрягає на скелі та намагається врятуватися через Disruption на себе, але залишається на тому ж місці.",
+      "reason": "Кумедний іронічний фейл про-гравця з миттєвим сміхом та яскравою емоцією.",
+      "window": [
+        4.5,
+        18.5
+      ],
+      "length_s": 16.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-25T21:04:29.189170+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2eda603de7dcc7d46b505f",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-26T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2eda619b9934805d5f3a3c",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-26T08:00:00.000Z"
+      }
+    }
   }
 }

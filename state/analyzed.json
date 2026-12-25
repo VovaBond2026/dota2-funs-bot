@@ -86380,5 +86380,311 @@
       "score": 29.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2968469924-15603.mp4"
     }
+  },
+  "PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Shadow Demon",
+    "hero_source": "hud",
+    "what_happens": "qojqva застрягає на скелі та намагається врятуватися через Disruption на себе, але залишається на тому ж місці.",
+    "reason": "Кумедний іронічний фейл про-гравця з миттєвим сміхом та яскравою емоцією.",
+    "best_start": 5.0,
+    "best_end": 18.0,
+    "peak_time": 14.0,
+    "hook": "1000 IQ сейв від qojqva",
+    "seo_line": "qojqva Shadow Demon застряг на скелі Dota 2",
+    "caption": "Qojqva вирішив перевірити, чи можна врятуватися від застрягання за допомогою Disruption. А ви потрапляли в такі безглузді ситуації в пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ці хлопці реально люблять війни біля порталу."
+      },
+      {
+        "i": 1,
+        "text": "Не думаю, що це погано."
+      },
+      {
+        "i": 2,
+        "text": "Ні-і-і!"
+      },
+      {
+        "i": 3,
+        "text": "Чекай, я можу зняти себе Disruption звідси?"
+      },
+      {
+        "i": 4,
+        "text": "Думаю, що ні, так?"
+      },
+      {
+        "i": 5,
+        "text": "Добре, чувак, добре."
+      },
+      {
+        "i": 6,
+        "text": "Та ладно, мені байдуже."
+      },
+      {
+        "i": 7,
+        "text": "Все одно нормально."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.43,
+        "end": 2.73,
+        "text": "They really like gate wars, these guys.",
+        "words": [
+          {
+            "start": 0.43,
+            "end": 0.91,
+            "word": "They"
+          },
+          {
+            "start": 0.91,
+            "end": 1.17,
+            "word": "really"
+          },
+          {
+            "start": 1.17,
+            "end": 1.45,
+            "word": "like"
+          },
+          {
+            "start": 1.45,
+            "end": 1.75,
+            "word": "gate"
+          },
+          {
+            "start": 1.75,
+            "end": 2.09,
+            "word": "wars,"
+          },
+          {
+            "start": 2.31,
+            "end": 2.45,
+            "word": "these"
+          },
+          {
+            "start": 2.45,
+            "end": 2.73,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 2.99,
+        "end": 3.09,
+        "text": "I don't think they're bad.",
+        "words": [
+          {
+            "start": 2.99,
+            "end": 2.99,
+            "word": "I"
+          },
+          {
+            "start": 2.99,
+            "end": 2.99,
+            "word": "don't"
+          },
+          {
+            "start": 2.99,
+            "end": 2.99,
+            "word": "think"
+          },
+          {
+            "start": 2.99,
+            "end": 2.99,
+            "word": "they're"
+          },
+          {
+            "start": 2.99,
+            "end": 3.09,
+            "word": "bad."
+          }
+        ]
+      },
+      {
+        "start": 6.21,
+        "end": 6.73,
+        "text": "Nooooo!",
+        "words": [
+          {
+            "start": 6.21,
+            "end": 6.73,
+            "word": "Nooooo!"
+          }
+        ]
+      },
+      {
+        "start": 7.29,
+        "end": 9.71,
+        "text": "Wait, can I disruption myself out of here?",
+        "words": [
+          {
+            "start": 7.29,
+            "end": 7.81,
+            "word": "Wait,"
+          },
+          {
+            "start": 8.15,
+            "end": 8.41,
+            "word": "can"
+          },
+          {
+            "start": 8.41,
+            "end": 8.49,
+            "word": "I"
+          },
+          {
+            "start": 8.49,
+            "end": 8.89,
+            "word": "disruption"
+          },
+          {
+            "start": 8.89,
+            "end": 9.25,
+            "word": "myself"
+          },
+          {
+            "start": 9.25,
+            "end": 9.47,
+            "word": "out"
+          },
+          {
+            "start": 9.47,
+            "end": 9.57,
+            "word": "of"
+          },
+          {
+            "start": 9.57,
+            "end": 9.71,
+            "word": "here?"
+          }
+        ]
+      },
+      {
+        "start": 11.19,
+        "end": 12.23,
+        "text": "I don't think so, right?",
+        "words": [
+          {
+            "start": 11.19,
+            "end": 11.53,
+            "word": "I"
+          },
+          {
+            "start": 11.53,
+            "end": 11.69,
+            "word": "don't"
+          },
+          {
+            "start": 11.69,
+            "end": 11.83,
+            "word": "think"
+          },
+          {
+            "start": 11.83,
+            "end": 12.01,
+            "word": "so,"
+          },
+          {
+            "start": 12.11,
+            "end": 12.23,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 16.25,
+        "end": 17.59,
+        "text": "Okay, dude, okay.",
+        "words": [
+          {
+            "start": 16.25,
+            "end": 16.77,
+            "word": "Okay,"
+          },
+          {
+            "start": 16.93,
+            "end": 17.09,
+            "word": "dude,"
+          },
+          {
+            "start": 17.27,
+            "end": 17.59,
+            "word": "okay."
+          }
+        ]
+      },
+      {
+        "start": 18.51,
+        "end": 20.31,
+        "text": "Yeah, yeah, whatever, man.",
+        "words": [
+          {
+            "start": 18.51,
+            "end": 19.03,
+            "word": "Yeah,"
+          },
+          {
+            "start": 19.43,
+            "end": 19.61,
+            "word": "yeah,"
+          },
+          {
+            "start": 19.77,
+            "end": 19.95,
+            "word": "whatever,"
+          },
+          {
+            "start": 20.21,
+            "end": 20.31,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 20.89,
+        "end": 21.43,
+        "text": "Oh, good though.",
+        "words": [
+          {
+            "start": 20.89,
+            "end": 21.05,
+            "word": "Oh,"
+          },
+          {
+            "start": 21.09,
+            "end": 21.21,
+            "word": "good"
+          },
+          {
+            "start": 21.21,
+            "end": 21.43,
+            "word": "though."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-25",
+      "title": "lol sd",
+      "views": 11,
+      "duration": 21.9,
+      "created_at": "2026-12-25T15:15:18Z",
+      "url": "https://www.twitch.tv/qojqva/clip/PeacefulVainYogurtMVGame-qjBeDGSmEZYjItnX",
+      "language": "en",
+      "score": 0.67
+    }
   }
 }
