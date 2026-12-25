@@ -86686,5 +86686,155 @@
       "language": "en",
       "score": 0.67
     }
+  },
+  "FantasticElatedTitanKeepo-mnYrVoXF5p6GGACM": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Tiny",
+    "hero_source": "hud",
+    "what_happens": "qojqva на Tiny програє сутичку за руну баунті на початку гри та повертається на лінію.",
+    "reason": "Звичайний початок матчу без епічних моментів, яскравих файтів чи якихось кумедних реакцій.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 11.0,
+    "hook": "Невдала руна від qojqva",
+    "seo_line": "qojqva Tiny програє сутичку за руну баунті Dota 2",
+    "caption": "qojqva віддав руну баунті на самій 0-й хвилині гри. Як ви зазвичай відігруєте після невдалого старту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#tiny"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Там наче п'ятеро людей"
+      },
+      {
+        "i": 1,
+        "text": "Він зробив першу кров на Войді? Це вже проблема"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 3.18,
+        "end": 4.62,
+        "text": "There's like five people there",
+        "words": [
+          {
+            "start": 3.18,
+            "end": 3.72,
+            "word": "There's"
+          },
+          {
+            "start": 3.72,
+            "end": 3.84,
+            "word": "like"
+          },
+          {
+            "start": 3.84,
+            "end": 4.06,
+            "word": "five"
+          },
+          {
+            "start": 4.06,
+            "end": 4.42,
+            "word": "people"
+          },
+          {
+            "start": 4.42,
+            "end": 4.62,
+            "word": "there"
+          }
+        ]
+      },
+      {
+        "start": 32.66,
+        "end": 35.04,
+        "text": "Did he get first blood in the way? That's kind of a problem",
+        "words": [
+          {
+            "start": 32.66,
+            "end": 32.98,
+            "word": "Did"
+          },
+          {
+            "start": 32.98,
+            "end": 33.3,
+            "word": "he"
+          },
+          {
+            "start": 33.3,
+            "end": 33.38,
+            "word": "get"
+          },
+          {
+            "start": 33.38,
+            "end": 33.6,
+            "word": "first"
+          },
+          {
+            "start": 33.6,
+            "end": 33.82,
+            "word": "blood"
+          },
+          {
+            "start": 33.82,
+            "end": 33.96,
+            "word": "in"
+          },
+          {
+            "start": 33.96,
+            "end": 34.06,
+            "word": "the"
+          },
+          {
+            "start": 34.06,
+            "end": 34.18,
+            "word": "way?"
+          },
+          {
+            "start": 34.34,
+            "end": 34.48,
+            "word": "That's"
+          },
+          {
+            "start": 34.48,
+            "end": 34.62,
+            "word": "kind"
+          },
+          {
+            "start": 34.62,
+            "end": 34.7,
+            "word": "of"
+          },
+          {
+            "start": 34.7,
+            "end": 34.82,
+            "word": "a"
+          },
+          {
+            "start": 34.82,
+            "end": 35.04,
+            "word": "problem"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FantasticElatedTitanKeepo-mnYrVoXF5p6GGACM",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-25",
+      "title": "MERRY CHRISTMAS! pub grind rank 220 !youtube !ig",
+      "views": 8,
+      "duration": 60,
+      "created_at": "2026-12-25T18:59:49Z",
+      "url": "https://www.twitch.tv/qojqva/clip/FantasticElatedTitanKeepo-mnYrVoXF5p6GGACM",
+      "language": "en",
+      "score": 0.94
+    }
   }
 }
