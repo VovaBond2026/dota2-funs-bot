@@ -85842,5 +85842,64 @@
       "score": 9.2,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2968417987-18548.mp4"
     }
+  },
+  "FrailCulturedGrouseBigBrother-5tUVBrfViodZTos-": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Гостік намагається згадати смішну цитату знайомого під час трансляції, але забуває кульмінацію розповіді.",
+    "reason": "Розмовний фрагмент без ігрового хайлайту чи конфлікту, панчлайн історії загублено, для глядача немає зрозумілої кульмінації.",
+    "best_start": 12.0,
+    "best_end": 33.0,
+    "peak_time": 26.5,
+    "hook": "Гостік забув свій же жарт",
+    "seo_line": "Ghostik намагається згадати жарт під час матчу Dota 2",
+    "caption": "Гостік хотів видати геніальну цитату, але забув її на середині. А у вас бувало таке, що забували панчлайн жарту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#ghostik",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я забув."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 31.34,
+        "end": 32.32,
+        "text": "Я забув.",
+        "words": [
+          {
+            "start": 31.34,
+            "end": 31.68,
+            "word": "Я"
+          },
+          {
+            "start": 31.68,
+            "end": 32.32,
+            "word": "забув."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FrailCulturedGrouseBigBrother-5tUVBrfViodZTos-",
+      "streamer": "Ghostik",
+      "streamer_lang": "uk",
+      "source": "last stream 2026-12-25",
+      "title": "Цитата",
+      "views": 7,
+      "duration": 42.2,
+      "created_at": "2026-12-25T17:51:24Z",
+      "url": "https://www.twitch.tv/ghostik/clip/FrailCulturedGrouseBigBrother-5tUVBrfViodZTos-",
+      "language": "uk",
+      "score": 0.98
+    }
   }
 }
