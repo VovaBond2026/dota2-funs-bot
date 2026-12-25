@@ -25664,6 +25664,187 @@
    ],
    "language": "none",
    "who": "unknown"
+  },
+  "H9vQNJS1Qys": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=H9vQNJS1Qys",
+   "channel": "Dendi (official)",
+   "title": "Legend",
+   "published": "2026-12-20T10:05:28+00:00",
+   "views": 6224,
+   "ratio": 0.23,
+   "analysed_at": "2026-12-25T00:02:19+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 56,
+   "content_type": "outplay",
+   "first_2s_visual": "Top split shows Dendi on camera; bottom split shows Puck maneuvering around a teamfight.",
+   "first_2s_audio": "In-game combat sound effects and Hero voice lines ('As you wish').",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Puck initiates near high-ground trees during a chaotic teamfight."
+    },
+    {
+     "t": 13,
+     "what": "Teamfight continues with announcer calling out a killing spree."
+    },
+    {
+     "t": 26,
+     "what": "Announcer shouts 'Triple Kill' as the first fight concludes."
+    },
+    {
+     "t": 27,
+     "what": "Clip transitions to a second teamfight; Dendi calls to break Linken's Sphere."
+    },
+    {
+     "t": 48,
+     "what": "Announcer declares 'Unstoppable' and 'Mega Kill'."
+    },
+    {
+     "t": 56,
+     "what": "Video ends abruptly after the fight resolves."
+    }
+   ],
+   "payoff_at_s": 26,
+   "ending": "Cuts abruptly right after the second teamfight resolves.",
+   "loops": false,
+   "layout": "9:16 vertical crop with Dendi's webcam occupying the top third and cropped game action on the bottom.",
+   "editing": "Simple hard cut between two teamfight clips; no added zoom effects or dynamic edits.",
+   "subtitles": "None",
+   "sound": "Game audio with kill announcers combined with Dendi's live callouts.",
+   "emotion": "Awe",
+   "context_needed": true,
+   "title_analysis": "One-word title 'Legend' relies entirely on brand recognition without describing the play.",
+   "why": "The video lacks visual hooks or subtitles in the first 2 seconds. The heavy vertical crop makes complex 5v5 fights difficult to follow for casual viewers.",
+   "copy_for_us": "Add dynamic subtitles and an explicit text hook within the first second to clarify high-level plays.",
+   "replicable": 4,
+   "heroes": [
+    "Puck"
+   ],
+   "language": "English",
+   "who": "Dendi"
+  },
+  "Y7gpoT_Z3B0": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=Y7gpoT_Z3B0",
+   "channel": "Pirate (dota shorts)",
+   "title": "POV only CM can carry this game 😅 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-23T09:58:42+00:00",
+   "views": 82860,
+   "ratio": 12.79,
+   "analysed_at": "2026-12-25T00:03:06+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 25.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Crystal Maiden standing near the top tier 2 tower while enemies approach, team fight breaks out instantly.",
+   "first_2s_audio": "Radiant's top tower is under attack announcer voice, followed by chaotic team fight spell sounds.",
+   "hook_text": "POV only CM can carry this game 😅",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Crystal Maiden stands near top tier 2 tower as enemy team initiates."
+    },
+    {
+     "t": 2.5,
+     "what": "Fight escalates as Crystal Maiden casts Freezing Field amidst multiple enemies."
+    },
+    {
+     "t": 5.0,
+     "what": "Crystal Maiden secures early kills inside her ultimate radius."
+    },
+    {
+     "t": 10.0,
+     "what": "Double and triple kills announced as she chases down remaining enemies."
+    },
+    {
+     "t": 15.0,
+     "what": "Ultra kill announcement with Crystal Maiden remaining high HP."
+    },
+    {
+     "t": 24.0,
+     "what": "Final enemy falls, Rampage achieved, clip ends."
+    }
+   ],
+   "payoff_at_s": 24.0,
+   "ending": "cut right after the rampage announcement",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the gameplay action with standard Dota HUD elements visible at top and bottom.",
+   "editing": "Single continuous gameplay clip with game sounds, announcer voice lines, and no intrusive meme inserts or excessive zooms.",
+   "subtitles": "No custom subtitles, standard Dota 2 in-game chat messages and kill announcements are visible.",
+   "sound": "Dota 2 in-game sound effects, spell casting audio, and English announcer voice calling out kill streaks.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and relatable irony: framing Crystal Maiden (traditionally a fragile support) as the solo hyper-carry sparks immediate interest.",
+   "why": "The video takes off because it delivers an unexpected and highly satisfying fantasy: a support Crystal Maiden getting a Rampage. The action starts immediately within the first 2 seconds, keeping retention high, and the kill streak builds up tension steadily until the final Rampage payoff.",
+   "copy_for_us": "Feature unexpected support hero rampages or game-winning plays from unusual heroes to immediately hook viewers who love underdog moments.",
+   "replicable": 5,
+   "heroes": [
+    "Crystal Maiden"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "ixaUUnysQ7Q": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=ixaUUnysQ7Q",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Miracle TI7 Aegis Snatch 😱 #dota2 #shorts",
+   "published": "2026-12-22T19:00:33+00:00",
+   "views": 31355,
+   "ratio": 4.78,
+   "analysed_at": "2026-12-25T00:06:12+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 29.8,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down view of a chaotic teamfight around Roshan pit, with glowing spells, health bars, and Team Liquid players fighting Secret.",
+   "first_2s_audio": "Caster shouting enthusiastically, high energy play-by-play commentating on Liquid Miracle's play.",
+   "hook_text": "Secret make a play here",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Teamfight around Roshan pit begins, caster hyping up Miracle's Luna."
+    },
+    {
+     "t": 5.0,
+     "what": "Miracle attacks Roshan, team starts pressuring."
+    },
+    {
+     "t": 11.0,
+     "what": "Aegis drops and is snatched mid-chaos."
+    },
+    {
+     "t": 17.0,
+     "what": "Team Liquid secures kills, turning the teamfight around completely."
+    },
+    {
+     "t": 23.0,
+     "what": "Chasing remaining Secret heroes down the river."
+    },
+    {
+     "t": 28.0,
+     "what": "Fade out and end of fight recap screen."
+    }
+   ],
+   "payoff_at_s": 11.5,
+   "ending": "fades out showing the fight recap screen",
+   "loops": false,
+   "layout": "9:16 vertical crop of a pro match observer view, showing caster UI at top and player inventory at bottom",
+   "editing": "Clean pro-match observer footage with caster audio, fast cuts and teamfight panning, no extra meme sounds or zooms",
+   "subtitles": "none",
+   "sound": "Professional English caster audio (likely ODpixel or similar major tournament caster), high enthusiasm, game sound effects",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Name drop of Miracle and TI7 Aegis Snatch creates instant curiosity and nostalgia for Dota 2 veterans.",
+   "why": "The video takes off because it features legendary pro player Miracle making a high-stakes clutch play during an iconic tournament (TI7), paired with elite caster audio that immediately hooks viewers. Unlike regular channel filler, this historical pro clip has massive built-in nostalgia and high-speed action that keeps retention high.",
+   "copy_for_us": "Post legendary TI moments or clutch aegis steals from pro matches with professional caster audio intact, as the instant recognition drives high organic reach.",
+   "replicable": 5,
+   "heroes": [
+    "Luna",
+    "Magnus"
+   ],
+   "language": "English",
+   "who": "Miracle-"
   }
  },
  "synth_at": "2026-12-24T21:02:53+00:00",
