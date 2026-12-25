@@ -84403,5 +84403,381 @@
       "language": "en",
       "score": 1.77
     }
+  },
+  "CuteHumbleCookieBCWarrior-2bJAfiV14w9A107K": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Venomancer",
+    "hero_source": "hud",
+    "what_happens": "AdmiralBulldog грає у Dota 2 та жартує про різдвяні подарунки й релігію з тіммейтами.",
+    "reason": "Це звичайний розговорний момент під час фарму на лінії без яскравого хайлайту, смішного фейлу чи конфлікту, тому він не зацікавить нову аудиторію у стрічці.",
+    "best_start": 5.0,
+    "best_end": 26.0,
+    "peak_time": 10.0,
+    "hook": "Що дали на Різдво?",
+    "seo_line": "AdmiralBulldog Venomancer розмова про різдвяні подарунки Dota 2",
+    "caption": "А що ви зазвичай отримуєте на свята у пабліку? Поділіться у коментарях!",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "admiralbulldog",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "under attack"
+      },
+      {
+        "i": 1,
+        "text": "What did you guys get for Christmas I got socks pretty nice"
+      },
+      {
+        "i": 2,
+        "text": "You don't have Christmas here. You only believe in Jesus. I mean, I love"
+      },
+      {
+        "i": 3,
+        "text": "She's believing Jesus you need to know your religion. I don't think you know that"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.78,
+        "text": "under attack",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.28,
+            "word": "under"
+          },
+          {
+            "start": 0.28,
+            "end": 0.78,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 5.18,
+        "end": 13.82,
+        "text": "What did you guys get for Christmas I got socks pretty nice",
+        "words": [
+          {
+            "start": 5.18,
+            "end": 5.74,
+            "word": "What"
+          },
+          {
+            "start": 8.94,
+            "end": 9.5,
+            "word": "did"
+          },
+          {
+            "start": 9.5,
+            "end": 9.6,
+            "word": "you"
+          },
+          {
+            "start": 9.6,
+            "end": 9.78,
+            "word": "guys"
+          },
+          {
+            "start": 9.78,
+            "end": 9.96,
+            "word": "get"
+          },
+          {
+            "start": 9.96,
+            "end": 10.14,
+            "word": "for"
+          },
+          {
+            "start": 10.14,
+            "end": 10.44,
+            "word": "Christmas"
+          },
+          {
+            "start": 10.44,
+            "end": 11.9,
+            "word": "I"
+          },
+          {
+            "start": 11.9,
+            "end": 12.02,
+            "word": "got"
+          },
+          {
+            "start": 12.02,
+            "end": 12.48,
+            "word": "socks"
+          },
+          {
+            "start": 12.48,
+            "end": 13.48,
+            "word": "pretty"
+          },
+          {
+            "start": 13.48,
+            "end": 13.82,
+            "word": "nice"
+          }
+        ]
+      },
+      {
+        "start": 17.84,
+        "end": 22.56,
+        "text": "You don't have Christmas here. You only believe in Jesus. I mean, I love",
+        "words": [
+          {
+            "start": 17.84,
+            "end": 18.36,
+            "word": "You"
+          },
+          {
+            "start": 18.36,
+            "end": 18.52,
+            "word": "don't"
+          },
+          {
+            "start": 18.52,
+            "end": 18.6,
+            "word": "have"
+          },
+          {
+            "start": 18.6,
+            "end": 18.98,
+            "word": "Christmas"
+          },
+          {
+            "start": 18.98,
+            "end": 19.4,
+            "word": "here."
+          },
+          {
+            "start": 19.5,
+            "end": 20.02,
+            "word": "You"
+          },
+          {
+            "start": 20.02,
+            "end": 20.22,
+            "word": "only"
+          },
+          {
+            "start": 20.22,
+            "end": 20.44,
+            "word": "believe"
+          },
+          {
+            "start": 20.44,
+            "end": 20.62,
+            "word": "in"
+          },
+          {
+            "start": 20.62,
+            "end": 20.94,
+            "word": "Jesus."
+          },
+          {
+            "start": 21.46,
+            "end": 21.8,
+            "word": "I"
+          },
+          {
+            "start": 21.8,
+            "end": 22.0,
+            "word": "mean,"
+          },
+          {
+            "start": 22.04,
+            "end": 22.28,
+            "word": "I"
+          },
+          {
+            "start": 22.28,
+            "end": 22.56,
+            "word": "love"
+          }
+        ]
+      },
+      {
+        "start": 24.02,
+        "end": 29.54,
+        "text": "She's believing Jesus you need to know your religion. I don't think you know that",
+        "words": [
+          {
+            "start": 24.02,
+            "end": 24.58,
+            "word": "She's"
+          },
+          {
+            "start": 24.58,
+            "end": 24.86,
+            "word": "believing"
+          },
+          {
+            "start": 24.86,
+            "end": 25.32,
+            "word": "Jesus"
+          },
+          {
+            "start": 25.32,
+            "end": 25.8,
+            "word": "you"
+          },
+          {
+            "start": 25.8,
+            "end": 25.92,
+            "word": "need"
+          },
+          {
+            "start": 25.92,
+            "end": 26.06,
+            "word": "to"
+          },
+          {
+            "start": 26.06,
+            "end": 26.34,
+            "word": "know"
+          },
+          {
+            "start": 26.34,
+            "end": 26.5,
+            "word": "your"
+          },
+          {
+            "start": 26.5,
+            "end": 26.88,
+            "word": "religion."
+          },
+          {
+            "start": 27.58,
+            "end": 28.14,
+            "word": "I"
+          },
+          {
+            "start": 28.14,
+            "end": 28.78,
+            "word": "don't"
+          },
+          {
+            "start": 28.78,
+            "end": 28.9,
+            "word": "think"
+          },
+          {
+            "start": 28.9,
+            "end": 29.06,
+            "word": "you"
+          },
+          {
+            "start": 29.06,
+            "end": 29.28,
+            "word": "know"
+          },
+          {
+            "start": 29.28,
+            "end": 29.54,
+            "word": "that"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CuteHumbleCookieBCWarrior-2bJAfiV14w9A107K",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-25",
+      "title": "soxdjdjdkdi",
+      "views": 20,
+      "duration": 30,
+      "created_at": "2026-12-25T11:50:05Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/CuteHumbleCookieBCWarrior-2bJAfiV14w9A107K",
+      "language": "en",
+      "score": 3.67
+    }
+  },
+  "PoliteTawdryScallionWow-wzDgvIoQpDO-hTcV": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Venomancer",
+    "hero_source": "hud",
+    "what_happens": "Стрімер грає на Venomancer і здивовано реагує на швидку розправу над ворогом.",
+    "reason": "Занадто короткий і пересічний момент без яскравої розв'язки чи видовищної бійки.",
+    "best_start": 0.0,
+    "best_end": 9.0,
+    "peak_time": 5.0,
+    "hook": "Що тут взагалі сталося",
+    "seo_line": "AdmiralBulldog Venomancer дивний момент на лінії Dota 2",
+    "caption": "Звичайна сутичка на лінії перетворилася на дивну ситуацію. А ви часто бачите таке у своїх матчах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#admiralbulldog"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що за чортівня? О боже мій!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.18,
+        "end": 8.78,
+        "text": "What the hell? Oh my god!",
+        "words": [
+          {
+            "start": 4.18,
+            "end": 5.6,
+            "word": "What"
+          },
+          {
+            "start": 5.6,
+            "end": 5.98,
+            "word": "the"
+          },
+          {
+            "start": 5.98,
+            "end": 6.4,
+            "word": "hell?"
+          },
+          {
+            "start": 7.1,
+            "end": 7.9,
+            "word": "Oh"
+          },
+          {
+            "start": 7.9,
+            "end": 8.26,
+            "word": "my"
+          },
+          {
+            "start": 8.26,
+            "end": 8.78,
+            "word": "god!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PoliteTawdryScallionWow-wzDgvIoQpDO-hTcV",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-25",
+      "title": "icefrog vision",
+      "views": 7,
+      "duration": 9.1,
+      "created_at": "2026-12-25T11:18:23Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/PoliteTawdryScallionWow-wzDgvIoQpDO-hTcV",
+      "language": "en",
+      "score": 1.07
+    }
   }
 }
