@@ -88603,5 +88603,1305 @@
       "score": 27.8,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-3951.mp4"
     }
+  },
+  "vod2969214902-5687": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді емоційно коментує масову бійку на базі з Рапірою та величезною шкодою від Свена.",
+    "reason": "Епічний заміс з Рапірою та яскравими коментарями Денді, але це спостереження за грою, а не власна гра або конфлікт.",
+    "best_start": 15.0,
+    "best_end": 35.5,
+    "peak_time": 22.5,
+    "hook": "Денді в шоці від шкоди з Рапіри",
+    "seo_line": "Dendi коментує епічний замес з Рапірою | Dota 2",
+    "caption": "Денді емоційно коментує божевільний заміс із Рапірою. Як вам такий вліт від Свена?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ізі."
+      },
+      {
+        "i": 1,
+        "text": "О, Свен підходить."
+      },
+      {
+        "i": 2,
+        "text": "Це бійка."
+      },
+      {
+        "i": 3,
+        "text": "І Віндрейнджер телепортується ззаду."
+      },
+      {
+        "i": 4,
+        "text": "Гліф."
+      },
+      {
+        "i": 5,
+        "text": "Красивий вліт від Свена."
+      },
+      {
+        "i": 6,
+        "text": "Величезна шкода."
+      },
+      {
+        "i": 7,
+        "text": "А ось і дилер шкоди з рапірою."
+      },
+      {
+        "i": 8,
+        "text": "Бам!"
+      },
+      {
+        "i": 9,
+        "text": "Потужний дамаг."
+      },
+      {
+        "i": 10,
+        "text": "Усі мертві."
+      },
+      {
+        "i": 11,
+        "text": "Бам!"
+      },
+      {
+        "i": 12,
+        "text": "Бам!"
+      },
+      {
+        "i": 13,
+        "text": "О мій Бог."
+      },
+      {
+        "i": 14,
+        "text": "Це взагалі закінчиться епіцентром?"
+      },
+      {
+        "i": 15,
+        "text": "Це божевілля."
+      },
+      {
+        "i": 16,
+        "text": "Рапіра для Свена, а не для ВРки."
+      },
+      {
+        "i": 17,
+        "text": "Він береже рапіру для нас."
+      },
+      {
+        "i": 18,
+        "text": "А ось і Клокверк."
+      },
+      {
+        "i": 19,
+        "text": "Гравець 3k рангу, погнали."
+      },
+      {
+        "i": 20,
+        "text": "Він думає, що робити."
+      },
+      {
+        "i": 21,
+        "text": "Рефреш ракети."
+      },
+      {
+        "i": 22,
+        "text": "Тір-тір-тір."
+      },
+      {
+        "i": 23,
+        "text": "Віндрейнджер береже рапіру."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.32,
+        "end": 6.0,
+        "text": "Easy.",
+        "words": [
+          {
+            "start": 5.32,
+            "end": 6.0,
+            "word": "Easy."
+          }
+        ]
+      },
+      {
+        "start": 7.2,
+        "end": 8.42,
+        "text": "Oh, Svan is coming.",
+        "words": [
+          {
+            "start": 7.2,
+            "end": 7.88,
+            "word": "Oh,"
+          },
+          {
+            "start": 8.0,
+            "end": 8.04,
+            "word": "Svan"
+          },
+          {
+            "start": 8.04,
+            "end": 8.22,
+            "word": "is"
+          },
+          {
+            "start": 8.22,
+            "end": 8.42,
+            "word": "coming."
+          }
+        ]
+      },
+      {
+        "start": 9.0,
+        "end": 9.44,
+        "text": "It's a fight.",
+        "words": [
+          {
+            "start": 9.0,
+            "end": 9.16,
+            "word": "It's"
+          },
+          {
+            "start": 9.16,
+            "end": 9.26,
+            "word": "a"
+          },
+          {
+            "start": 9.26,
+            "end": 9.44,
+            "word": "fight."
+          }
+        ]
+      },
+      {
+        "start": 10.86,
+        "end": 12.1,
+        "text": "And Windranger is tipping behind.",
+        "words": [
+          {
+            "start": 10.86,
+            "end": 11.1,
+            "word": "And"
+          },
+          {
+            "start": 11.1,
+            "end": 11.38,
+            "word": "Windranger"
+          },
+          {
+            "start": 11.38,
+            "end": 11.64,
+            "word": "is"
+          },
+          {
+            "start": 11.64,
+            "end": 11.78,
+            "word": "tipping"
+          },
+          {
+            "start": 11.78,
+            "end": 12.1,
+            "word": "behind."
+          }
+        ]
+      },
+      {
+        "start": 13.7,
+        "end": 14.38,
+        "text": "Gleef.",
+        "words": [
+          {
+            "start": 13.7,
+            "end": 14.38,
+            "word": "Gleef."
+          }
+        ]
+      },
+      {
+        "start": 15.1,
+        "end": 16.66,
+        "text": "Beautiful jump from Svan.",
+        "words": [
+          {
+            "start": 15.1,
+            "end": 15.78,
+            "word": "Beautiful"
+          },
+          {
+            "start": 15.78,
+            "end": 16.14,
+            "word": "jump"
+          },
+          {
+            "start": 16.14,
+            "end": 16.32,
+            "word": "from"
+          },
+          {
+            "start": 16.32,
+            "end": 16.66,
+            "word": "Svan."
+          }
+        ]
+      },
+      {
+        "start": 17.14,
+        "end": 17.84,
+        "text": "Huge damage.",
+        "words": [
+          {
+            "start": 17.14,
+            "end": 17.48,
+            "word": "Huge"
+          },
+          {
+            "start": 17.48,
+            "end": 17.84,
+            "word": "damage."
+          }
+        ]
+      },
+      {
+        "start": 19.44,
+        "end": 21.48,
+        "text": "And here comes the rapier damage dealer.",
+        "words": [
+          {
+            "start": 19.44,
+            "end": 19.74,
+            "word": "And"
+          },
+          {
+            "start": 19.74,
+            "end": 19.9,
+            "word": "here"
+          },
+          {
+            "start": 19.9,
+            "end": 20.18,
+            "word": "comes"
+          },
+          {
+            "start": 20.18,
+            "end": 20.4,
+            "word": "the"
+          },
+          {
+            "start": 20.4,
+            "end": 20.78,
+            "word": "rapier"
+          },
+          {
+            "start": 20.78,
+            "end": 21.16,
+            "word": "damage"
+          },
+          {
+            "start": 21.16,
+            "end": 21.48,
+            "word": "dealer."
+          }
+        ]
+      },
+      {
+        "start": 21.74,
+        "end": 22.0,
+        "text": "Bam!",
+        "words": [
+          {
+            "start": 21.74,
+            "end": 22.0,
+            "word": "Bam!"
+          }
+        ]
+      },
+      {
+        "start": 22.16,
+        "end": 23.14,
+        "text": "Big dam.",
+        "words": [
+          {
+            "start": 22.16,
+            "end": 22.7,
+            "word": "Big"
+          },
+          {
+            "start": 22.7,
+            "end": 23.14,
+            "word": "dam."
+          }
+        ]
+      },
+      {
+        "start": 23.6,
+        "end": 24.66,
+        "text": "Everyone is dead.",
+        "words": [
+          {
+            "start": 23.6,
+            "end": 24.02,
+            "word": "Everyone"
+          },
+          {
+            "start": 24.02,
+            "end": 24.36,
+            "word": "is"
+          },
+          {
+            "start": 24.36,
+            "end": 24.66,
+            "word": "dead."
+          }
+        ]
+      },
+      {
+        "start": 25.9,
+        "end": 26.28,
+        "text": "Bam!",
+        "words": [
+          {
+            "start": 25.9,
+            "end": 26.28,
+            "word": "Bam!"
+          }
+        ]
+      },
+      {
+        "start": 27.18,
+        "end": 27.62,
+        "text": "Bam!",
+        "words": [
+          {
+            "start": 27.18,
+            "end": 27.62,
+            "word": "Bam!"
+          }
+        ]
+      },
+      {
+        "start": 28.2,
+        "end": 28.96,
+        "text": "Oh my god.",
+        "words": [
+          {
+            "start": 28.2,
+            "end": 28.56,
+            "word": "Oh"
+          },
+          {
+            "start": 28.56,
+            "end": 28.76,
+            "word": "my"
+          },
+          {
+            "start": 28.76,
+            "end": 28.96,
+            "word": "god."
+          }
+        ]
+      },
+      {
+        "start": 29.42,
+        "end": 31.5,
+        "text": "Does it ever end with epic center?",
+        "words": [
+          {
+            "start": 29.42,
+            "end": 29.62,
+            "word": "Does"
+          },
+          {
+            "start": 29.62,
+            "end": 29.8,
+            "word": "it"
+          },
+          {
+            "start": 29.8,
+            "end": 30.02,
+            "word": "ever"
+          },
+          {
+            "start": 30.02,
+            "end": 30.34,
+            "word": "end"
+          },
+          {
+            "start": 30.34,
+            "end": 30.56,
+            "word": "with"
+          },
+          {
+            "start": 30.56,
+            "end": 31.14,
+            "word": "epic"
+          },
+          {
+            "start": 31.14,
+            "end": 31.5,
+            "word": "center?"
+          }
+        ]
+      },
+      {
+        "start": 32.04,
+        "end": 32.58,
+        "text": "It's crazy.",
+        "words": [
+          {
+            "start": 32.04,
+            "end": 32.32,
+            "word": "It's"
+          },
+          {
+            "start": 32.32,
+            "end": 32.58,
+            "word": "crazy."
+          }
+        ]
+      },
+      {
+        "start": 32.58,
+        "end": 35.6,
+        "text": "A rapier for Svan, no rapier for Windranger.",
+        "words": [
+          {
+            "start": 32.58,
+            "end": 33.42,
+            "word": "A"
+          },
+          {
+            "start": 33.42,
+            "end": 33.7,
+            "word": "rapier"
+          },
+          {
+            "start": 33.7,
+            "end": 33.84,
+            "word": "for"
+          },
+          {
+            "start": 33.84,
+            "end": 34.12,
+            "word": "Svan,"
+          },
+          {
+            "start": 34.36,
+            "end": 34.48,
+            "word": "no"
+          },
+          {
+            "start": 34.48,
+            "end": 34.86,
+            "word": "rapier"
+          },
+          {
+            "start": 34.86,
+            "end": 35.04,
+            "word": "for"
+          },
+          {
+            "start": 35.04,
+            "end": 35.6,
+            "word": "Windranger."
+          }
+        ]
+      },
+      {
+        "start": 35.96,
+        "end": 37.1,
+        "text": "He is saving rapier for us.",
+        "words": [
+          {
+            "start": 35.96,
+            "end": 36.06,
+            "word": "He"
+          },
+          {
+            "start": 36.06,
+            "end": 36.18,
+            "word": "is"
+          },
+          {
+            "start": 36.18,
+            "end": 36.36,
+            "word": "saving"
+          },
+          {
+            "start": 36.36,
+            "end": 36.74,
+            "word": "rapier"
+          },
+          {
+            "start": 36.74,
+            "end": 36.86,
+            "word": "for"
+          },
+          {
+            "start": 36.86,
+            "end": 37.1,
+            "word": "us."
+          }
+        ]
+      },
+      {
+        "start": 37.88,
+        "end": 39.14,
+        "text": "And here comes the clockwork.",
+        "words": [
+          {
+            "start": 37.88,
+            "end": 37.98,
+            "word": "And"
+          },
+          {
+            "start": 37.98,
+            "end": 38.14,
+            "word": "here"
+          },
+          {
+            "start": 38.14,
+            "end": 38.42,
+            "word": "comes"
+          },
+          {
+            "start": 38.42,
+            "end": 38.6,
+            "word": "the"
+          },
+          {
+            "start": 38.6,
+            "end": 39.14,
+            "word": "clockwork."
+          }
+        ]
+      },
+      {
+        "start": 39.84,
+        "end": 42.0,
+        "text": "3k rank performance player, let's go.",
+        "words": [
+          {
+            "start": 39.84,
+            "end": 40.28,
+            "word": "3k"
+          },
+          {
+            "start": 40.28,
+            "end": 40.46,
+            "word": "rank"
+          },
+          {
+            "start": 40.46,
+            "end": 40.98,
+            "word": "performance"
+          },
+          {
+            "start": 40.98,
+            "end": 41.42,
+            "word": "player,"
+          },
+          {
+            "start": 41.56,
+            "end": 41.82,
+            "word": "let's"
+          },
+          {
+            "start": 41.82,
+            "end": 42.0,
+            "word": "go."
+          }
+        ]
+      },
+      {
+        "start": 43.08,
+        "end": 44.42,
+        "text": "He is thinking what to do.",
+        "words": [
+          {
+            "start": 43.08,
+            "end": 43.46,
+            "word": "He"
+          },
+          {
+            "start": 43.46,
+            "end": 43.56,
+            "word": "is"
+          },
+          {
+            "start": 43.56,
+            "end": 43.8,
+            "word": "thinking"
+          },
+          {
+            "start": 43.8,
+            "end": 44.06,
+            "word": "what"
+          },
+          {
+            "start": 44.06,
+            "end": 44.22,
+            "word": "to"
+          },
+          {
+            "start": 44.22,
+            "end": 44.42,
+            "word": "do."
+          }
+        ]
+      },
+      {
+        "start": 44.9,
+        "end": 46.14,
+        "text": "Refresh rockets.",
+        "words": [
+          {
+            "start": 44.9,
+            "end": 45.4,
+            "word": "Refresh"
+          },
+          {
+            "start": 45.4,
+            "end": 46.14,
+            "word": "rockets."
+          }
+        ]
+      },
+      {
+        "start": 46.42,
+        "end": 46.88,
+        "text": "Tir-tir-tir.",
+        "words": [
+          {
+            "start": 46.42,
+            "end": 46.48,
+            "word": "Tir"
+          },
+          {
+            "start": 46.48,
+            "end": 46.68,
+            "word": "-tir"
+          },
+          {
+            "start": 46.68,
+            "end": 46.88,
+            "word": "-tir."
+          }
+        ]
+      },
+      {
+        "start": 47.8,
+        "end": 49.3,
+        "text": "Windranger is saving the rapier.",
+        "words": [
+          {
+            "start": 47.8,
+            "end": 48.26,
+            "word": "Windranger"
+          },
+          {
+            "start": 48.26,
+            "end": 48.44,
+            "word": "is"
+          },
+          {
+            "start": 48.44,
+            "end": 48.72,
+            "word": "saving"
+          },
+          {
+            "start": 48.72,
+            "end": 48.92,
+            "word": "the"
+          },
+          {
+            "start": 48.92,
+            "end": 49.3,
+            "word": "rapier."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-5687",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=1h34m47s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-5687.mp4"
+    }
+  },
+  "vod2969214902-4316": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Ursa",
+    "hero_source": "hud",
+    "what_happens": "Денді на Ursa потрапляє під ганг декількох ворожих героїв на міді та помирає під власною вежою.",
+    "reason": "Звичайний епізод зі смертю стримера на міді без яскравого фейлу чи гучної реакції, який навряд чи стане вірусним.",
+    "best_start": 8.0,
+    "best_end": 23.0,
+    "peak_time": 15.0,
+    "hook": "Денді підставився на міді",
+    "seo_line": "Dendi Ursa помирає під ворожим гангом на міді Dota 2",
+    "caption": "Денді знову не пощастило під час фази лейнінгу. Чи можна було тут вижити?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#ursa",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Привіт, Рубік. Усі хочуть вбити... Але це не моя команда."
+      },
+      {
+        "i": 1,
+        "text": "Рахуйте гру номер два, хлопці, добре? Гра номер два."
+      },
+      {
+        "i": 2,
+        "text": "Гра номер два."
+      },
+      {
+        "i": 3,
+        "text": "У першій грі у нас було три герої, у другій — один, але менше з тим, просто"
+      },
+      {
+        "i": 4,
+        "text": "разом рахуйте, добре? Сентрі зняли."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 26.05,
+        "end": 32.37,
+        "text": "Hi Rubik, anyone who wants to kill, but it's not my team.",
+        "words": [
+          {
+            "start": 26.05,
+            "end": 26.53,
+            "word": "Hi"
+          },
+          {
+            "start": 26.53,
+            "end": 27.01,
+            "word": "Rubik,"
+          },
+          {
+            "start": 27.45,
+            "end": 28.75,
+            "word": "anyone"
+          },
+          {
+            "start": 28.75,
+            "end": 28.95,
+            "word": "who"
+          },
+          {
+            "start": 28.95,
+            "end": 29.07,
+            "word": "wants"
+          },
+          {
+            "start": 29.07,
+            "end": 29.25,
+            "word": "to"
+          },
+          {
+            "start": 29.25,
+            "end": 29.45,
+            "word": "kill,"
+          },
+          {
+            "start": 29.73,
+            "end": 30.41,
+            "word": "but"
+          },
+          {
+            "start": 30.41,
+            "end": 31.85,
+            "word": "it's"
+          },
+          {
+            "start": 31.85,
+            "end": 31.97,
+            "word": "not"
+          },
+          {
+            "start": 31.97,
+            "end": 32.17,
+            "word": "my"
+          },
+          {
+            "start": 32.17,
+            "end": 32.37,
+            "word": "team."
+          }
+        ]
+      },
+      {
+        "start": 33.79,
+        "end": 35.57,
+        "text": "Count game number two guys, okay?",
+        "words": [
+          {
+            "start": 33.79,
+            "end": 34.25,
+            "word": "Count"
+          },
+          {
+            "start": 34.25,
+            "end": 34.53,
+            "word": "game"
+          },
+          {
+            "start": 34.53,
+            "end": 34.81,
+            "word": "number"
+          },
+          {
+            "start": 34.81,
+            "end": 35.05,
+            "word": "two"
+          },
+          {
+            "start": 35.05,
+            "end": 35.23,
+            "word": "guys,"
+          },
+          {
+            "start": 35.39,
+            "end": 35.57,
+            "word": "okay?"
+          }
+        ]
+      },
+      {
+        "start": 35.99,
+        "end": 36.71,
+        "text": "Game number two.",
+        "words": [
+          {
+            "start": 35.99,
+            "end": 36.11,
+            "word": "Game"
+          },
+          {
+            "start": 36.11,
+            "end": 36.39,
+            "word": "number"
+          },
+          {
+            "start": 36.39,
+            "end": 36.71,
+            "word": "two."
+          }
+        ]
+      },
+      {
+        "start": 37.59,
+        "end": 42.99,
+        "text": "Game number one, we had three heroes, game number two we have one, but anyway, just",
+        "words": [
+          {
+            "start": 37.59,
+            "end": 37.97,
+            "word": "Game"
+          },
+          {
+            "start": 37.97,
+            "end": 38.21,
+            "word": "number"
+          },
+          {
+            "start": 38.21,
+            "end": 38.45,
+            "word": "one,"
+          },
+          {
+            "start": 38.55,
+            "end": 38.59,
+            "word": "we"
+          },
+          {
+            "start": 38.59,
+            "end": 38.77,
+            "word": "had"
+          },
+          {
+            "start": 38.77,
+            "end": 39.05,
+            "word": "three"
+          },
+          {
+            "start": 39.05,
+            "end": 39.37,
+            "word": "heroes,"
+          },
+          {
+            "start": 39.63,
+            "end": 39.71,
+            "word": "game"
+          },
+          {
+            "start": 39.71,
+            "end": 39.97,
+            "word": "number"
+          },
+          {
+            "start": 39.97,
+            "end": 40.19,
+            "word": "two"
+          },
+          {
+            "start": 40.19,
+            "end": 40.29,
+            "word": "we"
+          },
+          {
+            "start": 40.29,
+            "end": 40.45,
+            "word": "have"
+          },
+          {
+            "start": 40.45,
+            "end": 40.69,
+            "word": "one,"
+          },
+          {
+            "start": 40.81,
+            "end": 40.89,
+            "word": "but"
+          },
+          {
+            "start": 40.89,
+            "end": 41.23,
+            "word": "anyway,"
+          },
+          {
+            "start": 41.61,
+            "end": 42.99,
+            "word": "just"
+          }
+        ]
+      },
+      {
+        "start": 42.99,
+        "end": 49.25,
+        "text": "count, okay? Centries down.",
+        "words": [
+          {
+            "start": 42.99,
+            "end": 43.27,
+            "word": "count,"
+          },
+          {
+            "start": 43.43,
+            "end": 43.53,
+            "word": "okay?"
+          },
+          {
+            "start": 48.45,
+            "end": 49.01,
+            "word": "Centries"
+          },
+          {
+            "start": 49.01,
+            "end": 49.25,
+            "word": "down."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-4316",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=1h11m56s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-4316.mp4"
+    }
+  },
+  "AgileCuteFalconANELE-rGmHOE-GnjVkbkc0": {
+    "highlight_score": 4,
+    "is_dota_gameplay": false,
+    "hero": "Pugna",
+    "hero_source": "hud",
+    "what_happens": "Денді кумедно перекладає образи з післяігрового чату англійською мовою, імітуючи звуки коня.",
+    "reason": "Кліп знято в післяігровому меню без активного геймплею чи бійок, лише розмова та переклад чату.",
+    "best_start": 13.0,
+    "best_end": 35.0,
+    "peak_time": 28.5,
+    "hook": "Денді перекладає чат після гри",
+    "seo_line": "Dendi Pugna перекладає післяігровий чат Dota 2",
+    "caption": "Денді вирішив дослівна перекласти компліменти від тіммейтів після гри. А які найдивніші образи ви чули в Доті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Перекласти чат: син коня... Ну ви знаєте, кінь... Кажу вам ще"
+      },
+      {
+        "i": 1,
+        "text": "один раз: не грайте в цю гру, якщо ваша мама кінь, і ви не можете виграти безкоштовну"
+      },
+      {
+        "i": 2,
+        "text": "гру. Перекладено! Все добре?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.91,
+        "end": 19.32,
+        "text": "translate chat son of horse horse son of horse you know horse I'm telling you one",
+        "words": [
+          {
+            "start": 0.91,
+            "end": 1.61,
+            "word": "translate"
+          },
+          {
+            "start": 1.61,
+            "end": 1.95,
+            "word": "chat"
+          },
+          {
+            "start": 1.95,
+            "end": 4.99,
+            "word": "son"
+          },
+          {
+            "start": 7.62,
+            "end": 8.16,
+            "word": "of"
+          },
+          {
+            "start": 8.16,
+            "end": 10.8,
+            "word": "horse"
+          },
+          {
+            "start": 10.8,
+            "end": 11.96,
+            "word": "horse"
+          },
+          {
+            "start": 11.96,
+            "end": 13.04,
+            "word": "son"
+          },
+          {
+            "start": 13.04,
+            "end": 13.24,
+            "word": "of"
+          },
+          {
+            "start": 13.24,
+            "end": 13.8,
+            "word": "horse"
+          },
+          {
+            "start": 13.8,
+            "end": 14.8,
+            "word": "you"
+          },
+          {
+            "start": 14.8,
+            "end": 14.9,
+            "word": "know"
+          },
+          {
+            "start": 14.9,
+            "end": 15.2,
+            "word": "horse"
+          },
+          {
+            "start": 15.2,
+            "end": 17.56,
+            "word": "I'm"
+          },
+          {
+            "start": 17.56,
+            "end": 17.96,
+            "word": "telling"
+          },
+          {
+            "start": 17.96,
+            "end": 18.48,
+            "word": "you"
+          },
+          {
+            "start": 18.48,
+            "end": 19.32,
+            "word": "one"
+          }
+        ]
+      },
+      {
+        "start": 19.32,
+        "end": 33.97,
+        "text": "more time do not play this game if your mom is horse and you cannot win free",
+        "words": [
+          {
+            "start": 19.32,
+            "end": 19.74,
+            "word": "more"
+          },
+          {
+            "start": 19.74,
+            "end": 20.38,
+            "word": "time"
+          },
+          {
+            "start": 20.38,
+            "end": 21.16,
+            "word": "do"
+          },
+          {
+            "start": 21.16,
+            "end": 21.48,
+            "word": "not"
+          },
+          {
+            "start": 21.48,
+            "end": 22.0,
+            "word": "play"
+          },
+          {
+            "start": 22.0,
+            "end": 22.64,
+            "word": "this"
+          },
+          {
+            "start": 22.64,
+            "end": 23.18,
+            "word": "game"
+          },
+          {
+            "start": 23.18,
+            "end": 24.24,
+            "word": "if"
+          },
+          {
+            "start": 24.24,
+            "end": 24.5,
+            "word": "your"
+          },
+          {
+            "start": 24.5,
+            "end": 24.9,
+            "word": "mom"
+          },
+          {
+            "start": 24.9,
+            "end": 25.5,
+            "word": "is"
+          },
+          {
+            "start": 25.5,
+            "end": 26.04,
+            "word": "horse"
+          },
+          {
+            "start": 28.05,
+            "end": 29.61,
+            "word": "and"
+          },
+          {
+            "start": 29.61,
+            "end": 31.31,
+            "word": "you"
+          },
+          {
+            "start": 31.31,
+            "end": 32.41,
+            "word": "cannot"
+          },
+          {
+            "start": 32.41,
+            "end": 33.25,
+            "word": "win"
+          },
+          {
+            "start": 33.25,
+            "end": 33.97,
+            "word": "free"
+          }
+        ]
+      },
+      {
+        "start": 33.97,
+        "end": 46.16,
+        "text": "game translated be good",
+        "words": [
+          {
+            "start": 33.97,
+            "end": 34.53,
+            "word": "game"
+          },
+          {
+            "start": 43.4,
+            "end": 44.68,
+            "word": "translated"
+          },
+          {
+            "start": 44.68,
+            "end": 45.98,
+            "word": "be"
+          },
+          {
+            "start": 45.98,
+            "end": 46.16,
+            "word": "good"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "AgileCuteFalconANELE-rGmHOE-GnjVkbkc0",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "perfect englando skills",
+      "views": 12,
+      "duration": 46.8,
+      "created_at": "2026-12-26T12:24:13Z",
+      "url": "https://www.twitch.tv/dendi/clip/AgileCuteFalconANELE-rGmHOE-GnjVkbkc0",
+      "language": "en",
+      "score": 8.96
+    }
   }
 }
