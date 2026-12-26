@@ -89903,5 +89903,779 @@
       "language": "en",
       "score": 8.96
     }
+  },
+  "vod2969214902-6527": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді спокійно фармить на Magnus та розмірковує вголос про свій предметний білд.",
+    "reason": "Звичайний фарм лінії та розмірковування про предметний білд без жодного екшену, бійок чи яскравих емоцій.",
+    "best_start": 29.0,
+    "best_end": 46.0,
+    "peak_time": 35.0,
+    "hook": "Денді обирає білд на Magnus",
+    "seo_line": "Dendi Magnus фармить та розбирає білд | Dota 2",
+    "caption": "Денді розмірковує над вибором предметів для Magnus у цій грі. А що ви зазвичай збираєте першим артефактом?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "magnus"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Макс не повернеться в онлайн."
+      },
+      {
+        "i": 1,
+        "text": "Добре, давайте подумаємо про наш білд скілів та предметів."
+      },
+      {
+        "i": 2,
+        "text": "Чи зможемо ми зробити ранній Блінк у цій грі? Чи потрібен він нам?"
+      },
+      {
+        "i": 3,
+        "text": "Чи просто сфокусуємося на фармі через Empower?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.49,
+        "end": 3.55,
+        "text": "Max is not coming back online.",
+        "words": [
+          {
+            "start": 1.49,
+            "end": 2.55,
+            "word": "Max"
+          },
+          {
+            "start": 2.55,
+            "end": 2.67,
+            "word": "is"
+          },
+          {
+            "start": 2.67,
+            "end": 2.81,
+            "word": "not"
+          },
+          {
+            "start": 2.81,
+            "end": 3.03,
+            "word": "coming"
+          },
+          {
+            "start": 3.03,
+            "end": 3.23,
+            "word": "back"
+          },
+          {
+            "start": 3.23,
+            "end": 3.55,
+            "word": "online."
+          }
+        ]
+      },
+      {
+        "start": 29.28,
+        "end": 37.04,
+        "text": "Okay, let's think about our skill build and item build.",
+        "words": [
+          {
+            "start": 29.28,
+            "end": 29.9,
+            "word": "Okay,"
+          },
+          {
+            "start": 32.96,
+            "end": 33.14,
+            "word": "let's"
+          },
+          {
+            "start": 33.14,
+            "end": 33.32,
+            "word": "think"
+          },
+          {
+            "start": 33.32,
+            "end": 33.66,
+            "word": "about"
+          },
+          {
+            "start": 33.66,
+            "end": 34.52,
+            "word": "our"
+          },
+          {
+            "start": 34.52,
+            "end": 35.52,
+            "word": "skill"
+          },
+          {
+            "start": 35.52,
+            "end": 35.8,
+            "word": "build"
+          },
+          {
+            "start": 35.8,
+            "end": 36.44,
+            "word": "and"
+          },
+          {
+            "start": 36.44,
+            "end": 36.74,
+            "word": "item"
+          },
+          {
+            "start": 36.74,
+            "end": 37.04,
+            "word": "build."
+          }
+        ]
+      },
+      {
+        "start": 37.74,
+        "end": 40.9,
+        "text": "Can we do early blinkers game? Do we need it?",
+        "words": [
+          {
+            "start": 37.74,
+            "end": 38.22,
+            "word": "Can"
+          },
+          {
+            "start": 38.22,
+            "end": 38.5,
+            "word": "we"
+          },
+          {
+            "start": 38.5,
+            "end": 38.86,
+            "word": "do"
+          },
+          {
+            "start": 38.86,
+            "end": 39.3,
+            "word": "early"
+          },
+          {
+            "start": 39.3,
+            "end": 39.84,
+            "word": "blinkers"
+          },
+          {
+            "start": 39.84,
+            "end": 40.1,
+            "word": "game?"
+          },
+          {
+            "start": 40.24,
+            "end": 40.32,
+            "word": "Do"
+          },
+          {
+            "start": 40.32,
+            "end": 40.46,
+            "word": "we"
+          },
+          {
+            "start": 40.46,
+            "end": 40.66,
+            "word": "need"
+          },
+          {
+            "start": 40.66,
+            "end": 40.9,
+            "word": "it?"
+          }
+        ]
+      },
+      {
+        "start": 41.76,
+        "end": 45.0,
+        "text": "Or we just focus on farming, play with Empower.",
+        "words": [
+          {
+            "start": 41.76,
+            "end": 42.1,
+            "word": "Or"
+          },
+          {
+            "start": 42.1,
+            "end": 42.22,
+            "word": "we"
+          },
+          {
+            "start": 42.22,
+            "end": 42.38,
+            "word": "just"
+          },
+          {
+            "start": 42.38,
+            "end": 42.64,
+            "word": "focus"
+          },
+          {
+            "start": 42.64,
+            "end": 42.88,
+            "word": "on"
+          },
+          {
+            "start": 42.88,
+            "end": 43.28,
+            "word": "farming,"
+          },
+          {
+            "start": 43.82,
+            "end": 44.3,
+            "word": "play"
+          },
+          {
+            "start": 44.3,
+            "end": 44.48,
+            "word": "with"
+          },
+          {
+            "start": 44.48,
+            "end": 45.0,
+            "word": "Empower."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-6527",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=1h48m47s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-6527.mp4"
+    }
+  },
+  "vod2969214902-6163": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Dendi ролить скіни в Candyworks та розмірковує про коня для Ґендальфа під час пошуку гри.",
+    "reason": "У відео немає активного геймплею, яскравіших емоцій чи бійок — це лише перегляд меню та крамниці.",
+    "best_start": 10.0,
+    "best_end": 25.0,
+    "peak_time": 11.5,
+    "hook": "Денді оцінює скіни в Candyworks",
+    "seo_line": "Dendi ролить скіни в Candyworks Dota 2",
+    "caption": "Dendi крутить крамницю цукерок під час очікування гри. А який найкращий скін випав вам?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це ні."
+      },
+      {
+        "i": 1,
+        "text": "Гарний кінь для Ґендальфа."
+      },
+      {
+        "i": 2,
+        "text": "Ми вже давненько не грали на Енч та Ґендальфі, хлопці. Сумуєте за ними чи ні?"
+      },
+      {
+        "i": 3,
+        "text": "Що робити, якщо тіммейти як у минулій грі?"
+      },
+      {
+        "i": 4,
+        "text": "Нічого, якщо можеш виграти соло — вигравай, якщо ні — йдеш у наступну."
+      },
+      {
+        "i": 5,
+        "text": "Вау, це купа предметів."
+      },
+      {
+        "i": 6,
+        "text": "Нам потрібно щось звідси?"
+      },
+      {
+        "i": 7,
+        "text": "Крила на Пака досить круті."
+      },
+      {
+        "i": 8,
+        "text": "Ми б могли взяти це."
+      },
+      {
+        "i": 9,
+        "text": "Ні?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.3,
+        "end": 6.42,
+        "text": "That is no",
+        "words": [
+          {
+            "start": 5.3,
+            "end": 5.86,
+            "word": "That"
+          },
+          {
+            "start": 5.86,
+            "end": 6.08,
+            "word": "is"
+          },
+          {
+            "start": 6.08,
+            "end": 6.42,
+            "word": "no"
+          }
+        ]
+      },
+      {
+        "start": 10.82,
+        "end": 12.6,
+        "text": "Nice horse for Gandalf",
+        "words": [
+          {
+            "start": 10.82,
+            "end": 11.3,
+            "word": "Nice"
+          },
+          {
+            "start": 11.3,
+            "end": 11.62,
+            "word": "horse"
+          },
+          {
+            "start": 11.62,
+            "end": 12.24,
+            "word": "for"
+          },
+          {
+            "start": 12.24,
+            "end": 12.6,
+            "word": "Gandalf"
+          }
+        ]
+      },
+      {
+        "start": 13.4,
+        "end": 18.28,
+        "text": "We didn't play ancient and Gandalf for some time now guys. Do you miss one of those or not?",
+        "words": [
+          {
+            "start": 13.4,
+            "end": 13.88,
+            "word": "We"
+          },
+          {
+            "start": 13.88,
+            "end": 14.06,
+            "word": "didn't"
+          },
+          {
+            "start": 14.06,
+            "end": 14.26,
+            "word": "play"
+          },
+          {
+            "start": 14.26,
+            "end": 14.56,
+            "word": "ancient"
+          },
+          {
+            "start": 14.56,
+            "end": 15.02,
+            "word": "and"
+          },
+          {
+            "start": 15.02,
+            "end": 15.34,
+            "word": "Gandalf"
+          },
+          {
+            "start": 15.34,
+            "end": 15.5,
+            "word": "for"
+          },
+          {
+            "start": 15.5,
+            "end": 15.66,
+            "word": "some"
+          },
+          {
+            "start": 15.66,
+            "end": 15.88,
+            "word": "time"
+          },
+          {
+            "start": 15.88,
+            "end": 16.04,
+            "word": "now"
+          },
+          {
+            "start": 16.04,
+            "end": 16.34,
+            "word": "guys."
+          },
+          {
+            "start": 16.4,
+            "end": 16.8,
+            "word": "Do"
+          },
+          {
+            "start": 16.8,
+            "end": 16.9,
+            "word": "you"
+          },
+          {
+            "start": 16.9,
+            "end": 17.16,
+            "word": "miss"
+          },
+          {
+            "start": 17.16,
+            "end": 17.58,
+            "word": "one"
+          },
+          {
+            "start": 17.58,
+            "end": 17.7,
+            "word": "of"
+          },
+          {
+            "start": 17.7,
+            "end": 17.88,
+            "word": "those"
+          },
+          {
+            "start": 17.88,
+            "end": 18.08,
+            "word": "or"
+          },
+          {
+            "start": 18.08,
+            "end": 18.28,
+            "word": "not?"
+          }
+        ]
+      },
+      {
+        "start": 26.2,
+        "end": 28.22,
+        "text": "What to do if teammates like my last match?",
+        "words": [
+          {
+            "start": 26.2,
+            "end": 26.56,
+            "word": "What"
+          },
+          {
+            "start": 26.56,
+            "end": 26.72,
+            "word": "to"
+          },
+          {
+            "start": 26.72,
+            "end": 26.86,
+            "word": "do"
+          },
+          {
+            "start": 26.86,
+            "end": 27.02,
+            "word": "if"
+          },
+          {
+            "start": 27.02,
+            "end": 27.24,
+            "word": "teammates"
+          },
+          {
+            "start": 27.24,
+            "end": 27.54,
+            "word": "like"
+          },
+          {
+            "start": 27.54,
+            "end": 27.7,
+            "word": "my"
+          },
+          {
+            "start": 27.7,
+            "end": 27.96,
+            "word": "last"
+          },
+          {
+            "start": 27.96,
+            "end": 28.22,
+            "word": "match?"
+          }
+        ]
+      },
+      {
+        "start": 28.98,
+        "end": 33.04,
+        "text": "Nothing if you can win solo you do if you cannot you go next game",
+        "words": [
+          {
+            "start": 28.98,
+            "end": 29.46,
+            "word": "Nothing"
+          },
+          {
+            "start": 29.46,
+            "end": 29.84,
+            "word": "if"
+          },
+          {
+            "start": 29.84,
+            "end": 29.94,
+            "word": "you"
+          },
+          {
+            "start": 29.94,
+            "end": 30.08,
+            "word": "can"
+          },
+          {
+            "start": 30.08,
+            "end": 30.22,
+            "word": "win"
+          },
+          {
+            "start": 30.22,
+            "end": 30.54,
+            "word": "solo"
+          },
+          {
+            "start": 30.54,
+            "end": 30.74,
+            "word": "you"
+          },
+          {
+            "start": 30.74,
+            "end": 30.92,
+            "word": "do"
+          },
+          {
+            "start": 30.92,
+            "end": 31.16,
+            "word": "if"
+          },
+          {
+            "start": 31.16,
+            "end": 31.26,
+            "word": "you"
+          },
+          {
+            "start": 31.26,
+            "end": 31.52,
+            "word": "cannot"
+          },
+          {
+            "start": 31.52,
+            "end": 31.76,
+            "word": "you"
+          },
+          {
+            "start": 31.76,
+            "end": 31.96,
+            "word": "go"
+          },
+          {
+            "start": 31.96,
+            "end": 32.74,
+            "word": "next"
+          },
+          {
+            "start": 32.74,
+            "end": 33.04,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 35.21,
+        "end": 36.89,
+        "text": "Wow, that's a lot of items",
+        "words": [
+          {
+            "start": 35.21,
+            "end": 35.69,
+            "word": "Wow,"
+          },
+          {
+            "start": 35.79,
+            "end": 36.23,
+            "word": "that's"
+          },
+          {
+            "start": 36.23,
+            "end": 36.33,
+            "word": "a"
+          },
+          {
+            "start": 36.33,
+            "end": 36.45,
+            "word": "lot"
+          },
+          {
+            "start": 36.45,
+            "end": 36.57,
+            "word": "of"
+          },
+          {
+            "start": 36.57,
+            "end": 36.89,
+            "word": "items"
+          }
+        ]
+      },
+      {
+        "start": 40.04,
+        "end": 41.42,
+        "text": "Do we need something from here?",
+        "words": [
+          {
+            "start": 40.04,
+            "end": 40.52,
+            "word": "Do"
+          },
+          {
+            "start": 40.52,
+            "end": 40.6,
+            "word": "we"
+          },
+          {
+            "start": 40.6,
+            "end": 40.7,
+            "word": "need"
+          },
+          {
+            "start": 40.7,
+            "end": 40.94,
+            "word": "something"
+          },
+          {
+            "start": 40.94,
+            "end": 41.16,
+            "word": "from"
+          },
+          {
+            "start": 41.16,
+            "end": 41.42,
+            "word": "here?"
+          }
+        ]
+      },
+      {
+        "start": 42.86,
+        "end": 44.38,
+        "text": "Park wings are pretty cool",
+        "words": [
+          {
+            "start": 42.86,
+            "end": 43.34,
+            "word": "Park"
+          },
+          {
+            "start": 43.34,
+            "end": 43.52,
+            "word": "wings"
+          },
+          {
+            "start": 43.52,
+            "end": 43.76,
+            "word": "are"
+          },
+          {
+            "start": 43.76,
+            "end": 43.94,
+            "word": "pretty"
+          },
+          {
+            "start": 43.94,
+            "end": 44.38,
+            "word": "cool"
+          }
+        ]
+      },
+      {
+        "start": 45.4,
+        "end": 47.02,
+        "text": "And we could take this",
+        "words": [
+          {
+            "start": 45.4,
+            "end": 45.88,
+            "word": "And"
+          },
+          {
+            "start": 45.88,
+            "end": 46.04,
+            "word": "we"
+          },
+          {
+            "start": 46.04,
+            "end": 46.42,
+            "word": "could"
+          },
+          {
+            "start": 46.42,
+            "end": 46.68,
+            "word": "take"
+          },
+          {
+            "start": 46.68,
+            "end": 47.02,
+            "word": "this"
+          }
+        ]
+      },
+      {
+        "start": 47.02,
+        "end": 49.46,
+        "text": "No",
+        "words": [
+          {
+            "start": 47.02,
+            "end": 49.46,
+            "word": "No"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-6163",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=1h42m43s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-6163.mp4"
+    }
   }
 }
