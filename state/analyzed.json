@@ -90677,5 +90677,623 @@
       "score": 26.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-6163.mp4"
     }
+  },
+  "vod2969214902-9042": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає на Magnus і під час фарму роздумує над вибором предметів між Skadi та Refresher.",
+    "reason": "Звичайний геймплей без бійок, фейлів чи емоцій: стрімер просто фармить кріпів і розмірковує вголос про айтембілд.",
+    "best_start": 31.0,
+    "best_end": 47.0,
+    "peak_time": 40.0,
+    "hook": "Денді роздумує над білдом на Magnus",
+    "seo_line": "Dendi Magnus розмірковує про вибір айтемів | Dota 2",
+    "caption": "Dendi фармить і вирішує, що краще зібрати на Magnus у цій грі: Skadi чи Refresher. А якому білду на Magnus віддаєте перевагу ви?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#magnus"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це не працює, це не працює."
+      },
+      {
+        "i": 1,
+        "text": "Я не впевнений щодо Skadi, я все одно нікого не вбиваю і не можу перетанкувати."
+      },
+      {
+        "i": 2,
+        "text": "Тож, можливо, варто взяти Refresher."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 12.46,
+        "end": 14.7,
+        "text": "It doesn't work, it doesn't work.",
+        "words": [
+          {
+            "start": 12.46,
+            "end": 13.0,
+            "word": "It"
+          },
+          {
+            "start": 13.0,
+            "end": 13.54,
+            "word": "doesn't"
+          },
+          {
+            "start": 13.54,
+            "end": 13.8,
+            "word": "work,"
+          },
+          {
+            "start": 13.94,
+            "end": 14.14,
+            "word": "it"
+          },
+          {
+            "start": 14.14,
+            "end": 14.4,
+            "word": "doesn't"
+          },
+          {
+            "start": 14.4,
+            "end": 14.7,
+            "word": "work."
+          }
+        ]
+      },
+      {
+        "start": 31.74,
+        "end": 38.04,
+        "text": "I'm not sure if I should go with Skadi, I'm not killing anyone anyway, and I cannot out-tank.",
+        "words": [
+          {
+            "start": 31.74,
+            "end": 32.28,
+            "word": "I'm"
+          },
+          {
+            "start": 32.28,
+            "end": 32.42,
+            "word": "not"
+          },
+          {
+            "start": 32.42,
+            "end": 32.64,
+            "word": "sure"
+          },
+          {
+            "start": 32.64,
+            "end": 32.8,
+            "word": "if"
+          },
+          {
+            "start": 32.8,
+            "end": 32.92,
+            "word": "I"
+          },
+          {
+            "start": 32.92,
+            "end": 33.04,
+            "word": "should"
+          },
+          {
+            "start": 33.04,
+            "end": 33.24,
+            "word": "go"
+          },
+          {
+            "start": 33.24,
+            "end": 33.46,
+            "word": "with"
+          },
+          {
+            "start": 33.46,
+            "end": 33.78,
+            "word": "Skadi,"
+          },
+          {
+            "start": 33.94,
+            "end": 34.14,
+            "word": "I'm"
+          },
+          {
+            "start": 34.14,
+            "end": 34.66,
+            "word": "not"
+          },
+          {
+            "start": 34.66,
+            "end": 34.94,
+            "word": "killing"
+          },
+          {
+            "start": 34.94,
+            "end": 35.42,
+            "word": "anyone"
+          },
+          {
+            "start": 35.42,
+            "end": 35.8,
+            "word": "anyway,"
+          },
+          {
+            "start": 36.1,
+            "end": 37.08,
+            "word": "and"
+          },
+          {
+            "start": 37.08,
+            "end": 37.2,
+            "word": "I"
+          },
+          {
+            "start": 37.2,
+            "end": 37.38,
+            "word": "cannot"
+          },
+          {
+            "start": 37.38,
+            "end": 37.72,
+            "word": "out"
+          },
+          {
+            "start": 37.72,
+            "end": 38.04,
+            "word": "-tank."
+          }
+        ]
+      },
+      {
+        "start": 39.82,
+        "end": 42.06,
+        "text": "So maybe I should look for a fresher instead.",
+        "words": [
+          {
+            "start": 39.82,
+            "end": 40.28,
+            "word": "So"
+          },
+          {
+            "start": 40.28,
+            "end": 40.52,
+            "word": "maybe"
+          },
+          {
+            "start": 40.52,
+            "end": 40.68,
+            "word": "I"
+          },
+          {
+            "start": 40.68,
+            "end": 40.82,
+            "word": "should"
+          },
+          {
+            "start": 40.82,
+            "end": 41.0,
+            "word": "look"
+          },
+          {
+            "start": 41.0,
+            "end": 41.22,
+            "word": "for"
+          },
+          {
+            "start": 41.22,
+            "end": 41.34,
+            "word": "a"
+          },
+          {
+            "start": 41.34,
+            "end": 41.76,
+            "word": "fresher"
+          },
+          {
+            "start": 41.76,
+            "end": 42.06,
+            "word": "instead."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-9042",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=2h30m42s",
+      "login": "dendi",
+      "language": "en",
+      "score": 25.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-9042.mp4"
+    }
+  },
+  "vod2969214902-8152": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Dendi фармить кріпів на Magnus і розмірковує про покращення таймінгу купівлі BKB у порівнянні з минулою грою.",
+    "reason": "Звичайна розмова стрімера під час фарму кріпів, відсутні яскраві файти, фейли чи сильні емоції.",
+    "best_start": 18.0,
+    "best_end": 37.0,
+    "peak_time": 25.0,
+    "hook": "Денді про новий таймінг BKB",
+    "seo_line": "Dendi Magnus розповідає про таймінги BKB у Dota 2",
+    "caption": "Денді оцінює прогрес у таймінгах BKB своїх тіммейтів. А на якій хвилині купуєте BKB ви?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Скоро, хлопці, скоро. Майже BKB, пам'ятаєте Морфлінга?"
+      },
+      {
+        "i": 1,
+        "text": "Він вифармив BKB на 44 хвилині, а з цим хлопцем — на 30, це покращення аж на 15 хвилин."
+      },
+      {
+        "i": 2,
+        "text": "Тож нарешті ми зможемо повноцінно заходити в бійки."
+      },
+      {
+        "i": 3,
+        "text": "Сумно, звісно, що вони зараз трохи попереду, але це нормально."
+      },
+      {
+        "i": 4,
+        "text": "Крок за кроком."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.17,
+        "end": 20.85,
+        "text": "Soon guys, almost BKB, remember Morphling?",
+        "words": [
+          {
+            "start": 18.17,
+            "end": 18.65,
+            "word": "Soon"
+          },
+          {
+            "start": 18.65,
+            "end": 18.87,
+            "word": "guys,"
+          },
+          {
+            "start": 19.15,
+            "end": 19.57,
+            "word": "almost"
+          },
+          {
+            "start": 19.57,
+            "end": 20.07,
+            "word": "BKB,"
+          },
+          {
+            "start": 20.09,
+            "end": 20.31,
+            "word": "remember"
+          },
+          {
+            "start": 20.31,
+            "end": 20.85,
+            "word": "Morphling?"
+          }
+        ]
+      },
+      {
+        "start": 21.11,
+        "end": 26.13,
+        "text": "He got 44 min BKB with this guy, it's 30 min, it's already 15 min improvement.",
+        "words": [
+          {
+            "start": 21.11,
+            "end": 21.21,
+            "word": "He"
+          },
+          {
+            "start": 21.21,
+            "end": 21.35,
+            "word": "got"
+          },
+          {
+            "start": 21.35,
+            "end": 21.75,
+            "word": "44"
+          },
+          {
+            "start": 21.75,
+            "end": 21.99,
+            "word": "min"
+          },
+          {
+            "start": 21.99,
+            "end": 22.41,
+            "word": "BKB"
+          },
+          {
+            "start": 22.41,
+            "end": 22.53,
+            "word": "with"
+          },
+          {
+            "start": 22.53,
+            "end": 22.67,
+            "word": "this"
+          },
+          {
+            "start": 22.67,
+            "end": 22.85,
+            "word": "guy,"
+          },
+          {
+            "start": 23.07,
+            "end": 23.57,
+            "word": "it's"
+          },
+          {
+            "start": 23.57,
+            "end": 23.83,
+            "word": "30"
+          },
+          {
+            "start": 23.83,
+            "end": 23.99,
+            "word": "min,"
+          },
+          {
+            "start": 24.17,
+            "end": 24.33,
+            "word": "it's"
+          },
+          {
+            "start": 24.33,
+            "end": 24.61,
+            "word": "already"
+          },
+          {
+            "start": 24.61,
+            "end": 25.33,
+            "word": "15"
+          },
+          {
+            "start": 25.33,
+            "end": 25.61,
+            "word": "min"
+          },
+          {
+            "start": 25.61,
+            "end": 26.13,
+            "word": "improvement."
+          }
+        ]
+      },
+      {
+        "start": 27.79,
+        "end": 32.03,
+        "text": "So finally we will be able to actually look into the fights.",
+        "words": [
+          {
+            "start": 27.79,
+            "end": 28.27,
+            "word": "So"
+          },
+          {
+            "start": 28.27,
+            "end": 28.67,
+            "word": "finally"
+          },
+          {
+            "start": 28.67,
+            "end": 28.89,
+            "word": "we"
+          },
+          {
+            "start": 28.89,
+            "end": 29.03,
+            "word": "will"
+          },
+          {
+            "start": 29.03,
+            "end": 29.21,
+            "word": "be"
+          },
+          {
+            "start": 29.21,
+            "end": 29.57,
+            "word": "able"
+          },
+          {
+            "start": 29.57,
+            "end": 30.41,
+            "word": "to"
+          },
+          {
+            "start": 30.41,
+            "end": 30.87,
+            "word": "actually"
+          },
+          {
+            "start": 30.87,
+            "end": 31.41,
+            "word": "look"
+          },
+          {
+            "start": 31.41,
+            "end": 31.61,
+            "word": "into"
+          },
+          {
+            "start": 31.61,
+            "end": 31.77,
+            "word": "the"
+          },
+          {
+            "start": 31.77,
+            "end": 32.03,
+            "word": "fights."
+          }
+        ]
+      },
+      {
+        "start": 32.27,
+        "end": 36.71,
+        "text": "Sad part of course that we are a little bit in front now, but it's okay.",
+        "words": [
+          {
+            "start": 32.27,
+            "end": 32.41,
+            "word": "Sad"
+          },
+          {
+            "start": 32.41,
+            "end": 32.67,
+            "word": "part"
+          },
+          {
+            "start": 32.67,
+            "end": 32.81,
+            "word": "of"
+          },
+          {
+            "start": 32.81,
+            "end": 33.01,
+            "word": "course"
+          },
+          {
+            "start": 33.01,
+            "end": 33.23,
+            "word": "that"
+          },
+          {
+            "start": 33.23,
+            "end": 33.35,
+            "word": "we"
+          },
+          {
+            "start": 33.35,
+            "end": 33.45,
+            "word": "are"
+          },
+          {
+            "start": 33.45,
+            "end": 33.55,
+            "word": "a"
+          },
+          {
+            "start": 33.55,
+            "end": 33.71,
+            "word": "little"
+          },
+          {
+            "start": 33.71,
+            "end": 33.87,
+            "word": "bit"
+          },
+          {
+            "start": 33.87,
+            "end": 34.03,
+            "word": "in"
+          },
+          {
+            "start": 34.03,
+            "end": 34.21,
+            "word": "front"
+          },
+          {
+            "start": 34.21,
+            "end": 34.53,
+            "word": "now,"
+          },
+          {
+            "start": 34.97,
+            "end": 36.27,
+            "word": "but"
+          },
+          {
+            "start": 36.27,
+            "end": 36.51,
+            "word": "it's"
+          },
+          {
+            "start": 36.51,
+            "end": 36.71,
+            "word": "okay."
+          }
+        ]
+      },
+      {
+        "start": 37.49,
+        "end": 49.84,
+        "text": "Step by step, he don't want.",
+        "words": [
+          {
+            "start": 37.49,
+            "end": 38.19,
+            "word": "Step"
+          },
+          {
+            "start": 38.19,
+            "end": 38.35,
+            "word": "by"
+          },
+          {
+            "start": 38.35,
+            "end": 38.67,
+            "word": "step,"
+          },
+          {
+            "start": 48.54,
+            "end": 49.34,
+            "word": "he"
+          },
+          {
+            "start": 49.34,
+            "end": 49.72,
+            "word": "don't"
+          },
+          {
+            "start": 49.72,
+            "end": 49.84,
+            "word": "want."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-8152",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=2h15m52s",
+      "login": "dendi",
+      "language": "en",
+      "score": 25.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-8152.mp4"
+    }
   }
 }
