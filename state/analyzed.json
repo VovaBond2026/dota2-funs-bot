@@ -92647,5 +92647,237 @@
       "score": 31.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-13613.mp4"
     }
+  },
+  "vod2969214902-16316": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді дивиться результати завершеного матчу та читає повідомлення у чаті стріму.",
+    "reason": "Це просто післяматчеве меню та спілкування з чатом без будь-яких яскравих моментів чи геймплею.",
+    "best_start": 0.0,
+    "best_end": 5.0,
+    "peak_time": 2.5,
+    "hook": "Денді читає чат після гри",
+    "seo_line": "Dendi переглядає результати матчу Dota 2",
+    "caption": "Як часто ви дивитесь в меню після матчу? Напишіть у коментарях.",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "No, yes, no, yes, no"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 7.76,
+        "end": 11.4,
+        "text": "No, yes, no, yes, no",
+        "words": [
+          {
+            "start": 7.76,
+            "end": 8.36,
+            "word": "No,"
+          },
+          {
+            "start": 8.4,
+            "end": 8.68,
+            "word": "yes,"
+          },
+          {
+            "start": 9.28,
+            "end": 9.66,
+            "word": "no,"
+          },
+          {
+            "start": 9.78,
+            "end": 10.96,
+            "word": "yes,"
+          },
+          {
+            "start": 11.0,
+            "end": 11.4,
+            "word": "no"
+          }
+        ]
+      },
+      {
+        "start": 12.8,
+        "end": 30.84,
+        "text": "You're not watching Muketsu. Okay, Muketsu doesn't want okay",
+        "words": [
+          {
+            "start": 12.8,
+            "end": 13.54,
+            "word": "You're"
+          },
+          {
+            "start": 13.54,
+            "end": 13.64,
+            "word": "not"
+          },
+          {
+            "start": 13.64,
+            "end": 13.94,
+            "word": "watching"
+          },
+          {
+            "start": 13.94,
+            "end": 14.54,
+            "word": "Muketsu."
+          },
+          {
+            "start": 25.46,
+            "end": 26.2,
+            "word": "Okay,"
+          },
+          {
+            "start": 26.26,
+            "end": 26.68,
+            "word": "Muketsu"
+          },
+          {
+            "start": 26.68,
+            "end": 26.98,
+            "word": "doesn't"
+          },
+          {
+            "start": 26.98,
+            "end": 27.2,
+            "word": "want"
+          },
+          {
+            "start": 29.96,
+            "end": 30.84,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 30.84,
+        "end": 36.92,
+        "text": "Where was another guy who is what freaky rank or whatever wanted party support?",
+        "words": [
+          {
+            "start": 30.84,
+            "end": 31.0,
+            "word": "Where"
+          },
+          {
+            "start": 31.0,
+            "end": 31.18,
+            "word": "was"
+          },
+          {
+            "start": 31.18,
+            "end": 31.46,
+            "word": "another"
+          },
+          {
+            "start": 31.46,
+            "end": 31.82,
+            "word": "guy"
+          },
+          {
+            "start": 31.82,
+            "end": 32.04,
+            "word": "who"
+          },
+          {
+            "start": 32.04,
+            "end": 32.26,
+            "word": "is"
+          },
+          {
+            "start": 32.26,
+            "end": 33.08,
+            "word": "what"
+          },
+          {
+            "start": 33.08,
+            "end": 33.78,
+            "word": "freaky"
+          },
+          {
+            "start": 33.78,
+            "end": 34.06,
+            "word": "rank"
+          },
+          {
+            "start": 34.06,
+            "end": 35.04,
+            "word": "or"
+          },
+          {
+            "start": 35.04,
+            "end": 35.42,
+            "word": "whatever"
+          },
+          {
+            "start": 35.42,
+            "end": 35.96,
+            "word": "wanted"
+          },
+          {
+            "start": 35.96,
+            "end": 36.34,
+            "word": "party"
+          },
+          {
+            "start": 36.34,
+            "end": 36.92,
+            "word": "support?"
+          }
+        ]
+      },
+      {
+        "start": 38.14,
+        "end": 39.24,
+        "text": "Where are you bro?",
+        "words": [
+          {
+            "start": 38.14,
+            "end": 38.76,
+            "word": "Where"
+          },
+          {
+            "start": 38.76,
+            "end": 38.88,
+            "word": "are"
+          },
+          {
+            "start": 38.88,
+            "end": 39.04,
+            "word": "you"
+          },
+          {
+            "start": 39.04,
+            "end": 39.24,
+            "word": "bro?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-16316",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=4h31m56s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-16316.mp4"
+    }
   }
 }
