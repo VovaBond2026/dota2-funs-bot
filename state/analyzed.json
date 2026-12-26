@@ -92235,5 +92235,417 @@
       "score": 30.2,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-12071.mp4"
     }
+  },
+  "vod2969214902-13613": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді готується до чергової гри та спілкується з чатом у лобі Dota 2.",
+    "reason": "Це звичайний момент очікування в меню, немає ніякого екшну, яскравої гри чи факапу.",
+    "best_start": 0.0,
+    "best_end": 10.0,
+    "peak_time": 1.5,
+    "hook": "Денді готується до нової гри",
+    "seo_line": "Dendi грає в Dota 2 меню та очікування матчу",
+    "caption": "Як зазвичай проходять ваші очікування черги в доті? А як вам така гра?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Perfect. Are you ready?"
+      },
+      {
+        "i": 1,
+        "text": "Hey, I hope I'm not offline, but let's earn some coins. Let's go"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.21,
+        "end": 1.83,
+        "text": "Perfect. Are you ready?",
+        "words": [
+          {
+            "start": 0.21,
+            "end": 0.87,
+            "word": "Perfect."
+          },
+          {
+            "start": 1.33,
+            "end": 1.49,
+            "word": "Are"
+          },
+          {
+            "start": 1.49,
+            "end": 1.57,
+            "word": "you"
+          },
+          {
+            "start": 1.57,
+            "end": 1.83,
+            "word": "ready?"
+          }
+        ]
+      },
+      {
+        "start": 3.91,
+        "end": 7.51,
+        "text": "Hey, I hope I'm not offline, but let's earn some coins. Let's go",
+        "words": [
+          {
+            "start": 3.91,
+            "end": 4.07,
+            "word": "Hey,"
+          },
+          {
+            "start": 4.13,
+            "end": 4.25,
+            "word": "I"
+          },
+          {
+            "start": 4.25,
+            "end": 4.45,
+            "word": "hope"
+          },
+          {
+            "start": 4.45,
+            "end": 4.71,
+            "word": "I'm"
+          },
+          {
+            "start": 4.71,
+            "end": 4.89,
+            "word": "not"
+          },
+          {
+            "start": 4.89,
+            "end": 5.25,
+            "word": "offline,"
+          },
+          {
+            "start": 5.25,
+            "end": 5.57,
+            "word": "but"
+          },
+          {
+            "start": 5.57,
+            "end": 5.91,
+            "word": "let's"
+          },
+          {
+            "start": 5.91,
+            "end": 6.11,
+            "word": "earn"
+          },
+          {
+            "start": 6.11,
+            "end": 6.33,
+            "word": "some"
+          },
+          {
+            "start": 6.33,
+            "end": 6.71,
+            "word": "coins."
+          },
+          {
+            "start": 7.05,
+            "end": 7.29,
+            "word": "Let's"
+          },
+          {
+            "start": 7.29,
+            "end": 7.51,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 14.64,
+        "end": 20.6,
+        "text": "Actually getting hungry and I didn't get a tea. I didn't get a tea",
+        "words": [
+          {
+            "start": 14.64,
+            "end": 15.12,
+            "word": "Actually"
+          },
+          {
+            "start": 15.12,
+            "end": 15.42,
+            "word": "getting"
+          },
+          {
+            "start": 15.42,
+            "end": 15.78,
+            "word": "hungry"
+          },
+          {
+            "start": 15.78,
+            "end": 16.08,
+            "word": "and"
+          },
+          {
+            "start": 16.08,
+            "end": 16.18,
+            "word": "I"
+          },
+          {
+            "start": 16.18,
+            "end": 16.34,
+            "word": "didn't"
+          },
+          {
+            "start": 16.34,
+            "end": 16.48,
+            "word": "get"
+          },
+          {
+            "start": 16.48,
+            "end": 16.62,
+            "word": "a"
+          },
+          {
+            "start": 16.62,
+            "end": 16.86,
+            "word": "tea."
+          },
+          {
+            "start": 19.34,
+            "end": 19.74,
+            "word": "I"
+          },
+          {
+            "start": 19.74,
+            "end": 19.88,
+            "word": "didn't"
+          },
+          {
+            "start": 19.88,
+            "end": 20.0,
+            "word": "get"
+          },
+          {
+            "start": 20.0,
+            "end": 20.1,
+            "word": "a"
+          },
+          {
+            "start": 20.1,
+            "end": 20.6,
+            "word": "tea"
+          }
+        ]
+      },
+      {
+        "start": 23.29,
+        "end": 26.87,
+        "text": "Do we trust him? He's a stream sniper. Yeah, yeah, we trust, we trust",
+        "words": [
+          {
+            "start": 23.29,
+            "end": 23.97,
+            "word": "Do"
+          },
+          {
+            "start": 23.97,
+            "end": 24.11,
+            "word": "we"
+          },
+          {
+            "start": 24.11,
+            "end": 24.29,
+            "word": "trust"
+          },
+          {
+            "start": 24.29,
+            "end": 24.55,
+            "word": "him?"
+          },
+          {
+            "start": 24.65,
+            "end": 24.87,
+            "word": "He's"
+          },
+          {
+            "start": 24.87,
+            "end": 24.95,
+            "word": "a"
+          },
+          {
+            "start": 24.95,
+            "end": 25.05,
+            "word": "stream"
+          },
+          {
+            "start": 25.05,
+            "end": 25.37,
+            "word": "sniper."
+          },
+          {
+            "start": 25.55,
+            "end": 25.67,
+            "word": "Yeah,"
+          },
+          {
+            "start": 25.75,
+            "end": 25.89,
+            "word": "yeah,"
+          },
+          {
+            "start": 25.89,
+            "end": 26.07,
+            "word": "we"
+          },
+          {
+            "start": 26.07,
+            "end": 26.35,
+            "word": "trust,"
+          },
+          {
+            "start": 26.45,
+            "end": 26.57,
+            "word": "we"
+          },
+          {
+            "start": 26.57,
+            "end": 26.87,
+            "word": "trust"
+          }
+        ]
+      },
+      {
+        "start": 31.79,
+        "end": 34.71,
+        "text": "Muketsu, what's your best heroes? Go, go, go",
+        "words": [
+          {
+            "start": 31.79,
+            "end": 32.27,
+            "word": "Muketsu,"
+          },
+          {
+            "start": 32.35,
+            "end": 32.73,
+            "word": "what's"
+          },
+          {
+            "start": 32.73,
+            "end": 32.91,
+            "word": "your"
+          },
+          {
+            "start": 32.91,
+            "end": 33.53,
+            "word": "best"
+          },
+          {
+            "start": 33.53,
+            "end": 33.91,
+            "word": "heroes?"
+          },
+          {
+            "start": 34.21,
+            "end": 34.31,
+            "word": "Go,"
+          },
+          {
+            "start": 34.43,
+            "end": 34.47,
+            "word": "go,"
+          },
+          {
+            "start": 34.49,
+            "end": 34.71,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 35.85,
+        "end": 40.19,
+        "text": "Pick and it range support. Muketsu, range support. Nice",
+        "words": [
+          {
+            "start": 35.85,
+            "end": 36.33,
+            "word": "Pick"
+          },
+          {
+            "start": 36.33,
+            "end": 36.81,
+            "word": "and"
+          },
+          {
+            "start": 36.81,
+            "end": 36.95,
+            "word": "it"
+          },
+          {
+            "start": 36.95,
+            "end": 37.21,
+            "word": "range"
+          },
+          {
+            "start": 37.21,
+            "end": 37.51,
+            "word": "support."
+          },
+          {
+            "start": 37.99,
+            "end": 38.47,
+            "word": "Muketsu,"
+          },
+          {
+            "start": 38.63,
+            "end": 38.87,
+            "word": "range"
+          },
+          {
+            "start": 38.87,
+            "end": 39.23,
+            "word": "support."
+          },
+          {
+            "start": 39.71,
+            "end": 40.19,
+            "word": "Nice"
+          }
+        ]
+      },
+      {
+        "start": 44.24,
+        "end": 44.72,
+        "text": "Nice",
+        "words": [
+          {
+            "start": 44.24,
+            "end": 44.72,
+            "word": "Nice"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-13613",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=3h46m53s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-13613.mp4"
+    }
   }
 }
