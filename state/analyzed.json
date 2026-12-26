@@ -92098,5 +92098,142 @@
       "score": 30.7,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-11066.mp4"
     }
+  },
+  "vod2969214902-12071": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає на Pudge, фармить нейтральних крипів і запитує глядачів про гучність фонової музики.",
+    "reason": "Рутинний геймплей без цікавих моментів, файтів чи яскравих емоцій, який не затримає увагу глядачів у стрічці.",
+    "best_start": 28.0,
+    "best_end": 45.0,
+    "peak_time": 43.0,
+    "hook": "Денді питає про музику на стрімі",
+    "seo_line": "Dendi на Pudge фармить ліс та спілкується з чатом Dota 2",
+    "caption": "Dendi під час фарму лісу за Pudge вирішив уточнити у чату щодо гучності музики. Ви слухаєте музику під час каток?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#pudge"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хмм"
+      },
+      {
+        "i": 1,
+        "text": "Все одно ледь чути, зробити музику гучніше, хлопці? Оу"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 8.4,
+        "end": 9.16,
+        "text": "Hmm",
+        "words": [
+          {
+            "start": 8.4,
+            "end": 9.16,
+            "word": "Hmm"
+          }
+        ]
+      },
+      {
+        "start": 29.31,
+        "end": 43.33,
+        "text": "Can barely hear it anyway, should I allow that of a music guys? Oh",
+        "words": [
+          {
+            "start": 29.31,
+            "end": 29.83,
+            "word": "Can"
+          },
+          {
+            "start": 29.83,
+            "end": 30.05,
+            "word": "barely"
+          },
+          {
+            "start": 30.05,
+            "end": 30.35,
+            "word": "hear"
+          },
+          {
+            "start": 30.35,
+            "end": 30.47,
+            "word": "it"
+          },
+          {
+            "start": 30.47,
+            "end": 30.65,
+            "word": "anyway,"
+          },
+          {
+            "start": 30.65,
+            "end": 31.15,
+            "word": "should"
+          },
+          {
+            "start": 31.15,
+            "end": 31.33,
+            "word": "I"
+          },
+          {
+            "start": 31.33,
+            "end": 32.01,
+            "word": "allow"
+          },
+          {
+            "start": 32.01,
+            "end": 32.17,
+            "word": "that"
+          },
+          {
+            "start": 32.17,
+            "end": 32.27,
+            "word": "of"
+          },
+          {
+            "start": 32.27,
+            "end": 32.29,
+            "word": "a"
+          },
+          {
+            "start": 32.29,
+            "end": 32.49,
+            "word": "music"
+          },
+          {
+            "start": 32.49,
+            "end": 32.85,
+            "word": "guys?"
+          },
+          {
+            "start": 42.81,
+            "end": 43.33,
+            "word": "Oh"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-12071",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=3h21m11s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-12071.mp4"
+    }
   }
 }
