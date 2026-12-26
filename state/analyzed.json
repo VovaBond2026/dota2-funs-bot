@@ -93263,5 +93263,463 @@
       "language": "en",
       "score": 2.48
     }
+  },
+  "EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "qojqva палає через свого тіммейта LeBron, який відмовився використати смок під час файту і натиснув його лише після смерті стрімера.",
+    "reason": "Стрімер обговорює помилку тіммейта, проте момент статичний — qojqva чекає відродження і в кадрі немає яскравого геймплею чи емоційного вибуху.",
+    "best_start": 0.5,
+    "best_end": 19.5,
+    "peak_time": 4.0,
+    "hook": "qojqva у шоці від дій тіммейта",
+    "seo_line": "qojqva Kunkka палає на тіммейта LeBron Dota 2",
+    "caption": "qojqva жорстко розкритикував дії свого союзника, який натиснув смок тільки після його смерті. А як ви реагуєте на подібних тіммейтів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Бро, я не знаю. Леброн реально такий ідіот, це просто божевілля. Я буквально підходжу до нього"
+      },
+      {
+        "i": 1,
+        "text": "і благаю дати смок. Він його не юзає і просто АФК фармить."
+      },
+      {
+        "i": 2,
+        "text": "А потім я влітаю, бо згораю від того, який він безпорадний, і він юзає смок, коли я вже мертвий!"
+      },
+      {
+        "i": 3,
+        "text": "Типу, з цією людиною реально щось не так."
+      },
+      {
+        "i": 4,
+        "text": "З тим, як він грає в Доту, реально щось не так."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.66,
+        "end": 7.5,
+        "text": "Bro, I don't know. I don't know. Lebron is such a fucking idiot actually. Yes insane. I literally go to him",
+        "words": [
+          {
+            "start": 0.66,
+            "end": 1.28,
+            "word": "Bro,"
+          },
+          {
+            "start": 2.1,
+            "end": 2.42,
+            "word": "I"
+          },
+          {
+            "start": 2.42,
+            "end": 2.6,
+            "word": "don't"
+          },
+          {
+            "start": 2.6,
+            "end": 2.78,
+            "word": "know."
+          },
+          {
+            "start": 2.88,
+            "end": 2.88,
+            "word": "I"
+          },
+          {
+            "start": 2.88,
+            "end": 3.04,
+            "word": "don't"
+          },
+          {
+            "start": 3.04,
+            "end": 3.1,
+            "word": "know."
+          },
+          {
+            "start": 3.18,
+            "end": 3.52,
+            "word": "Lebron"
+          },
+          {
+            "start": 3.52,
+            "end": 3.66,
+            "word": "is"
+          },
+          {
+            "start": 3.66,
+            "end": 3.82,
+            "word": "such"
+          },
+          {
+            "start": 3.82,
+            "end": 3.98,
+            "word": "a"
+          },
+          {
+            "start": 3.98,
+            "end": 4.04,
+            "word": "fucking"
+          },
+          {
+            "start": 4.04,
+            "end": 4.28,
+            "word": "idiot"
+          },
+          {
+            "start": 4.28,
+            "end": 4.66,
+            "word": "actually."
+          },
+          {
+            "start": 4.92,
+            "end": 5.2,
+            "word": "Yes"
+          },
+          {
+            "start": 5.2,
+            "end": 5.58,
+            "word": "insane."
+          },
+          {
+            "start": 6.08,
+            "end": 6.56,
+            "word": "I"
+          },
+          {
+            "start": 6.56,
+            "end": 6.76,
+            "word": "literally"
+          },
+          {
+            "start": 6.76,
+            "end": 7.06,
+            "word": "go"
+          },
+          {
+            "start": 7.06,
+            "end": 7.24,
+            "word": "to"
+          },
+          {
+            "start": 7.24,
+            "end": 7.5,
+            "word": "him"
+          }
+        ]
+      },
+      {
+        "start": 7.5,
+        "end": 10.22,
+        "text": "I'm begging him to smoke. He doesn't use it. He AFK farms",
+        "words": [
+          {
+            "start": 7.5,
+            "end": 7.7,
+            "word": "I'm"
+          },
+          {
+            "start": 7.7,
+            "end": 7.94,
+            "word": "begging"
+          },
+          {
+            "start": 7.94,
+            "end": 8.18,
+            "word": "him"
+          },
+          {
+            "start": 8.18,
+            "end": 8.3,
+            "word": "to"
+          },
+          {
+            "start": 8.3,
+            "end": 8.58,
+            "word": "smoke."
+          },
+          {
+            "start": 8.7,
+            "end": 8.78,
+            "word": "He"
+          },
+          {
+            "start": 8.78,
+            "end": 9.02,
+            "word": "doesn't"
+          },
+          {
+            "start": 9.02,
+            "end": 9.24,
+            "word": "use"
+          },
+          {
+            "start": 9.24,
+            "end": 9.38,
+            "word": "it."
+          },
+          {
+            "start": 9.44,
+            "end": 9.5,
+            "word": "He"
+          },
+          {
+            "start": 9.5,
+            "end": 9.82,
+            "word": "AFK"
+          },
+          {
+            "start": 9.82,
+            "end": 10.22,
+            "word": "farms"
+          }
+        ]
+      },
+      {
+        "start": 10.22,
+        "end": 15.72,
+        "text": "And then I go in because I'm tilted that he's like useless and bad and then he smokes when I'm dead",
+        "words": [
+          {
+            "start": 10.22,
+            "end": 10.94,
+            "word": "And"
+          },
+          {
+            "start": 10.94,
+            "end": 11.08,
+            "word": "then"
+          },
+          {
+            "start": 11.08,
+            "end": 11.22,
+            "word": "I"
+          },
+          {
+            "start": 11.22,
+            "end": 11.42,
+            "word": "go"
+          },
+          {
+            "start": 11.42,
+            "end": 11.6,
+            "word": "in"
+          },
+          {
+            "start": 11.6,
+            "end": 11.86,
+            "word": "because"
+          },
+          {
+            "start": 11.86,
+            "end": 12.04,
+            "word": "I'm"
+          },
+          {
+            "start": 12.04,
+            "end": 12.32,
+            "word": "tilted"
+          },
+          {
+            "start": 12.32,
+            "end": 12.58,
+            "word": "that"
+          },
+          {
+            "start": 12.58,
+            "end": 12.84,
+            "word": "he's"
+          },
+          {
+            "start": 12.84,
+            "end": 12.98,
+            "word": "like"
+          },
+          {
+            "start": 12.98,
+            "end": 13.32,
+            "word": "useless"
+          },
+          {
+            "start": 13.32,
+            "end": 13.6,
+            "word": "and"
+          },
+          {
+            "start": 13.6,
+            "end": 13.9,
+            "word": "bad"
+          },
+          {
+            "start": 13.9,
+            "end": 14.6,
+            "word": "and"
+          },
+          {
+            "start": 14.6,
+            "end": 14.7,
+            "word": "then"
+          },
+          {
+            "start": 14.7,
+            "end": 14.82,
+            "word": "he"
+          },
+          {
+            "start": 14.82,
+            "end": 15.1,
+            "word": "smokes"
+          },
+          {
+            "start": 15.1,
+            "end": 15.38,
+            "word": "when"
+          },
+          {
+            "start": 15.38,
+            "end": 15.52,
+            "word": "I'm"
+          },
+          {
+            "start": 15.52,
+            "end": 15.72,
+            "word": "dead"
+          }
+        ]
+      },
+      {
+        "start": 16.48,
+        "end": 19.2,
+        "text": "Like there's something seriously wrong with this person",
+        "words": [
+          {
+            "start": 16.48,
+            "end": 16.96,
+            "word": "Like"
+          },
+          {
+            "start": 16.96,
+            "end": 17.36,
+            "word": "there's"
+          },
+          {
+            "start": 17.36,
+            "end": 17.7,
+            "word": "something"
+          },
+          {
+            "start": 17.7,
+            "end": 18.06,
+            "word": "seriously"
+          },
+          {
+            "start": 18.06,
+            "end": 18.48,
+            "word": "wrong"
+          },
+          {
+            "start": 18.48,
+            "end": 18.66,
+            "word": "with"
+          },
+          {
+            "start": 18.66,
+            "end": 18.8,
+            "word": "this"
+          },
+          {
+            "start": 18.8,
+            "end": 19.2,
+            "word": "person"
+          }
+        ]
+      },
+      {
+        "start": 22.03,
+        "end": 25.65,
+        "text": "There's like something seriously wrong with how he's getting placed over",
+        "words": [
+          {
+            "start": 22.03,
+            "end": 22.51,
+            "word": "There's"
+          },
+          {
+            "start": 22.51,
+            "end": 22.69,
+            "word": "like"
+          },
+          {
+            "start": 22.69,
+            "end": 23.13,
+            "word": "something"
+          },
+          {
+            "start": 23.13,
+            "end": 23.57,
+            "word": "seriously"
+          },
+          {
+            "start": 23.57,
+            "end": 24.05,
+            "word": "wrong"
+          },
+          {
+            "start": 24.05,
+            "end": 24.79,
+            "word": "with"
+          },
+          {
+            "start": 24.79,
+            "end": 24.91,
+            "word": "how"
+          },
+          {
+            "start": 24.91,
+            "end": 25.07,
+            "word": "he's"
+          },
+          {
+            "start": 25.07,
+            "end": 25.15,
+            "word": "getting"
+          },
+          {
+            "start": 25.15,
+            "end": 25.41,
+            "word": "placed"
+          },
+          {
+            "start": 25.41,
+            "end": 25.65,
+            "word": "over"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Something seriously wrong w this person",
+      "views": 15,
+      "duration": 30,
+      "created_at": "2026-12-26T18:22:08Z",
+      "url": "https://www.twitch.tv/qojqva/clip/EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo",
+      "language": "en",
+      "score": 4.99
+    }
   }
 }
