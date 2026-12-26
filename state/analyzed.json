@@ -86956,5 +86956,611 @@
       "language": "en",
       "score": 1.36
     }
+  },
+  "vod2969214902-145": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді сидить у головному меню Dota 2, п'є чай та розповідає чату про перегляд «Володаря перснів».",
+    "reason": "У відео повністю відсутній геймплей — стример лише сидить у меню гри та розмовляє з чатом.",
+    "best_start": 24.0,
+    "best_end": 48.0,
+    "peak_time": 42.0,
+    "hook": "Денді сидить у меню Доти",
+    "seo_line": "Dendi розповідає про фільми у меню Dota 2",
+    "caption": "Денді ділиться враженнями від перегляду Володаря перснів під час пошуку гри. Яка ваша улюблена частина трилогії?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чи був у вас хороший день учора? Так, цілком нормально, хлопці."
+      },
+      {
+        "i": 1,
+        "text": "А як у вас?"
+      },
+      {
+        "i": 2,
+        "text": "Святкував учора з сім'єю? Так."
+      },
+      {
+        "i": 3,
+        "text": "Ми"
+      },
+      {
+        "i": 4,
+        "text": "дивилися"
+      },
+      {
+        "i": 5,
+        "text": "першу частину «Володаря перснів», але повну версію, знаєте."
+      },
+      {
+        "i": 6,
+        "text": "Було дійсно чудово."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 24.33,
+        "end": 28.89,
+        "text": "Do you have a good day yesterday? Yeah, it was it was decent. It was decent guys",
+        "words": [
+          {
+            "start": 24.33,
+            "end": 24.85,
+            "word": "Do"
+          },
+          {
+            "start": 24.85,
+            "end": 25.37,
+            "word": "you"
+          },
+          {
+            "start": 25.37,
+            "end": 25.51,
+            "word": "have"
+          },
+          {
+            "start": 25.51,
+            "end": 25.59,
+            "word": "a"
+          },
+          {
+            "start": 25.59,
+            "end": 25.69,
+            "word": "good"
+          },
+          {
+            "start": 25.69,
+            "end": 25.91,
+            "word": "day"
+          },
+          {
+            "start": 25.91,
+            "end": 26.17,
+            "word": "yesterday?"
+          },
+          {
+            "start": 26.39,
+            "end": 26.53,
+            "word": "Yeah,"
+          },
+          {
+            "start": 26.55,
+            "end": 26.71,
+            "word": "it"
+          },
+          {
+            "start": 26.71,
+            "end": 26.91,
+            "word": "was"
+          },
+          {
+            "start": 26.91,
+            "end": 27.19,
+            "word": "it"
+          },
+          {
+            "start": 27.19,
+            "end": 27.35,
+            "word": "was"
+          },
+          {
+            "start": 27.35,
+            "end": 27.71,
+            "word": "decent."
+          },
+          {
+            "start": 27.87,
+            "end": 28.15,
+            "word": "It"
+          },
+          {
+            "start": 28.15,
+            "end": 28.25,
+            "word": "was"
+          },
+          {
+            "start": 28.25,
+            "end": 28.51,
+            "word": "decent"
+          },
+          {
+            "start": 28.51,
+            "end": 28.89,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 29.45,
+        "end": 30.43,
+        "text": "How about you?",
+        "words": [
+          {
+            "start": 29.45,
+            "end": 29.97,
+            "word": "How"
+          },
+          {
+            "start": 29.97,
+            "end": 30.21,
+            "word": "about"
+          },
+          {
+            "start": 30.21,
+            "end": 30.43,
+            "word": "you?"
+          }
+        ]
+      },
+      {
+        "start": 33.68,
+        "end": 36.4,
+        "text": "Did you celebrate with family yesterday? Yeah",
+        "words": [
+          {
+            "start": 33.68,
+            "end": 34.1,
+            "word": "Did"
+          },
+          {
+            "start": 34.1,
+            "end": 34.18,
+            "word": "you"
+          },
+          {
+            "start": 34.18,
+            "end": 34.5,
+            "word": "celebrate"
+          },
+          {
+            "start": 34.5,
+            "end": 34.82,
+            "word": "with"
+          },
+          {
+            "start": 34.82,
+            "end": 35.04,
+            "word": "family"
+          },
+          {
+            "start": 35.04,
+            "end": 35.32,
+            "word": "yesterday?"
+          },
+          {
+            "start": 36.16,
+            "end": 36.4,
+            "word": "Yeah"
+          }
+        ]
+      },
+      {
+        "start": 37.1,
+        "end": 37.62,
+        "text": "we",
+        "words": [
+          {
+            "start": 37.1,
+            "end": 37.62,
+            "word": "we"
+          }
+        ]
+      },
+      {
+        "start": 38.78,
+        "end": 39.3,
+        "text": "watch",
+        "words": [
+          {
+            "start": 38.78,
+            "end": 39.3,
+            "word": "watch"
+          }
+        ]
+      },
+      {
+        "start": 40.46,
+        "end": 45.66,
+        "text": "World of rings first episode, but the full one, you know",
+        "words": [
+          {
+            "start": 40.46,
+            "end": 40.98,
+            "word": "World"
+          },
+          {
+            "start": 40.98,
+            "end": 41.16,
+            "word": "of"
+          },
+          {
+            "start": 41.16,
+            "end": 41.4,
+            "word": "rings"
+          },
+          {
+            "start": 41.4,
+            "end": 42.46,
+            "word": "first"
+          },
+          {
+            "start": 42.46,
+            "end": 43.08,
+            "word": "episode,"
+          },
+          {
+            "start": 43.1,
+            "end": 43.6,
+            "word": "but"
+          },
+          {
+            "start": 43.6,
+            "end": 44.08,
+            "word": "the"
+          },
+          {
+            "start": 44.08,
+            "end": 44.8,
+            "word": "full"
+          },
+          {
+            "start": 44.8,
+            "end": 45.08,
+            "word": "one,"
+          },
+          {
+            "start": 45.2,
+            "end": 45.4,
+            "word": "you"
+          },
+          {
+            "start": 45.4,
+            "end": 45.66,
+            "word": "know"
+          }
+        ]
+      },
+      {
+        "start": 46.66,
+        "end": 47.64,
+        "text": "Was really nice",
+        "words": [
+          {
+            "start": 46.66,
+            "end": 47.18,
+            "word": "Was"
+          },
+          {
+            "start": 47.18,
+            "end": 47.38,
+            "word": "really"
+          },
+          {
+            "start": 47.38,
+            "end": 47.64,
+            "word": "nice"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-145",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=0h2m25s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-145.mp4"
+    }
+  },
+  "vod2969214902-437": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Dragon Knight",
+    "hero_source": "hud",
+    "what_happens": "Денді розмірковує про мачап Dragon Knight проти Outworld Destroyer на міді та вибір предметів перед початком матчу.",
+    "reason": "У відео немає жодного геймплейного хайлайту, бійки чи яскравої емоції — лише звичайні роздуми перед початком гри.",
+    "best_start": 34.0,
+    "best_end": 48.0,
+    "peak_time": 36.0,
+    "hook": "Денді оцінює мачап DK проти OD",
+    "seo_line": "Dendi Dragon Knight розмірковує про мачап проти OD Dota 2",
+    "caption": "Денді вважає, що Dragon Knight непогано стоїть проти OD на міді. А який ваш улюблений контрпік проти OD?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#dragonknight"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Так, мені не потрібен кінь."
+      },
+      {
+        "i": 1,
+        "text": "DK проти OD — відстій, але, думаю, нормально."
+      },
+      {
+        "i": 2,
+        "text": "Більшість героїв проти OD — відстій, але DK, гадаю, норм. Я просто не впевнений щодо білду."
+      },
+      {
+        "i": 3,
+        "text": "Щось придумаємо."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.72,
+        "end": 7.67,
+        "text": "Yes, I need those steed",
+        "words": [
+          {
+            "start": 0.72,
+            "end": 1.44,
+            "word": "Yes,"
+          },
+          {
+            "start": 1.44,
+            "end": 2.44,
+            "word": "I"
+          },
+          {
+            "start": 6.15,
+            "end": 6.47,
+            "word": "need"
+          },
+          {
+            "start": 6.47,
+            "end": 6.81,
+            "word": "those"
+          },
+          {
+            "start": 6.81,
+            "end": 7.67,
+            "word": "steed"
+          }
+        ]
+      },
+      {
+        "start": 34.36,
+        "end": 36.88,
+        "text": "DK vs. OD crap, I think it's okay",
+        "words": [
+          {
+            "start": 34.36,
+            "end": 34.82,
+            "word": "DK"
+          },
+          {
+            "start": 34.82,
+            "end": 35.28,
+            "word": "vs."
+          },
+          {
+            "start": 35.44,
+            "end": 35.58,
+            "word": "OD"
+          },
+          {
+            "start": 35.58,
+            "end": 35.84,
+            "word": "crap,"
+          },
+          {
+            "start": 36.14,
+            "end": 36.26,
+            "word": "I"
+          },
+          {
+            "start": 36.26,
+            "end": 36.38,
+            "word": "think"
+          },
+          {
+            "start": 36.38,
+            "end": 36.6,
+            "word": "it's"
+          },
+          {
+            "start": 36.6,
+            "end": 36.88,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 38.32,
+        "end": 43.76,
+        "text": "Most of heroes against OD are crap, but DK I think is fine. I'm just not sure about item build",
+        "words": [
+          {
+            "start": 38.32,
+            "end": 38.78,
+            "word": "Most"
+          },
+          {
+            "start": 38.78,
+            "end": 38.96,
+            "word": "of"
+          },
+          {
+            "start": 38.96,
+            "end": 39.18,
+            "word": "heroes"
+          },
+          {
+            "start": 39.18,
+            "end": 39.44,
+            "word": "against"
+          },
+          {
+            "start": 39.44,
+            "end": 39.74,
+            "word": "OD"
+          },
+          {
+            "start": 39.74,
+            "end": 39.96,
+            "word": "are"
+          },
+          {
+            "start": 39.96,
+            "end": 40.18,
+            "word": "crap,"
+          },
+          {
+            "start": 40.32,
+            "end": 40.42,
+            "word": "but"
+          },
+          {
+            "start": 40.42,
+            "end": 40.62,
+            "word": "DK"
+          },
+          {
+            "start": 40.62,
+            "end": 40.82,
+            "word": "I"
+          },
+          {
+            "start": 40.82,
+            "end": 40.92,
+            "word": "think"
+          },
+          {
+            "start": 40.92,
+            "end": 41.12,
+            "word": "is"
+          },
+          {
+            "start": 41.12,
+            "end": 41.34,
+            "word": "fine."
+          },
+          {
+            "start": 41.5,
+            "end": 41.6,
+            "word": "I'm"
+          },
+          {
+            "start": 41.6,
+            "end": 41.74,
+            "word": "just"
+          },
+          {
+            "start": 41.74,
+            "end": 41.92,
+            "word": "not"
+          },
+          {
+            "start": 41.92,
+            "end": 42.2,
+            "word": "sure"
+          },
+          {
+            "start": 42.2,
+            "end": 43.02,
+            "word": "about"
+          },
+          {
+            "start": 43.02,
+            "end": 43.4,
+            "word": "item"
+          },
+          {
+            "start": 43.4,
+            "end": 43.76,
+            "word": "build"
+          }
+        ]
+      },
+      {
+        "start": 45.72,
+        "end": 47.2,
+        "text": "We're gonna figure something out",
+        "words": [
+          {
+            "start": 45.72,
+            "end": 46.18,
+            "word": "We're"
+          },
+          {
+            "start": 46.18,
+            "end": 46.3,
+            "word": "gonna"
+          },
+          {
+            "start": 46.3,
+            "end": 46.54,
+            "word": "figure"
+          },
+          {
+            "start": 46.54,
+            "end": 46.8,
+            "word": "something"
+          },
+          {
+            "start": 46.8,
+            "end": 47.2,
+            "word": "out"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-437",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=0h7m17s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-437.mp4"
+    }
   }
 }
