@@ -4731,15 +4731,19 @@
         "via": "zernio",
         "post_id": "6b301dcd39c1fccbe6fcbfb7",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-26T20:30:00.000Z"
+        "status": "sent",
+        "due": "2026-12-26T20:30:00.000Z",
+        "sent_at": "2026-12-26T20:31:12.047Z",
+        "link": "https://www.instagram.com/reel/DhbNy7kBVZU/",
+        "metrics_at": "2026-12-26T20:31:25.783734+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b301dcf9c008fd2a3758588",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-26T20:30:00.000Z"
+        "status": "sending",
+        "due": "2026-12-26T20:30:00.000Z",
+        "metrics_at": "2026-12-26T20:31:25.783734+00:00"
       }
     }
   }
