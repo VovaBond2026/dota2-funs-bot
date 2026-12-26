@@ -596,17 +596,19 @@
  },
  "2969136807": {
   "streamer": "AdmiralBulldog",
-  "scanned": 14472,
+  "scanned": 16222,
   "cut": []
  },
  "2969214902": {
   "streamer": "Dendi",
-  "scanned": 2460,
+  "scanned": 4216,
   "cut": [
    180,
    472,
    650,
-   1840
+   1840,
+   3739,
+   3986
   ],
   "title": "Happy Holidays"
  },
