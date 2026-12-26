@@ -86836,5 +86836,125 @@
       "language": "en",
       "score": 0.94
     }
+  },
+  "ShortAstuteWormShazBotstix-FTtvJ_y8WA4uKjt4": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Shadow Demon",
+    "hero_source": "hud",
+    "what_happens": "Стример перебуває на стадії вибору героїв та обговорює пік Shadow Demon.",
+    "reason": "У кліпі показано лише меню стадії піку без екшену чи цікавих ігрових моментів, що не підходить для вірусних відео.",
+    "best_start": 15.0,
+    "best_end": 28.0,
+    "peak_time": 21.0,
+    "hook": "qojqva обирає героя на піку",
+    "seo_line": "qojqva Shadow Demon вибір героя на стадії піку Dota 2",
+    "caption": "qojqva визначається з вибором героя на стадії піку. А кого ви зазвичай берете в такій ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не знаю, що вибрати."
+      },
+      {
+        "i": 1,
+        "text": "Я не знаю, що вибрати."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.51,
+        "end": 19.93,
+        "text": "I don't know what to choose.",
+        "words": [
+          {
+            "start": 18.51,
+            "end": 19.01,
+            "word": "I"
+          },
+          {
+            "start": 19.01,
+            "end": 19.01,
+            "word": "don't"
+          },
+          {
+            "start": 19.01,
+            "end": 19.21,
+            "word": "know"
+          },
+          {
+            "start": 19.21,
+            "end": 19.53,
+            "word": "what"
+          },
+          {
+            "start": 19.53,
+            "end": 19.93,
+            "word": "to"
+          },
+          {
+            "start": 19.93,
+            "end": 19.93,
+            "word": "choose."
+          }
+        ]
+      },
+      {
+        "start": 20.39,
+        "end": 22.49,
+        "text": "I don't know what to choose.",
+        "words": [
+          {
+            "start": 20.39,
+            "end": 20.99,
+            "word": "I"
+          },
+          {
+            "start": 20.99,
+            "end": 21.87,
+            "word": "don't"
+          },
+          {
+            "start": 21.87,
+            "end": 21.95,
+            "word": "know"
+          },
+          {
+            "start": 21.95,
+            "end": 22.09,
+            "word": "what"
+          },
+          {
+            "start": 22.09,
+            "end": 22.39,
+            "word": "to"
+          },
+          {
+            "start": 22.39,
+            "end": 22.49,
+            "word": "choose."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ShortAstuteWormShazBotstix-FTtvJ_y8WA4uKjt4",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-25",
+      "title": "MERRY CHRISTMAS! pub grind rank 220 !youtube !ig",
+      "views": 37,
+      "duration": 60,
+      "created_at": "2026-12-25T14:37:42Z",
+      "url": "https://www.twitch.tv/qojqva/clip/ShortAstuteWormShazBotstix-FTtvJ_y8WA4uKjt4",
+      "language": "en",
+      "score": 1.36
+    }
   }
 }

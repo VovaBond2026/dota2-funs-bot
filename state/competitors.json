@@ -27731,6 +27731,200 @@
    ],
    "language": "ru",
    "who": "Travoman"
+  },
+  "E6l6n6XsMlA": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=E6l6n6XsMlA",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Miracle Divine Rapier Base Raid 🔥 #dota2 #shorts",
+   "published": "2026-12-21T19:00:01+00:00",
+   "views": 1370,
+   "ratio": 0.21,
+   "analysed_at": "2026-12-26T00:32:06+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 42.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 pro match broadcast showing Team Liquid pushing high ground into the enemy base with large static top and bottom channel banners.",
+   "first_2s_audio": "Pro casters talking: '...they are done, they are done with this Nature's Prophet rat...'",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Liquid pushes past the enemy tier 3 high ground into the base while casters discuss the base race scenario."
+    },
+    {
+     "t": 6.0,
+     "what": "Liquid bypasses enemy defenders and commits fully onto the tier 4 towers and Ancient."
+    },
+    {
+     "t": 12.0,
+     "what": "Storm Spirit zips in to defend; Liquid layers defensive spells (Oracle False Promise) on Miracle's Terrorblade."
+    },
+    {
+     "t": 18.0,
+     "what": "Miracle uses Sunder to stay alive, pops BKB, and keeps battering the base with massive Rapier damage."
+    },
+    {
+     "t": 25.0,
+     "what": "Enemy defenders collapse around the Ancient but Miracle melts incoming heroes while hitting the throne."
+    },
+    {
+     "t": 33.0,
+     "what": "The Ancient reaches low health; casters shout about the genius Rapier purchase."
+    },
+    {
+     "t": 38.0,
+     "what": "The Ancient explodes with Team Liquid Victory banner appearing."
+    },
+    {
+     "t": 41.0,
+     "what": "Screen cuts to black with channel audio fading out."
+    }
+   ],
+   "payoff_at_s": 38.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical frame with huge static top and bottom logo banners; unzoomed 16:9 match gameplay squeezed into the middle third",
+   "editing": "Raw replay/broadcast footage with crop and hero HUD insert; no zoom-ins, no highlights, no dynamic edits",
+   "subtitles": "none",
+   "sound": "Official tournament English caster commentary with game audio; no added music or sound effects",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "name drop",
+   "why": "Massive drop in early retention: 42 seconds is way too long for an unedited 16:9 tournament clip shrunk into a vertical frame. The tiny hero models in the center are nearly impossible to track on a phone screen without camera zooms, there is zero hook text to explain the stakes, and the payoff doesn't arrive until second 38.",
+   "copy_for_us": "Avoid putting uncropped 16:9 teamfights into vertical shorts with huge static header/footer banners; always crop tightly to the key hero and add a clear 1-second text hook explaining the play.",
+   "replicable": 2,
+   "heroes": [
+    "Terrorblade",
+    "Storm Spirit",
+    "Oracle",
+    "Nature's Prophet"
+   ],
+   "language": "en",
+   "who": "Miracle-"
+  },
+  "fLa9NnSQZzA": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=fLa9NnSQZzA",
+   "channel": "Dota Labyrinth",
+   "title": "This Lina from Topson is CRAZY Outplay Thing in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-21T12:09:20+00:00",
+   "views": 19581,
+   "ratio": 3.62,
+   "analysed_at": "2026-12-26T00:32:28+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 28.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson webcam on top; bottom screen shows Lina laning mid against Invoker near Radiant tower.",
+   "first_2s_audio": "Game sound effects of creep hits, hero attacks, and tower shots.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson's Lina trades auto-attacks and spells with Invoker near mid lane tower."
+    },
+    {
+     "t": 6,
+     "what": "Invoker commits to chasing Lina down the lane; both heroes lose substantial HP."
+    },
+    {
+     "t": 13,
+     "what": "Lina lands a clutch Light Strike Array stun on Invoker right as her HP drops dangerously low."
+    },
+    {
+     "t": 16,
+     "what": "Russian sponsor popup ad appears over the screen while the duel continues in the background."
+    },
+    {
+     "t": 20,
+     "what": "Ad clears; Lina and Invoker trade final blows under creep and tower aggro."
+    },
+    {
+     "t": 24,
+     "what": "Invoker dies to Lina, and Lina walks away surviving with just 7 HP."
+    },
+    {
+     "t": 27,
+     "what": "Lina voice line plays ('That flame burns, ha ha ha') as Topson calmly walks back to base."
+    }
+   ],
+   "payoff_at_s": 25,
+   "ending": "Cuts right after Invoker dies and Lina walks toward safety with 7 HP.",
+   "loops": false,
+   "layout": "9:16 vertical split: upper third has streamer webcam with minimap on the left and 'TOPSON' label; bottom two-thirds has cropped gameplay centered on Lina with HUD pinned to the bottom.",
+   "editing": "Camera tracking crop centered on action; sponsor promo graphic inserted from 0:16 to 0:19; no extra zoom or meme cuts.",
+   "subtitles": "none",
+   "sound": "In-game abilities, combat audio, Lina hero voice lines, and a Russian sponsor voiceover between 0:16 and 0:19.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Combines a pro player name drop ('Topson') with superlative praise ('CRAZY Outplay') to attract mid players searching for highlight clips.",
+   "why": "The clip succeeds because of genuine micro-suspense: viewers watch Lina's HP continuously dwindle from second 10 to second 25 down to single digits (7 HP). The cliffhanger of whether Topson survives guarantees near-100% viewer retention until the payoff at second 25.",
+   "copy_for_us": "When clipping solo 1v1 dive outplays, keep the hero's health bar prominently visible throughout the entire clip to hook viewers on the suspense of a single-digit HP survival.",
+   "replicable": 5,
+   "heroes": [
+    "Lina",
+    "Invoker"
+   ],
+   "language": "ru",
+   "who": "Topson"
+  },
+  "X_mcveZ0NoM": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=X_mcveZ0NoM",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Blade Mail Is Pure EVIL #shorts #dota2",
+   "published": "2026-12-18T06:00:27+00:00",
+   "views": 22777,
+   "ratio": 3.56,
+   "analysed_at": "2026-12-26T00:33:14+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 10.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Overhead 9:16 view of a Dota 2 teamfight around Radiant jungle highground with Razor moving towards multiple enemy heroes.",
+   "first_2s_audio": "In-game fight sounds of spell casts and hero attacks.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Teamfight initiates near highground as Razor steps up into the enemy team."
+    },
+    {
+     "t": 2.0,
+     "what": "Enemies focus fire on Razor while Blade Mail passive/active damage reflection triggers."
+    },
+    {
+     "t": 5.0,
+     "what": "Enemy heroes rapidly lose health as reflected damage shreds them."
+    },
+    {
+     "t": 7.0,
+     "what": "Announcer multi-kill banners flood the screen with rapid kill popups."
+    },
+    {
+     "t": 9.0,
+     "what": "The fight ends with enemies dead and Razor surviving; clip cuts out."
+    }
+   ],
+   "payoff_at_s": 7.0,
+   "ending": "Cuts right after the multi-kill sequence finishes.",
+   "loops": false,
+   "layout": "9:16 vertical center crop of match replay with channel branding banners fixed at top and bottom.",
+   "editing": "Clean replay clip without artificial zooms or edits, letting the in-game action and announcer notifications carry the clip.",
+   "subtitles": "none",
+   "sound": "Game audio featuring hero spell sounds and default in-game announcer kill calls.",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "Uses strong hyperbolic wording ('Pure EVIL') paired with a universal Dota item name ('Blade Mail') to trigger curiosity and click-through.",
+   "why": "The clip is extremely concise (under 10 seconds) and delivers maximum visual chaos right from second 0. Viewers immediately witness high-level damage reflection causing a instant multi-kill wipeout, leading to high audience retention and rewatches.",
+   "copy_for_us": "Keep clips of instant item-counter moments (like Blade Mail or Lotus Orb teamfight turns) ultra-short (<10s) and cut straight to the initiation frame.",
+   "replicable": 5,
+   "heroes": [
+    "Razor",
+    "Sniper",
+    "Legion Commander"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-25T17:32:51+00:00",
