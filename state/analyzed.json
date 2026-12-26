@@ -91295,5 +91295,808 @@
       "score": 25.1,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-8152.mp4"
     }
+  },
+  "vod2969214902-10741": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді грає у 2D браузерну міні-гру Pudge Wars та робить потрійний хук.",
+    "reason": "Відео є геймплеєм браузерної 2D міні-гри, а не справжньої Dota 2, що не відповідає тематиці каналу.",
+    "best_start": 30.0,
+    "best_end": 42.0,
+    "peak_time": 33.0,
+    "hook": "Денді грає в 2D Pudge Wars",
+    "seo_line": "Dendi грає в браузерну Pudge Wars | Dota 2",
+    "caption": "Денді випробовує свої хуки у 2D міні-грі! Як вам такий потрійний хук від легенди?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О, блядь, блейдмейл."
+      },
+      {
+        "i": 1,
+        "text": "Що? Я вбив його чим? Я реально не знаю."
+      },
+      {
+        "i": 2,
+        "text": "Я промазав. Куди ти тікаєш?"
+      },
+      {
+        "i": 3,
+        "text": "Кідо."
+      },
+      {
+        "i": 4,
+        "text": "Маріна! Йоу! У нас потрійний хук! Марінка!"
+      },
+      {
+        "i": 5,
+        "text": "Марінка, Марінка."
+      },
+      {
+        "i": 6,
+        "text": "Вечірка. Ой-ой-ой-ой."
+      },
+      {
+        "i": 7,
+        "text": "Оп, вбив."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.35,
+        "end": 4.21,
+        "text": "Oh, blyat, blame mail.",
+        "words": [
+          {
+            "start": 2.35,
+            "end": 3.25,
+            "word": "Oh,"
+          },
+          {
+            "start": 3.45,
+            "end": 3.67,
+            "word": "blyat,"
+          },
+          {
+            "start": 3.75,
+            "end": 3.93,
+            "word": "blame"
+          },
+          {
+            "start": 3.93,
+            "end": 4.21,
+            "word": "mail."
+          }
+        ]
+      },
+      {
+        "start": 13.39,
+        "end": 17.23,
+        "text": "What? Did I kill him with what? I actually don't know.",
+        "words": [
+          {
+            "start": 13.39,
+            "end": 13.91,
+            "word": "What?"
+          },
+          {
+            "start": 15.33,
+            "end": 15.43,
+            "word": "Did"
+          },
+          {
+            "start": 15.43,
+            "end": 15.55,
+            "word": "I"
+          },
+          {
+            "start": 15.55,
+            "end": 15.75,
+            "word": "kill"
+          },
+          {
+            "start": 15.75,
+            "end": 15.93,
+            "word": "him"
+          },
+          {
+            "start": 15.93,
+            "end": 16.03,
+            "word": "with"
+          },
+          {
+            "start": 16.03,
+            "end": 16.19,
+            "word": "what?"
+          },
+          {
+            "start": 16.57,
+            "end": 16.67,
+            "word": "I"
+          },
+          {
+            "start": 16.67,
+            "end": 16.83,
+            "word": "actually"
+          },
+          {
+            "start": 16.83,
+            "end": 17.03,
+            "word": "don't"
+          },
+          {
+            "start": 17.03,
+            "end": 17.23,
+            "word": "know."
+          }
+        ]
+      },
+      {
+        "start": 18.23,
+        "end": 25.38,
+        "text": "I missed. Where are you rying?",
+        "words": [
+          {
+            "start": 18.23,
+            "end": 18.47,
+            "word": "I"
+          },
+          {
+            "start": 18.47,
+            "end": 18.73,
+            "word": "missed."
+          },
+          {
+            "start": 24.52,
+            "end": 24.88,
+            "word": "Where"
+          },
+          {
+            "start": 24.88,
+            "end": 24.96,
+            "word": "are"
+          },
+          {
+            "start": 24.96,
+            "end": 25.04,
+            "word": "you"
+          },
+          {
+            "start": 25.04,
+            "end": 25.38,
+            "word": "rying?"
+          }
+        ]
+      },
+      {
+        "start": 26.88,
+        "end": 27.4,
+        "text": "Kido.",
+        "words": [
+          {
+            "start": 26.88,
+            "end": 27.4,
+            "word": "Kido."
+          }
+        ]
+      },
+      {
+        "start": 30.45,
+        "end": 33.19,
+        "text": "Marina! Yo! We have triple hook! Marina!",
+        "words": [
+          {
+            "start": 30.45,
+            "end": 30.87,
+            "word": "Marina!"
+          },
+          {
+            "start": 31.23,
+            "end": 31.45,
+            "word": "Yo!"
+          },
+          {
+            "start": 31.95,
+            "end": 32.05,
+            "word": "We"
+          },
+          {
+            "start": 32.05,
+            "end": 32.13,
+            "word": "have"
+          },
+          {
+            "start": 32.13,
+            "end": 32.33,
+            "word": "triple"
+          },
+          {
+            "start": 32.33,
+            "end": 32.77,
+            "word": "hook!"
+          },
+          {
+            "start": 32.93,
+            "end": 33.19,
+            "word": "Marina!"
+          }
+        ]
+      },
+      {
+        "start": 35.25,
+        "end": 36.49,
+        "text": "Marina, Marina.",
+        "words": [
+          {
+            "start": 35.25,
+            "end": 35.77,
+            "word": "Marina,"
+          },
+          {
+            "start": 36.13,
+            "end": 36.49,
+            "word": "Marina."
+          }
+        ]
+      },
+      {
+        "start": 38.76,
+        "end": 41.54,
+        "text": "The party. Oh, oh, oh, oh.",
+        "words": [
+          {
+            "start": 38.76,
+            "end": 39.28,
+            "word": "The"
+          },
+          {
+            "start": 39.28,
+            "end": 39.76,
+            "word": "party."
+          },
+          {
+            "start": 40.3,
+            "end": 40.52,
+            "word": "Oh,"
+          },
+          {
+            "start": 40.62,
+            "end": 40.68,
+            "word": "oh,"
+          },
+          {
+            "start": 40.68,
+            "end": 40.9,
+            "word": "oh,"
+          },
+          {
+            "start": 40.9,
+            "end": 41.54,
+            "word": "oh."
+          }
+        ]
+      },
+      {
+        "start": 47.34,
+        "end": 48.14,
+        "text": "Oop, killed.",
+        "words": [
+          {
+            "start": 47.34,
+            "end": 47.82,
+            "word": "Oop,"
+          },
+          {
+            "start": 47.9,
+            "end": 48.14,
+            "word": "killed."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-10741",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=2h59m1s",
+      "login": "dendi",
+      "language": "en",
+      "score": 32.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-10741.mp4"
+    }
+  },
+  "vod2969214902-11066": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді сидить у головному меню Dota 2 під час пошуку матчу та ділиться думками про кастомні ігри.",
+    "reason": "У ролику немає ігрового процесу — стрімер просто сидить у меню пошуку гри та спілкується з чатом.",
+    "best_start": 35.0,
+    "best_end": 46.0,
+    "peak_time": 41.5,
+    "hook": "Денді про розробку власних ігор",
+    "seo_line": "Dendi розмовляє про кастомки та пошук гри Dota 2",
+    "caption": "Dendi поділився думками про прості та веселі режими на кшталт Pudge Wars. А ви полюбляєте грати в кастомки чи граєте лише рейтинг?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Зробив це, і це реально круто, мені дуже подобається."
+      },
+      {
+        "i": 1,
+        "text": "Знаєте, іграм не обов'язково бути складними, можна грати з чатом."
+      },
+      {
+        "i": 2,
+        "text": "Усі розважаються, це пов'язано з Паджем, як Pudge Wars."
+      },
+      {
+        "i": 3,
+        "text": "Це супер весело. Навіть не уявляю, яку гру створили б ви."
+      },
+      {
+        "i": 4,
+        "text": "Навіть якщо спробую це уявити — мені вже стає зле."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.06,
+        "text": "made it and I think it's pretty cool I love it it's a lot of fun actually you",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.18,
+            "word": "made"
+          },
+          {
+            "start": 0.18,
+            "end": 0.48,
+            "word": "it"
+          },
+          {
+            "start": 0.48,
+            "end": 1.44,
+            "word": "and"
+          },
+          {
+            "start": 1.44,
+            "end": 2.6,
+            "word": "I"
+          },
+          {
+            "start": 4.52,
+            "end": 4.66,
+            "word": "think"
+          },
+          {
+            "start": 4.66,
+            "end": 4.84,
+            "word": "it's"
+          },
+          {
+            "start": 4.84,
+            "end": 5.0,
+            "word": "pretty"
+          },
+          {
+            "start": 5.0,
+            "end": 5.22,
+            "word": "cool"
+          },
+          {
+            "start": 5.22,
+            "end": 6.22,
+            "word": "I"
+          },
+          {
+            "start": 6.22,
+            "end": 6.36,
+            "word": "love"
+          },
+          {
+            "start": 6.36,
+            "end": 6.86,
+            "word": "it"
+          },
+          {
+            "start": 6.86,
+            "end": 8.16,
+            "word": "it's"
+          },
+          {
+            "start": 8.16,
+            "end": 8.22,
+            "word": "a"
+          },
+          {
+            "start": 8.22,
+            "end": 8.3,
+            "word": "lot"
+          },
+          {
+            "start": 8.3,
+            "end": 8.4,
+            "word": "of"
+          },
+          {
+            "start": 8.4,
+            "end": 8.6,
+            "word": "fun"
+          },
+          {
+            "start": 8.6,
+            "end": 8.86,
+            "word": "actually"
+          },
+          {
+            "start": 8.86,
+            "end": 9.06,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 9.06,
+        "end": 13.6,
+        "text": "know games don't need to be very complicated you can play it with chat",
+        "words": [
+          {
+            "start": 9.06,
+            "end": 9.18,
+            "word": "know"
+          },
+          {
+            "start": 9.18,
+            "end": 9.58,
+            "word": "games"
+          },
+          {
+            "start": 9.58,
+            "end": 9.9,
+            "word": "don't"
+          },
+          {
+            "start": 9.9,
+            "end": 10.12,
+            "word": "need"
+          },
+          {
+            "start": 10.12,
+            "end": 10.24,
+            "word": "to"
+          },
+          {
+            "start": 10.24,
+            "end": 10.34,
+            "word": "be"
+          },
+          {
+            "start": 10.34,
+            "end": 10.52,
+            "word": "very"
+          },
+          {
+            "start": 10.52,
+            "end": 11.02,
+            "word": "complicated"
+          },
+          {
+            "start": 11.02,
+            "end": 12.3,
+            "word": "you"
+          },
+          {
+            "start": 12.3,
+            "end": 12.44,
+            "word": "can"
+          },
+          {
+            "start": 12.44,
+            "end": 12.72,
+            "word": "play"
+          },
+          {
+            "start": 12.72,
+            "end": 12.96,
+            "word": "it"
+          },
+          {
+            "start": 12.96,
+            "end": 13.28,
+            "word": "with"
+          },
+          {
+            "start": 13.28,
+            "end": 13.6,
+            "word": "chat"
+          }
+        ]
+      },
+      {
+        "start": 13.6,
+        "end": 20.22,
+        "text": "right everyone is having fun it's page related it's feels like patch wars and",
+        "words": [
+          {
+            "start": 13.6,
+            "end": 14.38,
+            "word": "right"
+          },
+          {
+            "start": 14.38,
+            "end": 15.38,
+            "word": "everyone"
+          },
+          {
+            "start": 15.38,
+            "end": 15.58,
+            "word": "is"
+          },
+          {
+            "start": 15.58,
+            "end": 15.74,
+            "word": "having"
+          },
+          {
+            "start": 15.74,
+            "end": 16.04,
+            "word": "fun"
+          },
+          {
+            "start": 16.04,
+            "end": 16.32,
+            "word": "it's"
+          },
+          {
+            "start": 16.32,
+            "end": 16.52,
+            "word": "page"
+          },
+          {
+            "start": 16.52,
+            "end": 16.86,
+            "word": "related"
+          },
+          {
+            "start": 16.86,
+            "end": 18.02,
+            "word": "it's"
+          },
+          {
+            "start": 18.02,
+            "end": 18.68,
+            "word": "feels"
+          },
+          {
+            "start": 18.68,
+            "end": 18.92,
+            "word": "like"
+          },
+          {
+            "start": 18.92,
+            "end": 19.16,
+            "word": "patch"
+          },
+          {
+            "start": 19.16,
+            "end": 19.46,
+            "word": "wars"
+          },
+          {
+            "start": 19.46,
+            "end": 20.22,
+            "word": "and"
+          }
+        ]
+      },
+      {
+        "start": 20.22,
+        "end": 37.54,
+        "text": "it's super fun I don't know our compass I cannot imagine what kind of game you",
+        "words": [
+          {
+            "start": 20.22,
+            "end": 20.36,
+            "word": "it's"
+          },
+          {
+            "start": 20.36,
+            "end": 20.56,
+            "word": "super"
+          },
+          {
+            "start": 20.56,
+            "end": 20.86,
+            "word": "fun"
+          },
+          {
+            "start": 20.86,
+            "end": 21.02,
+            "word": "I"
+          },
+          {
+            "start": 21.02,
+            "end": 21.12,
+            "word": "don't"
+          },
+          {
+            "start": 21.12,
+            "end": 21.94,
+            "word": "know"
+          },
+          {
+            "start": 34.96,
+            "end": 35.26,
+            "word": "our"
+          },
+          {
+            "start": 35.26,
+            "end": 35.46,
+            "word": "compass"
+          },
+          {
+            "start": 35.46,
+            "end": 35.78,
+            "word": "I"
+          },
+          {
+            "start": 35.78,
+            "end": 36.08,
+            "word": "cannot"
+          },
+          {
+            "start": 36.08,
+            "end": 36.52,
+            "word": "imagine"
+          },
+          {
+            "start": 36.52,
+            "end": 36.8,
+            "word": "what"
+          },
+          {
+            "start": 36.8,
+            "end": 37.02,
+            "word": "kind"
+          },
+          {
+            "start": 37.02,
+            "end": 37.14,
+            "word": "of"
+          },
+          {
+            "start": 37.14,
+            "end": 37.32,
+            "word": "game"
+          },
+          {
+            "start": 37.32,
+            "end": 37.54,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 37.54,
+        "end": 43.5,
+        "text": "would make you know like even if I tried to imagine I feel bad already",
+        "words": [
+          {
+            "start": 37.54,
+            "end": 37.72,
+            "word": "would"
+          },
+          {
+            "start": 37.72,
+            "end": 38.0,
+            "word": "make"
+          },
+          {
+            "start": 38.0,
+            "end": 38.28,
+            "word": "you"
+          },
+          {
+            "start": 38.28,
+            "end": 38.46,
+            "word": "know"
+          },
+          {
+            "start": 38.46,
+            "end": 40.2,
+            "word": "like"
+          },
+          {
+            "start": 40.2,
+            "end": 41.42,
+            "word": "even"
+          },
+          {
+            "start": 41.42,
+            "end": 41.62,
+            "word": "if"
+          },
+          {
+            "start": 41.62,
+            "end": 41.74,
+            "word": "I"
+          },
+          {
+            "start": 41.74,
+            "end": 41.96,
+            "word": "tried"
+          },
+          {
+            "start": 41.96,
+            "end": 42.12,
+            "word": "to"
+          },
+          {
+            "start": 42.12,
+            "end": 42.4,
+            "word": "imagine"
+          },
+          {
+            "start": 42.4,
+            "end": 42.74,
+            "word": "I"
+          },
+          {
+            "start": 42.74,
+            "end": 42.94,
+            "word": "feel"
+          },
+          {
+            "start": 42.94,
+            "end": 43.16,
+            "word": "bad"
+          },
+          {
+            "start": 43.16,
+            "end": 43.5,
+            "word": "already"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-11066",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=3h4m26s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-11066.mp4"
+    }
   }
 }
