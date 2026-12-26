@@ -27521,6 +27521,216 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "xOnAwZLk1hM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=xOnAwZLk1hM",
+   "channel": "Dota ClipStorm",
+   "title": "What did W33HAA's Lion just get hit by? 😳",
+   "published": "2026-12-21T06:58:36+00:00",
+   "views": 1646,
+   "ratio": 0.1,
+   "analysed_at": "2026-12-26T00:01:55+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 19,
+   "content_type": "pro fail",
+   "first_2s_visual": "Top half shows w33haa facecam over a minimap overlay; center banner text reads 'W33HAA LION GETS DELETED IN 1 SECOND'; bottom half shows Lion walking into the mid river.",
+   "first_2s_audio": "Ambient Dota 2 river sounds, hero footsteps, and game ping noises.",
+   "hook_text": "W33HAA LION GETS DELETED IN 1 SECOND",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Lion walks into the river with title banner on screen"
+    },
+    {
+     "t": 2,
+     "what": "Banner disappears, Lion initiates with Earth Spike and channels Mana Drain"
+    },
+    {
+     "t": 5,
+     "what": "Chaotic teamfight erupts around Lion near Dire river ramp"
+    },
+    {
+     "t": 8,
+     "what": "Lion gets burst down instantly by Dark Willow and enemies"
+    },
+    {
+     "t": 10,
+     "what": "Lion dies; w33haa reacts with confusion: 'What the fuck?'"
+    },
+    {
+     "t": 12,
+     "what": "w33haa repeats: 'What was that, man?' while teamfight continues on screen"
+    },
+    {
+     "t": 15,
+     "what": "w33haa says 'Okay, this game is bullshit' while staring at death screen"
+    },
+    {
+     "t": 18,
+     "what": "Silent cut while fight continues around Radiant mid"
+    }
+   ],
+   "payoff_at_s": 10,
+   "ending": "Abrupt cut while streamer is dead watching remaining teammates fight",
+   "loops": false,
+   "layout": "Vertical 9:16 split: streamer facecam with minimap backdrop on top, cropped gameplay focused on hero in middle, hero HUD docked at the bottom.",
+   "editing": "Intro text banner for 2 seconds, subtitle captions added, HUD cutout placed at the bottom; no zooms, no slow-mo, no combat log breakdown.",
+   "subtitles": "Bottom-centered white text with yellow highlights, synchronized to speech.",
+   "sound": "Direct game audio and streamer microphone audio, no added music or sound effects.",
+   "emotion": "Mild confusion",
+   "context_needed": true,
+   "title_analysis": "Posed as a curiosity question ('What did... get hit by? 😳'), but fails to answer it visually in the video.",
+   "why": "The short flopped because it spoiled the outcome in the hook text ('gets deleted in 1 second') yet the death did not happen until second 10. Once w33 dies, the remaining 9 seconds (nearly 50% of the video) are flat dead time where w33 gives a muted, low-energy reaction while staring at a chaotic cropped teamfight. The title asks what hit him, but the editor never provides a combat log or slow-mo replay to actually satisfy the curiosity.",
+   "copy_for_us": "Never leave 8-9 seconds of dead time after the streamer dies; either cut the clip right after the reaction or immediately show a zoomed-in combat log/replay explaining the burst damage.",
+   "replicable": 4,
+   "heroes": [
+    "Lion",
+    "Dark Willow",
+    "Clinkz"
+   ],
+   "language": "English",
+   "who": "w33haa"
+  },
+  "tX0oe-3j19g": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=tX0oe-3j19g",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg INSANE HERO dota2 #дота2",
+   "published": "2026-12-24T11:00:20+00:00",
+   "views": 24180,
+   "ratio": 3.7,
+   "analysed_at": "2026-12-26T00:03:27+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 36,
+   "content_type": "outplay",
+   "first_2s_visual": "Windranger walking through the Radiant jungle towards the mid river lane.",
+   "first_2s_audio": "Dota 2 in-game ambient sound effects and hero footsteps.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Windranger walks towards the river area."
+    },
+    {
+     "t": 2,
+     "what": "Windranger channels Powershot into the fog of war."
+    },
+    {
+     "t": 7,
+     "what": "Windranger blinks into the teamfight and casts spells."
+    },
+    {
+     "t": 12,
+     "what": "Activates Black King Bar and Gleipnir inside the chaotic clash."
+    },
+    {
+     "t": 16,
+     "what": "Secures Double Kill."
+    },
+    {
+     "t": 20,
+     "what": "Secures Triple Kill as teamfight reaches climax."
+    },
+    {
+     "t": 25,
+     "what": "Secures Ultra Kill on escaping enemies."
+    },
+    {
+     "t": 31,
+     "what": "Chases down the last enemy hero."
+    },
+    {
+     "t": 35,
+     "what": "Completes the Rampage with full-screen banner display."
+    }
+   ],
+   "payoff_at_s": 35,
+   "ending": "Cuts right after the Rampage graphic pop-up and announcer callout.",
+   "loops": false,
+   "layout": "Vertical 9:16 crop showing centered gameplay HUD and fight area.",
+   "editing": "Minimal cuts, featuring original game footage augmented with custom animated kill streak text pop-ups (Double Kill, Triple Kill, Ultra Kill, Rampage).",
+   "subtitles": "None",
+   "sound": "Original Dota 2 game audio with hero spell sounds and in-game announcer voice.",
+   "emotion": "excitement",
+   "context_needed": false,
+   "title_analysis": "Combines player handle 'Bex & Bogg', buzzword 'INSANE HERO', and Russian game hashtag #дота2.",
+   "why": "The video maintains continuous retention because of the classic escalating kill streak structure (Double at 16s, Triple at 20s, Ultra at 25s, Rampage at 35s). Viewers stay to see if the player secures all five kills.",
+   "copy_for_us": "Overlay bold text pop-ups for multi-kills (Double, Triple, Rampage) and end the clip immediately after the final kill sound plays.",
+   "replicable": 5,
+   "heroes": [
+    "Windranger"
+   ],
+   "language": "English",
+   "who": "Bex & Bogg"
+  },
+  "KamD3-M52K8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=KamD3-M52K8",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Устроил ЗОМБИ-АПОКАЛИПСИС в ЛЕСУ! #dota2 #дота2",
+   "published": "2026-12-20T15:07:40+00:00",
+   "views": 286446,
+   "ratio": 3.65,
+   "analysed_at": "2026-12-26T00:05:46+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 55,
+   "content_type": "meme strategy",
+   "first_2s_visual": "Full-screen facecam of Travoman laughing with large bold white subtitles appearing word-by-word",
+   "first_2s_audio": "Travoman saying: 'Как правильно ходить в лес на Анданге.'",
+   "hook_text": "Как правильно ходить в лес на анданге.",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Full-screen facecam of Travoman setting up the premise of playing jungle Undying"
+    },
+    {
+     "t": 4,
+     "what": "Split layout: Travoman facecam above Undying Tombstone tooltip, theorycrafting farming camps at level 1"
+    },
+    {
+     "t": 14,
+     "what": "Gameplay of planting Tombstone at minute 0 in jungle; zombies spawn and chew neutral creeps"
+    },
+    {
+     "t": 20,
+     "what": "Zoomed facecam reaction showing early timer (1:20) as camps melt; Travoman shouts 'кайф, кайф!'"
+    },
+    {
+     "t": 27,
+     "what": "Travoman stacks camps, positioning Tombstone so zombie aggro reaches multiple stacked spawns"
+    },
+    {
+     "t": 38,
+     "what": "Massive zombie swarm completely shredding triple-stacked neutral camps at level 4"
+    },
+    {
+     "t": 47,
+     "what": "Animated gold counter zooms in (1400 -> 1820 gold); Travoman laughs 'Какой же я богатый!'"
+    },
+    {
+     "t": 50,
+     "what": "Scoreboard shown displaying level 10 Undying with top networth and highest level in match"
+    }
+   ],
+   "payoff_at_s": 48,
+   "ending": "Cuts right as Travoman smiles holding his head while pointing out he is level 10, highest level in the game",
+   "loops": false,
+   "layout": "Vertical split: facecam on top (1/3), gameplay/tooltip on bottom (2/3), zooming in on facecam and gold counter for emphasis",
+   "editing": "Fast-paced montage of escalating jungle stacks, animated arrows showing creep pull paths, zoom-in on game timer, animated gold counter pop-up",
+   "subtitles": "Bold white center captions with word-by-word synchronization in the opening hook, followed by clean gameplay presentation",
+   "sound": "Streamer voice commentary, high-energy in-game audio with Tombstone zombie sounds, subtle uplifting background music",
+   "emotion": "Amusement and curiosity turning into satisfaction watching an unconventional meme build work efficiently",
+   "context_needed": false,
+   "title_analysis": "Title 'Устроил ЗОМБИ-АПОКАЛИПСИС в ЛЕСУ!' uses clicky capitalization and vivid imagery (zombie apocalypse) describing a non-standard jungle build to trigger immediate curiosity",
+   "why": "Clear progression curve: sets up a controversial hypothesis in the first 3 seconds ('jungle Undying'), proves it immediately at 0:15, ramps up stack difficulty by 0:30, and delivers a concrete quantifiable payoff at 0:47-0:50 (1800+ gold and level 10 lead). High retention because viewers want to see if the meme farm actually works.",
+   "copy_for_us": "Format non-meta theorycraft clips as a 3-step proof: pose a questionable build question in the first 2 seconds, show rapid timelapse of the stacking/clearing execution, and end with the scoreboard/gold counter proving it was actually effective.",
+   "replicable": 4,
+   "heroes": [
+    "Undying"
+   ],
+   "language": "ru",
+   "who": "Travoman"
   }
  },
  "synth_at": "2026-12-25T17:32:51+00:00",
