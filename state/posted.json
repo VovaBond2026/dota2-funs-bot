@@ -4617,5 +4617,52 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7723628578805435666"
       }
     }
+  },
+  "vod2969214902-16904": {
+    "meta": {
+      "clip_id": "vod2969214902-16904",
+      "clip_url": "https://www.twitch.tv/videos/2969214902?t=4h41m44s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2969214902-16904.mp4",
+      "hook": "Денді вчить тіммейта грати в Доту",
+      "caption": "Коли дав чітку команду, але тіммейт вирішив зіграти в героя. А як ви реагуєте на подібних тіммейтів?",
+      "seo_line": "Dendi Pudge пояснює тіммейту як грати в Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#pudge"
+      ],
+      "hero": "Pudge",
+      "hero_source": "hud",
+      "score": 6,
+      "what_happens": "Dendi обурюється через дію тіммейта, який пішов соло у файл після команди не контестити.",
+      "reason": "Емоційна реакція Dendi на помилку союзника у публічній грі, проте сам геймплей у цей момент спокійний.",
+      "window": [
+        20.5,
+        38.5
+      ],
+      "length_s": 20.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-26T16:36:50.017975+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b2fed25cee045229d1ffa70",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-26T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b2fed260ff9ebbaacbdeaf6",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-26T18:00:00.000Z"
+      }
+    }
   }
 }
