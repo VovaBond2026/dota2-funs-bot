@@ -87562,5 +87562,359 @@
       "score": 27.5,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-437.mp4"
     }
+  },
+  "vod2969214902-615": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Dragon Knight",
+    "hero_source": "hud",
+    "what_happens": "Денді стоїть на міді за Dragon Knight і дивується дивній прокачці суперника.",
+    "reason": "Низька динаміка: звичайний лайнінг без файтів, убивств або яскравих емоцій стримера.",
+    "best_start": 32.0,
+    "best_end": 43.0,
+    "peak_time": 38.0,
+    "hook": "Денді не розуміє білд суперника",
+    "seo_line": "Dendi Dragon Knight дивується білду ворога | Dota 2",
+    "caption": "Денді щиро не розуміє прокачку свого опонента на міді. А ви часто бачите подібне у своїх пабах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що взагалі відбувається з цим хлопцем?"
+      },
+      {
+        "i": 1,
+        "text": "Чому він грає без астралу, хтось може сказати, що з ним не так?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.01,
+        "end": 7.57,
+        "text": "By the shield of sliver what is going on like this guy",
+        "words": [
+          {
+            "start": 1.01,
+            "end": 1.51,
+            "word": "By"
+          },
+          {
+            "start": 1.51,
+            "end": 1.65,
+            "word": "the"
+          },
+          {
+            "start": 1.65,
+            "end": 2.11,
+            "word": "shield"
+          },
+          {
+            "start": 2.11,
+            "end": 2.57,
+            "word": "of"
+          },
+          {
+            "start": 2.57,
+            "end": 3.05,
+            "word": "sliver"
+          },
+          {
+            "start": 3.05,
+            "end": 4.11,
+            "word": "what"
+          },
+          {
+            "start": 5.71,
+            "end": 5.83,
+            "word": "is"
+          },
+          {
+            "start": 5.83,
+            "end": 6.01,
+            "word": "going"
+          },
+          {
+            "start": 6.01,
+            "end": 6.23,
+            "word": "on"
+          },
+          {
+            "start": 6.23,
+            "end": 6.51,
+            "word": "like"
+          },
+          {
+            "start": 6.51,
+            "end": 7.35,
+            "word": "this"
+          },
+          {
+            "start": 7.35,
+            "end": 7.57,
+            "word": "guy"
+          }
+        ]
+      },
+      {
+        "start": 33.35,
+        "end": 39.33,
+        "text": "Why he's playing without a straw guys can somebody tell me what's wrong with this guy",
+        "words": [
+          {
+            "start": 33.35,
+            "end": 33.83,
+            "word": "Why"
+          },
+          {
+            "start": 33.83,
+            "end": 34.31,
+            "word": "he's"
+          },
+          {
+            "start": 34.31,
+            "end": 34.55,
+            "word": "playing"
+          },
+          {
+            "start": 34.55,
+            "end": 34.83,
+            "word": "without"
+          },
+          {
+            "start": 34.83,
+            "end": 34.99,
+            "word": "a"
+          },
+          {
+            "start": 34.99,
+            "end": 35.15,
+            "word": "straw"
+          },
+          {
+            "start": 35.15,
+            "end": 35.43,
+            "word": "guys"
+          },
+          {
+            "start": 35.43,
+            "end": 35.63,
+            "word": "can"
+          },
+          {
+            "start": 35.63,
+            "end": 36.03,
+            "word": "somebody"
+          },
+          {
+            "start": 36.03,
+            "end": 36.27,
+            "word": "tell"
+          },
+          {
+            "start": 36.27,
+            "end": 36.43,
+            "word": "me"
+          },
+          {
+            "start": 36.43,
+            "end": 38.69,
+            "word": "what's"
+          },
+          {
+            "start": 38.69,
+            "end": 38.83,
+            "word": "wrong"
+          },
+          {
+            "start": 38.83,
+            "end": 39.03,
+            "word": "with"
+          },
+          {
+            "start": 39.03,
+            "end": 39.17,
+            "word": "this"
+          },
+          {
+            "start": 39.17,
+            "end": 39.33,
+            "word": "guy"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-615",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=0h10m15s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-615.mp4"
+    }
+  },
+  "vod2969214902-1805": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Dragon Knight",
+    "hero_source": "hud",
+    "what_happens": "Денді фармить лісових крипів на Dragon Knight і питає чат про нового Гаррі Поттера.",
+    "reason": "Звичайний фарм нейтралів без цікавих моментів, бійок чи яскравих емоцій стримера.",
+    "best_start": 33.0,
+    "best_end": 46.0,
+    "peak_time": 40.0,
+    "hook": "Денді питає чат про Гаррі Поттера",
+    "seo_line": "Dendi Dragon Knight фармить ліс та спілкується з чатом Dota 2",
+    "caption": "Денді під час спокійного фарму вирішив обговорити кіно з чатом. А ви вже дивилися нового Гаррі Поттера?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Оу, чекайте, будь ласка, недостатньо дальності, мало... Хтось дивився нового Гаррі Поттера, хлопці? Я не"
+      },
+      {
+        "i": 1,
+        "text": "дивився."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 12.08,
+        "end": 41.56,
+        "text": "Oh, wait, so, please, not enough range, small, anyone watch new Harry Potter guys, I didn't",
+        "words": [
+          {
+            "start": 12.08,
+            "end": 12.96,
+            "word": "Oh,"
+          },
+          {
+            "start": 13.0,
+            "end": 13.12,
+            "word": "wait,"
+          },
+          {
+            "start": 13.92,
+            "end": 14.92,
+            "word": "so,"
+          },
+          {
+            "start": 21.5,
+            "end": 22.6,
+            "word": "please,"
+          },
+          {
+            "start": 32.58,
+            "end": 32.96,
+            "word": "not"
+          },
+          {
+            "start": 32.96,
+            "end": 34.08,
+            "word": "enough"
+          },
+          {
+            "start": 34.08,
+            "end": 34.44,
+            "word": "range,"
+          },
+          {
+            "start": 35.12,
+            "end": 35.84,
+            "word": "small,"
+          },
+          {
+            "start": 36.02,
+            "end": 39.16,
+            "word": "anyone"
+          },
+          {
+            "start": 39.16,
+            "end": 39.54,
+            "word": "watch"
+          },
+          {
+            "start": 39.54,
+            "end": 39.76,
+            "word": "new"
+          },
+          {
+            "start": 39.76,
+            "end": 40.0,
+            "word": "Harry"
+          },
+          {
+            "start": 40.0,
+            "end": 40.2,
+            "word": "Potter"
+          },
+          {
+            "start": 40.2,
+            "end": 40.64,
+            "word": "guys,"
+          },
+          {
+            "start": 41.24,
+            "end": 41.38,
+            "word": "I"
+          },
+          {
+            "start": 41.38,
+            "end": 41.56,
+            "word": "didn't"
+          }
+        ]
+      },
+      {
+        "start": 41.56,
+        "end": 42.0,
+        "text": "watch it.",
+        "words": [
+          {
+            "start": 41.56,
+            "end": 41.8,
+            "word": "watch"
+          },
+          {
+            "start": 41.8,
+            "end": 42.0,
+            "word": "it."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969214902-1805",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T11:20:49Z",
+      "url": "https://www.twitch.tv/videos/2969214902?t=0h30m5s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969214902-1805.mp4"
+    }
   }
 }

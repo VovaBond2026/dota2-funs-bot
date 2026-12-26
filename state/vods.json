@@ -596,16 +596,24 @@
  },
  "2969136807": {
   "streamer": "AdmiralBulldog",
-  "scanned": 12569,
+  "scanned": 14472,
   "cut": []
  },
  "2969214902": {
   "streamer": "Dendi",
-  "scanned": 595,
+  "scanned": 2460,
   "cut": [
    180,
-   472
+   472,
+   650,
+   1840
   ],
   "title": "Happy Holidays"
+ },
+ "2969193387": {
+  "streamer": "Ghostik",
+  "scanned": 4580,
+  "cut": [],
+  "title": "🔥 Майже ФІНАЛ Elden Ring 🔥Намагаємось здолати Ґодфрі"
  }
 }
