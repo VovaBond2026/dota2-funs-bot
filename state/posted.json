@@ -4695,5 +4695,52 @@
         "link": "https://www.tiktok.com/@dota2_funs/video/7723674358702542101"
       }
     }
+  },
+  "EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo": {
+    "meta": {
+      "clip_id": "EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo",
+      "clip_url": "https://www.twitch.tv/qojqva/clip/EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo",
+      "streamer": "qojqva",
+      "twitch": "https://twitch.tv/qojqva",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/EagerJazzyRadicchioMrDestructoid-2A4ok_-5uc4oagOo.mp4",
+      "hook": "qojqva у шоці від дій тіммейта",
+      "caption": "qojqva жорстко розкритикував дії свого союзника, який натиснув смок тільки після його смерті. А як ви реагуєте на подібних тіммейтів?",
+      "seo_line": "qojqva Kunkka палає на тіммейта LeBron Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#qojqva"
+      ],
+      "hero": "Kunkka",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "qojqva палає через свого тіммейта LeBron, який відмовився використати смок під час файту і натиснув його лише після смерті стрімера.",
+      "reason": "Стрімер обговорює помилку тіммейта, проте момент статичний — qojqva чекає відродження і в кадрі немає яскравого геймплею чи емоційного вибуху.",
+      "window": [
+        0.0,
+        20.0
+      ],
+      "length_s": 22.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.6-flash",
+      "created": "2026-12-26T20:04:27.074362+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b301dcd39c1fccbe6fcbfb7",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-26T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b301dcf9c008fd2a3758588",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-26T20:30:00.000Z"
+      }
+    }
   }
 }

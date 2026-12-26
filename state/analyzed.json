@@ -94174,5 +94174,932 @@
       "language": "en",
       "score": 4.63
     }
+  },
+  "GiftedSpoopyAppleFailFish-k8jmy-I9IewyINmb": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Void Spirit",
+    "hero_source": "hud",
+    "what_happens": "Gorgc виголошує урочисту мотиваційну промову своїм тіммейтам під час стадії піків.",
+    "reason": "Звичайна розмова під час драфту без ігрових моментів, екшену чи яскравих емоцій.",
+    "best_start": 0.0,
+    "best_end": 19.5,
+    "peak_time": 11.0,
+    "hook": "Горгц мотивує команду перед грою",
+    "seo_line": "Gorgc Void Spirit промова під час піків Dota 2",
+    "caption": "Горгц вирішив підбадьорити команду пафосною промовою перед початком матчу. А ви мотивуєте своїх тіммейтів у катиці?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#gorgc",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Будьте сильними"
+      },
+      {
+        "i": 1,
+        "text": "Ми захисники Середзем'я"
+      },
+      {
+        "i": 2,
+        "text": "Так"
+      },
+      {
+        "i": 3,
+        "text": "Тримайте стрій, тримайте форму. Не робіть ворогів один з одного. Без відступу"
+      },
+      {
+        "i": 4,
+        "text": "Так, якщо повертаємося, то разом, якщо йдемо в бій, то разом"
+      },
+      {
+        "i": 5,
+        "text": "Угу, якщо вмираємо, то вмираємо разом"
+      },
+      {
+        "i": 6,
+        "text": "Закрий чат"
+      },
+      {
+        "i": 7,
+        "text": "Закрий мій чат, Горгц. Хай щастить. Дякую!"
+      },
+      {
+        "i": 8,
+        "text": "Хто там на міді, Тайні?"
+      },
+      {
+        "i": 9,
+        "text": "Шість рун, тож спробуємо ухилитися"
+      },
+      {
+        "i": 10,
+        "text": "Ми сильніші, якщо є харас, але в них вовки"
+      },
+      {
+        "i": 11,
+        "text": "Шість рун, вибачте. Відправляємо Ворлока на твоя лінію?"
+      },
+      {
+        "i": 12,
+        "text": "Та можна, думаю, це непогано. З вовками теж"
+      },
+      {
+        "i": 13,
+        "text": "Зіграємо як учора, почнемо з бондів"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.94,
+        "text": "Be strong",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.48,
+            "word": "Be"
+          },
+          {
+            "start": 0.48,
+            "end": 0.94,
+            "word": "strong"
+          }
+        ]
+      },
+      {
+        "start": 1.88,
+        "end": 4.36,
+        "text": "We are the protectors of the middle",
+        "words": [
+          {
+            "start": 1.88,
+            "end": 2.4,
+            "word": "We"
+          },
+          {
+            "start": 2.4,
+            "end": 2.56,
+            "word": "are"
+          },
+          {
+            "start": 2.56,
+            "end": 2.88,
+            "word": "the"
+          },
+          {
+            "start": 2.88,
+            "end": 3.92,
+            "word": "protectors"
+          },
+          {
+            "start": 3.92,
+            "end": 4.06,
+            "word": "of"
+          },
+          {
+            "start": 4.06,
+            "end": 4.18,
+            "word": "the"
+          },
+          {
+            "start": 4.18,
+            "end": 4.36,
+            "word": "middle"
+          }
+        ]
+      },
+      {
+        "start": 5.2,
+        "end": 5.72,
+        "text": "Yes",
+        "words": [
+          {
+            "start": 5.2,
+            "end": 5.72,
+            "word": "Yes"
+          }
+        ]
+      },
+      {
+        "start": 6.76,
+        "end": 12.16,
+        "text": "Stay in one line stay information. Don't make enemies out of each other. No backtracking",
+        "words": [
+          {
+            "start": 6.76,
+            "end": 7.28,
+            "word": "Stay"
+          },
+          {
+            "start": 7.28,
+            "end": 7.64,
+            "word": "in"
+          },
+          {
+            "start": 7.64,
+            "end": 7.88,
+            "word": "one"
+          },
+          {
+            "start": 7.88,
+            "end": 8.2,
+            "word": "line"
+          },
+          {
+            "start": 8.2,
+            "end": 8.5,
+            "word": "stay"
+          },
+          {
+            "start": 8.5,
+            "end": 8.88,
+            "word": "information."
+          },
+          {
+            "start": 9.0,
+            "end": 9.52,
+            "word": "Don't"
+          },
+          {
+            "start": 9.52,
+            "end": 9.74,
+            "word": "make"
+          },
+          {
+            "start": 9.74,
+            "end": 10.1,
+            "word": "enemies"
+          },
+          {
+            "start": 10.1,
+            "end": 10.36,
+            "word": "out"
+          },
+          {
+            "start": 10.36,
+            "end": 10.5,
+            "word": "of"
+          },
+          {
+            "start": 10.5,
+            "end": 10.68,
+            "word": "each"
+          },
+          {
+            "start": 10.68,
+            "end": 10.96,
+            "word": "other."
+          },
+          {
+            "start": 11.1,
+            "end": 11.58,
+            "word": "No"
+          },
+          {
+            "start": 11.58,
+            "end": 12.16,
+            "word": "backtracking"
+          }
+        ]
+      },
+      {
+        "start": 12.72,
+        "end": 16.78,
+        "text": "Yeah, if you go back, we go back together if you go in we go in together",
+        "words": [
+          {
+            "start": 12.72,
+            "end": 13.24,
+            "word": "Yeah,"
+          },
+          {
+            "start": 13.24,
+            "end": 13.76,
+            "word": "if"
+          },
+          {
+            "start": 13.76,
+            "end": 13.86,
+            "word": "you"
+          },
+          {
+            "start": 13.86,
+            "end": 14.0,
+            "word": "go"
+          },
+          {
+            "start": 14.0,
+            "end": 14.26,
+            "word": "back,"
+          },
+          {
+            "start": 14.26,
+            "end": 14.42,
+            "word": "we"
+          },
+          {
+            "start": 14.42,
+            "end": 14.66,
+            "word": "go"
+          },
+          {
+            "start": 14.66,
+            "end": 14.84,
+            "word": "back"
+          },
+          {
+            "start": 14.84,
+            "end": 15.18,
+            "word": "together"
+          },
+          {
+            "start": 15.18,
+            "end": 15.48,
+            "word": "if"
+          },
+          {
+            "start": 15.48,
+            "end": 15.58,
+            "word": "you"
+          },
+          {
+            "start": 15.58,
+            "end": 15.76,
+            "word": "go"
+          },
+          {
+            "start": 15.76,
+            "end": 15.94,
+            "word": "in"
+          },
+          {
+            "start": 15.94,
+            "end": 16.06,
+            "word": "we"
+          },
+          {
+            "start": 16.06,
+            "end": 16.24,
+            "word": "go"
+          },
+          {
+            "start": 16.24,
+            "end": 16.38,
+            "word": "in"
+          },
+          {
+            "start": 16.38,
+            "end": 16.78,
+            "word": "together"
+          }
+        ]
+      },
+      {
+        "start": 16.78,
+        "end": 19.36,
+        "text": "Mm-hmm die together. We die together",
+        "words": [
+          {
+            "start": 16.78,
+            "end": 17.62,
+            "word": "Mm"
+          },
+          {
+            "start": 17.62,
+            "end": 17.78,
+            "word": "-hmm"
+          },
+          {
+            "start": 17.78,
+            "end": 18.04,
+            "word": "die"
+          },
+          {
+            "start": 18.04,
+            "end": 18.34,
+            "word": "together."
+          },
+          {
+            "start": 18.34,
+            "end": 18.74,
+            "word": "We"
+          },
+          {
+            "start": 18.74,
+            "end": 18.92,
+            "word": "die"
+          },
+          {
+            "start": 18.92,
+            "end": 19.36,
+            "word": "together"
+          }
+        ]
+      },
+      {
+        "start": 22.12,
+        "end": 23.02,
+        "text": "Close your chat",
+        "words": [
+          {
+            "start": 22.12,
+            "end": 22.64,
+            "word": "Close"
+          },
+          {
+            "start": 22.64,
+            "end": 22.82,
+            "word": "your"
+          },
+          {
+            "start": 22.82,
+            "end": 23.02,
+            "word": "chat"
+          }
+        ]
+      },
+      {
+        "start": 23.02,
+        "end": 30.1,
+        "text": "Close my chat gork. Good luck. Thank you. Thank you",
+        "words": [
+          {
+            "start": 23.02,
+            "end": 24.04,
+            "word": "Close"
+          },
+          {
+            "start": 24.04,
+            "end": 24.76,
+            "word": "my"
+          },
+          {
+            "start": 24.76,
+            "end": 25.0,
+            "word": "chat"
+          },
+          {
+            "start": 25.0,
+            "end": 25.26,
+            "word": "gork."
+          },
+          {
+            "start": 27.9,
+            "end": 28.42,
+            "word": "Good"
+          },
+          {
+            "start": 28.42,
+            "end": 28.64,
+            "word": "luck."
+          },
+          {
+            "start": 29.1,
+            "end": 29.62,
+            "word": "Thank"
+          },
+          {
+            "start": 29.62,
+            "end": 29.74,
+            "word": "you."
+          },
+          {
+            "start": 29.74,
+            "end": 29.84,
+            "word": "Thank"
+          },
+          {
+            "start": 29.84,
+            "end": 30.1,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 30.7,
+        "end": 36.65,
+        "text": "Who's there man tiny tiny tiny? I feel like",
+        "words": [
+          {
+            "start": 30.7,
+            "end": 31.1,
+            "word": "Who's"
+          },
+          {
+            "start": 31.1,
+            "end": 31.2,
+            "word": "there"
+          },
+          {
+            "start": 31.2,
+            "end": 31.34,
+            "word": "man"
+          },
+          {
+            "start": 31.34,
+            "end": 32.74,
+            "word": "tiny"
+          },
+          {
+            "start": 32.74,
+            "end": 33.54,
+            "word": "tiny"
+          },
+          {
+            "start": 33.54,
+            "end": 33.68,
+            "word": "tiny?"
+          },
+          {
+            "start": 35.97,
+            "end": 36.23,
+            "word": "I"
+          },
+          {
+            "start": 36.23,
+            "end": 36.41,
+            "word": "feel"
+          },
+          {
+            "start": 36.41,
+            "end": 36.65,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 38.75,
+        "end": 41.51,
+        "text": "Six rooms, so we probably try to dodge I",
+        "words": [
+          {
+            "start": 38.75,
+            "end": 39.15,
+            "word": "Six"
+          },
+          {
+            "start": 39.15,
+            "end": 39.55,
+            "word": "rooms,"
+          },
+          {
+            "start": 39.69,
+            "end": 40.15,
+            "word": "so"
+          },
+          {
+            "start": 40.15,
+            "end": 40.31,
+            "word": "we"
+          },
+          {
+            "start": 40.31,
+            "end": 40.55,
+            "word": "probably"
+          },
+          {
+            "start": 40.55,
+            "end": 40.83,
+            "word": "try"
+          },
+          {
+            "start": 40.83,
+            "end": 40.93,
+            "word": "to"
+          },
+          {
+            "start": 40.93,
+            "end": 41.27,
+            "word": "dodge"
+          },
+          {
+            "start": 41.27,
+            "end": 41.51,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 43.37,
+        "end": 46.09,
+        "text": "Mean we're strong if you have a hug you think but they have one six",
+        "words": [
+          {
+            "start": 43.37,
+            "end": 43.47,
+            "word": "Mean"
+          },
+          {
+            "start": 43.47,
+            "end": 43.67,
+            "word": "we're"
+          },
+          {
+            "start": 43.67,
+            "end": 43.83,
+            "word": "strong"
+          },
+          {
+            "start": 43.83,
+            "end": 44.01,
+            "word": "if"
+          },
+          {
+            "start": 44.01,
+            "end": 44.09,
+            "word": "you"
+          },
+          {
+            "start": 44.09,
+            "end": 44.17,
+            "word": "have"
+          },
+          {
+            "start": 44.17,
+            "end": 44.25,
+            "word": "a"
+          },
+          {
+            "start": 44.25,
+            "end": 44.37,
+            "word": "hug"
+          },
+          {
+            "start": 44.37,
+            "end": 44.57,
+            "word": "you"
+          },
+          {
+            "start": 44.57,
+            "end": 44.77,
+            "word": "think"
+          },
+          {
+            "start": 44.77,
+            "end": 45.23,
+            "word": "but"
+          },
+          {
+            "start": 45.23,
+            "end": 45.35,
+            "word": "they"
+          },
+          {
+            "start": 45.35,
+            "end": 45.51,
+            "word": "have"
+          },
+          {
+            "start": 45.51,
+            "end": 45.69,
+            "word": "one"
+          },
+          {
+            "start": 45.69,
+            "end": 46.09,
+            "word": "six"
+          }
+        ]
+      },
+      {
+        "start": 46.87,
+        "end": 50.53,
+        "text": "I'll six rooms. Sorry. Yeah, like our access any warlock on your lane anyway",
+        "words": [
+          {
+            "start": 46.87,
+            "end": 47.27,
+            "word": "I'll"
+          },
+          {
+            "start": 47.27,
+            "end": 47.43,
+            "word": "six"
+          },
+          {
+            "start": 47.43,
+            "end": 47.65,
+            "word": "rooms."
+          },
+          {
+            "start": 47.79,
+            "end": 47.87,
+            "word": "Sorry."
+          },
+          {
+            "start": 48.03,
+            "end": 48.15,
+            "word": "Yeah,"
+          },
+          {
+            "start": 48.15,
+            "end": 48.65,
+            "word": "like"
+          },
+          {
+            "start": 48.65,
+            "end": 48.75,
+            "word": "our"
+          },
+          {
+            "start": 48.75,
+            "end": 48.97,
+            "word": "access"
+          },
+          {
+            "start": 48.97,
+            "end": 49.25,
+            "word": "any"
+          },
+          {
+            "start": 49.25,
+            "end": 49.63,
+            "word": "warlock"
+          },
+          {
+            "start": 49.63,
+            "end": 49.79,
+            "word": "on"
+          },
+          {
+            "start": 49.79,
+            "end": 49.87,
+            "word": "your"
+          },
+          {
+            "start": 49.87,
+            "end": 50.07,
+            "word": "lane"
+          },
+          {
+            "start": 50.07,
+            "end": 50.53,
+            "word": "anyway"
+          }
+        ]
+      },
+      {
+        "start": 51.27,
+        "end": 55.49,
+        "text": "Yeah, we could I don't think it's too bad. I guess wolves, too. Yeah. I just want the wolves",
+        "words": [
+          {
+            "start": 51.27,
+            "end": 51.67,
+            "word": "Yeah,"
+          },
+          {
+            "start": 51.69,
+            "end": 51.97,
+            "word": "we"
+          },
+          {
+            "start": 51.97,
+            "end": 52.13,
+            "word": "could"
+          },
+          {
+            "start": 52.13,
+            "end": 52.45,
+            "word": "I"
+          },
+          {
+            "start": 52.45,
+            "end": 52.59,
+            "word": "don't"
+          },
+          {
+            "start": 52.59,
+            "end": 52.73,
+            "word": "think"
+          },
+          {
+            "start": 52.73,
+            "end": 52.83,
+            "word": "it's"
+          },
+          {
+            "start": 52.83,
+            "end": 52.93,
+            "word": "too"
+          },
+          {
+            "start": 52.93,
+            "end": 53.15,
+            "word": "bad."
+          },
+          {
+            "start": 53.21,
+            "end": 53.39,
+            "word": "I"
+          },
+          {
+            "start": 53.39,
+            "end": 53.53,
+            "word": "guess"
+          },
+          {
+            "start": 53.53,
+            "end": 53.83,
+            "word": "wolves,"
+          },
+          {
+            "start": 54.07,
+            "end": 54.17,
+            "word": "too."
+          },
+          {
+            "start": 54.19,
+            "end": 54.47,
+            "word": "Yeah."
+          },
+          {
+            "start": 54.49,
+            "end": 54.49,
+            "word": "I"
+          },
+          {
+            "start": 54.49,
+            "end": 54.71,
+            "word": "just"
+          },
+          {
+            "start": 54.71,
+            "end": 55.03,
+            "word": "want"
+          },
+          {
+            "start": 55.03,
+            "end": 55.23,
+            "word": "the"
+          },
+          {
+            "start": 55.23,
+            "end": 55.49,
+            "word": "wolves"
+          }
+        ]
+      },
+      {
+        "start": 55.49,
+        "end": 59.99,
+        "text": "We play like they did kind of yesterday definitely to start with bonds soon as you some as well",
+        "words": [
+          {
+            "start": 55.49,
+            "end": 55.87,
+            "word": "We"
+          },
+          {
+            "start": 55.87,
+            "end": 56.19,
+            "word": "play"
+          },
+          {
+            "start": 56.19,
+            "end": 56.39,
+            "word": "like"
+          },
+          {
+            "start": 56.39,
+            "end": 56.51,
+            "word": "they"
+          },
+          {
+            "start": 56.51,
+            "end": 56.65,
+            "word": "did"
+          },
+          {
+            "start": 56.65,
+            "end": 56.85,
+            "word": "kind"
+          },
+          {
+            "start": 56.85,
+            "end": 56.95,
+            "word": "of"
+          },
+          {
+            "start": 56.95,
+            "end": 57.15,
+            "word": "yesterday"
+          },
+          {
+            "start": 57.15,
+            "end": 57.49,
+            "word": "definitely"
+          },
+          {
+            "start": 57.49,
+            "end": 57.71,
+            "word": "to"
+          },
+          {
+            "start": 57.71,
+            "end": 57.93,
+            "word": "start"
+          },
+          {
+            "start": 57.93,
+            "end": 58.11,
+            "word": "with"
+          },
+          {
+            "start": 58.11,
+            "end": 58.43,
+            "word": "bonds"
+          },
+          {
+            "start": 58.43,
+            "end": 59.17,
+            "word": "soon"
+          },
+          {
+            "start": 59.17,
+            "end": 59.29,
+            "word": "as"
+          },
+          {
+            "start": 59.29,
+            "end": 59.41,
+            "word": "you"
+          },
+          {
+            "start": 59.41,
+            "end": 59.77,
+            "word": "some"
+          },
+          {
+            "start": 59.77,
+            "end": 59.91,
+            "word": "as"
+          },
+          {
+            "start": 59.91,
+            "end": 59.99,
+            "word": "well"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GiftedSpoopyAppleFailFish-k8jmy-I9IewyINmb",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-20",
+      "title": "Gorgc Team vs Cooman team - Streamer tour ELMINATION",
+      "views": 402,
+      "duration": 60,
+      "created_at": "2026-12-20T19:47:20Z",
+      "url": "https://www.twitch.tv/gorgc/clip/GiftedSpoopyAppleFailFish-k8jmy-I9IewyINmb",
+      "language": "en",
+      "score": 0.61
+    }
   }
 }
