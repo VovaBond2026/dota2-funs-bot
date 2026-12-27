@@ -95279,5 +95279,245 @@
       "language": "en",
       "score": 1.47
     }
+  },
+  "OutstandingDirtyPoultryM4xHeh-CLV3Hc21bOyUWTFi": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Bane",
+    "hero_source": "hud",
+    "what_happens": "AdmiralBulldog грає на Bane під час замісу та обурюється через раптовий саленс від ворогів.",
+    "reason": "Пересічний ігровий момент у файті без яскравих соло-кілів чи гучної реакції стримера, який навряд зачепить глядача.",
+    "best_start": 33.0,
+    "best_end": 47.0,
+    "peak_time": 45.0,
+    "hook": "Бульдог палає через саленс",
+    "seo_line": "AdmiralBulldog Bane палає від саленса у файті Dota 2",
+    "caption": "AdmiralBulldog на Bane намагається зіграти у файті, але ворожий саленс ламає всі плани. А вас дратує раптовий саленс у замісах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#admiralbulldog",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Так, давай тисни це зараз."
+      },
+      {
+        "i": 1,
+        "text": "Окей."
+      },
+      {
+        "i": 2,
+        "text": "Гліммер."
+      },
+      {
+        "i": 3,
+        "text": "Гарний кіл."
+      },
+      {
+        "i": 4,
+        "text": "Я не пушу."
+      },
+      {
+        "i": 5,
+        "text": "Окей, пішов глобал."
+      },
+      {
+        "i": 6,
+        "text": "Та бл*ха, знову цей саленс."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 3.3,
+        "end": 5.88,
+        "text": "Yeah, let's go ahead and hit it now.",
+        "words": [
+          {
+            "start": 3.3,
+            "end": 3.88,
+            "word": "Yeah,"
+          },
+          {
+            "start": 3.9,
+            "end": 4.18,
+            "word": "let's"
+          },
+          {
+            "start": 4.18,
+            "end": 4.9,
+            "word": "go"
+          },
+          {
+            "start": 4.9,
+            "end": 5.0,
+            "word": "ahead"
+          },
+          {
+            "start": 5.0,
+            "end": 5.1,
+            "word": "and"
+          },
+          {
+            "start": 5.1,
+            "end": 5.18,
+            "word": "hit"
+          },
+          {
+            "start": 5.18,
+            "end": 5.88,
+            "word": "it"
+          },
+          {
+            "start": 5.88,
+            "end": 5.88,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 10.17,
+        "end": 10.75,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 10.17,
+            "end": 10.75,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 25.2,
+        "end": 25.78,
+        "text": "Slimmer.",
+        "words": [
+          {
+            "start": 25.2,
+            "end": 25.78,
+            "word": "Slimmer."
+          }
+        ]
+      },
+      {
+        "start": 28.32,
+        "end": 29.04,
+        "text": "Nice kill.",
+        "words": [
+          {
+            "start": 28.32,
+            "end": 28.9,
+            "word": "Nice"
+          },
+          {
+            "start": 28.9,
+            "end": 29.04,
+            "word": "kill."
+          }
+        ]
+      },
+      {
+        "start": 29.16,
+        "end": 29.56,
+        "text": "I'm not pushing.",
+        "words": [
+          {
+            "start": 29.16,
+            "end": 29.2,
+            "word": "I'm"
+          },
+          {
+            "start": 29.2,
+            "end": 29.32,
+            "word": "not"
+          },
+          {
+            "start": 29.32,
+            "end": 29.56,
+            "word": "pushing."
+          }
+        ]
+      },
+      {
+        "start": 41.32,
+        "end": 42.62,
+        "text": "Okay, comes the glopal.",
+        "words": [
+          {
+            "start": 41.32,
+            "end": 41.9,
+            "word": "Okay,"
+          },
+          {
+            "start": 41.98,
+            "end": 42.12,
+            "word": "comes"
+          },
+          {
+            "start": 42.12,
+            "end": 42.24,
+            "word": "the"
+          },
+          {
+            "start": 42.24,
+            "end": 42.62,
+            "word": "glopal."
+          }
+        ]
+      },
+      {
+        "start": 44.64,
+        "end": 46.26,
+        "text": "But for fuck's sake, just silence.",
+        "words": [
+          {
+            "start": 44.64,
+            "end": 45.0,
+            "word": "But"
+          },
+          {
+            "start": 45.0,
+            "end": 45.1,
+            "word": "for"
+          },
+          {
+            "start": 45.1,
+            "end": 45.56,
+            "word": "fuck's"
+          },
+          {
+            "start": 45.56,
+            "end": 45.72,
+            "word": "sake,"
+          },
+          {
+            "start": 45.86,
+            "end": 45.96,
+            "word": "just"
+          },
+          {
+            "start": 45.96,
+            "end": 46.26,
+            "word": "silence."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "OutstandingDirtyPoultryM4xHeh-CLV3Hc21bOyUWTFi",
+      "streamer": "AdmiralBulldog",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "🔴24/7 STREAM 👉 @admiralbulldog247 🔴PRIME 🔴YOUNG 🔴SHREDDED 🔴LUSCIOUS HAIR 🔴",
+      "views": 5,
+      "duration": 60,
+      "created_at": "2026-12-27T11:48:50Z",
+      "url": "https://www.twitch.tv/admiralbulldog/clip/OutstandingDirtyPoultryM4xHeh-CLV3Hc21bOyUWTFi",
+      "language": "en",
+      "score": 0.57
+    }
   }
 }
