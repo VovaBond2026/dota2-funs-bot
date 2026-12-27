@@ -96304,5 +96304,656 @@
       "language": "en",
       "score": 8.67
     }
+  },
+  "vod2970264102-15576": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стрімер qojqva під час стадії драфту жартує про підставні матчі через присутність гравця та дякує за сабки.",
+    "reason": "Відео містить лише стадію драфту в меню гри та розмови стрімера, без геймплею та яскравих моментів.",
+    "best_start": 24.0,
+    "best_end": 37.0,
+    "peak_time": 27.0,
+    "hook": "Ця гра вже продана",
+    "seo_line": "qojqva реагує на гравців під час драфту Dota 2",
+    "caption": "qojqva помітив знайомий нікнейм ще на стадії драфту. А ви часто зустрічаєте 322 у пабліках?",
+    "hashtags": [
+      "#dota2 chính",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це просто божевілля"
+      },
+      {
+        "i": 1,
+        "text": "Але роби як знаєш, ти тут король"
+      },
+      {
+        "i": 2,
+        "text": "Tylong тут, а це означає, що ця гра вже продана на сайті"
+      },
+      {
+        "i": 3,
+        "text": "Вона вже точно продана! Дякую hoodwink, приємно мати справу, 10 підписок!"
+      },
+      {
+        "i": 4,
+        "text": "Дуже приємно. Дякую, дякую, дякую!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 2.16,
+        "end": 3.62,
+        "text": "That's that's insane",
+        "words": [
+          {
+            "start": 2.16,
+            "end": 3.04,
+            "word": "That's"
+          },
+          {
+            "start": 3.04,
+            "end": 3.34,
+            "word": "that's"
+          },
+          {
+            "start": 3.34,
+            "end": 3.62,
+            "word": "insane"
+          }
+        ]
+      },
+      {
+        "start": 4.92,
+        "end": 18.62,
+        "text": "But you do you though you do you king",
+        "words": [
+          {
+            "start": 4.92,
+            "end": 5.4,
+            "word": "But"
+          },
+          {
+            "start": 5.4,
+            "end": 5.6,
+            "word": "you"
+          },
+          {
+            "start": 5.6,
+            "end": 5.74,
+            "word": "do"
+          },
+          {
+            "start": 5.74,
+            "end": 5.92,
+            "word": "you"
+          },
+          {
+            "start": 5.92,
+            "end": 6.1,
+            "word": "though"
+          },
+          {
+            "start": 6.1,
+            "end": 7.92,
+            "word": "you"
+          },
+          {
+            "start": 18.0,
+            "end": 18.18,
+            "word": "do"
+          },
+          {
+            "start": 18.18,
+            "end": 18.32,
+            "word": "you"
+          },
+          {
+            "start": 18.32,
+            "end": 18.62,
+            "word": "king"
+          }
+        ]
+      },
+      {
+        "start": 25.0,
+        "end": 28.4,
+        "text": "Tylong is here, which means this game is already sold on some website",
+        "words": [
+          {
+            "start": 25.0,
+            "end": 25.48,
+            "word": "Tylong"
+          },
+          {
+            "start": 25.48,
+            "end": 25.68,
+            "word": "is"
+          },
+          {
+            "start": 25.68,
+            "end": 25.9,
+            "word": "here,"
+          },
+          {
+            "start": 25.9,
+            "end": 26.16,
+            "word": "which"
+          },
+          {
+            "start": 26.16,
+            "end": 26.4,
+            "word": "means"
+          },
+          {
+            "start": 26.4,
+            "end": 26.58,
+            "word": "this"
+          },
+          {
+            "start": 26.58,
+            "end": 26.74,
+            "word": "game"
+          },
+          {
+            "start": 26.74,
+            "end": 26.9,
+            "word": "is"
+          },
+          {
+            "start": 26.9,
+            "end": 27.2,
+            "word": "already"
+          },
+          {
+            "start": 27.2,
+            "end": 27.58,
+            "word": "sold"
+          },
+          {
+            "start": 27.58,
+            "end": 27.78,
+            "word": "on"
+          },
+          {
+            "start": 27.78,
+            "end": 27.96,
+            "word": "some"
+          },
+          {
+            "start": 27.96,
+            "end": 28.4,
+            "word": "website"
+          }
+        ]
+      },
+      {
+        "start": 30.7,
+        "end": 46.23,
+        "text": "It's already fucking sold thank you hoodwink a pleasure doing business with you pleasure gifted 10 subs to viewers. Oh",
+        "words": [
+          {
+            "start": 30.7,
+            "end": 31.18,
+            "word": "It's"
+          },
+          {
+            "start": 31.18,
+            "end": 31.4,
+            "word": "already"
+          },
+          {
+            "start": 31.4,
+            "end": 31.68,
+            "word": "fucking"
+          },
+          {
+            "start": 31.68,
+            "end": 32.1,
+            "word": "sold"
+          },
+          {
+            "start": 32.1,
+            "end": 32.98,
+            "word": "thank"
+          },
+          {
+            "start": 34.9,
+            "end": 35.18,
+            "word": "you"
+          },
+          {
+            "start": 35.18,
+            "end": 35.74,
+            "word": "hoodwink"
+          },
+          {
+            "start": 35.74,
+            "end": 35.94,
+            "word": "a"
+          },
+          {
+            "start": 35.94,
+            "end": 36.18,
+            "word": "pleasure"
+          },
+          {
+            "start": 36.18,
+            "end": 36.44,
+            "word": "doing"
+          },
+          {
+            "start": 36.44,
+            "end": 36.74,
+            "word": "business"
+          },
+          {
+            "start": 36.74,
+            "end": 37.1,
+            "word": "with"
+          },
+          {
+            "start": 37.1,
+            "end": 37.28,
+            "word": "you"
+          },
+          {
+            "start": 37.28,
+            "end": 37.96,
+            "word": "pleasure"
+          },
+          {
+            "start": 37.96,
+            "end": 38.62,
+            "word": "gifted"
+          },
+          {
+            "start": 38.62,
+            "end": 38.96,
+            "word": "10"
+          },
+          {
+            "start": 38.96,
+            "end": 39.36,
+            "word": "subs"
+          },
+          {
+            "start": 39.36,
+            "end": 39.56,
+            "word": "to"
+          },
+          {
+            "start": 39.56,
+            "end": 39.88,
+            "word": "viewers."
+          },
+          {
+            "start": 45.75,
+            "end": 46.23,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 46.23,
+        "end": 48.01,
+        "text": "It's a pleasure. Thank you. Thank you. Thank you",
+        "words": [
+          {
+            "start": 46.23,
+            "end": 46.43,
+            "word": "It's"
+          },
+          {
+            "start": 46.43,
+            "end": 46.45,
+            "word": "a"
+          },
+          {
+            "start": 46.45,
+            "end": 46.69,
+            "word": "pleasure."
+          },
+          {
+            "start": 46.81,
+            "end": 47.01,
+            "word": "Thank"
+          },
+          {
+            "start": 47.01,
+            "end": 47.17,
+            "word": "you."
+          },
+          {
+            "start": 47.21,
+            "end": 47.35,
+            "word": "Thank"
+          },
+          {
+            "start": 47.35,
+            "end": 47.61,
+            "word": "you."
+          },
+          {
+            "start": 47.63,
+            "end": 47.77,
+            "word": "Thank"
+          },
+          {
+            "start": 47.77,
+            "end": 48.01,
+            "word": "you"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2970264102-15576",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MERRY CHRISTMAS! pub grind rank 220 !youtube !ig",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-27T14:35:08Z",
+      "url": "https://www.twitch.tv/videos/2970264102?t=4h19m36s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 32.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2970264102-15576.mp4"
+    }
+  },
+  "vod2969331235-13320": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "qojqva грає в браузерну вікторину в меню Dota 2 та дивується питанням з базової математики.",
+    "reason": "Кліп не містить ігрового процесу Dota 2, це лише гра у вікторину в браузері під час очікування.",
+    "best_start": 22.0,
+    "best_end": 37.0,
+    "peak_time": 33.0,
+    "hook": "Коли математика це не твоє",
+    "seo_line": "qojqva грає в браузерну вікторину в меню Dota 2",
+    "caption": "qojqva вирішив перевірити свої знання з математики під час очікування гри. А як у вас із дробами?",
+    "hashtags": [
+      "#dota2 beauty",
+      " #дота2",
+      " #qojqva",
+      " #дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ти це вгадав?"
+      },
+      {
+        "i": 1,
+        "text": "Що? Як ти це відгадав? Що за фігня?"
+      },
+      {
+        "i": 2,
+        "text": "Що?"
+      },
+      {
+        "i": 3,
+        "text": "Що за фігня?"
+      },
+      {
+        "i": 4,
+        "text": "Мені важко з цим сперечатися. Що значить найбільша?"
+      },
+      {
+        "i": 5,
+        "text": "Чесно кажучи, мені теж знадобився час. Чорт!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 9.01,
+        "end": 10.51,
+        "text": "You got that?",
+        "words": [
+          {
+            "start": 9.01,
+            "end": 9.93,
+            "word": "You"
+          },
+          {
+            "start": 9.93,
+            "end": 10.19,
+            "word": "got"
+          },
+          {
+            "start": 10.19,
+            "end": 10.51,
+            "word": "that?"
+          }
+        ]
+      },
+      {
+        "start": 11.75,
+        "end": 18.89,
+        "text": "What? How'd you get that? What the fuck?",
+        "words": [
+          {
+            "start": 11.75,
+            "end": 12.35,
+            "word": "What?"
+          },
+          {
+            "start": 17.03,
+            "end": 17.63,
+            "word": "How'd"
+          },
+          {
+            "start": 17.63,
+            "end": 17.69,
+            "word": "you"
+          },
+          {
+            "start": 17.69,
+            "end": 17.87,
+            "word": "get"
+          },
+          {
+            "start": 17.87,
+            "end": 18.13,
+            "word": "that?"
+          },
+          {
+            "start": 18.37,
+            "end": 18.51,
+            "word": "What"
+          },
+          {
+            "start": 18.51,
+            "end": 18.69,
+            "word": "the"
+          },
+          {
+            "start": 18.69,
+            "end": 18.89,
+            "word": "fuck?"
+          }
+        ]
+      },
+      {
+        "start": 19.95,
+        "end": 20.55,
+        "text": "What?",
+        "words": [
+          {
+            "start": 19.95,
+            "end": 20.55,
+            "word": "What?"
+          }
+        ]
+      },
+      {
+        "start": 23.19,
+        "end": 24.35,
+        "text": "What the fuck?",
+        "words": [
+          {
+            "start": 23.19,
+            "end": 23.79,
+            "word": "What"
+          },
+          {
+            "start": 23.79,
+            "end": 24.01,
+            "word": "the"
+          },
+          {
+            "start": 24.01,
+            "end": 24.35,
+            "word": "fuck?"
+          }
+        ]
+      },
+      {
+        "start": 25.49,
+        "end": 31.86,
+        "text": "I struggle to argue that. What do you mean the largest?",
+        "words": [
+          {
+            "start": 25.49,
+            "end": 26.09,
+            "word": "I"
+          },
+          {
+            "start": 26.09,
+            "end": 26.41,
+            "word": "struggle"
+          },
+          {
+            "start": 26.41,
+            "end": 26.73,
+            "word": "to"
+          },
+          {
+            "start": 26.73,
+            "end": 26.93,
+            "word": "argue"
+          },
+          {
+            "start": 26.93,
+            "end": 27.21,
+            "word": "that."
+          },
+          {
+            "start": 30.9,
+            "end": 31.1,
+            "word": "What"
+          },
+          {
+            "start": 31.1,
+            "end": 31.18,
+            "word": "do"
+          },
+          {
+            "start": 31.18,
+            "end": 31.18,
+            "word": "you"
+          },
+          {
+            "start": 31.18,
+            "end": 31.26,
+            "word": "mean"
+          },
+          {
+            "start": 31.26,
+            "end": 31.38,
+            "word": "the"
+          },
+          {
+            "start": 31.38,
+            "end": 31.86,
+            "word": "largest?"
+          }
+        ]
+      },
+      {
+        "start": 34.8,
+        "end": 40.2,
+        "text": "I honestly took a while for me as well. Fuck",
+        "words": [
+          {
+            "start": 34.8,
+            "end": 35.4,
+            "word": "I"
+          },
+          {
+            "start": 35.4,
+            "end": 36.0,
+            "word": "honestly"
+          },
+          {
+            "start": 36.0,
+            "end": 36.22,
+            "word": "took"
+          },
+          {
+            "start": 36.22,
+            "end": 36.36,
+            "word": "a"
+          },
+          {
+            "start": 36.36,
+            "end": 36.5,
+            "word": "while"
+          },
+          {
+            "start": 36.5,
+            "end": 36.7,
+            "word": "for"
+          },
+          {
+            "start": 36.7,
+            "end": 36.86,
+            "word": "me"
+          },
+          {
+            "start": 36.86,
+            "end": 37.0,
+            "word": "as"
+          },
+          {
+            "start": 37.0,
+            "end": 37.26,
+            "word": "well."
+          },
+          {
+            "start": 39.6,
+            "end": 40.2,
+            "word": "Fuck"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2969331235-13320",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "MERRY CHRISTMAS! pub grind rank 220 !youtube !ig",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-26T14:50:21Z",
+      "url": "https://www.twitch.tv/videos/2969331235?t=3h42m0s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 32.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969331235-13320.mp4"
+    }
   }
 }
