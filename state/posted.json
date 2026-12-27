@@ -4798,5 +4798,52 @@
         "metrics_src_at": "2026-12-27T14:31:17.379675+00:00"
       }
     }
+  },
+  "TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI": {
+    "meta": {
+      "clip_id": "TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI",
+      "clip_url": "https://www.twitch.tv/qojqva/clip/TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI",
+      "streamer": "qojqva",
+      "twitch": "https://twitch.tv/qojqva",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI.mp4",
+      "hook": "qojqva програв дуель нейтральному кріпу",
+      "caption": "qojqva просто хотів спокійно попити водички під час фарму лісу, але нейтральний сатир виявився сильнішим. А вас часто вбивають нейтрали у пабліку?",
+      "seo_line": "qojqva на Enigma помер від нейтрального кріпа у лісі | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#qojqva"
+      ],
+      "hero": "Enigma",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Стример qojqva під час фарму лісу на Enigma намагається попити води, але його несподівано вбиває нейтральний сатир своїм променем.",
+      "reason": "Епічний та кумедний фейл про-гравця, який помер від нейтрального кріпа з яскравою емоційною реакцією.",
+      "window": [
+        17.5,
+        34.5
+      ],
+      "length_s": 19.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-27T16:03:44.659686+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b3136e3a6f595254a0823d0",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-27T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b3136e530168a4b5dcbbdbd",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-27T18:00:00.000Z"
+      }
+    }
   }
 }

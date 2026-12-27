@@ -95816,5 +95816,493 @@
       "language": "en",
       "score": 0.7
     }
+  },
+  "TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Enigma",
+    "hero_source": "hud",
+    "what_happens": "Стример qojqva під час фарму лісу на Enigma намагається попити води, але його несподівано вбиває нейтральний сатир своїм променем.",
+    "reason": "Епічний та кумедний фейл про-гравця, який помер від нейтрального кріпа з яскравою емоційною реакцією.",
+    "best_start": 18.0,
+    "best_end": 34.0,
+    "peak_time": 31.0,
+    "hook": "qojqva програв дуель нейтральному кріпу",
+    "seo_line": "qojqva на Enigma помер від нейтрального кріпа у лісі | Dota 2",
+    "caption": "qojqva просто хотів спокійно попити водички під час фарму лісу, але нейтральний сатир виявився сильнішим. А вас часто вбивають нейтрали у пабліку?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 3,
+        "text": "Чуваки, ці кріпи зараз відбиваються"
+      },
+      {
+        "i": 4,
+        "text": "Неможливо навіть попити воду"
+      },
+      {
+        "i": 5,
+        "text": "Грьобане Хадукен!"
+      },
+      {
+        "i": 6,
+        "text": "Терпіти не можу фармити ліс, чувак"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.1,
+        "end": 3.9,
+        "text": "Oh no, he's gonna lighten me",
+        "words": [
+          {
+            "start": 2.1,
+            "end": 2.66,
+            "word": "Oh"
+          },
+          {
+            "start": 2.66,
+            "end": 2.88,
+            "word": "no,"
+          },
+          {
+            "start": 3.0,
+            "end": 3.06,
+            "word": "he's"
+          },
+          {
+            "start": 3.06,
+            "end": 3.18,
+            "word": "gonna"
+          },
+          {
+            "start": 3.18,
+            "end": 3.6,
+            "word": "lighten"
+          },
+          {
+            "start": 3.6,
+            "end": 3.9,
+            "word": "me"
+          }
+        ]
+      },
+      {
+        "start": 5.74,
+        "end": 8.46,
+        "text": "Wait, is he gonna shoot us?",
+        "words": [
+          {
+            "start": 5.74,
+            "end": 6.38,
+            "word": "Wait,"
+          },
+          {
+            "start": 7.66,
+            "end": 7.72,
+            "word": "is"
+          },
+          {
+            "start": 7.72,
+            "end": 7.8,
+            "word": "he"
+          },
+          {
+            "start": 7.8,
+            "end": 7.9,
+            "word": "gonna"
+          },
+          {
+            "start": 7.9,
+            "end": 8.2,
+            "word": "shoot"
+          },
+          {
+            "start": 8.2,
+            "end": 8.46,
+            "word": "us?"
+          }
+        ]
+      },
+      {
+        "start": 9.62,
+        "end": 10.9,
+        "text": "No way!",
+        "words": [
+          {
+            "start": 9.62,
+            "end": 10.26,
+            "word": "No"
+          },
+          {
+            "start": 10.26,
+            "end": 10.9,
+            "word": "way!"
+          }
+        ]
+      },
+      {
+        "start": 18.73,
+        "end": 20.51,
+        "text": "Dude, these cubes fight back nowadays",
+        "words": [
+          {
+            "start": 18.73,
+            "end": 19.01,
+            "word": "Dude,"
+          },
+          {
+            "start": 19.07,
+            "end": 19.25,
+            "word": "these"
+          },
+          {
+            "start": 19.25,
+            "end": 19.43,
+            "word": "cubes"
+          },
+          {
+            "start": 19.43,
+            "end": 19.77,
+            "word": "fight"
+          },
+          {
+            "start": 19.77,
+            "end": 20.11,
+            "word": "back"
+          },
+          {
+            "start": 20.11,
+            "end": 20.51,
+            "word": "nowadays"
+          }
+        ]
+      },
+      {
+        "start": 21.51,
+        "end": 24.35,
+        "text": "It's impossible to drag you all around",
+        "words": [
+          {
+            "start": 21.51,
+            "end": 22.15,
+            "word": "It's"
+          },
+          {
+            "start": 22.15,
+            "end": 22.59,
+            "word": "impossible"
+          },
+          {
+            "start": 22.59,
+            "end": 22.79,
+            "word": "to"
+          },
+          {
+            "start": 22.79,
+            "end": 23.11,
+            "word": "drag"
+          },
+          {
+            "start": 23.11,
+            "end": 23.51,
+            "word": "you"
+          },
+          {
+            "start": 23.51,
+            "end": 23.77,
+            "word": "all"
+          },
+          {
+            "start": 23.77,
+            "end": 24.35,
+            "word": "around"
+          }
+        ]
+      },
+      {
+        "start": 30.11,
+        "end": 31.87,
+        "text": "Fucking hard duke",
+        "words": [
+          {
+            "start": 30.11,
+            "end": 30.97,
+            "word": "Fucking"
+          },
+          {
+            "start": 30.97,
+            "end": 31.33,
+            "word": "hard"
+          },
+          {
+            "start": 31.33,
+            "end": 31.87,
+            "word": "duke"
+          }
+        ]
+      },
+      {
+        "start": 31.87,
+        "end": 43.46,
+        "text": "I hate jungling man",
+        "words": [
+          {
+            "start": 31.87,
+            "end": 32.49,
+            "word": "I"
+          },
+          {
+            "start": 34.28,
+            "end": 40.86,
+            "word": "hate"
+          },
+          {
+            "start": 42.62,
+            "end": 43.16,
+            "word": "jungling"
+          },
+          {
+            "start": 43.16,
+            "end": 43.46,
+            "word": "man"
+          }
+        ]
+      },
+      {
+        "start": 43.46,
+        "end": 47.02,
+        "text": "I hate all those 3-3 dudes every fucking game",
+        "words": [
+          {
+            "start": 43.46,
+            "end": 44.52,
+            "word": "I"
+          },
+          {
+            "start": 44.52,
+            "end": 44.72,
+            "word": "hate"
+          },
+          {
+            "start": 44.72,
+            "end": 44.9,
+            "word": "all"
+          },
+          {
+            "start": 44.9,
+            "end": 45.1,
+            "word": "those"
+          },
+          {
+            "start": 45.1,
+            "end": 45.4,
+            "word": "3"
+          },
+          {
+            "start": 45.4,
+            "end": 45.62,
+            "word": "-3"
+          },
+          {
+            "start": 45.62,
+            "end": 45.92,
+            "word": "dudes"
+          },
+          {
+            "start": 45.92,
+            "end": 46.34,
+            "word": "every"
+          },
+          {
+            "start": 46.34,
+            "end": 46.6,
+            "word": "fucking"
+          },
+          {
+            "start": 46.6,
+            "end": 47.02,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 48.48,
+        "end": 49.68,
+        "text": "Holy fuck",
+        "words": [
+          {
+            "start": 48.48,
+            "end": 49.32,
+            "word": "Holy"
+          },
+          {
+            "start": 49.32,
+            "end": 49.68,
+            "word": "fuck"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "ex pro player btw xdd",
+      "views": 69,
+      "duration": 52.7,
+      "created_at": "2026-12-27T15:24:30Z",
+      "url": "https://www.twitch.tv/qojqva/clip/TrustworthyBrainyCattlePanicBasket-jSfa7X32jeznjiRI",
+      "language": "en",
+      "score": 19.49
+    }
+  },
+  "TiredFaintFalconFreakinStinkin-iEIREOdOdPF2cTw6": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Enigma",
+    "hero_source": "hud",
+    "what_happens": "qojqva грає на Enigma та здивовано реагує на несподівану атаку ворога на лінії.",
+    "reason": "Рутинна ситуація під час лайнінгу без яскравого кіла, фейлу чи емоційного вибуху.",
+    "best_start": 2.5,
+    "best_end": 13.5,
+    "peak_time": 11.0,
+    "hook": "qojqva не очікував такого розкладу",
+    "seo_line": "qojqva Enigma несподіваний момент на лінії Dota 2",
+    "caption": "qojqva здивувався діям ворожого героя на лінії. А ви часто потрапляєте в такі ситуації у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О ні, він зараз вдарить мене блискавкою."
+      },
+      {
+        "i": 1,
+        "text": "Чекай, він збирається вистрілити..."
+      },
+      {
+        "i": 2,
+        "text": "Та ну ні!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.84,
+        "end": 5.4,
+        "text": "Oh no, he's gonna lightening me.",
+        "words": [
+          {
+            "start": 2.84,
+            "end": 3.44,
+            "word": "Oh"
+          },
+          {
+            "start": 3.44,
+            "end": 3.66,
+            "word": "no,"
+          },
+          {
+            "start": 3.78,
+            "end": 3.86,
+            "word": "he's"
+          },
+          {
+            "start": 3.86,
+            "end": 3.98,
+            "word": "gonna"
+          },
+          {
+            "start": 3.98,
+            "end": 4.48,
+            "word": "lightening"
+          },
+          {
+            "start": 4.48,
+            "end": 5.4,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 6.58,
+        "end": 9.2,
+        "text": "Wait, is he gonna shoot us?",
+        "words": [
+          {
+            "start": 6.58,
+            "end": 7.18,
+            "word": "Wait,"
+          },
+          {
+            "start": 8.5,
+            "end": 8.54,
+            "word": "is"
+          },
+          {
+            "start": 8.54,
+            "end": 8.6,
+            "word": "he"
+          },
+          {
+            "start": 8.6,
+            "end": 8.7,
+            "word": "gonna"
+          },
+          {
+            "start": 8.7,
+            "end": 9.0,
+            "word": "shoot"
+          },
+          {
+            "start": 9.0,
+            "end": 9.2,
+            "word": "us?"
+          }
+        ]
+      },
+      {
+        "start": 10.44,
+        "end": 11.64,
+        "text": "No way!",
+        "words": [
+          {
+            "start": 10.44,
+            "end": 11.04,
+            "word": "No"
+          },
+          {
+            "start": 11.04,
+            "end": 11.64,
+            "word": "way!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TiredFaintFalconFreakinStinkin-iEIREOdOdPF2cTw6",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "called it",
+      "views": 31,
+      "duration": 13.6,
+      "created_at": "2026-12-27T15:23:15Z",
+      "url": "https://www.twitch.tv/qojqva/clip/TiredFaintFalconFreakinStinkin-iEIREOdOdPF2cTw6",
+      "language": "en",
+      "score": 8.67
+    }
   }
 }
