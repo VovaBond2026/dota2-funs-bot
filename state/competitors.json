@@ -29578,6 +29578,180 @@
    ],
    "language": "English",
    "who": "Bex & Bogg"
+  },
+  "AN_tlV0Z12U": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=AN_tlV0Z12U",
+   "channel": "Dota Labyrinth",
+   "title": "When Topson Shows Extremely Good Dodges with Manta in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-22T11:54:20+00:00",
+   "views": 850,
+   "ratio": 0.16,
+   "analysed_at": "2026-12-27T00:32:07+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 12.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson in facecam at the top, game map below showing Gyrocopter farming jungle camps near a shrine.",
+   "first_2s_audio": "Game announcer says Your middle tower is under attack, followed by game sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Gyrocopter farms jungle, Topson in facecam watching intently."
+    },
+    {
+     "t": 3.0,
+     "what": "Gyro moves through the river area under tower pressure."
+    },
+    {
+     "t": 6.0,
+     "what": "Manta Style active dodge moment happens quickly."
+    },
+    {
+     "t": 7.0,
+     "what": "Ad banner popup for Tasty Drop with promo code D2LAB appears over gameplay."
+    },
+    {
+     "t": 11.0,
+     "what": "Gyro continues farming in the jungle as the clip loops."
+    }
+   ],
+   "payoff_at_s": 6.5,
+   "ending": "loops to start",
+   "loops": true,
+   "layout": "9:16 crop, top half is facecam with label TOPSON, bottom half is gameplay of Gyrocopter.",
+   "editing": "Simple crop of a stream recording, intrusive sponsor ad overlay at second 7 blocking the action, no dynamic zooms, basic cuts.",
+   "subtitles": "none",
+   "sound": "English game announcer and original streamer audio with game sound effects, plus Russian voiceover ad for Tasty Drop inserted at second 7.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Includes streamer name (Topson), clear description of the play (Manta dodges), and popular hashtags to attract search traffic.",
+   "why": "The video flopped because it lacks a text hook in the first 2 seconds to retain viewers, the gameplay action is small and hard to follow on mobile, and an annoying Russian gambling ad suddenly interrupts the clip at second 7, destroying viewer satisfaction and causing massive drop-off.",
+   "copy_for_us": "Never insert loud sponsor ads or promotional overlays in the middle of a short, and always start with a clear Ukrainian text hook on screen.",
+   "replicable": 4,
+   "heroes": [
+    "Gyrocopter"
+   ],
+   "language": "English / Russian",
+   "who": "Topson"
+  },
+  "NAEhdDvtDwY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=NAEhdDvtDwY",
+   "channel": "Rampage Clip TV",
+   "title": "Faceless Void INSANE Play #dota2 #дота2",
+   "published": "2026-12-25T21:00:24+00:00",
+   "views": 38520,
+   "ratio": 5.77,
+   "analysed_at": "2026-12-27T00:32:56+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 56.4,
+   "content_type": "outplay",
+   "first_2s_visual": "Faceless Void teleporting into a chaotic teamfight near the top tier tower with low HP and multiple enemies casting spells",
+   "first_2s_audio": "In-game announcer saying 'Radiant's top tower is under attack' accompanied by intense teamfight sound effects",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Faceless Void TPs into fight at top lane"
+    },
+    {
+     "t": 2,
+     "what": "Void drops Chronosphere trapping multiple enemy heroes"
+    },
+    {
+     "t": 7,
+     "what": "Void kills enemies inside chrono and starts chasing survivors"
+    },
+    {
+     "t": 29,
+     "what": "Void initiates another fight in the jungle/river area"
+    },
+    {
+     "t": 38,
+     "what": "Triple kill announcement, Void continues relentless chase"
+    },
+    {
+     "t": 55,
+     "what": "Rampage achieved, Void stands victorious"
+    }
+   ],
+   "payoff_at_s": 55,
+   "ending": "cut right after the rampage announcement and final kill",
+   "loops": false,
+   "layout": "9:16 vertical crop with game hud visible at the bottom and top channel branding bar",
+   "editing": "single continuous highlight clip with in-game kill streak notifications and standard observer camera movement",
+   "subtitles": "none",
+   "sound": "standard game audio, announcer voice lines, and hero sound effects without added music",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop of the hero and 'INSANE Play' to signal high-skill gameplay and hook search algorithms",
+   "why": "The video succeeded because it features a high-stakes Faceless Void rampage that delivers immediate visual spectacle within the first 2 seconds, maintaining high viewer retention through continuous action and a satisfying progression from double to triple to ultra and finally rampage kill.",
+   "copy_for_us": "Always start with the hero entering a chaotic fight or dropping a big ultimate within the first 2 seconds to instantly hook Dota players.",
+   "replicable": 5,
+   "heroes": [
+    "Faceless Void"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "qnkoSwmS73U": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=qnkoSwmS73U",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Miracle TI7 Finals BKB Turnaround 😱 #shorts",
+   "published": "2026-12-24T19:00:12+00:00",
+   "views": 31180,
+   "ratio": 5.0,
+   "analysed_at": "2026-12-27T00:34:13+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 30.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Shadow Fiend casting spells in a chaotic teamfight near the top river with custom green channel framing.",
+   "first_2s_audio": "Caster shouting about BKB and miracle turnaround, fast-paced teamfight sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Teamfight erupts with spells flying across the screen."
+    },
+    {
+     "t": 6.0,
+     "what": "Shadow Fiend activates BKB and dishes out massive damage."
+    },
+    {
+     "t": 12.0,
+     "what": "Double kill secured by Liquid.Miracle-"
+    },
+    {
+     "t": 22.0,
+     "what": "Triple kill and dominating spree achieved."
+    },
+    {
+     "t": 28.0,
+     "what": "Surviving enemies scatter as Liquid wins the skirmish."
+    }
+   ],
+   "payoff_at_s": 22.0,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 crop with green borders top and bottom, channel branding 'ABC GAMING', and hero inventory panel at the bottom.",
+   "editing": "quick camera pans tracking the action, high-energy caster audio overlay, standard replay hud scaling.",
+   "subtitles": "none",
+   "sound": "English professional caster voiceover commentating the TI7 match, game sound effects, no added meme audio.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop of Miracle and TI7 finals combined with emoji and hashtag to drive immediate search and curiosity",
+   "why": "The video starts right in the middle of a high-stakes professional teamfight with non-stop casting, keeping retention high from second zero. The legendary name Miracle- combined with a clutch BKB play appeals to both casual and hardcore Dota fans. The pacing never slows down until the triple kill payoff at 22 seconds.",
+   "copy_for_us": "Keep raw professional caster audio for iconic pro plays instead of replacing it with meme music to boost nostalgic engagement.",
+   "replicable": 5,
+   "heroes": [
+    "Shadow Fiend",
+    "Vengeful Spirit",
+    "Veno"
+   ],
+   "language": "English",
+   "who": "Miracle-"
   }
  },
  "synth_at": "2026-12-26T14:02:47+00:00",
