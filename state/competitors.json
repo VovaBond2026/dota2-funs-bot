@@ -29395,6 +29395,189 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "-AJUWMe2fr0": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=-AJUWMe2fr0",
+   "channel": "Dota Labyrinth",
+   "title": "This Troll Warlord Things from Topson is AWESOME in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-22T11:53:43+00:00",
+   "views": 637,
+   "ratio": 0.12,
+   "analysed_at": "2026-12-27T00:02:00+00:00",
+   "model": "gemini-flash-lite-latest",
+   "duration_s": 22.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson is streaming, facing the camera with headphones on, while the bottom half shows gameplay as Troll Warlord walking in the jungle.",
+   "first_2s_audio": "Game sound effects of spells and atmospheric audio, with no immediate spoken commentary.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Topson webcam on top, Troll Warlord moving in the jungle at the bottom."
+    },
+    {
+     "t": 2.0,
+     "what": "Troll Warlord initiates a fight against Terrorblade."
+    },
+    {
+     "t": 5.0,
+     "what": "Intense teamfight with spells and chat messages popping up."
+    },
+    {
+     "t": 10.0,
+     "what": "Troll Warlord gets a monster kill and promo graphic appears."
+    },
+    {
+     "t": 12.0,
+     "what": "Voiceover ad in Russian starts playing over the gameplay."
+    },
+    {
+     "t": 16.0,
+     "what": "Troll Warlord continues moving, enemies pause the game."
+    },
+    {
+     "t": 21.0,
+     "what": "Game unpauses, clip ends."
+    }
+   ],
+   "payoff_at_s": 10.0,
+   "ending": "fades out after unpause",
+   "loops": false,
+   "layout": "9:16 crop with Topson's facecam in a boxed frame at the top and gameplay filling the rest below.",
+   "editing": "Simple continuous clip format with in-game UI visible, a promotional overlay added around 12 seconds, and a Russian voiceover ad superimposed.",
+   "subtitles": "none",
+   "sound": "Original game audio and Russian promotional voiceover starting at 12 seconds.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Describes the action clearly and uses relevant hashtags for search discoverability.",
+   "why": "The video flopped because the first two seconds lack any dynamic action or on-screen hook text to stop the scroll, and the middle of the clip is interrupted by an abrupt Russian voiceover commercial that completely ruins the pacing and viewer engagement.",
+   "copy_for_us": "Never insert promotional voiceover ads or overlays in the middle of action clips, and always start with a high-energy hook in the first 2 seconds.",
+   "replicable": 2,
+   "heroes": [
+    "Troll Warlord",
+    "Terrorblade",
+    "Slardar"
+   ],
+   "language": "Russian",
+   "who": "Topson"
+  },
+  "HfJXEMk3wwY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=HfJXEMk3wwY",
+   "channel": "Pirate (dota shorts)",
+   "title": "Actually crazy jukes 🤯 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-25T21:19:05+00:00",
+   "views": 262032,
+   "ratio": 36.09,
+   "analysed_at": "2026-12-27T00:02:33+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 52.0,
+   "content_type": "outplay",
+   "first_2s_visual": "A Lifestealer hero runs through the jungle pursued by enemy heroes near a shrine.",
+   "first_2s_audio": "Upbeat phonk music starts playing immediately with intense electronic beat and game sound effects.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Lifestealer runs away from multiple enemies near the top jungle."
+    },
+    {
+     "t": 5.0,
+     "what": "Lifestealer jukes around trees and jukes pursuers."
+    },
+    {
+     "t": 12.0,
+     "what": "Teammates arrive to help turn the skirmish around."
+    },
+    {
+     "t": 35.0,
+     "what": "Teamfight erupts, Lifestealer and Legion Commander secure kills."
+    },
+    {
+     "t": 40.0,
+     "what": "Double kill notification for Legion Commander on screen."
+    },
+    {
+     "t": 47.0,
+     "what": "Remaining enemies retreat as outplay concludes."
+    }
+   ],
+   "payoff_at_s": 40.0,
+   "ending": "cut right after the teamfight concludes and enemies scatter",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on game action with custom channel watermark and player inventory bar at the bottom",
+   "editing": "continuous gameplay footage with no cuts, fast-paced phonk background music synchronized with action, game UI elements visible",
+   "subtitles": "none",
+   "sound": "energetic phonk background track mixed with standard Dota 2 in-game ability and kill sounds",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and hype using the word crazy jukes paired with emojis to promise high-skill gameplay",
+   "why": "The video took off because of the continuous high-stakes chase and survival sequence at the beginning, keeping viewers hooked through the entire duration until the satisfying teamfight turnaround at 35 seconds. The fast phonk music matches the intense movement and elevates engagement.",
+   "copy_for_us": "Add dynamic phonk music to match the frantic pace of the first 5 seconds of any escape or clutch play clip.",
+   "replicable": 4,
+   "heroes": [
+    "Lifestealer",
+    "Legion Commander"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "S0RZ3O4L8Fc": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=S0RZ3O4L8Fc",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg EPIC 1vs5 #dota2 #дота2",
+   "published": "2026-12-25T16:00:12+00:00",
+   "views": 63003,
+   "ratio": 9.43,
+   "analysed_at": "2026-12-27T00:03:21+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 25.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down Dota 2 gameplay showing Tiny approaching a teamfight near the river with allied and enemy heroes casting abilities.",
+   "first_2s_audio": "In-game sound effects of ability casting and spell impacts, with energetic electronic background music starting up.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Tiny moves into position near the river teamfight."
+    },
+    {
+     "t": 3,
+     "what": "Tiny initiates with Toss and Avalanche combo on multiple enemy heroes."
+    },
+    {
+     "t": 8,
+     "what": "Kill streak notifications start appearing as Tiny dishes out massive physical damage."
+    },
+    {
+     "t": 17,
+     "what": "Ultra Kill announcement triggers amidst chaotic spell effects."
+    },
+    {
+     "t": 24,
+     "what": "Rampage announcement pops up as the last enemy falls."
+    }
+   ],
+   "payoff_at_s": 24,
+   "ending": "cut right after the rampage announcement and final kill",
+   "loops": false,
+   "layout": "9:16 vertical crop with branding header at the top and watermark banner over the gameplay area",
+   "editing": "uninterrupted gameplay clip with standard in-game kill streak sound mods and added energetic background track",
+   "subtitles": "standard Dota 2 announcer kill text at the top of the screen",
+   "sound": "high energy electronic background music mixed with loud in-game combat sounds and announcer voice lines",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop of streamer handle and epic 1v5 tag highlighting the clutch nature of the play",
+   "why": "The video performs well because the action escalates continuously from a standard initiation straight into a rare 1vs5 Rampage. The progression of kill announcements (Double, Triple, Ultra, Rampage) provides a built-in retention loop where viewers stay to see if the full team wipe is completed.",
+   "copy_for_us": "Always include high-impact multi-kill moments where the announcer voice builds up from double kill to rampage, ensuring the climax lands right near the end of the clip.",
+   "replicable": 4,
+   "heroes": [
+    "Tiny"
+   ],
+   "language": "English",
+   "who": "Bex & Bogg"
   }
  },
  "synth_at": "2026-12-26T14:02:47+00:00",
