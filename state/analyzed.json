@@ -95101,5 +95101,183 @@
       "language": "en",
       "score": 0.61
     }
+  },
+  "FrigidImportantClamCharlietheUnicorn-EcakFw-dektRK5-I": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Storm Spirit",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva обирає Storm Spirit під час стадії піку та переходить до меню стратегії.",
+    "reason": "У кліпі немає ігрового процесу чи цікавих моментів, це лише меню вибору героя та очікування початку матчу.",
+    "best_start": 24.0,
+    "best_end": 44.0,
+    "peak_time": 26.0,
+    "hook": "Стадія піку в Dota 2",
+    "seo_line": "qojqva Storm Spirit стадія піку перед матчем Dota 2",
+    "caption": "qojqva готується до гри на Storm Spirit. А якого героя ви найчастіше берете у свій паблік?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Черга вибирати."
+      },
+      {
+        "i": 1,
+        "text": "Залишилося 10 секунд."
+      },
+      {
+        "i": 2,
+        "text": "Залишилося 5 секунд."
+      },
+      {
+        "i": 3,
+        "text": "Так."
+      },
+      {
+        "i": 4,
+        "text": "Tarik 01 щойно перепідписався на 45 місяців."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.78,
+        "text": "Turn to pick.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.18,
+            "word": "Turn"
+          },
+          {
+            "start": 0.18,
+            "end": 0.5,
+            "word": "to"
+          },
+          {
+            "start": 0.5,
+            "end": 0.78,
+            "word": "pick."
+          }
+        ]
+      },
+      {
+        "start": 14.4,
+        "end": 15.78,
+        "text": "10 seconds remaining.",
+        "words": [
+          {
+            "start": 14.4,
+            "end": 14.84,
+            "word": "10"
+          },
+          {
+            "start": 14.84,
+            "end": 15.28,
+            "word": "seconds"
+          },
+          {
+            "start": 15.28,
+            "end": 15.78,
+            "word": "remaining."
+          }
+        ]
+      },
+      {
+        "start": 19.59,
+        "end": 20.95,
+        "text": "Five seconds remaining.",
+        "words": [
+          {
+            "start": 19.59,
+            "end": 19.93,
+            "word": "Five"
+          },
+          {
+            "start": 19.93,
+            "end": 20.41,
+            "word": "seconds"
+          },
+          {
+            "start": 20.41,
+            "end": 20.95,
+            "word": "remaining."
+          }
+        ]
+      },
+      {
+        "start": 40.68,
+        "end": 41.16,
+        "text": "Yeah.",
+        "words": [
+          {
+            "start": 40.68,
+            "end": 41.16,
+            "word": "Yeah."
+          }
+        ]
+      },
+      {
+        "start": 44.62,
+        "end": 47.48,
+        "text": "Tarik 01 just resubbed for 45 months.",
+        "words": [
+          {
+            "start": 44.62,
+            "end": 45.18,
+            "word": "Tarik"
+          },
+          {
+            "start": 45.18,
+            "end": 45.54,
+            "word": "01"
+          },
+          {
+            "start": 45.54,
+            "end": 45.96,
+            "word": "just"
+          },
+          {
+            "start": 45.96,
+            "end": 46.54,
+            "word": "resubbed"
+          },
+          {
+            "start": 46.54,
+            "end": 46.64,
+            "word": "for"
+          },
+          {
+            "start": 46.64,
+            "end": 47.1,
+            "word": "45"
+          },
+          {
+            "start": 47.1,
+            "end": 47.48,
+            "word": "months."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FrigidImportantClamCharlietheUnicorn-EcakFw-dektRK5-I",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "MERRY CHRISTMAS! pub grind rank 220 !youtube !ig",
+      "views": 45,
+      "duration": 60,
+      "created_at": "2026-12-26T14:52:17Z",
+      "url": "https://www.twitch.tv/qojqva/clip/FrigidImportantClamCharlietheUnicorn-EcakFw-dektRK5-I",
+      "language": "en",
+      "score": 1.47
+    }
   }
 }
