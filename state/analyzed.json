@@ -96955,5 +96955,129 @@
       "score": 32.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2969331235-13320.mp4"
     }
+  },
+  "HomelyVictoriousNuggetsNotATK-Xn2iu8dHaAkg5cxO": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Стример qojqva обирає Kunkka та відходить від комп'ютера під час стадії піків.",
+    "reason": "Відео містить лише стадію вибору героїв та момент, де стример відходить від ПК, без геймплею чи яскравих емоцій.",
+    "best_start": 24.0,
+    "best_end": 40.0,
+    "peak_time": 33.0,
+    "hook": "qojqva відходить під час піків",
+    "seo_line": "qojqva Kunkka терміново відходить під час піків | Dota 2",
+    "caption": "qojqva вирішив відійти прямо під час стадії вибору героїв. А ви часто відходите в туалет під час піків?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Топсон... Мені треба дуже швидко в туалет."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.22,
+        "end": 33.02,
+        "text": "Ten seconds remaining five seconds remaining top son. I gotta take a piss very quick",
+        "words": [
+          {
+            "start": 7.22,
+            "end": 7.82,
+            "word": "Ten"
+          },
+          {
+            "start": 7.82,
+            "end": 8.34,
+            "word": "seconds"
+          },
+          {
+            "start": 8.34,
+            "end": 8.9,
+            "word": "remaining"
+          },
+          {
+            "start": 8.9,
+            "end": 10.1,
+            "word": "five"
+          },
+          {
+            "start": 12.91,
+            "end": 13.47,
+            "word": "seconds"
+          },
+          {
+            "start": 13.47,
+            "end": 14.01,
+            "word": "remaining"
+          },
+          {
+            "start": 14.01,
+            "end": 14.85,
+            "word": "top"
+          },
+          {
+            "start": 28.0,
+            "end": 28.44,
+            "word": "son."
+          },
+          {
+            "start": 30.44,
+            "end": 31.42,
+            "word": "I"
+          },
+          {
+            "start": 31.42,
+            "end": 31.66,
+            "word": "gotta"
+          },
+          {
+            "start": 31.66,
+            "end": 31.84,
+            "word": "take"
+          },
+          {
+            "start": 31.84,
+            "end": 31.96,
+            "word": "a"
+          },
+          {
+            "start": 31.96,
+            "end": 32.22,
+            "word": "piss"
+          },
+          {
+            "start": 32.22,
+            "end": 32.72,
+            "word": "very"
+          },
+          {
+            "start": 32.72,
+            "end": 33.02,
+            "word": "quick"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "HomelyVictoriousNuggetsNotATK-Xn2iu8dHaAkg5cxO",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-27",
+      "title": "type 4 for good luck in 2027",
+      "views": 10,
+      "duration": 60,
+      "created_at": "2026-12-27T19:35:22Z",
+      "url": "https://www.twitch.tv/qojqva/clip/HomelyVictoriousNuggetsNotATK-Xn2iu8dHaAkg5cxO",
+      "language": "en",
+      "score": 1.0
+    }
   }
 }

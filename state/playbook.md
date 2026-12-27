@@ -1,45 +1,13 @@
-<!-- generated 2026-12-27 00:31 Kyiv from 63 videos -->
-* **Target Vocal Rage & Voice Chat Drama:** Prioritize clips featuring loud team arguments, streamer rages, or toxic voice chat interactions, especially with Dendi. 
-  *(Evidence: High strength — 2 out of 52 clips went viral with 40.7k and 35.9k views; both featured intense team voice chat rage with Dendi).*
-
-* **Focus on Exploits & Game Bugs:** Select breakdown clips of game-breaking bugs or rapid gold/XP exploits over standard gameplay. 
-  *(Evidence: Moderate strength — Ghostik's 5300g courier abuse clip reached 3.3k views, outperforming 90% of routine clips).*
-
-* **Avoid Standard Laning and Demo Mode Clips:** Avoid publishing routine First Blood kills, basic last-hitting, or hero testing in Demo Mode without high-stakes commentary. 
-  *(Evidence: High strength — Over 15 standard laning/demo clips stalled at 400–800 views).*
-
-* **Pause Generic Guides & AI Cinematics:** Stop posting non-streamer guides (`guide-pudge`, `guide-abaddon`) and AI battle cinematics until channel reach stabilizes. 
-  *(Evidence: Moderate strength — n=6 clips averaged under 600 views with abysmal TikTok completion rates <2%).*
-
-* **Structure Hooks Around Emotion & Conflict:** Write screen hooks using emotional triggers (*"згорів"*, *"не витримав"*, *"жорстко"*) or controversial claims instead of flat descriptions. 
-  * *Do:* «Денді не витримав гри союзників» / «Ghostik викрив абуз 5300 голди»
-  * *Avoid:* «Топсон тестує нового героя» / «Перша кров від Topson»
-
-* **Keep Screen Hooks Short & Direct (3–6 Words):** Display the streamer's name and the core event immediately in 1 short line. 
-  *(Evidence: Top 2 videos used 5-word hooks under 25 characters).*
-
-* **Target 15–23 Second Video Length:** Cut clip duration strictly to 15–23 seconds. Ensure the voice reaction starts within the first 1.5 seconds to retain viewer interest. 
-  *(Evidence: Top viral clips were 19.5s and 23.0s, achieving 37.6% and 46.4% TikTok completion rates).*
-
-* **Frame Captions as Relatable Pub Questions:** End captions with a direct question asking viewers about their own pub match experiences to drive comments. 
-  * *Example:* «А як ви реагуєте на подібних тіммейтів у пабліку?»
-
-* **Keep Hashtags to 4–5 Specific Tags:** Standardize tags to include game, language, and streamer name only. 
-  * *Do:* `#dota2 #дота2 #дота2українською #dendi`
-  * *Avoid:* Overcrowding with broad tags like `#dota2memes #dota2highlights #gameplay`.
-
-* **Optimize Clips for TikTok Shareability:** Select clips where players want to tag or send to their friends (e.g., recognizable bad teammate behavior). 
-  *(Evidence: Top video generated 1,147 TikTok shares, driving algorithm distribution).*
-
-* **Prioritize TikTok Metrics Over Instagram:** Focus retention strategies entirely on TikTok metrics (completion rate >35%). 
-  *(Evidence: High strength — Instagram reach is algorithmically capped at 100–140 reach per video across all 52 posts, while TikTok drives 98%+ of total view volume).*
-
-* **Post During Late Afternoon / Evening Peak (17:00–20:00 Kyiv Time):** Schedule main daily uploads between 17:00 and 20:00 or Friday morning around 10:00. 
-  *(Evidence: Weak strength — Top clips posted Thu 17:02 and Fri 10:02; small sample size n=2 for viral hits, keep testing).*
-
-* **Ensure Audio Commentary Is Present:** Never post silent gameplay or clips with only in-game sound effects. Streamer vocal reactions are mandatory for high retention.
-
-* **Avoid Vague Clickbait Without Payoff:** Avoid hooks that promise secrets without immediate delivery (e.g., *"Топсон зламав гру? Дивись до кінця"* stalled at 0 views due to lack of immediate hook payoff).
-
-* **Acknowledge Data Sample Limits:** Treat viral rules as tentative hypotheses. 
-  *(Data note: Out of 52 published videos, mega-virality (>30k views) occurred in only 2 videos. Continue testing rage/voice chat clips to validate sample consistency).*
+<!-- generated 2026-12-28 00:01 Kyiv from 64 videos -->
+- **Prioritize Dendi Teammate Conflict & Rage**: Select clips where Dendi burns out, screams at teammates, or gets flamed in voice chat. *Evidence: Strong (Top 2 videos hit 40.8k and 36.4k views; calm Dendi clips average <1k views).*
+- **Publish Patch Exploits & Bug Breakdowns**: Feature content explaining game-breaking bugs, courier gold exploits, or new patch mechanics. *Evidence: Moderate (Ghostik exploit clip achieved 3.4k views, ranking #4 overall).*
+- **Select Pro Player Misclicks & Dumb Fails**: For streamers like Gorgc or Topson, prioritize funny pro-scene mistakes (e.g., level 1 wrong skill upgrade, Sunstrike on rax). *Evidence: Moderate (Gorgc pro fail clips scored 1.5k–1.6k views vs <500 views for normal fails).*
+- **Avoid Generic Cinematics and Flat Laning Clips**: Do not post 3D cinematic hero fights or routine laning/farming moments. *Evidence: Moderate (Cinematics capped at 292–317 views; basic laning clips stay under 500 views).*
+- **Avoid Passive Streamer Deaths**: Skip clips where a streamer quietly dies, complains about getting focused, or gets killed by neutral creeps while distracted. *Evidence: Moderate (qojqva satyr death: 192 views; Dendi passive death: 296 views).*
+- **Craft Emotion- and Conflict-Driven Hooks**: Use the streamer's name paired with high-emotion trigger phrases like "згорів", "не витримав", or "викрив". *Examples: "Денді не витримав гри союзників", "Ghostik викрив абуз 5300 голди".*
+- **Keep Hook Text Short (4–7 Words)**: Keep screen hooks concise and punchy so viewers read them instantly in the first 2 seconds.
+- **Target Video Duration of 18–23 Seconds**: Frame clips around 18 to 23 seconds to build narrative context while maintaining high completion rates (~37–46% on TikTok). *Evidence: Strong (Top 2 videos were 19.5s and 23.0s).*
+- **End Captions with Relatable Pub Questions**: Always prompt viewer interaction about toxic or bad teammates in public matches. *Example: "А як ви реагуєте на подібних тиммейтів у пабліку?"*
+- **Keep Hashtags to 4 Core Tags**: Limit tags to `#dota2`, `#дота2`, `#дота2українською`, and `#[streamer_name]`. Overloading with extra niche tags shows zero correlation with reach.
+- **Optimize Content Primarily for TikTok**: Focus clip pacing and editing for TikTok algorithm mechanics. *Evidence: Strong (TikTok accounts for 98%+ of total view volume; Instagram Reels reach is heavily throttled/capped at ~110–140 views per clip).*
+- **Post During Peak Engagement Windows (10:00 AM & 5:00 PM Kyiv Time)**: Schedule uploads for mid-morning (10:00) or late afternoon (17:00). *Evidence: Tentative (Top 2 viral clips were posted Thu 17:02 and Fri 10:02).*
