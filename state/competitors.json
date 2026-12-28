@@ -25901,7 +25901,7 @@
    "ratio": 0.12
   }
  },
- "fetched_at": "2026-12-28T00:31:27+00:00",
+ "fetched_at": "2026-12-28T07:01:40+00:00",
  "medians": {
   "UCt9kDudA1tTXS7TR-g2X_-A": 73942,
   "UC18NaGQLruOEw65eQE3bNbg": 43070,
@@ -31692,6 +31692,6 @@
    "who": "unknown"
   }
  },
- "synth_at": "2026-12-27T10:32:19+00:00",
- "synth_count": 84
+ "synth_at": "2026-12-28T07:03:00+00:00",
+ "synth_count": 90
 }
