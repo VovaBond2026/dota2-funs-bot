@@ -103304,5 +103304,912 @@
       "score": 29.8,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-15647.mp4"
     }
+  },
+  "vod2971119653-16158": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Storm Spirit",
+    "hero_source": "hud",
+    "what_happens": "Денді на Storm Spirit фармить крипів і бере руну регенерації, вигукуючи про сюрприз.",
+    "reason": "У кліпі немає видовищних моментів, файтів чи яскравих емоцій, це звичайний фрагмент фарму.",
+    "best_start": 30.0,
+    "best_end": 48.0,
+    "peak_time": 33.5,
+    "hook": "Денді знайшов несподіваний сюрприз",
+    "seo_line": "Dendi Storm Spirit знаходить руну регенерації | Dota 2",
+    "caption": "Денді спокійно фармить та отримує несподіваний сюрприз. А ви часто звертаєте увагу на такі моменти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Спробуймо в іншому місці."
+      },
+      {
+        "i": 1,
+        "text": "Чудово."
+      },
+      {
+        "i": 2,
+        "text": "Я..."
+      },
+      {
+        "i": 3,
+        "text": "Може побіжимо на топ."
+      },
+      {
+        "i": 4,
+        "text": "Сюрприз!"
+      },
+      {
+        "i": 5,
+        "text": "Оце так сюрприз."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.17,
+        "end": 6.65,
+        "text": "Let's try somewhere else.",
+        "words": [
+          {
+            "start": 5.17,
+            "end": 5.61,
+            "word": "Let's"
+          },
+          {
+            "start": 5.61,
+            "end": 5.79,
+            "word": "try"
+          },
+          {
+            "start": 5.79,
+            "end": 6.11,
+            "word": "somewhere"
+          },
+          {
+            "start": 6.11,
+            "end": 6.65,
+            "word": "else."
+          }
+        ]
+      },
+      {
+        "start": 8.78,
+        "end": 9.42,
+        "text": "Wonderful.",
+        "words": [
+          {
+            "start": 8.78,
+            "end": 9.42,
+            "word": "Wonderful."
+          }
+        ]
+      },
+      {
+        "start": 16.33,
+        "end": 17.03,
+        "text": "I...",
+        "words": [
+          {
+            "start": 16.33,
+            "end": 17.03,
+            "word": "I..."
+          }
+        ]
+      },
+      {
+        "start": 20.26,
+        "end": 21.92,
+        "text": "We're spirit running top, maybe.",
+        "words": [
+          {
+            "start": 20.26,
+            "end": 20.88,
+            "word": "We're"
+          },
+          {
+            "start": 20.88,
+            "end": 21.04,
+            "word": "spirit"
+          },
+          {
+            "start": 21.04,
+            "end": 21.38,
+            "word": "running"
+          },
+          {
+            "start": 21.38,
+            "end": 21.62,
+            "word": "top,"
+          },
+          {
+            "start": 21.7,
+            "end": 21.92,
+            "word": "maybe."
+          }
+        ]
+      },
+      {
+        "start": 33.22,
+        "end": 33.84,
+        "text": "Surprise!",
+        "words": [
+          {
+            "start": 33.22,
+            "end": 33.84,
+            "word": "Surprise!"
+          }
+        ]
+      },
+      {
+        "start": 46.31,
+        "end": 47.19,
+        "text": "That's a surprise.",
+        "words": [
+          {
+            "start": 46.31,
+            "end": 46.81,
+            "word": "That's"
+          },
+          {
+            "start": 46.81,
+            "end": 46.89,
+            "word": "a"
+          },
+          {
+            "start": 46.89,
+            "end": 47.19,
+            "word": "surprise."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-16158",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=4h29m18s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-16158.mp4"
+    }
+  },
+  "vod2971119653-18600": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "title",
+    "what_happens": "Денді грає у браузерну міні-гру Hook Rush та намагається вижити з 1 хп, ховаючись у кущах.",
+    "reason": "Це браузерна міні-гра, а не стандартний геймплей Dota 2, і в моменті немає яскравого імпакту чи високого розжарення пристрастей.",
+    "best_start": 14.0,
+    "best_end": 36.5,
+    "peak_time": 30.5,
+    "hook": "Секретна тактика виживання від Денді",
+    "seo_line": "Dendi грає в Hook Rush Pudge | Dota 2",
+    "caption": "Денді тестує нову тактику хованок у міні-грі. Як вам така стратегія виживання?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "dendi",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Твоя мати, блять!"
+      },
+      {
+        "i": 1,
+        "text": "Ааааах!"
+      },
+      {
+        "i": 2,
+        "text": "Ні-і-і, чувак, залишилося 1 життя!"
+      },
+      {
+        "i": 3,
+        "text": "Мене тут просто знищують, хлопці, треба ховатися."
+      },
+      {
+        "i": 4,
+        "text": "Мені треба сховатися."
+      },
+      {
+        "i": 5,
+        "text": "Почекайте, не давайте мені вижити."
+      },
+      {
+        "i": 6,
+        "text": "Мене розвалюють."
+      },
+      {
+        "i": 7,
+        "text": "Сховатися, сховатися, сховатися."
+      },
+      {
+        "i": 8,
+        "text": "Нова стратегія від Папи — ховатися."
+      },
+      {
+        "i": 9,
+        "text": "Бачите?"
+      },
+      {
+        "i": 10,
+        "text": "Це працює, це працює!"
+      },
+      {
+        "i": 11,
+        "text": "Альфа тут."
+      },
+      {
+        "i": 12,
+        "text": "Ой чорт, він з'їв какашку."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.76,
+        "text": "Fuck me, blyat!",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.72,
+            "word": "Fuck"
+          },
+          {
+            "start": 3.76,
+            "end": 4.02,
+            "word": "me,"
+          },
+          {
+            "start": 4.08,
+            "end": 4.76,
+            "word": "blyat!"
+          }
+        ]
+      },
+      {
+        "start": 6.08,
+        "end": 6.56,
+        "text": "Aaaaaah!",
+        "words": [
+          {
+            "start": 6.08,
+            "end": 6.56,
+            "word": "Aaaaaah!"
+          }
+        ]
+      },
+      {
+        "start": 14.24,
+        "end": 16.14,
+        "text": "Nooo man, 1 life left!",
+        "words": [
+          {
+            "start": 14.24,
+            "end": 14.72,
+            "word": "Nooo"
+          },
+          {
+            "start": 14.72,
+            "end": 14.96,
+            "word": "man,"
+          },
+          {
+            "start": 15.12,
+            "end": 15.28,
+            "word": "1"
+          },
+          {
+            "start": 15.28,
+            "end": 15.78,
+            "word": "life"
+          },
+          {
+            "start": 15.78,
+            "end": 16.14,
+            "word": "left!"
+          }
+        ]
+      },
+      {
+        "start": 16.58,
+        "end": 19.86,
+        "text": "I'm getting so demolished here, like I need to hide guys.",
+        "words": [
+          {
+            "start": 16.58,
+            "end": 16.72,
+            "word": "I'm"
+          },
+          {
+            "start": 16.72,
+            "end": 16.92,
+            "word": "getting"
+          },
+          {
+            "start": 16.92,
+            "end": 17.48,
+            "word": "so"
+          },
+          {
+            "start": 17.48,
+            "end": 18.3,
+            "word": "demolished"
+          },
+          {
+            "start": 18.3,
+            "end": 18.52,
+            "word": "here,"
+          },
+          {
+            "start": 18.64,
+            "end": 18.74,
+            "word": "like"
+          },
+          {
+            "start": 18.74,
+            "end": 18.92,
+            "word": "I"
+          },
+          {
+            "start": 18.92,
+            "end": 19.24,
+            "word": "need"
+          },
+          {
+            "start": 19.24,
+            "end": 19.36,
+            "word": "to"
+          },
+          {
+            "start": 19.36,
+            "end": 19.54,
+            "word": "hide"
+          },
+          {
+            "start": 19.54,
+            "end": 19.86,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 20.46,
+        "end": 21.34,
+        "text": "I need to hide.",
+        "words": [
+          {
+            "start": 20.46,
+            "end": 20.88,
+            "word": "I"
+          },
+          {
+            "start": 20.88,
+            "end": 21.02,
+            "word": "need"
+          },
+          {
+            "start": 21.02,
+            "end": 21.14,
+            "word": "to"
+          },
+          {
+            "start": 21.14,
+            "end": 21.34,
+            "word": "hide."
+          }
+        ]
+      },
+      {
+        "start": 21.7,
+        "end": 23.16,
+        "text": "Wait, don't let me survive.",
+        "words": [
+          {
+            "start": 21.7,
+            "end": 21.84,
+            "word": "Wait,"
+          },
+          {
+            "start": 21.92,
+            "end": 22.04,
+            "word": "don't"
+          },
+          {
+            "start": 22.04,
+            "end": 22.22,
+            "word": "let"
+          },
+          {
+            "start": 22.22,
+            "end": 22.48,
+            "word": "me"
+          },
+          {
+            "start": 22.48,
+            "end": 23.16,
+            "word": "survive."
+          }
+        ]
+      },
+      {
+        "start": 23.98,
+        "end": 24.78,
+        "text": "I'm getting destroyed.",
+        "words": [
+          {
+            "start": 23.98,
+            "end": 24.22,
+            "word": "I'm"
+          },
+          {
+            "start": 24.22,
+            "end": 24.36,
+            "word": "getting"
+          },
+          {
+            "start": 24.36,
+            "end": 24.78,
+            "word": "destroyed."
+          }
+        ]
+      },
+      {
+        "start": 28.82,
+        "end": 30.02,
+        "text": "Hide, hide, hide, hide.",
+        "words": [
+          {
+            "start": 28.82,
+            "end": 29.3,
+            "word": "Hide,"
+          },
+          {
+            "start": 29.38,
+            "end": 29.48,
+            "word": "hide,"
+          },
+          {
+            "start": 29.58,
+            "end": 29.78,
+            "word": "hide,"
+          },
+          {
+            "start": 29.84,
+            "end": 30.02,
+            "word": "hide."
+          }
+        ]
+      },
+      {
+        "start": 30.24,
+        "end": 31.9,
+        "text": "A new strategy from Papa, hiding.",
+        "words": [
+          {
+            "start": 30.24,
+            "end": 30.36,
+            "word": "A"
+          },
+          {
+            "start": 30.36,
+            "end": 30.52,
+            "word": "new"
+          },
+          {
+            "start": 30.52,
+            "end": 30.94,
+            "word": "strategy"
+          },
+          {
+            "start": 30.94,
+            "end": 31.3,
+            "word": "from"
+          },
+          {
+            "start": 31.3,
+            "end": 31.54,
+            "word": "Papa,"
+          },
+          {
+            "start": 31.66,
+            "end": 31.9,
+            "word": "hiding."
+          }
+        ]
+      },
+      {
+        "start": 33.68,
+        "end": 34.16,
+        "text": "See?",
+        "words": [
+          {
+            "start": 33.68,
+            "end": 34.16,
+            "word": "See?"
+          }
+        ]
+      },
+      {
+        "start": 34.78,
+        "end": 36.9,
+        "text": "It's working, it's working.",
+        "words": [
+          {
+            "start": 34.78,
+            "end": 35.18,
+            "word": "It's"
+          },
+          {
+            "start": 35.18,
+            "end": 35.64,
+            "word": "working,"
+          },
+          {
+            "start": 36.14,
+            "end": 36.42,
+            "word": "it's"
+          },
+          {
+            "start": 36.42,
+            "end": 36.9,
+            "word": "working."
+          }
+        ]
+      },
+      {
+        "start": 39.48,
+        "end": 40.18,
+        "text": "Alpha's here.",
+        "words": [
+          {
+            "start": 39.48,
+            "end": 39.96,
+            "word": "Alpha's"
+          },
+          {
+            "start": 39.96,
+            "end": 40.18,
+            "word": "here."
+          }
+        ]
+      },
+      {
+        "start": 40.84,
+        "end": 41.9,
+        "text": "Oh shit, he ate poop.",
+        "words": [
+          {
+            "start": 40.84,
+            "end": 41.04,
+            "word": "Oh"
+          },
+          {
+            "start": 41.04,
+            "end": 41.3,
+            "word": "shit,"
+          },
+          {
+            "start": 41.4,
+            "end": 41.52,
+            "word": "he"
+          },
+          {
+            "start": 41.52,
+            "end": 41.7,
+            "word": "ate"
+          },
+          {
+            "start": 41.7,
+            "end": 41.9,
+            "word": "poop."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-18600",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=5h10m0s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-18600.mp4"
+    }
+  },
+  "vod2971206376-2726": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Shadow Demon",
+    "hero_source": "hud",
+    "what_happens": "qojqva обирає Shadow Demon і вирішує зіграти на сапорті, щоб не битися за мід.",
+    "reason": "У кліпі немає ґеймплею чи якихось яскравих емоцій, це лише меню вибору героя та звичайне міркування стрімера.",
+    "best_start": 31.0,
+    "best_end": 39.0,
+    "peak_time": 36.0,
+    "hook": "qojqva віддав мід і пішов на сапорта",
+    "seo_line": "qojqva Shadow Demon вирішив зіграти на сапорті Dota 2",
+    "caption": "qojqva вирішив не конфліктувати за роль і просто пішов сапортити. А ви часто поступаєтеся мідом у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я американський? Щось таке."
+      },
+      {
+        "i": 1,
+        "text": "Я міг би піти дабл мід у цій грі, але не знаю. Не хочу битися за роль зараз."
+      },
+      {
+        "i": 2,
+        "text": "Тож просто зіграю одну гру на сапорті."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.81,
+        "end": 23.28,
+        "text": "Ten seconds remaining five seconds remaining. I'm American something like that",
+        "words": [
+          {
+            "start": 1.81,
+            "end": 2.39,
+            "word": "Ten"
+          },
+          {
+            "start": 2.39,
+            "end": 2.91,
+            "word": "seconds"
+          },
+          {
+            "start": 2.91,
+            "end": 3.43,
+            "word": "remaining"
+          },
+          {
+            "start": 3.43,
+            "end": 4.65,
+            "word": "five"
+          },
+          {
+            "start": 7.43,
+            "end": 8.03,
+            "word": "seconds"
+          },
+          {
+            "start": 8.03,
+            "end": 8.57,
+            "word": "remaining."
+          },
+          {
+            "start": 21.24,
+            "end": 21.68,
+            "word": "I'm"
+          },
+          {
+            "start": 21.68,
+            "end": 22.06,
+            "word": "American"
+          },
+          {
+            "start": 22.06,
+            "end": 22.8,
+            "word": "something"
+          },
+          {
+            "start": 22.8,
+            "end": 23.02,
+            "word": "like"
+          },
+          {
+            "start": 23.02,
+            "end": 23.28,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 31.6,
+        "end": 36.72,
+        "text": "I could have doubled mid this game, but I don't know. I don't really feel like fighting for my role right now",
+        "words": [
+          {
+            "start": 31.6,
+            "end": 32.42,
+            "word": "I"
+          },
+          {
+            "start": 32.42,
+            "end": 32.54,
+            "word": "could"
+          },
+          {
+            "start": 32.54,
+            "end": 32.66,
+            "word": "have"
+          },
+          {
+            "start": 32.66,
+            "end": 32.86,
+            "word": "doubled"
+          },
+          {
+            "start": 32.86,
+            "end": 33.08,
+            "word": "mid"
+          },
+          {
+            "start": 33.08,
+            "end": 33.32,
+            "word": "this"
+          },
+          {
+            "start": 33.32,
+            "end": 33.54,
+            "word": "game,"
+          },
+          {
+            "start": 33.54,
+            "end": 33.8,
+            "word": "but"
+          },
+          {
+            "start": 33.8,
+            "end": 34.28,
+            "word": "I"
+          },
+          {
+            "start": 34.28,
+            "end": 34.42,
+            "word": "don't"
+          },
+          {
+            "start": 34.42,
+            "end": 34.62,
+            "word": "know."
+          },
+          {
+            "start": 34.62,
+            "end": 34.8,
+            "word": "I"
+          },
+          {
+            "start": 34.8,
+            "end": 34.92,
+            "word": "don't"
+          },
+          {
+            "start": 34.92,
+            "end": 35.04,
+            "word": "really"
+          },
+          {
+            "start": 35.04,
+            "end": 35.2,
+            "word": "feel"
+          },
+          {
+            "start": 35.2,
+            "end": 35.36,
+            "word": "like"
+          },
+          {
+            "start": 35.36,
+            "end": 35.7,
+            "word": "fighting"
+          },
+          {
+            "start": 35.7,
+            "end": 35.92,
+            "word": "for"
+          },
+          {
+            "start": 35.92,
+            "end": 36.1,
+            "word": "my"
+          },
+          {
+            "start": 36.1,
+            "end": 36.32,
+            "word": "role"
+          },
+          {
+            "start": 36.32,
+            "end": 36.54,
+            "word": "right"
+          },
+          {
+            "start": 36.54,
+            "end": 36.72,
+            "word": "now"
+          }
+        ]
+      },
+      {
+        "start": 36.72,
+        "end": 38.4,
+        "text": "So I'll just play support one game",
+        "words": [
+          {
+            "start": 36.72,
+            "end": 36.88,
+            "word": "So"
+          },
+          {
+            "start": 36.88,
+            "end": 37.18,
+            "word": "I'll"
+          },
+          {
+            "start": 37.18,
+            "end": 37.38,
+            "word": "just"
+          },
+          {
+            "start": 37.38,
+            "end": 37.74,
+            "word": "play"
+          },
+          {
+            "start": 37.74,
+            "end": 37.96,
+            "word": "support"
+          },
+          {
+            "start": 37.96,
+            "end": 38.24,
+            "word": "one"
+          },
+          {
+            "start": 38.24,
+            "end": 38.4,
+            "word": "game"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971206376-2726",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "type 4 for good luck in 2027",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T14:37:31Z",
+      "url": "https://www.twitch.tv/videos/2971206376?t=0h45m26s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 28.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971206376-2726.mp4"
+    }
   }
 }
