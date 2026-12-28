@@ -291,3 +291,18 @@
 - **Keep Hashtags to 4 Core Tags**: Limit tags to `#dota2`, `#дота2`, `#дота2українською`, and `#[streamer_name]`. Overloading with extra niche tags shows zero correlation with reach.
 - **Optimize Content Primarily for TikTok**: Focus clip pacing and editing for TikTok algorithm mechanics. *Evidence: Strong (TikTok accounts for 98%+ of total view volume; Instagram Reels reach is heavily throttled/capped at ~110–140 views per clip).*
 - **Post During Peak Engagement Windows (10:00 AM & 5:00 PM Kyiv Time)**: Schedule uploads for mid-morning (10:00) or late afternoon (17:00). *Evidence: Tentative (Top 2 viral clips were posted Thu 17:02 and Fri 10:02).*
+
+## 2026-12-29 00:01 — 67 videos
+
+* **Prioritize Teammate-vs-Streamer Conflict Clips**: Choose clips where teammates actively flame or scream back at the streamer, not just solo complaining (Strong evidence: Top 2 videos out of 57 with 40.8k & 36.8k views feature two-way teammate drama, e.g., Dendi vs team voice chat).
+* **Avoid Niche English Streamers**: Stop clipping Qojqva and AdmiralBulldog (Strong evidence: 6/6 videos for Qojqva/Bulldog flopped under 500 total views). Stick to Ukrainian/CIS legends (Dendi, Ghostik) or top-tier global pros (Topson).
+* **Discontinue AI Guides and Cinematics**: Cease posting auto-generated hero guides and 3D cinematics (Moderate evidence: 7/7 guide & cinematic videos failed to break 850 views, getting minimal TikTok reach).
+* **Select Exploit and Patch Abuse Moments**: Highlight game-breaking bugs, courier abuses, or meta mechanics (Moderate evidence: Ghostik's 5300g courier abuse clip reached 3.4k views, beating 90% of standard gameplay clips).
+* **Write Specific, Action-Driven Hooks**: Avoid vague hooks like "Денді не витримав цієї бійки"; instead, explicitly name the drama or exact mechanic (Strong evidence: Top clips used concrete hooks like "Тіммейт жорстко згорів на Денді" and "Ghostik викрив абуз 5300 голди").
+* **Keep On-Screen Hooks Under 6 Words**: State the claim immediately in 4–6 words without passive framing (e.g., "ТОПСОН ЗЛАМАВ НОВОГО ГЕРОЯ" or "Денді не витримав гри союзників").
+* **Target Video Length of 18–24 Seconds**: Frame clips around 18–24 seconds to balance retention and algorithm weight (Strong evidence: Top 2 videos were 19.5s and 23s, maintaining strong TikTok completion rates of 37%–46%).
+* **Ask Pub-Relatable Questions in Captions**: End captions by asking viewers about their own pub match experiences to trigger comment debates (e.g., "Часто потрапляєте на таких тіммейтів у пабліку?" or "Зустрічали вже такий баг у своїх катках?").
+* **Optimize Exclusively for TikTok Algorithms**: Tailor content choices to TikTok performance, as Instagram Reels is currently algorithmically capped on this account (Strong evidence: TikTok generates >99% of channel views, while IG reach stays flat at 110–140 accounts per reel regardless of quality).
+* **Use 4 Core Standardized Hashtags**: Stick to `#dota2`, `#дота2`, `#дота2українською`, plus the specific streamer tag (`#dendi`, `#topson`, `#ghostik`). Avoid non-existent or mistyped tags like `#dota2offer`.
+* **Schedule High-Tier Content Thu–Fri 10:00–17:00 Kyiv Time**: Post peak drama clips in the late morning to early evening window on weekdays (Tentative evidence: Top 2 performing videos were published Thu 17:02 and Fri 10:02).
+* **Cut Off Clips Immediately After the Payoff**: Do not let videos linger after the peak emotional moment or play call ends to prevent completion rates from dropping (Moderate evidence: Short, punchy moments like Hoodwink combo 12.5s retained 11.2s average watch time).
