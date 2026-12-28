@@ -98856,5 +98856,336 @@
       "score": 33.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-1845.mp4"
     }
+  },
+  "vod2971119653-3336": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді грає на Магнусі, сваріться з тиммейтами та намагається зробити колл.",
+    "reason": "Кліп містить розмову та невдоволення Денді, але не має яскравого ігрового моменту чи видовищного вбивства для вірусного охоплення.",
+    "best_start": 3.0,
+    "best_end": 26.0,
+    "peak_time": 4.5,
+    "hook": "Денді не витримав гри союзників",
+    "seo_line": "Dendi Magnus грає в Dota 2 та скаржиться на тіммейтів",
+    "caption": "Коли союзники роблять дивні речі у пабліку. А як ви реагуєте на таких тиммейтів?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Залишайте їх у квіні, я можу вийти з дому, я під атакою!"
+      },
+      {
+        "i": 1,
+        "text": "Ну ж бо, чуваче."
+      },
+      {
+        "i": 2,
+        "text": "Якого біса тобі від мене треба, йо?"
+      },
+      {
+        "i": 3,
+        "text": "Клік, клік, клік, клік, клік!"
+      },
+      {
+        "i": 4,
+        "text": "Заклинання на Грімі, йо!"
+      },
+      {
+        "i": 5,
+        "text": "Який же повільний, неймовірно."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 3.73,
+        "end": 27.27,
+        "text": "Leave them in queen, I can leave off my home, I am under attack!",
+        "words": [
+          {
+            "start": 3.73,
+            "end": 4.05,
+            "word": "Leave"
+          },
+          {
+            "start": 4.05,
+            "end": 4.21,
+            "word": "them"
+          },
+          {
+            "start": 4.21,
+            "end": 4.39,
+            "word": "in"
+          },
+          {
+            "start": 4.39,
+            "end": 4.63,
+            "word": "queen,"
+          },
+          {
+            "start": 8.76,
+            "end": 9.36,
+            "word": "I"
+          },
+          {
+            "start": 9.36,
+            "end": 9.56,
+            "word": "can"
+          },
+          {
+            "start": 9.56,
+            "end": 9.96,
+            "word": "leave"
+          },
+          {
+            "start": 9.96,
+            "end": 10.3,
+            "word": "off"
+          },
+          {
+            "start": 10.3,
+            "end": 10.56,
+            "word": "my"
+          },
+          {
+            "start": 10.56,
+            "end": 10.96,
+            "word": "home,"
+          },
+          {
+            "start": 25.81,
+            "end": 25.99,
+            "word": "I"
+          },
+          {
+            "start": 25.99,
+            "end": 26.09,
+            "word": "am"
+          },
+          {
+            "start": 26.09,
+            "end": 26.23,
+            "word": "under"
+          },
+          {
+            "start": 26.23,
+            "end": 27.27,
+            "word": "attack!"
+          }
+        ]
+      },
+      {
+        "start": 28.25,
+        "end": 29.57,
+        "text": "Come on man.",
+        "words": [
+          {
+            "start": 28.25,
+            "end": 28.85,
+            "word": "Come"
+          },
+          {
+            "start": 28.85,
+            "end": 29.19,
+            "word": "on"
+          },
+          {
+            "start": 29.19,
+            "end": 29.57,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 30.17,
+        "end": 32.75,
+        "text": "What the fuck do you want from me, yo?",
+        "words": [
+          {
+            "start": 30.17,
+            "end": 30.77,
+            "word": "What"
+          },
+          {
+            "start": 30.77,
+            "end": 30.91,
+            "word": "the"
+          },
+          {
+            "start": 30.91,
+            "end": 31.21,
+            "word": "fuck"
+          },
+          {
+            "start": 31.21,
+            "end": 31.43,
+            "word": "do"
+          },
+          {
+            "start": 31.43,
+            "end": 31.57,
+            "word": "you"
+          },
+          {
+            "start": 31.57,
+            "end": 31.85,
+            "word": "want"
+          },
+          {
+            "start": 31.85,
+            "end": 32.05,
+            "word": "from"
+          },
+          {
+            "start": 32.05,
+            "end": 32.37,
+            "word": "me,"
+          },
+          {
+            "start": 32.45,
+            "end": 32.75,
+            "word": "yo?"
+          }
+        ]
+      },
+      {
+        "start": 33.89,
+        "end": 36.87,
+        "text": "Click, click, click, click, click, click, click, click, click!",
+        "words": [
+          {
+            "start": 33.89,
+            "end": 34.23,
+            "word": "Click,"
+          },
+          {
+            "start": 34.45,
+            "end": 34.49,
+            "word": "click,"
+          },
+          {
+            "start": 34.69,
+            "end": 34.99,
+            "word": "click,"
+          },
+          {
+            "start": 35.25,
+            "end": 35.41,
+            "word": "click,"
+          },
+          {
+            "start": 35.45,
+            "end": 35.85,
+            "word": "click,"
+          },
+          {
+            "start": 35.85,
+            "end": 36.07,
+            "word": "click,"
+          },
+          {
+            "start": 36.07,
+            "end": 36.39,
+            "word": "click,"
+          },
+          {
+            "start": 36.59,
+            "end": 36.77,
+            "word": "click,"
+          },
+          {
+            "start": 36.77,
+            "end": 36.87,
+            "word": "click!"
+          }
+        ]
+      },
+      {
+        "start": 37.23,
+        "end": 39.05,
+        "text": "Spells on Grimy, yo!",
+        "words": [
+          {
+            "start": 37.23,
+            "end": 37.83,
+            "word": "Spells"
+          },
+          {
+            "start": 37.83,
+            "end": 38.11,
+            "word": "on"
+          },
+          {
+            "start": 38.11,
+            "end": 38.63,
+            "word": "Grimy,"
+          },
+          {
+            "start": 39.05,
+            "end": 39.05,
+            "word": "yo!"
+          }
+        ]
+      },
+      {
+        "start": 42.94,
+        "end": 45.12,
+        "text": "What a slow poke, it's unbelievable.",
+        "words": [
+          {
+            "start": 42.94,
+            "end": 43.54,
+            "word": "What"
+          },
+          {
+            "start": 43.54,
+            "end": 43.76,
+            "word": "a"
+          },
+          {
+            "start": 43.76,
+            "end": 44.12,
+            "word": "slow"
+          },
+          {
+            "start": 44.12,
+            "end": 44.62,
+            "word": "poke,"
+          },
+          {
+            "start": 44.76,
+            "end": 44.84,
+            "word": "it's"
+          },
+          {
+            "start": 44.84,
+            "end": 45.12,
+            "word": "unbelievable."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-3336",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=0h55m36s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-3336.mp4"
+    }
   }
 }
