@@ -105399,5 +105399,41 @@
       "language": "en",
       "score": 0.75
     }
+  },
+  "BumblingRoundCroquetteAMPTropPunch--X0Lw6ZfjoX2e0kU": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Kunkka",
+    "hero_source": "hud",
+    "what_happens": "Стрімер перебуває на екрані вибору героїв та фази стратегії перед матчем.",
+    "reason": "Відео містить лише меню піку героїв та екран завантаження, ґеймплей та активні події відсутні.",
+    "best_start": 0.0,
+    "best_end": 10.0,
+    "peak_time": 5.0,
+    "hook": "Очікування матчу в Dota 2",
+    "seo_line": "qojqva Kunkka екран вибору героя Dota 2",
+    "caption": "Звичайне очікування початку матчу на стадії піку. А якого героя ви найчастіше обираєте в пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "BumblingRoundCroquetteAMPTropPunch--X0Lw6ZfjoX2e0kU",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "type 4 for good luck in 2027",
+      "views": 50,
+      "duration": 60,
+      "created_at": "2026-12-28T14:38:54Z",
+      "url": "https://www.twitch.tv/qojqva/clip/BumblingRoundCroquetteAMPTropPunch--X0Lw6ZfjoX2e0kU",
+      "language": "en",
+      "score": 2.18
+    }
   }
 }
