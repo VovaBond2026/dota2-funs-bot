@@ -97115,5 +97115,1247 @@
       "language": "en",
       "score": 0.92
     }
+  },
+  "vod2971119653-1371": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді іронізує над жахливим станом катки та розбирає союзника, який бустить акаунт.",
+    "reason": "У кліпі немає яскравих ігрових моментів чи емоційного вибуху, лише спокійна іронічна розмова стрімера.",
+    "best_start": 12.0,
+    "best_end": 35.0,
+    "peak_time": 32.0,
+    "hook": "Денді про стан сучасної Доти",
+    "seo_line": "Dendi Magnus про стан пабліків та руйнівників | Dota 2",
+    "caption": "Денді з гумором коментує черговий паблік із бустерами та AFK керрі. А як часто у ваших катках трапляються подібні гравці?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Найс"
+      },
+      {
+        "i": 1,
+        "text": "Вперед, хлопці"
+      },
+      {
+        "i": 2,
+        "text": "Гра погана? Та ні, це просто ідеально. Тінкер з першого рівня..."
+      },
+      {
+        "i": 3,
+        "text": "Ліс і ці два фарм-фарми з Маскою Божевілля та Мальштормом — це неймовірно"
+      },
+      {
+        "i": 4,
+        "text": "А тепер мій керрі Рікі стоїть AFK. Гра дуже приємна"
+      },
+      {
+        "i": 5,
+        "text": "Супер весело"
+      },
+      {
+        "i": 6,
+        "text": "Різдво"
+      },
+      {
+        "i": 7,
+        "text": "Ось такий стан Доти сьогодні, хлопці. Дуже дякую"
+      },
+      {
+        "i": 8,
+        "text": "Цей хлопець просто трохи бустить MMR. Це очевидно не його акаунт"
+      },
+      {
+        "i": 9,
+        "text": "Рівень акаунта занадто низький для нього"
+      },
+      {
+        "i": 10,
+        "text": "Він просто підкачує його для друга. Різдвяна атмосфера"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.46,
+        "end": 1.24,
+        "text": "Nice",
+        "words": [
+          {
+            "start": 0.46,
+            "end": 1.24,
+            "word": "Nice"
+          }
+        ]
+      },
+      {
+        "start": 7.55,
+        "end": 8.65,
+        "text": "Go go go guys",
+        "words": [
+          {
+            "start": 7.55,
+            "end": 8.07,
+            "word": "Go"
+          },
+          {
+            "start": 8.07,
+            "end": 8.25,
+            "word": "go"
+          },
+          {
+            "start": 8.25,
+            "end": 8.39,
+            "word": "go"
+          },
+          {
+            "start": 8.39,
+            "end": 8.65,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 11.93,
+        "end": 16.51,
+        "text": "Game that's bad. No, but shit's perfect. Just have tinker from all one",
+        "words": [
+          {
+            "start": 11.93,
+            "end": 12.45,
+            "word": "Game"
+          },
+          {
+            "start": 12.45,
+            "end": 12.69,
+            "word": "that's"
+          },
+          {
+            "start": 12.69,
+            "end": 12.91,
+            "word": "bad."
+          },
+          {
+            "start": 13.13,
+            "end": 13.43,
+            "word": "No,"
+          },
+          {
+            "start": 13.47,
+            "end": 13.63,
+            "word": "but"
+          },
+          {
+            "start": 13.63,
+            "end": 13.95,
+            "word": "shit's"
+          },
+          {
+            "start": 13.95,
+            "end": 14.33,
+            "word": "perfect."
+          },
+          {
+            "start": 14.53,
+            "end": 15.01,
+            "word": "Just"
+          },
+          {
+            "start": 15.01,
+            "end": 15.23,
+            "word": "have"
+          },
+          {
+            "start": 15.23,
+            "end": 15.53,
+            "word": "tinker"
+          },
+          {
+            "start": 15.53,
+            "end": 15.87,
+            "word": "from"
+          },
+          {
+            "start": 15.87,
+            "end": 16.11,
+            "word": "all"
+          },
+          {
+            "start": 16.11,
+            "end": 16.51,
+            "word": "one"
+          }
+        ]
+      },
+      {
+        "start": 16.51,
+        "end": 21.41,
+        "text": "Jungle and those two cams behind mask of madness my old storm however that it's amazing",
+        "words": [
+          {
+            "start": 16.51,
+            "end": 17.23,
+            "word": "Jungle"
+          },
+          {
+            "start": 17.23,
+            "end": 17.43,
+            "word": "and"
+          },
+          {
+            "start": 17.43,
+            "end": 17.61,
+            "word": "those"
+          },
+          {
+            "start": 17.61,
+            "end": 17.75,
+            "word": "two"
+          },
+          {
+            "start": 17.75,
+            "end": 18.07,
+            "word": "cams"
+          },
+          {
+            "start": 18.07,
+            "end": 18.27,
+            "word": "behind"
+          },
+          {
+            "start": 18.27,
+            "end": 18.57,
+            "word": "mask"
+          },
+          {
+            "start": 18.57,
+            "end": 18.75,
+            "word": "of"
+          },
+          {
+            "start": 18.75,
+            "end": 19.01,
+            "word": "madness"
+          },
+          {
+            "start": 19.01,
+            "end": 19.31,
+            "word": "my"
+          },
+          {
+            "start": 19.31,
+            "end": 19.43,
+            "word": "old"
+          },
+          {
+            "start": 19.43,
+            "end": 19.75,
+            "word": "storm"
+          },
+          {
+            "start": 19.75,
+            "end": 20.45,
+            "word": "however"
+          },
+          {
+            "start": 20.45,
+            "end": 20.79,
+            "word": "that"
+          },
+          {
+            "start": 20.79,
+            "end": 21.13,
+            "word": "it's"
+          },
+          {
+            "start": 21.13,
+            "end": 21.41,
+            "word": "amazing"
+          }
+        ]
+      },
+      {
+        "start": 21.41,
+        "end": 26.31,
+        "text": "And now my carry Ricky's afk our win that game is a very nice enjoyable",
+        "words": [
+          {
+            "start": 21.41,
+            "end": 21.63,
+            "word": "And"
+          },
+          {
+            "start": 21.63,
+            "end": 21.83,
+            "word": "now"
+          },
+          {
+            "start": 21.83,
+            "end": 22.01,
+            "word": "my"
+          },
+          {
+            "start": 22.01,
+            "end": 22.23,
+            "word": "carry"
+          },
+          {
+            "start": 22.23,
+            "end": 22.71,
+            "word": "Ricky's"
+          },
+          {
+            "start": 22.71,
+            "end": 23.13,
+            "word": "afk"
+          },
+          {
+            "start": 23.13,
+            "end": 23.99,
+            "word": "our"
+          },
+          {
+            "start": 23.99,
+            "end": 24.21,
+            "word": "win"
+          },
+          {
+            "start": 24.21,
+            "end": 24.37,
+            "word": "that"
+          },
+          {
+            "start": 24.37,
+            "end": 24.59,
+            "word": "game"
+          },
+          {
+            "start": 24.59,
+            "end": 24.81,
+            "word": "is"
+          },
+          {
+            "start": 24.81,
+            "end": 25.01,
+            "word": "a"
+          },
+          {
+            "start": 25.01,
+            "end": 25.41,
+            "word": "very"
+          },
+          {
+            "start": 25.41,
+            "end": 25.69,
+            "word": "nice"
+          },
+          {
+            "start": 25.69,
+            "end": 26.31,
+            "word": "enjoyable"
+          }
+        ]
+      },
+      {
+        "start": 26.85,
+        "end": 27.65,
+        "text": "super fun",
+        "words": [
+          {
+            "start": 26.85,
+            "end": 27.23,
+            "word": "super"
+          },
+          {
+            "start": 27.23,
+            "end": 27.65,
+            "word": "fun"
+          }
+        ]
+      },
+      {
+        "start": 27.65,
+        "end": 28.39,
+        "text": "Christmas",
+        "words": [
+          {
+            "start": 27.65,
+            "end": 28.39,
+            "word": "Christmas"
+          }
+        ]
+      },
+      {
+        "start": 29.91,
+        "end": 33.71,
+        "text": "And that's a state of daughter today guys. Thank you so much",
+        "words": [
+          {
+            "start": 29.91,
+            "end": 30.43,
+            "word": "And"
+          },
+          {
+            "start": 30.43,
+            "end": 30.95,
+            "word": "that's"
+          },
+          {
+            "start": 30.95,
+            "end": 31.07,
+            "word": "a"
+          },
+          {
+            "start": 31.07,
+            "end": 31.39,
+            "word": "state"
+          },
+          {
+            "start": 31.39,
+            "end": 31.59,
+            "word": "of"
+          },
+          {
+            "start": 31.59,
+            "end": 31.87,
+            "word": "daughter"
+          },
+          {
+            "start": 31.87,
+            "end": 32.29,
+            "word": "today"
+          },
+          {
+            "start": 32.29,
+            "end": 32.73,
+            "word": "guys."
+          },
+          {
+            "start": 32.73,
+            "end": 32.99,
+            "word": "Thank"
+          },
+          {
+            "start": 32.99,
+            "end": 33.13,
+            "word": "you"
+          },
+          {
+            "start": 33.13,
+            "end": 33.33,
+            "word": "so"
+          },
+          {
+            "start": 33.33,
+            "end": 33.71,
+            "word": "much"
+          }
+        ]
+      },
+      {
+        "start": 34.37,
+        "end": 38.51,
+        "text": "So this guy is just a little bit swapping MMR. It's not obviously not his account",
+        "words": [
+          {
+            "start": 34.37,
+            "end": 34.89,
+            "word": "So"
+          },
+          {
+            "start": 34.89,
+            "end": 35.05,
+            "word": "this"
+          },
+          {
+            "start": 35.05,
+            "end": 35.25,
+            "word": "guy"
+          },
+          {
+            "start": 35.25,
+            "end": 35.37,
+            "word": "is"
+          },
+          {
+            "start": 35.37,
+            "end": 35.53,
+            "word": "just"
+          },
+          {
+            "start": 35.53,
+            "end": 35.65,
+            "word": "a"
+          },
+          {
+            "start": 35.65,
+            "end": 35.81,
+            "word": "little"
+          },
+          {
+            "start": 35.81,
+            "end": 35.95,
+            "word": "bit"
+          },
+          {
+            "start": 35.95,
+            "end": 36.31,
+            "word": "swapping"
+          },
+          {
+            "start": 36.31,
+            "end": 36.75,
+            "word": "MMR."
+          },
+          {
+            "start": 36.93,
+            "end": 37.07,
+            "word": "It's"
+          },
+          {
+            "start": 37.07,
+            "end": 37.23,
+            "word": "not"
+          },
+          {
+            "start": 37.23,
+            "end": 37.67,
+            "word": "obviously"
+          },
+          {
+            "start": 37.67,
+            "end": 37.89,
+            "word": "not"
+          },
+          {
+            "start": 37.89,
+            "end": 38.09,
+            "word": "his"
+          },
+          {
+            "start": 38.09,
+            "end": 38.51,
+            "word": "account"
+          }
+        ]
+      },
+      {
+        "start": 38.51,
+        "end": 42.93,
+        "text": "It's all account is too low for his for it's to be his account",
+        "words": [
+          {
+            "start": 38.51,
+            "end": 38.89,
+            "word": "It's"
+          },
+          {
+            "start": 38.89,
+            "end": 39.21,
+            "word": "all"
+          },
+          {
+            "start": 39.21,
+            "end": 39.65,
+            "word": "account"
+          },
+          {
+            "start": 39.65,
+            "end": 39.87,
+            "word": "is"
+          },
+          {
+            "start": 39.87,
+            "end": 40.07,
+            "word": "too"
+          },
+          {
+            "start": 40.07,
+            "end": 40.45,
+            "word": "low"
+          },
+          {
+            "start": 40.45,
+            "end": 41.17,
+            "word": "for"
+          },
+          {
+            "start": 41.17,
+            "end": 41.39,
+            "word": "his"
+          },
+          {
+            "start": 41.39,
+            "end": 41.87,
+            "word": "for"
+          },
+          {
+            "start": 41.87,
+            "end": 42.17,
+            "word": "it's"
+          },
+          {
+            "start": 42.17,
+            "end": 42.27,
+            "word": "to"
+          },
+          {
+            "start": 42.27,
+            "end": 42.39,
+            "word": "be"
+          },
+          {
+            "start": 42.39,
+            "end": 42.59,
+            "word": "his"
+          },
+          {
+            "start": 42.59,
+            "end": 42.93,
+            "word": "account"
+          }
+        ]
+      },
+      {
+        "start": 42.93,
+        "end": 49.93,
+        "text": "So he's just a little bit pushing it to one of his friends and enjoy. Yes Christmas vibes. They have a lot of time",
+        "words": [
+          {
+            "start": 42.93,
+            "end": 43.11,
+            "word": "So"
+          },
+          {
+            "start": 43.11,
+            "end": 43.31,
+            "word": "he's"
+          },
+          {
+            "start": 43.31,
+            "end": 43.45,
+            "word": "just"
+          },
+          {
+            "start": 43.45,
+            "end": 43.61,
+            "word": "a"
+          },
+          {
+            "start": 43.61,
+            "end": 43.83,
+            "word": "little"
+          },
+          {
+            "start": 43.83,
+            "end": 44.01,
+            "word": "bit"
+          },
+          {
+            "start": 44.01,
+            "end": 44.33,
+            "word": "pushing"
+          },
+          {
+            "start": 44.33,
+            "end": 44.59,
+            "word": "it"
+          },
+          {
+            "start": 44.59,
+            "end": 44.77,
+            "word": "to"
+          },
+          {
+            "start": 44.77,
+            "end": 45.05,
+            "word": "one"
+          },
+          {
+            "start": 45.05,
+            "end": 45.21,
+            "word": "of"
+          },
+          {
+            "start": 45.21,
+            "end": 45.39,
+            "word": "his"
+          },
+          {
+            "start": 45.39,
+            "end": 45.75,
+            "word": "friends"
+          },
+          {
+            "start": 45.75,
+            "end": 46.97,
+            "word": "and"
+          },
+          {
+            "start": 46.97,
+            "end": 47.41,
+            "word": "enjoy."
+          },
+          {
+            "start": 47.57,
+            "end": 47.73,
+            "word": "Yes"
+          },
+          {
+            "start": 47.73,
+            "end": 48.09,
+            "word": "Christmas"
+          },
+          {
+            "start": 48.09,
+            "end": 48.53,
+            "word": "vibes."
+          },
+          {
+            "start": 48.69,
+            "end": 49.13,
+            "word": "They"
+          },
+          {
+            "start": 49.13,
+            "end": 49.29,
+            "word": "have"
+          },
+          {
+            "start": 49.29,
+            "end": 49.39,
+            "word": "a"
+          },
+          {
+            "start": 49.39,
+            "end": 49.55,
+            "word": "lot"
+          },
+          {
+            "start": 49.55,
+            "end": 49.67,
+            "word": "of"
+          },
+          {
+            "start": 49.67,
+            "end": 49.93,
+            "word": "time"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-1371",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=0h22m51s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-1371.mp4"
+    }
+  },
+  "vod2971119653-301": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спілкується з чатом на фоні віртуальної кімнати та перемикається на головне меню Dota 2.",
+    "reason": "У роліку повністю відсутній ігровий процес Dota 2, стрімер просто розмовляє та перебуває в меню гри.",
+    "best_start": 0.0,
+    "best_end": 14.5,
+    "peak_time": 4.0,
+    "hook": "Денді спілкується з чатом перед грою",
+    "seo_line": "Dendi розмовляє з чатом у головному меню Dota 2",
+    "caption": "Денді готується до пошуку матчу та спілкується з глядачами. А ви стежите за його стрімами?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Відполіруйте це дуже добре, знаєте, супер якісно, зробіть супер відшліфовано, чуваче, і"
+      },
+      {
+        "i": 1,
+        "text": "звісно, це залежить від вас, чи напишете ви в чаті dendi helmet чи ні, можливо,"
+      },
+      {
+        "i": 2,
+        "text": "ви це зробите, а можливо й ні."
+      },
+      {
+        "i": 3,
+        "text": "Добре, так, що там з баскетбольними м'ячами на фоні? Справді. Добре, з чого ми"
+      },
+      {
+        "i": 4,
+        "text": "почнемо? Мабуть, з Доти. Я зараз у 5 акті PoE, в яку ніколи не грав, тож це"
+      },
+      {
+        "i": 5,
+        "text": "може бути цікавим контентом для всіх, а може й ні."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.74,
+        "text": "polish it really well you know like super polish make a super polish man and of",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.54,
+            "word": "polish"
+          },
+          {
+            "start": 0.54,
+            "end": 0.8,
+            "word": "it"
+          },
+          {
+            "start": 0.8,
+            "end": 1.02,
+            "word": "really"
+          },
+          {
+            "start": 1.02,
+            "end": 1.3,
+            "word": "well"
+          },
+          {
+            "start": 1.3,
+            "end": 1.48,
+            "word": "you"
+          },
+          {
+            "start": 1.48,
+            "end": 1.6,
+            "word": "know"
+          },
+          {
+            "start": 1.6,
+            "end": 2.02,
+            "word": "like"
+          },
+          {
+            "start": 2.02,
+            "end": 2.34,
+            "word": "super"
+          },
+          {
+            "start": 2.34,
+            "end": 2.76,
+            "word": "polish"
+          },
+          {
+            "start": 2.76,
+            "end": 3.5,
+            "word": "make"
+          },
+          {
+            "start": 3.5,
+            "end": 3.74,
+            "word": "a"
+          },
+          {
+            "start": 3.74,
+            "end": 3.94,
+            "word": "super"
+          },
+          {
+            "start": 3.94,
+            "end": 4.34,
+            "word": "polish"
+          },
+          {
+            "start": 4.34,
+            "end": 4.62,
+            "word": "man"
+          },
+          {
+            "start": 4.62,
+            "end": 6.48,
+            "word": "and"
+          },
+          {
+            "start": 6.48,
+            "end": 6.74,
+            "word": "of"
+          }
+        ]
+      },
+      {
+        "start": 6.74,
+        "end": 12.36,
+        "text": "course it's depends on you if you type some dendi helmet in chat or not maybe",
+        "words": [
+          {
+            "start": 6.74,
+            "end": 6.98,
+            "word": "course"
+          },
+          {
+            "start": 6.98,
+            "end": 7.74,
+            "word": "it's"
+          },
+          {
+            "start": 7.74,
+            "end": 7.96,
+            "word": "depends"
+          },
+          {
+            "start": 7.96,
+            "end": 8.2,
+            "word": "on"
+          },
+          {
+            "start": 8.2,
+            "end": 8.38,
+            "word": "you"
+          },
+          {
+            "start": 8.38,
+            "end": 8.62,
+            "word": "if"
+          },
+          {
+            "start": 8.62,
+            "end": 8.74,
+            "word": "you"
+          },
+          {
+            "start": 8.74,
+            "end": 8.98,
+            "word": "type"
+          },
+          {
+            "start": 8.98,
+            "end": 9.22,
+            "word": "some"
+          },
+          {
+            "start": 9.22,
+            "end": 9.46,
+            "word": "dendi"
+          },
+          {
+            "start": 9.46,
+            "end": 9.76,
+            "word": "helmet"
+          },
+          {
+            "start": 9.76,
+            "end": 10.0,
+            "word": "in"
+          },
+          {
+            "start": 10.0,
+            "end": 10.16,
+            "word": "chat"
+          },
+          {
+            "start": 10.16,
+            "end": 10.38,
+            "word": "or"
+          },
+          {
+            "start": 10.38,
+            "end": 10.58,
+            "word": "not"
+          },
+          {
+            "start": 10.58,
+            "end": 12.36,
+            "word": "maybe"
+          }
+        ]
+      },
+      {
+        "start": 12.36,
+        "end": 14.48,
+        "text": "you do maybe you don't",
+        "words": [
+          {
+            "start": 12.36,
+            "end": 12.54,
+            "word": "you"
+          },
+          {
+            "start": 12.54,
+            "end": 12.66,
+            "word": "do"
+          },
+          {
+            "start": 12.66,
+            "end": 12.86,
+            "word": "maybe"
+          },
+          {
+            "start": 12.86,
+            "end": 13.04,
+            "word": "you"
+          },
+          {
+            "start": 13.04,
+            "end": 14.48,
+            "word": "don't"
+          }
+        ]
+      },
+      {
+        "start": 21.84,
+        "end": 32.46,
+        "text": "okay yeah what's up with basket balls on the background indeed okay what we're",
+        "words": [
+          {
+            "start": 21.84,
+            "end": 22.32,
+            "word": "okay"
+          },
+          {
+            "start": 23.66,
+            "end": 24.14,
+            "word": "yeah"
+          },
+          {
+            "start": 24.14,
+            "end": 24.46,
+            "word": "what's"
+          },
+          {
+            "start": 24.46,
+            "end": 24.58,
+            "word": "up"
+          },
+          {
+            "start": 24.58,
+            "end": 24.7,
+            "word": "with"
+          },
+          {
+            "start": 28.32,
+            "end": 29.46,
+            "word": "basket"
+          },
+          {
+            "start": 29.46,
+            "end": 29.72,
+            "word": "balls"
+          },
+          {
+            "start": 29.72,
+            "end": 29.96,
+            "word": "on"
+          },
+          {
+            "start": 29.96,
+            "end": 30.12,
+            "word": "the"
+          },
+          {
+            "start": 30.12,
+            "end": 30.54,
+            "word": "background"
+          },
+          {
+            "start": 30.54,
+            "end": 31.14,
+            "word": "indeed"
+          },
+          {
+            "start": 31.14,
+            "end": 32.02,
+            "word": "okay"
+          },
+          {
+            "start": 32.02,
+            "end": 32.26,
+            "word": "what"
+          },
+          {
+            "start": 32.26,
+            "end": 32.46,
+            "word": "we're"
+          }
+        ]
+      },
+      {
+        "start": 32.46,
+        "end": 38.86,
+        "text": "gonna start from probably dota I'm in act 5 in poe which I never played so it",
+        "words": [
+          {
+            "start": 32.46,
+            "end": 32.6,
+            "word": "gonna"
+          },
+          {
+            "start": 32.6,
+            "end": 32.8,
+            "word": "start"
+          },
+          {
+            "start": 32.8,
+            "end": 33.1,
+            "word": "from"
+          },
+          {
+            "start": 33.1,
+            "end": 33.52,
+            "word": "probably"
+          },
+          {
+            "start": 33.52,
+            "end": 33.88,
+            "word": "dota"
+          },
+          {
+            "start": 33.88,
+            "end": 35.38,
+            "word": "I'm"
+          },
+          {
+            "start": 35.38,
+            "end": 35.56,
+            "word": "in"
+          },
+          {
+            "start": 35.56,
+            "end": 35.94,
+            "word": "act"
+          },
+          {
+            "start": 35.94,
+            "end": 36.4,
+            "word": "5"
+          },
+          {
+            "start": 36.4,
+            "end": 36.78,
+            "word": "in"
+          },
+          {
+            "start": 36.78,
+            "end": 37.22,
+            "word": "poe"
+          },
+          {
+            "start": 37.22,
+            "end": 37.56,
+            "word": "which"
+          },
+          {
+            "start": 37.56,
+            "end": 37.8,
+            "word": "I"
+          },
+          {
+            "start": 37.8,
+            "end": 38.02,
+            "word": "never"
+          },
+          {
+            "start": 38.02,
+            "end": 38.4,
+            "word": "played"
+          },
+          {
+            "start": 38.4,
+            "end": 38.7,
+            "word": "so"
+          },
+          {
+            "start": 38.7,
+            "end": 38.86,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 38.86,
+        "end": 45.08,
+        "text": "could be maybe interesting content for everyone maybe not",
+        "words": [
+          {
+            "start": 38.86,
+            "end": 39.0,
+            "word": "could"
+          },
+          {
+            "start": 39.0,
+            "end": 39.32,
+            "word": "be"
+          },
+          {
+            "start": 39.32,
+            "end": 40.0,
+            "word": "maybe"
+          },
+          {
+            "start": 40.0,
+            "end": 40.7,
+            "word": "interesting"
+          },
+          {
+            "start": 40.7,
+            "end": 41.2,
+            "word": "content"
+          },
+          {
+            "start": 41.2,
+            "end": 43.04,
+            "word": "for"
+          },
+          {
+            "start": 43.04,
+            "end": 43.42,
+            "word": "everyone"
+          },
+          {
+            "start": 43.42,
+            "end": 44.88,
+            "word": "maybe"
+          },
+          {
+            "start": 44.88,
+            "end": 45.08,
+            "word": "not"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-301",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=0h5m1s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-301.mp4"
+    }
   }
 }
