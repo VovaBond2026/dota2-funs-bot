@@ -4976,5 +4976,52 @@
         "due": "2026-12-28T18:00:00.000Z"
       }
     }
+  },
+  "vod2971119653-15886": {
+    "meta": {
+      "clip_id": "vod2971119653-15886",
+      "clip_url": "https://www.twitch.tv/videos/2971119653?t=4h24m46s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2971119653-15886.mp4",
+      "hook": "Денді не витримав стрімснайпера",
+      "caption": "Денді знову зустрів снайпера з минулої гри, який видав реакцію рівня Фейкера! А як ви ставитеся до таких гравців у пабліку?",
+      "seo_line": "Dendi Bex & Bogg згорів на стрімснайпера в Dota 2",
+      "hashtags": [
+        "#dota2offer",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Bex & Bogg",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді помирає під час гри та емоційно згоряє на стрімснайпера, який руїнив йому минулу катку.",
+      "reason": "Емоційна реакція Денді на стрімснайпера із зіставленням його з Фейкером добре заходить аудиторії каналу.",
+      "window": [
+        26.5,
+        49.5
+      ],
+      "length_s": 25.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-28T16:35:59.649574+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b328ff4941a6e92a2f93dbe",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-28T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b328ff648cea45840486b5b",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-28T20:30:00.000Z"
+      }
+    }
   }
 }

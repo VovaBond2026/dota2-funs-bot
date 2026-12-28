@@ -102647,5 +102647,662 @@
       "score": 29.8,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-12828.mp4"
     }
+  },
+  "vod2971119653-15886": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді помирає під час гри та емоційно згоряє на стрімснайпера, який руїнив йому минулу катку.",
+    "reason": "Емоційна реакція Денді на стрімснайпера із зіставленням його з Фейкером добре заходить аудиторії каналу.",
+    "best_start": 27.0,
+    "best_end": 49.0,
+    "peak_time": 34.0,
+    "hook": "Денді не витримав стрімснайпера",
+    "seo_line": "Dendi Bex & Bogg згорів на стрімснайпера в Dota 2",
+    "caption": "Денді знову зустрів снайпера з минулої гри, який видав реакцію рівня Фейкера! А як ви ставитеся до таких гравців у пабліку?",
+    "hashtags": [
+      "#dota2 offer",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ай-ай-ай-ай-ай-ай-ай-ай-ай."
+      },
+      {
+        "i": 1,
+        "text": "Заденайсно."
+      },
+      {
+        "i": 2,
+        "text": "Ох ти малеча."
+      },
+      {
+        "i": 3,
+        "text": "Що?"
+      },
+      {
+        "i": 4,
+        "text": "Та звісно! Звісно цей чувак..."
+      },
+      {
+        "i": 5,
+        "text": "Та цей чувак 0-7 з моєї минулої гри."
+      },
+      {
+        "i": 6,
+        "text": "Стрімснайпер, хто ж ще..."
+      },
+      {
+        "i": 7,
+        "text": "О, у нього тут інста-реакція!"
+      },
+      {
+        "i": 8,
+        "text": "Він ніби в бінокль дивиться, реально як Фейкер."
+      },
+      {
+        "i": 9,
+        "text": "Знаєте Фейкера?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.39,
+        "end": 5.55,
+        "text": "Ay-ay-ay-ay-ay-ay-ay-ay-ay-ay.",
+        "words": [
+          {
+            "start": 1.39,
+            "end": 2.01,
+            "word": "Ay"
+          },
+          {
+            "start": 2.01,
+            "end": 2.21,
+            "word": "-ay"
+          },
+          {
+            "start": 2.21,
+            "end": 2.97,
+            "word": "-ay"
+          },
+          {
+            "start": 2.97,
+            "end": 3.85,
+            "word": "-ay"
+          },
+          {
+            "start": 3.85,
+            "end": 4.15,
+            "word": "-ay"
+          },
+          {
+            "start": 4.15,
+            "end": 4.53,
+            "word": "-ay"
+          },
+          {
+            "start": 4.53,
+            "end": 4.73,
+            "word": "-ay"
+          },
+          {
+            "start": 4.73,
+            "end": 5.21,
+            "word": "-ay"
+          },
+          {
+            "start": 5.21,
+            "end": 5.23,
+            "word": "-ay"
+          },
+          {
+            "start": 5.23,
+            "end": 5.55,
+            "word": "-ay."
+          }
+        ]
+      },
+      {
+        "start": 18.16,
+        "end": 18.84,
+        "text": "Deny.",
+        "words": [
+          {
+            "start": 18.16,
+            "end": 18.84,
+            "word": "Deny."
+          }
+        ]
+      },
+      {
+        "start": 19.2,
+        "end": 20.5,
+        "text": "You little bee.",
+        "words": [
+          {
+            "start": 19.2,
+            "end": 19.44,
+            "word": "You"
+          },
+          {
+            "start": 19.44,
+            "end": 19.96,
+            "word": "little"
+          },
+          {
+            "start": 19.96,
+            "end": 20.5,
+            "word": "bee."
+          }
+        ]
+      },
+      {
+        "start": 32.31,
+        "end": 32.68,
+        "text": "What?",
+        "words": [
+          {
+            "start": 32.31,
+            "end": 32.68,
+            "word": "What?"
+          }
+        ]
+      },
+      {
+        "start": 33.48,
+        "end": 36.12,
+        "text": "Of course. Of course, this guy's...",
+        "words": [
+          {
+            "start": 33.48,
+            "end": 34.2,
+            "word": "Of"
+          },
+          {
+            "start": 34.2,
+            "end": 34.68,
+            "word": "course."
+          },
+          {
+            "start": 34.92,
+            "end": 35.0,
+            "word": "Of"
+          },
+          {
+            "start": 35.0,
+            "end": 35.22,
+            "word": "course,"
+          },
+          {
+            "start": 35.44,
+            "end": 35.48,
+            "word": "this"
+          },
+          {
+            "start": 35.48,
+            "end": 36.12,
+            "word": "guy's..."
+          }
+        ]
+      },
+      {
+        "start": 36.12,
+        "end": 39.18,
+        "text": "Well, this guy 0-7 from my last game.",
+        "words": [
+          {
+            "start": 36.12,
+            "end": 36.62,
+            "word": "Well,"
+          },
+          {
+            "start": 37.02,
+            "end": 37.22,
+            "word": "this"
+          },
+          {
+            "start": 37.22,
+            "end": 37.64,
+            "word": "guy"
+          },
+          {
+            "start": 37.64,
+            "end": 37.98,
+            "word": "0"
+          },
+          {
+            "start": 37.98,
+            "end": 38.38,
+            "word": "-7"
+          },
+          {
+            "start": 38.38,
+            "end": 38.6,
+            "word": "from"
+          },
+          {
+            "start": 38.6,
+            "end": 38.78,
+            "word": "my"
+          },
+          {
+            "start": 38.78,
+            "end": 38.92,
+            "word": "last"
+          },
+          {
+            "start": 38.92,
+            "end": 39.18,
+            "word": "game."
+          }
+        ]
+      },
+      {
+        "start": 39.44,
+        "end": 41.46,
+        "text": "Streamsniper would be...",
+        "words": [
+          {
+            "start": 39.44,
+            "end": 40.08,
+            "word": "Streamsniper"
+          },
+          {
+            "start": 40.08,
+            "end": 40.84,
+            "word": "would"
+          },
+          {
+            "start": 40.84,
+            "end": 41.46,
+            "word": "be..."
+          }
+        ]
+      },
+      {
+        "start": 42.1,
+        "end": 44.02,
+        "text": "Oh, it's insta here!",
+        "words": [
+          {
+            "start": 42.1,
+            "end": 42.38,
+            "word": "Oh,"
+          },
+          {
+            "start": 42.46,
+            "end": 42.84,
+            "word": "it's"
+          },
+          {
+            "start": 42.84,
+            "end": 43.66,
+            "word": "insta"
+          },
+          {
+            "start": 43.66,
+            "end": 44.02,
+            "word": "here!"
+          }
+        ]
+      },
+      {
+        "start": 44.7,
+        "end": 47.96,
+        "text": "He's binocals is literally he's like faker.",
+        "words": [
+          {
+            "start": 44.7,
+            "end": 45.18,
+            "word": "He's"
+          },
+          {
+            "start": 45.18,
+            "end": 45.94,
+            "word": "binocals"
+          },
+          {
+            "start": 45.94,
+            "end": 46.16,
+            "word": "is"
+          },
+          {
+            "start": 46.16,
+            "end": 46.46,
+            "word": "literally"
+          },
+          {
+            "start": 46.46,
+            "end": 46.82,
+            "word": "he's"
+          },
+          {
+            "start": 46.82,
+            "end": 46.98,
+            "word": "like"
+          },
+          {
+            "start": 46.98,
+            "end": 47.96,
+            "word": "faker."
+          }
+        ]
+      },
+      {
+        "start": 48.08,
+        "end": 48.62,
+        "text": "You know faker?",
+        "words": [
+          {
+            "start": 48.08,
+            "end": 48.1,
+            "word": "You"
+          },
+          {
+            "start": 48.1,
+            "end": 48.24,
+            "word": "know"
+          },
+          {
+            "start": 48.24,
+            "end": 48.62,
+            "word": "faker?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-15886",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=4h24m46s",
+      "login": "dendi",
+      "language": "en",
+      "score": 35.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-15886.mp4"
+    }
+  },
+  "vod2971119653-15647": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Dendi ходить колами на спавні та обговорює з чатом зміни в мети Dota 2.",
+    "reason": "Низька оцінка, оскільки в кліпі немає ігрових моментів, бійок чи яскравих емоцій, лише звичайна розмова на початку гри.",
+    "best_start": 4.0,
+    "best_end": 20.0,
+    "peak_time": 11.0,
+    "hook": "Денді не розуміє різниці в мети",
+    "seo_line": "Dendi Bex & Bogg роздуми про мету Dota 2",
+    "caption": "Денді ходить колами та згадує старі часи TI4. А ви пам'ятаєте лісового Тінкера в ті часи?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ми ходимо колами, я реально не бачу різниці. Може ви мені підкажете, у чому різниця?"
+      },
+      {
+        "i": 1,
+        "text": "Це мета керрі на легкій? Ні-ні, це був TI4, згадайте першу гру, Tinker пішов у ліс."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 4.11,
+        "end": 13.58,
+        "text": "We're walking in circles like I really don't see the difference like you guys maybe tell me. What's the difference?",
+        "words": [
+          {
+            "start": 4.11,
+            "end": 4.67,
+            "word": "We're"
+          },
+          {
+            "start": 4.67,
+            "end": 4.87,
+            "word": "walking"
+          },
+          {
+            "start": 4.87,
+            "end": 5.03,
+            "word": "in"
+          },
+          {
+            "start": 5.03,
+            "end": 5.39,
+            "word": "circles"
+          },
+          {
+            "start": 5.39,
+            "end": 6.69,
+            "word": "like"
+          },
+          {
+            "start": 9.44,
+            "end": 9.58,
+            "word": "I"
+          },
+          {
+            "start": 9.58,
+            "end": 9.78,
+            "word": "really"
+          },
+          {
+            "start": 9.78,
+            "end": 10.02,
+            "word": "don't"
+          },
+          {
+            "start": 10.02,
+            "end": 10.16,
+            "word": "see"
+          },
+          {
+            "start": 10.16,
+            "end": 10.28,
+            "word": "the"
+          },
+          {
+            "start": 10.28,
+            "end": 10.54,
+            "word": "difference"
+          },
+          {
+            "start": 10.54,
+            "end": 10.92,
+            "word": "like"
+          },
+          {
+            "start": 10.92,
+            "end": 11.62,
+            "word": "you"
+          },
+          {
+            "start": 11.62,
+            "end": 11.82,
+            "word": "guys"
+          },
+          {
+            "start": 11.82,
+            "end": 12.08,
+            "word": "maybe"
+          },
+          {
+            "start": 12.08,
+            "end": 12.36,
+            "word": "tell"
+          },
+          {
+            "start": 12.36,
+            "end": 12.52,
+            "word": "me."
+          },
+          {
+            "start": 12.68,
+            "end": 13.16,
+            "word": "What's"
+          },
+          {
+            "start": 13.16,
+            "end": 13.24,
+            "word": "the"
+          },
+          {
+            "start": 13.24,
+            "end": 13.58,
+            "word": "difference?"
+          }
+        ]
+      },
+      {
+        "start": 31.41,
+        "end": 41.74,
+        "text": "It's a bot lane carry metana. No, no, no, it was ti 4 to bash and remember first game tinker went jungle",
+        "words": [
+          {
+            "start": 31.41,
+            "end": 31.89,
+            "word": "It's"
+          },
+          {
+            "start": 31.89,
+            "end": 31.89,
+            "word": "a"
+          },
+          {
+            "start": 31.89,
+            "end": 32.17,
+            "word": "bot"
+          },
+          {
+            "start": 32.17,
+            "end": 32.41,
+            "word": "lane"
+          },
+          {
+            "start": 32.41,
+            "end": 32.63,
+            "word": "carry"
+          },
+          {
+            "start": 32.63,
+            "end": 33.01,
+            "word": "metana."
+          },
+          {
+            "start": 33.11,
+            "end": 33.29,
+            "word": "No,"
+          },
+          {
+            "start": 33.33,
+            "end": 33.45,
+            "word": "no,"
+          },
+          {
+            "start": 33.45,
+            "end": 33.51,
+            "word": "no,"
+          },
+          {
+            "start": 33.53,
+            "end": 33.59,
+            "word": "it"
+          },
+          {
+            "start": 33.59,
+            "end": 33.75,
+            "word": "was"
+          },
+          {
+            "start": 33.75,
+            "end": 33.97,
+            "word": "ti"
+          },
+          {
+            "start": 33.97,
+            "end": 35.05,
+            "word": "4"
+          },
+          {
+            "start": 38.92,
+            "end": 39.18,
+            "word": "to"
+          },
+          {
+            "start": 39.18,
+            "end": 39.5,
+            "word": "bash"
+          },
+          {
+            "start": 39.5,
+            "end": 39.68,
+            "word": "and"
+          },
+          {
+            "start": 39.68,
+            "end": 39.92,
+            "word": "remember"
+          },
+          {
+            "start": 39.92,
+            "end": 40.2,
+            "word": "first"
+          },
+          {
+            "start": 40.2,
+            "end": 40.42,
+            "word": "game"
+          },
+          {
+            "start": 40.42,
+            "end": 40.86,
+            "word": "tinker"
+          },
+          {
+            "start": 40.86,
+            "end": 41.16,
+            "word": "went"
+          },
+          {
+            "start": 41.16,
+            "end": 41.74,
+            "word": "jungle"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-15647",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=4h20m47s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-15647.mp4"
+    }
   }
 }
