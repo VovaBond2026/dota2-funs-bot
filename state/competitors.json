@@ -31620,6 +31620,76 @@
    ],
    "language": "English",
    "who": "Topson"
+  },
+  "Y_UkuYqHa4Y": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=Y_UkuYqHa4Y",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Tag your goated support bro 🙏 #dota2 #shorts",
+   "published": "2026-12-23T22:30:10+00:00",
+   "views": 21223,
+   "ratio": 3.43,
+   "analysed_at": "2026-12-28T01:05:30+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 10.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Tinker channeling Glimmer Cape in river while ally Dark Willow runs past him up the stairs into the enemy jungle.",
+   "first_2s_audio": "Bouncy upbeat background music track along with Dota 2 in-game sound effects.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Tinker channels Glimmer Cape invis in the river near the ramp."
+    },
+    {
+     "t": 1,
+     "what": "Dark Willow runs past Tinker heading up into the jungle."
+    },
+    {
+     "t": 3,
+     "what": "Dark Willow runs into enemy Broodmother and gets ambushed."
+    },
+    {
+     "t": 4,
+     "what": "Broodmother swarms Dark Willow with spiderlings, dropping her HP."
+    },
+    {
+     "t": 5,
+     "what": "Tinker runs up, casts Defense Matrix barrier on Dark Willow, and deploys March of the Machines."
+    },
+    {
+     "t": 6,
+     "what": "Tinker re-arms right inside the spider swarm while March melts enemies and heals Dark Willow."
+    },
+    {
+     "t": 8,
+     "what": "Broodmother is killed and the spider swarm wiped out."
+    },
+    {
+     "t": 9,
+     "what": "Dark Willow survives on low HP and tips Tinker, clip ends."
+    }
+   ],
+   "payoff_at_s": 8.5,
+   "ending": "cut right after Broodmother dies and Dark Willow tips Tinker",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on hero action, with top banner ('ABC GAMING') and bottom bar ('LIKE | SHARE | SUBSCRIBE'); HUD elements visible top and bottom.",
+   "editing": "Single continuous replay clip without cuts, overlaid with background music and channel branding banners.",
+   "subtitles": "none",
+   "sound": "Upbeat pop/electronic background music paired with clean in-game sound effects (abilities, kills, tip chimes).",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Call to action ('Tag your goated support bro') that directly drives shares, comments, and tagging among friend groups.",
+   "why": "At only 10 seconds, this short maximizes retention and completion rate. It showcases the post-7.36 Support Tinker rework turning a lethal Broodmother gank into a clean turnaround save. The immediate reward—Dark Willow tipping Tinker at second 9—gives a satisfying, wholesome emotional resolution that fits the title perfectly.",
+   "copy_for_us": "Clip short 10-15s support turnarounds where the streamer gets tipped by an ally, and title it with an actionable peer-tag hook ('Send this to your pos 5').",
+   "replicable": 4,
+   "heroes": [
+    "Tinker",
+    "Dark Willow",
+    "Broodmother"
+   ],
+   "language": "en",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-27T10:32:19+00:00",
