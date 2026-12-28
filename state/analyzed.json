@@ -98357,5 +98357,504 @@
       "score": 30.9,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-301.mp4"
     }
+  },
+  "vod2971119653-2976": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді емоційно реагує та вибиває ворогів на лінії в Dota 2.",
+    "reason": "Чудовий емоційний момент зі стриму легендарного гравця з яскравою реакцією, яка ідеально підходить для Reels та TikTok.",
+    "best_start": 21.0,
+    "best_end": 40.0,
+    "peak_time": 37.5,
+    "hook": "Денді не витримав та згорів",
+    "seo_line": "Денді Magnus емоційно вибиває ворогів у Dota 2",
+    "caption": "Коли союзники роблять неймовірну дичину в пабліку. А як ви реагуєте на таких тиммейтів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "І"
+      },
+      {
+        "i": 1,
+        "text": "Не було блять асіна, але фух"
+      },
+      {
+        "i": 2,
+        "text": "І банашки геть мі з цієї лени"
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 16.47,
+        "end": 17.27,
+        "text": "I",
+        "words": [
+          {
+            "start": 16.47,
+            "end": 17.27,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 22.28,
+        "end": 34.58,
+        "text": "Didn't fuck assina, but fuck",
+        "words": [
+          {
+            "start": 22.28,
+            "end": 22.72,
+            "word": "Didn't"
+          },
+          {
+            "start": 22.72,
+            "end": 23.12,
+            "word": "fuck"
+          },
+          {
+            "start": 23.12,
+            "end": 23.76,
+            "word": "assina,"
+          },
+          {
+            "start": 23.82,
+            "end": 24.74,
+            "word": "but"
+          },
+          {
+            "start": 34.18,
+            "end": 34.58,
+            "word": "fuck"
+          }
+        ]
+      },
+      {
+        "start": 37.98,
+        "end": 42.3,
+        "text": "And banashki get me out of this lane",
+        "words": [
+          {
+            "start": 37.98,
+            "end": 38.78,
+            "word": "And"
+          },
+          {
+            "start": 38.78,
+            "end": 39.58,
+            "word": "banashki"
+          },
+          {
+            "start": 39.58,
+            "end": 41.28,
+            "word": "get"
+          },
+          {
+            "start": 41.28,
+            "end": 41.48,
+            "word": "me"
+          },
+          {
+            "start": 41.48,
+            "end": 41.72,
+            "word": "out"
+          },
+          {
+            "start": 41.72,
+            "end": 41.9,
+            "word": "of"
+          },
+          {
+            "start": 41.9,
+            "end": 42.04,
+            "word": "this"
+          },
+          {
+            "start": 42.04,
+            "end": 42.3,
+            "word": "lane"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-2976",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=0h49m36s",
+      "login": "dendi",
+      "language": "en",
+      "score": 35.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-2976.mp4"
+    }
+  },
+  "vod2971119653-1845": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді програє фінал кастомної карти і шоковано намагається зрозуміти, від чого саме помер.",
+    "reason": "Момент затягнутий, ігрова ситуація малозрозуміла широкому глядачу, хоча емоційна реакція стрімера непогана.",
+    "best_start": 30.0,
+    "best_end": 41.0,
+    "peak_time": 32.8,
+    "hook": "Денді не витримав поразки наприкінці",
+    "seo_line": "Dendi грає в кастомку та шокований поразкою | Dota 2",
+    "caption": "Денді до останнього вірив у перемогу, але фінал його повністю розбив. А як ви реагуєте на подібні фейли?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я танкувальний, але недостатньо."
+      },
+      {
+        "i": 1,
+        "text": "Мені треба хілитись, хлопці."
+      },
+      {
+        "i": 2,
+        "text": "О, в мене якесь лайно прилетіло."
+      },
+      {
+        "i": 3,
+        "text": "Ні, це Альф!"
+      },
+      {
+        "i": 4,
+        "text": "Блін."
+      },
+      {
+        "i": 5,
+        "text": "Га?"
+      },
+      {
+        "i": 6,
+        "text": "Що? Від чого я помер?"
+      },
+      {
+        "i": 7,
+        "text": "Від чого я помер?"
+      },
+      {
+        "i": 8,
+        "text": "Чувак!"
+      },
+      {
+        "i": 9,
+        "text": "Ні!"
+      },
+      {
+        "i": 10,
+        "text": "Це що, Альф мене вбив?"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.06,
+        "text": "I'm tanky, but not enough.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "I'm"
+          },
+          {
+            "start": 0.14,
+            "end": 0.58,
+            "word": "tanky,"
+          },
+          {
+            "start": 0.62,
+            "end": 0.78,
+            "word": "but"
+          },
+          {
+            "start": 0.78,
+            "end": 1.74,
+            "word": "not"
+          },
+          {
+            "start": 1.74,
+            "end": 2.06,
+            "word": "enough."
+          }
+        ]
+      },
+      {
+        "start": 13.37,
+        "end": 16.2,
+        "text": "I need to heal, guys.",
+        "words": [
+          {
+            "start": 13.37,
+            "end": 13.89,
+            "word": "I"
+          },
+          {
+            "start": 15.14,
+            "end": 15.66,
+            "word": "need"
+          },
+          {
+            "start": 15.66,
+            "end": 15.8,
+            "word": "to"
+          },
+          {
+            "start": 15.8,
+            "end": 15.94,
+            "word": "heal,"
+          },
+          {
+            "start": 16.02,
+            "end": 16.2,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 17.08,
+        "end": 18.44,
+        "text": "Oh, I got air-watered some shit.",
+        "words": [
+          {
+            "start": 17.08,
+            "end": 17.38,
+            "word": "Oh,"
+          },
+          {
+            "start": 17.4,
+            "end": 17.52,
+            "word": "I"
+          },
+          {
+            "start": 17.52,
+            "end": 17.66,
+            "word": "got"
+          },
+          {
+            "start": 17.66,
+            "end": 17.82,
+            "word": "air"
+          },
+          {
+            "start": 17.82,
+            "end": 17.98,
+            "word": "-watered"
+          },
+          {
+            "start": 17.98,
+            "end": 18.24,
+            "word": "some"
+          },
+          {
+            "start": 18.24,
+            "end": 18.44,
+            "word": "shit."
+          }
+        ]
+      },
+      {
+        "start": 19.78,
+        "end": 20.74,
+        "text": "No, it's Alph!",
+        "words": [
+          {
+            "start": 19.78,
+            "end": 20.22,
+            "word": "No,"
+          },
+          {
+            "start": 20.34,
+            "end": 20.54,
+            "word": "it's"
+          },
+          {
+            "start": 20.54,
+            "end": 20.74,
+            "word": "Alph!"
+          }
+        ]
+      },
+      {
+        "start": 23.28,
+        "end": 23.8,
+        "text": "Fuck.",
+        "words": [
+          {
+            "start": 23.28,
+            "end": 23.8,
+            "word": "Fuck."
+          }
+        ]
+      },
+      {
+        "start": 30.56,
+        "end": 31.08,
+        "text": "Huh?",
+        "words": [
+          {
+            "start": 30.56,
+            "end": 31.08,
+            "word": "Huh?"
+          }
+        ]
+      },
+      {
+        "start": 32.2,
+        "end": 33.42,
+        "text": "What? What did I die to?",
+        "words": [
+          {
+            "start": 32.2,
+            "end": 32.5,
+            "word": "What?"
+          },
+          {
+            "start": 32.62,
+            "end": 32.78,
+            "word": "What"
+          },
+          {
+            "start": 32.78,
+            "end": 32.88,
+            "word": "did"
+          },
+          {
+            "start": 32.88,
+            "end": 32.98,
+            "word": "I"
+          },
+          {
+            "start": 32.98,
+            "end": 33.18,
+            "word": "die"
+          },
+          {
+            "start": 33.18,
+            "end": 33.42,
+            "word": "to?"
+          }
+        ]
+      },
+      {
+        "start": 34.02,
+        "end": 34.94,
+        "text": "What did I die to?",
+        "words": [
+          {
+            "start": 34.02,
+            "end": 34.22,
+            "word": "What"
+          },
+          {
+            "start": 34.22,
+            "end": 34.32,
+            "word": "did"
+          },
+          {
+            "start": 34.32,
+            "end": 34.4,
+            "word": "I"
+          },
+          {
+            "start": 34.4,
+            "end": 34.68,
+            "word": "die"
+          },
+          {
+            "start": 34.68,
+            "end": 34.94,
+            "word": "to?"
+          }
+        ]
+      },
+      {
+        "start": 36.32,
+        "end": 36.84,
+        "text": "Dude!",
+        "words": [
+          {
+            "start": 36.32,
+            "end": 36.84,
+            "word": "Dude!"
+          }
+        ]
+      },
+      {
+        "start": 38.76,
+        "end": 39.28,
+        "text": "No!",
+        "words": [
+          {
+            "start": 38.76,
+            "end": 39.28,
+            "word": "No!"
+          }
+        ]
+      },
+      {
+        "start": 47.64,
+        "end": 49.08,
+        "text": "Did Alph kill me?",
+        "words": [
+          {
+            "start": 47.64,
+            "end": 48.16,
+            "word": "Did"
+          },
+          {
+            "start": 48.16,
+            "end": 48.68,
+            "word": "Alph"
+          },
+          {
+            "start": 48.68,
+            "end": 48.88,
+            "word": "kill"
+          },
+          {
+            "start": 48.88,
+            "end": 49.08,
+            "word": "me?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-1845",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=0h30m45s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-1845.mp4"
+    }
   }
 }

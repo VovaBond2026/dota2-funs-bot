@@ -4876,5 +4876,52 @@
         "metrics_src_at": "2026-12-28T10:31:32.364201+00:00"
       }
     }
+  },
+  "vod2971119653-2976": {
+    "meta": {
+      "clip_id": "vod2971119653-2976",
+      "clip_url": "https://www.twitch.tv/videos/2971119653?t=0h49m36s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2971119653-2976.mp4",
+      "hook": "Денді не витримав та згорів",
+      "caption": "Коли союзники роблять неймовірну дичину в пабліку. А як ви реагуєте на таких тиммейтів?",
+      "seo_line": "Денді Magnus емоційно вибиває ворогів у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Magnus",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді емоційно реагує та вибиває ворогів на лінії в Dota 2.",
+      "reason": "Чудовий емоційний момент зі стриму легендарного гравця з яскравою реакцією, яка ідеально підходить для Reels та TikTok.",
+      "window": [
+        20.5,
+        40.5
+      ],
+      "length_s": 22.5,
+      "cover_ms": 1500,
+      "model": "gemini-flash-lite-latest",
+      "created": "2026-12-28T13:05:47.208826+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b325eae34343d8f590be210",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-28T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b325eb096dcec0417c4c3fc",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-28T15:00:00.000Z"
+      }
+    }
   }
 }
