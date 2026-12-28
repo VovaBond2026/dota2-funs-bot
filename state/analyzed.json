@@ -100734,5 +100734,557 @@
       "score": 28.2,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-8660.mp4"
     }
+  },
+  "vod2971119653-9689": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Денді закуповує початкові предмети на фонтані за Silencer та запитує чат про шанси на перемогу.",
+    "reason": "У відео немає екшену, бійок чи емоційних моментів — лише стандартна підготовка до матчу та спілкування з чатом.",
+    "best_start": 25.0,
+    "best_end": 45.0,
+    "peak_time": 35.0,
+    "hook": "Денді оцінює шанси на перемогу",
+    "seo_line": "Dendi Silencer підготовка до матчу та закуп | Dota 2",
+    "caption": "Денді радиться з чатом перед початком катки на Silencer. Як думаєте, чи є шанси виграти такий матч?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я несу дар мовчання"
+      },
+      {
+        "i": 1,
+        "text": "Окей, ми повернулися, хлопці. Ви готові? Пишіть шолом Денді в чат, погнали!"
+      },
+      {
+        "i": 2,
+        "text": "Як думаєте, у нас є шанси, хлопці? Тільки чесно."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 15.5,
+        "end": 18.8,
+        "text": "I bear the gift of silence",
+        "words": [
+          {
+            "start": 15.5,
+            "end": 15.94,
+            "word": "I"
+          },
+          {
+            "start": 15.94,
+            "end": 16.42,
+            "word": "bear"
+          },
+          {
+            "start": 16.42,
+            "end": 16.8,
+            "word": "the"
+          },
+          {
+            "start": 16.8,
+            "end": 17.36,
+            "word": "gift"
+          },
+          {
+            "start": 17.36,
+            "end": 17.9,
+            "word": "of"
+          },
+          {
+            "start": 17.9,
+            "end": 18.8,
+            "word": "silence"
+          }
+        ]
+      },
+      {
+        "start": 25.46,
+        "end": 39.02,
+        "text": "Ok, we back guys are you ready polish your dandy helmet type dandy helmet in chat let's go",
+        "words": [
+          {
+            "start": 25.46,
+            "end": 26.02,
+            "word": "Ok,"
+          },
+          {
+            "start": 27.28,
+            "end": 27.32,
+            "word": "we"
+          },
+          {
+            "start": 27.32,
+            "end": 27.5,
+            "word": "back"
+          },
+          {
+            "start": 27.5,
+            "end": 27.84,
+            "word": "guys"
+          },
+          {
+            "start": 27.84,
+            "end": 28.86,
+            "word": "are"
+          },
+          {
+            "start": 30.37,
+            "end": 30.47,
+            "word": "you"
+          },
+          {
+            "start": 30.47,
+            "end": 30.71,
+            "word": "ready"
+          },
+          {
+            "start": 30.71,
+            "end": 31.75,
+            "word": "polish"
+          },
+          {
+            "start": 36.52,
+            "end": 36.78,
+            "word": "your"
+          },
+          {
+            "start": 36.78,
+            "end": 37.02,
+            "word": "dandy"
+          },
+          {
+            "start": 37.02,
+            "end": 37.3,
+            "word": "helmet"
+          },
+          {
+            "start": 37.3,
+            "end": 37.58,
+            "word": "type"
+          },
+          {
+            "start": 37.58,
+            "end": 37.84,
+            "word": "dandy"
+          },
+          {
+            "start": 37.84,
+            "end": 38.1,
+            "word": "helmet"
+          },
+          {
+            "start": 38.1,
+            "end": 38.28,
+            "word": "in"
+          },
+          {
+            "start": 38.28,
+            "end": 38.46,
+            "word": "chat"
+          },
+          {
+            "start": 38.46,
+            "end": 38.8,
+            "word": "let's"
+          },
+          {
+            "start": 38.8,
+            "end": 39.02,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 40.42,
+        "end": 45.46,
+        "text": "Do you have do you think we have chances guys, but be honest",
+        "words": [
+          {
+            "start": 40.42,
+            "end": 40.98,
+            "word": "Do"
+          },
+          {
+            "start": 40.98,
+            "end": 41.08,
+            "word": "you"
+          },
+          {
+            "start": 41.08,
+            "end": 41.32,
+            "word": "have"
+          },
+          {
+            "start": 41.32,
+            "end": 41.72,
+            "word": "do"
+          },
+          {
+            "start": 41.72,
+            "end": 41.8,
+            "word": "you"
+          },
+          {
+            "start": 41.8,
+            "end": 41.9,
+            "word": "think"
+          },
+          {
+            "start": 41.9,
+            "end": 42.04,
+            "word": "we"
+          },
+          {
+            "start": 42.04,
+            "end": 42.18,
+            "word": "have"
+          },
+          {
+            "start": 42.18,
+            "end": 42.5,
+            "word": "chances"
+          },
+          {
+            "start": 42.5,
+            "end": 42.84,
+            "word": "guys,"
+          },
+          {
+            "start": 42.84,
+            "end": 45.02,
+            "word": "but"
+          },
+          {
+            "start": 45.02,
+            "end": 45.16,
+            "word": "be"
+          },
+          {
+            "start": 45.16,
+            "end": 45.46,
+            "word": "honest"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-9689",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=2h41m29s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-9689.mp4"
+    }
+  },
+  "vod2971119653-8969": {
+    "highlight_score": 4,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає у браузерну 2D міні-гру про хуки Пуджа та дивується своїй раптовій смерті.",
+    "reason": "Це браузерна 2D-гра, а не клієнт Dota 2, і момент не має яскравого вірусного потенціалу.",
+    "best_start": 5.0,
+    "best_end": 14.0,
+    "peak_time": 7.5,
+    "hook": "Денді грає в 2D Пуджа",
+    "seo_line": "Dendi Pudge браузерна 2D гра Hook Royale | Dota 2",
+    "caption": "Денді вирішив протестувати свої хуки у 2D браузерній міні-грі. Як вам такий спін-офф?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#pudge",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що? Ти жартуєш?"
+      },
+      {
+        "i": 1,
+        "text": "Блін!"
+      },
+      {
+        "i": 2,
+        "text": "Це якась дурниця"
+      },
+      {
+        "i": 3,
+        "text": "Так коротко"
+      },
+      {
+        "i": 4,
+        "text": "Ні, чувак. У мене залишилося 2 життя. Що це за бісівщина?"
+      },
+      {
+        "i": 5,
+        "text": "О, блок! Ви жартуєте?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.84,
+        "end": 31.56,
+        "text": "What are you kidding, but is it easy? What's that? Oh",
+        "words": [
+          {
+            "start": 7.84,
+            "end": 8.46,
+            "word": "What"
+          },
+          {
+            "start": 8.46,
+            "end": 9.08,
+            "word": "are"
+          },
+          {
+            "start": 9.08,
+            "end": 9.22,
+            "word": "you"
+          },
+          {
+            "start": 9.22,
+            "end": 9.64,
+            "word": "kidding,"
+          },
+          {
+            "start": 10.34,
+            "end": 10.7,
+            "word": "but"
+          },
+          {
+            "start": 10.7,
+            "end": 11.74,
+            "word": "is"
+          },
+          {
+            "start": 20.5,
+            "end": 20.68,
+            "word": "it"
+          },
+          {
+            "start": 25.48,
+            "end": 26.48,
+            "word": "easy?"
+          },
+          {
+            "start": 28.4,
+            "end": 29.02,
+            "word": "What's"
+          },
+          {
+            "start": 29.02,
+            "end": 29.2,
+            "word": "that?"
+          },
+          {
+            "start": 30.94,
+            "end": 31.56,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 31.56,
+        "end": 32.8,
+        "text": "It's some bullshit",
+        "words": [
+          {
+            "start": 31.56,
+            "end": 31.9,
+            "word": "It's"
+          },
+          {
+            "start": 31.9,
+            "end": 32.1,
+            "word": "some"
+          },
+          {
+            "start": 32.1,
+            "end": 32.8,
+            "word": "bullshit"
+          }
+        ]
+      },
+      {
+        "start": 36.5,
+        "end": 38.02,
+        "text": "So so short",
+        "words": [
+          {
+            "start": 36.5,
+            "end": 37.16,
+            "word": "So"
+          },
+          {
+            "start": 37.16,
+            "end": 37.5,
+            "word": "so"
+          },
+          {
+            "start": 37.5,
+            "end": 38.02,
+            "word": "short"
+          }
+        ]
+      },
+      {
+        "start": 42.05,
+        "end": 45.83,
+        "text": "No, man. I have two lies left. What the hell is this?",
+        "words": [
+          {
+            "start": 42.05,
+            "end": 42.67,
+            "word": "No,"
+          },
+          {
+            "start": 42.83,
+            "end": 43.23,
+            "word": "man."
+          },
+          {
+            "start": 43.31,
+            "end": 43.43,
+            "word": "I"
+          },
+          {
+            "start": 43.43,
+            "end": 43.61,
+            "word": "have"
+          },
+          {
+            "start": 43.61,
+            "end": 43.77,
+            "word": "two"
+          },
+          {
+            "start": 43.77,
+            "end": 44.05,
+            "word": "lies"
+          },
+          {
+            "start": 44.05,
+            "end": 44.45,
+            "word": "left."
+          },
+          {
+            "start": 44.45,
+            "end": 44.71,
+            "word": "What"
+          },
+          {
+            "start": 44.71,
+            "end": 44.87,
+            "word": "the"
+          },
+          {
+            "start": 44.87,
+            "end": 45.09,
+            "word": "hell"
+          },
+          {
+            "start": 45.09,
+            "end": 45.33,
+            "word": "is"
+          },
+          {
+            "start": 45.33,
+            "end": 45.83,
+            "word": "this?"
+          }
+        ]
+      },
+      {
+        "start": 46.13,
+        "end": 49.87,
+        "text": "Getting this. Oh block. Are you are you kidding me?",
+        "words": [
+          {
+            "start": 46.13,
+            "end": 46.73,
+            "word": "Getting"
+          },
+          {
+            "start": 46.73,
+            "end": 46.95,
+            "word": "this."
+          },
+          {
+            "start": 47.07,
+            "end": 47.15,
+            "word": "Oh"
+          },
+          {
+            "start": 47.15,
+            "end": 47.57,
+            "word": "block."
+          },
+          {
+            "start": 47.95,
+            "end": 48.57,
+            "word": "Are"
+          },
+          {
+            "start": 48.57,
+            "end": 48.85,
+            "word": "you"
+          },
+          {
+            "start": 48.85,
+            "end": 49.13,
+            "word": "are"
+          },
+          {
+            "start": 49.13,
+            "end": 49.27,
+            "word": "you"
+          },
+          {
+            "start": 49.27,
+            "end": 49.59,
+            "word": "kidding"
+          },
+          {
+            "start": 49.59,
+            "end": 49.87,
+            "word": "me?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-8969",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=2h29m29s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-8969.mp4"
+    }
   }
 }
