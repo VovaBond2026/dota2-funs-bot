@@ -20799,7 +20799,8 @@
      5214
     ]
    ],
-   "ratio": 0.12
+   "ratio": 0.12,
+   "fails": 1
   },
   "ljaM1v74TWU": {
    "channel": "Dendi (official)",
@@ -30814,6 +30815,135 @@
    ],
    "language": "English",
    "who": "Miracle-"
+  },
+  "0nNh2FfVFR8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=0nNh2FfVFR8",
+   "channel": "Dota Labyrinth",
+   "title": "Topson Totally Outplayed Kez on Sniper Mid on Low HP in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-15T10:00:12+00:00",
+   "views": 18781,
+   "ratio": 4.17,
+   "analysed_at": "2026-12-28T00:04:56+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 19,
+   "content_type": "pro play",
+   "first_2s_visual": "Topson facecam at top with TOPSON text banner; bottom screen shows Topson playing Sniper on low HP trading hits with Kez in mid river.",
+   "first_2s_audio": "Topson saying 'I'll do this' followed by Sniper game audio 'I'm under attack'.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson on Sniper fights Kez in mid river on low HP, saying 'I'll do this'."
+    },
+    {
+     "t": 3,
+     "what": "Topson retreats toward tower and briefly opens shop menu."
+    },
+    {
+     "t": 6,
+     "what": "Sponsor ad overlay animation pop-up for TastyDrop plays with Russian voiceover."
+    },
+    {
+     "t": 11,
+     "what": "Gameplay resumes as Kez aggressive chases Topson under mid creeps."
+    },
+    {
+     "t": 14,
+     "what": "Topson turns around on very low HP and begins kiting Kez."
+    },
+    {
+     "t": 18,
+     "what": "Topson lands the final hit on Kez, securing First Blood on minimal health."
+    }
+   ],
+   "payoff_at_s": 18,
+   "ending": "Cuts abruptly immediately after the First Blood kill announcement.",
+   "loops": false,
+   "layout": "9:16 vertical crop with Topson facecam framed at top third and mid gameplay at bottom.",
+   "editing": "Facecam overlay, mid-video sponsor ad pop-up graphic insert, clean gameplay cut.",
+   "subtitles": "none",
+   "sound": "Streamer voice, in-game sound effects and hero voice lines, plus short Russian promotional audio overlay at 00:06.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Leverages Topson's name along with high-intent keywords ('Outplayed', 'Low HP', 'Sniper') to maximize click-through rate.",
+   "why": "Hooking immediately with a low-HP duel (00:00) keeps viewers invested to see if Topson survives. The dramatic turnaround at 00:18 delivers the satisfying high-skill payoff expected from a famous pro player.",
+   "copy_for_us": "Start clips directly in the middle of low-HP pro player fights with voice lines intact to instantly secure viewer retention.",
+   "replicable": 5,
+   "heroes": [
+    "Sniper",
+    "Kez"
+   ],
+   "language": "English",
+   "who": "Topson"
+  },
+  "Ugw6FkzwNEo": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=Ugw6FkzwNEo",
+   "channel": "Pirate (dota shorts)",
+   "title": "I will kill you all - PA probably 🤫 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-26T21:20:58+00:00",
+   "views": 28777,
+   "ratio": 3.93,
+   "analysed_at": "2026-12-28T00:05:18+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 27,
+   "content_type": "outplay",
+   "first_2s_visual": "Phantom Assassin entering a teamfight near the river with '/DOTA_PIRATE' watermark and hero HUD pinned at the bottom",
+   "first_2s_audio": "In-game combat sound effects, hero attacks, spell sounds",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Phantom Assassin (PA) moves into a late-game teamfight in the river area."
+    },
+    {
+     "t": 2,
+     "what": "PA blinks onto enemy hero inside Ice Wall and lands critical strikes."
+    },
+    {
+     "t": 7,
+     "what": "PA maneuvers around the fight, slicing through enemy team with high damage."
+    },
+    {
+     "t": 14,
+     "what": "Chaotic teamfight intensifies with Phoenix Supernova and AoE abilities."
+    },
+    {
+     "t": 17,
+     "what": "PA gets a Double Kill."
+    },
+    {
+     "t": 21,
+     "what": "PA gets a Triple Kill."
+    },
+    {
+     "t": 23,
+     "what": "PA gets an Ultra Kill."
+    },
+    {
+     "t": 26,
+     "what": "PA gets the 5th kill securing a RAMPAGE."
+    }
+   ],
+   "payoff_at_s": 26,
+   "ending": "Cuts immediately after the RAMPAGE announcement text flashes on screen",
+   "loops": false,
+   "layout": "9:16 vertical video with gameplay in the upper frame and PA hero inventory/ability HUD anchored at the bottom",
+   "editing": "Clean vertical presentation, cropped to center on hero action, custom HUD layout at bottom, no external cuts or meme overlays",
+   "subtitles": "none",
+   "sound": "Game sound effects with default Dota 2 announcer calling out Double Kill, Triple Kill, Ultra Kill, and Rampage",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Employs an inner monologue quote ('I will kill you all - PA probably') to set up the expectation of a Phantom Assassin rampage showcase",
+   "why": "High retention driven by non-stop teamfight carnage. The visible Divine Rapier in the bottom HUD at 0:00 establishes huge stakes, and the ascending killstreak notifications (17s Double Kill to 26s Rampage) build continuous momentum until the end.",
+   "copy_for_us": "Keep the streamer's hero HUD and inventory visible at the bottom during carry hyper-outplays so viewers immediately see items like Divine Rapier that explain the high damage.",
+   "replicable": 4,
+   "heroes": [
+    "Phantom Assassin"
+   ],
+   "language": "English",
+   "who": "ZRL"
   }
  },
  "synth_at": "2026-12-27T10:32:19+00:00",
