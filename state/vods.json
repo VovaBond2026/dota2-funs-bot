@@ -696,8 +696,11 @@
  },
  "2971168081": {
   "streamer": "Ghostik",
-  "scanned": 21401,
-  "cut": [],
+  "scanned": 22200,
+  "cut": [
+   22199,
+   22038
+  ],
   "title": "Фінальний бос🔥МАЛЕНІЯ🔥(305-0)"
  },
  "2971206376": {
@@ -721,6 +724,15 @@
   "cut": [
    2750,
    2627
+  ],
+  "title": "type 4 for good luck in 2027"
+ },
+ "2971383701": {
+  "streamer": "qojqva",
+  "scanned": 5550,
+  "cut": [
+   2482,
+   16
   ],
   "title": "type 4 for good luck in 2027"
  }

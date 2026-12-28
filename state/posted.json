@@ -5054,5 +5054,52 @@
         "due": "2026-12-28T20:30:00.000Z"
       }
     }
+  },
+  "FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu": {
+    "meta": {
+      "clip_id": "FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu",
+      "clip_url": "https://www.twitch.tv/dendi/clip/FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu.mp4",
+      "hook": "Денді не витримав цього лайнінгу",
+      "caption": "Коли лайнінг перетворюється на справжнє жахіття з перших хвилин. А як ви справляєтеся з важкою лінією?",
+      "seo_line": "Dendi Magnus емоційно тікає з лінії | Dota 2",
+      "hashtags": [
+        "#dota2offertech",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Magnus",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Денді потрапляє під ганг на лінії, ховається в кущах та емоційно тікає на телепорті.",
+      "reason": "Звичайний лайнінг епізод, де Денді просто емоційно лається та тікає на ТП після нападу ворогів.",
+      "window": [
+        4.0,
+        14.5
+      ],
+      "length_s": 13.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-28T20:18:48.638858+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b32c42bc8dc03c7c1730bb2",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-29T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b32c42da12064af87597f22",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-29T08:00:00.000Z"
+      }
+    }
   }
 }
