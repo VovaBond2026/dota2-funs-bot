@@ -101865,5 +101865,787 @@
       "score": 29.1,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-11892.mp4"
     }
+  },
+  "vod2971119653-12537": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спілкується з чатом та підписниками під час гри в лісі на невідомому герої.",
+    "reason": "Кліп складається з розмови стрімера, відсутності яскравих моментів екшену чи епічних бійок, тому не підходить для вірусного шортсу.",
+    "best_start": 15.0,
+    "best_end": 30.0,
+    "peak_time": 21.0,
+    "hook": "Денді розказує про сабів у пабліку",
+    "seo_line": "Денді грає матч та спілкується з чатом Dota 2",
+    "caption": "Як вам такі активні підписники на стрімі? А як ви реагуєте на подібних тіммейтів у пабліку?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О шок. О шок. От випадково 25 людей зустрілися."
+      },
+      {
+        "i": 1,
+        "text": "Давайте вбимо Лондо."
+      },
+      {
+        "i": 2,
+        "text": "Хо-хо-хо-ха-ха-ха."
+      },
+      {
+        "i": 3,
+        "text": "У мене є один з двох супер активних сабів."
+      },
+      {
+        "i": 4,
+        "text": "Один якийсь типу я хуйовий, а інший чувак — за біяка."
+      },
+      {
+        "i": 5,
+        "text": "Ми хочемо побачити це на тавері, нічого не робити всю гру."
+      },
+      {
+        "i": 6,
+        "text": "Йо-йо-йо. Розважайтесь."
+      },
+      {
+        "i": 7,
+        "text": "Навіть досвід падає, але знаєте, я багато не очікую від яху."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 15.95,
+        "end": 28.17,
+        "text": "Oh shit. Oh shit. Oh casual 25 people meet. Let's kill London. Ho, ho, ho, ha, ha, ha.",
+        "words": [
+          {
+            "start": 15.95,
+            "end": 16.53,
+            "word": "Oh"
+          },
+          {
+            "start": 16.53,
+            "end": 16.93,
+            "word": "shit."
+          },
+          {
+            "start": 18.03,
+            "end": 18.61,
+            "word": "Oh"
+          },
+          {
+            "start": 18.61,
+            "end": 19.15,
+            "word": "shit."
+          },
+          {
+            "start": 21.91,
+            "end": 22.49,
+            "word": "Oh"
+          },
+          {
+            "start": 22.49,
+            "end": 22.83,
+            "word": "casual"
+          },
+          {
+            "start": 22.83,
+            "end": 23.69,
+            "word": "25"
+          },
+          {
+            "start": 23.69,
+            "end": 24.21,
+            "word": "people"
+          },
+          {
+            "start": 24.21,
+            "end": 24.53,
+            "word": "meet."
+          },
+          {
+            "start": 24.73,
+            "end": 24.93,
+            "word": "Let's"
+          },
+          {
+            "start": 24.93,
+            "end": 25.09,
+            "word": "kill"
+          },
+          {
+            "start": 25.09,
+            "end": 25.45,
+            "word": "London."
+          },
+          {
+            "start": 26.47,
+            "end": 27.05,
+            "word": "Ho,"
+          },
+          {
+            "start": 27.13,
+            "end": 27.27,
+            "word": "ho,"
+          },
+          {
+            "start": 27.35,
+            "end": 27.55,
+            "word": "ho,"
+          },
+          {
+            "start": 27.55,
+            "end": 27.75,
+            "word": "ha,"
+          },
+          {
+            "start": 27.83,
+            "end": 27.97,
+            "word": "ha,"
+          },
+          {
+            "start": 27.97,
+            "end": 28.17,
+            "word": "ha."
+          }
+        ]
+      },
+      {
+        "start": 28.27,
+        "end": 35.29,
+        "text": "I have one of the two actually super active subs. One is like yahoo yo way and another",
+        "words": [
+          {
+            "start": 28.27,
+            "end": 28.39,
+            "word": "I"
+          },
+          {
+            "start": 28.39,
+            "end": 28.59,
+            "word": "have"
+          },
+          {
+            "start": 28.59,
+            "end": 28.97,
+            "word": "one"
+          },
+          {
+            "start": 28.97,
+            "end": 29.21,
+            "word": "of"
+          },
+          {
+            "start": 29.21,
+            "end": 29.49,
+            "word": "the"
+          },
+          {
+            "start": 29.49,
+            "end": 30.15,
+            "word": "two"
+          },
+          {
+            "start": 30.15,
+            "end": 30.47,
+            "word": "actually"
+          },
+          {
+            "start": 30.47,
+            "end": 30.87,
+            "word": "super"
+          },
+          {
+            "start": 30.87,
+            "end": 31.23,
+            "word": "active"
+          },
+          {
+            "start": 31.23,
+            "end": 31.65,
+            "word": "subs."
+          },
+          {
+            "start": 32.63,
+            "end": 32.93,
+            "word": "One"
+          },
+          {
+            "start": 32.93,
+            "end": 33.11,
+            "word": "is"
+          },
+          {
+            "start": 33.11,
+            "end": 33.47,
+            "word": "like"
+          },
+          {
+            "start": 33.47,
+            "end": 34.41,
+            "word": "yahoo"
+          },
+          {
+            "start": 34.41,
+            "end": 34.61,
+            "word": "yo"
+          },
+          {
+            "start": 34.61,
+            "end": 34.81,
+            "word": "way"
+          },
+          {
+            "start": 34.81,
+            "end": 34.97,
+            "word": "and"
+          },
+          {
+            "start": 34.97,
+            "end": 35.29,
+            "word": "another"
+          }
+        ]
+      },
+      {
+        "start": 35.29,
+        "end": 41.81,
+        "text": "guy is like Zabi Yaka. We want to see it on tower do nothing all game. Yo, yo, yo.",
+        "words": [
+          {
+            "start": 35.29,
+            "end": 35.63,
+            "word": "guy"
+          },
+          {
+            "start": 35.63,
+            "end": 35.77,
+            "word": "is"
+          },
+          {
+            "start": 35.77,
+            "end": 35.95,
+            "word": "like"
+          },
+          {
+            "start": 35.95,
+            "end": 36.31,
+            "word": "Zabi"
+          },
+          {
+            "start": 36.31,
+            "end": 36.71,
+            "word": "Yaka."
+          },
+          {
+            "start": 37.95,
+            "end": 38.27,
+            "word": "We"
+          },
+          {
+            "start": 38.27,
+            "end": 38.37,
+            "word": "want"
+          },
+          {
+            "start": 38.37,
+            "end": 38.51,
+            "word": "to"
+          },
+          {
+            "start": 38.51,
+            "end": 38.67,
+            "word": "see"
+          },
+          {
+            "start": 38.67,
+            "end": 38.83,
+            "word": "it"
+          },
+          {
+            "start": 38.83,
+            "end": 39.43,
+            "word": "on"
+          },
+          {
+            "start": 39.43,
+            "end": 39.77,
+            "word": "tower"
+          },
+          {
+            "start": 39.77,
+            "end": 40.09,
+            "word": "do"
+          },
+          {
+            "start": 40.09,
+            "end": 40.43,
+            "word": "nothing"
+          },
+          {
+            "start": 40.43,
+            "end": 40.87,
+            "word": "all"
+          },
+          {
+            "start": 40.87,
+            "end": 41.11,
+            "word": "game."
+          },
+          {
+            "start": 41.27,
+            "end": 41.39,
+            "word": "Yo,"
+          },
+          {
+            "start": 41.57,
+            "end": 41.57,
+            "word": "yo,"
+          },
+          {
+            "start": 41.61,
+            "end": 41.81,
+            "word": "yo."
+          }
+        ]
+      },
+      {
+        "start": 41.81,
+        "end": 49.92,
+        "text": "Have fun. Even XP is falling but you know like I don't expect much from yahoo.",
+        "words": [
+          {
+            "start": 41.81,
+            "end": 42.17,
+            "word": "Have"
+          },
+          {
+            "start": 42.17,
+            "end": 42.53,
+            "word": "fun."
+          },
+          {
+            "start": 45.88,
+            "end": 46.44,
+            "word": "Even"
+          },
+          {
+            "start": 46.44,
+            "end": 46.8,
+            "word": "XP"
+          },
+          {
+            "start": 46.8,
+            "end": 47.04,
+            "word": "is"
+          },
+          {
+            "start": 47.04,
+            "end": 47.3,
+            "word": "falling"
+          },
+          {
+            "start": 47.3,
+            "end": 47.64,
+            "word": "but"
+          },
+          {
+            "start": 47.64,
+            "end": 47.84,
+            "word": "you"
+          },
+          {
+            "start": 47.84,
+            "end": 48.04,
+            "word": "know"
+          },
+          {
+            "start": 48.04,
+            "end": 48.32,
+            "word": "like"
+          },
+          {
+            "start": 48.32,
+            "end": 48.64,
+            "word": "I"
+          },
+          {
+            "start": 48.64,
+            "end": 48.86,
+            "word": "don't"
+          },
+          {
+            "start": 48.86,
+            "end": 49.02,
+            "word": "expect"
+          },
+          {
+            "start": 49.02,
+            "end": 49.32,
+            "word": "much"
+          },
+          {
+            "start": 49.32,
+            "end": 49.54,
+            "word": "from"
+          },
+          {
+            "start": 49.54,
+            "end": 49.92,
+            "word": "yahoo."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-12537",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=3h28m57s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-12537.mp4"
+    }
+  },
+  "vod2971119653-12828": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді разом із командою програє заміс біля бази та жорстко емоціонує після смерті.",
+    "reason": "Гучна та кумедна реакція Денді на безглузду поразку в бійці ідеально підходить для формату TikTok.",
+    "best_start": 20.0,
+    "best_end": 44.0,
+    "peak_time": 36.0,
+    "hook": "Денді не витримав цієї бійки",
+    "seo_line": "Dendi Bex & Bogg епічний фейл та палання у замісі | Dota 2",
+    "caption": "Денді просто в шоці від того, як безглуздо програвся цей заміс! А як ви реагуєте на подібні фейли тиммейтів у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ні, немає дасту на Расту, сюрприз."
+      },
+      {
+        "i": 1,
+        "text": "Ой, блять."
+      },
+      {
+        "i": 2,
+        "text": "Ой, блять."
+      },
+      {
+        "i": 3,
+        "text": "Ой, блять."
+      },
+      {
+        "i": 4,
+        "text": "Та не треба, блять."
+      },
+      {
+        "i": 5,
+        "text": "Типу."
+      },
+      {
+        "i": 6,
+        "text": "Та ну ні, ми настільки тупі, блять."
+      },
+      {
+        "i": 7,
+        "text": "Взяв."
+      },
+      {
+        "i": 8,
+        "text": "Ммм."
+      },
+      {
+        "i": 9,
+        "text": "Ой, моя дупа!"
+      },
+      {
+        "i": 10,
+        "text": "Ой, блять."
+      },
+      {
+        "i": 11,
+        "text": "Ой, блять."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.22,
+        "end": 4.62,
+        "text": "No, no dust on Rasta, surprise.",
+        "words": [
+          {
+            "start": 2.22,
+            "end": 3.04,
+            "word": "No,"
+          },
+          {
+            "start": 3.1,
+            "end": 3.24,
+            "word": "no"
+          },
+          {
+            "start": 3.24,
+            "end": 3.58,
+            "word": "dust"
+          },
+          {
+            "start": 3.58,
+            "end": 3.78,
+            "word": "on"
+          },
+          {
+            "start": 3.78,
+            "end": 4.14,
+            "word": "Rasta,"
+          },
+          {
+            "start": 4.32,
+            "end": 4.62,
+            "word": "surprise."
+          }
+        ]
+      },
+      {
+        "start": 9.63,
+        "end": 11.23,
+        "text": "Oh, blyat.",
+        "words": [
+          {
+            "start": 9.63,
+            "end": 10.35,
+            "word": "Oh,"
+          },
+          {
+            "start": 10.49,
+            "end": 11.23,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 13.43,
+        "end": 15.07,
+        "text": "Oh, blyat.",
+        "words": [
+          {
+            "start": 13.43,
+            "end": 14.25,
+            "word": "Oh,"
+          },
+          {
+            "start": 14.25,
+            "end": 15.07,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 15.49,
+        "end": 17.03,
+        "text": "Oh, blyat.",
+        "words": [
+          {
+            "start": 15.49,
+            "end": 15.83,
+            "word": "Oh,"
+          },
+          {
+            "start": 15.97,
+            "end": 17.03,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 18.07,
+        "end": 19.45,
+        "text": "Don't, blyat.",
+        "words": [
+          {
+            "start": 18.07,
+            "end": 18.89,
+            "word": "Don't,"
+          },
+          {
+            "start": 18.89,
+            "end": 19.45,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 22.93,
+        "end": 23.23,
+        "text": "Like.",
+        "words": [
+          {
+            "start": 22.93,
+            "end": 23.23,
+            "word": "Like."
+          }
+        ]
+      },
+      {
+        "start": 26.37,
+        "end": 28.57,
+        "text": "No way we are red stupid, blyat.",
+        "words": [
+          {
+            "start": 26.37,
+            "end": 26.69,
+            "word": "No"
+          },
+          {
+            "start": 26.69,
+            "end": 26.99,
+            "word": "way"
+          },
+          {
+            "start": 26.99,
+            "end": 27.15,
+            "word": "we"
+          },
+          {
+            "start": 27.15,
+            "end": 27.33,
+            "word": "are"
+          },
+          {
+            "start": 27.33,
+            "end": 27.55,
+            "word": "red"
+          },
+          {
+            "start": 27.55,
+            "end": 27.93,
+            "word": "stupid,"
+          },
+          {
+            "start": 28.17,
+            "end": 28.57,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 32.42,
+        "end": 32.92,
+        "text": "Took.",
+        "words": [
+          {
+            "start": 32.42,
+            "end": 32.92,
+            "word": "Took."
+          }
+        ]
+      },
+      {
+        "start": 34.08,
+        "end": 34.34,
+        "text": "Mmm.",
+        "words": [
+          {
+            "start": 34.08,
+            "end": 34.34,
+            "word": "Mmm."
+          }
+        ]
+      },
+      {
+        "start": 35.3,
+        "end": 38.28,
+        "text": "Oh, my ass.",
+        "words": [
+          {
+            "start": 35.3,
+            "end": 36.12,
+            "word": "Oh,"
+          },
+          {
+            "start": 37.32,
+            "end": 37.64,
+            "word": "my"
+          },
+          {
+            "start": 37.64,
+            "end": 38.28,
+            "word": "ass."
+          }
+        ]
+      },
+      {
+        "start": 42.75,
+        "end": 43.37,
+        "text": "Oh, blyat.",
+        "words": [
+          {
+            "start": 42.75,
+            "end": 42.93,
+            "word": "Oh,"
+          },
+          {
+            "start": 42.95,
+            "end": 43.37,
+            "word": "blyat."
+          }
+        ]
+      },
+      {
+        "start": 43.37,
+        "end": 44.67,
+        "text": "Oh, blyat.",
+        "words": [
+          {
+            "start": 43.37,
+            "end": 43.37,
+            "word": "Oh,"
+          },
+          {
+            "start": 43.39,
+            "end": 44.67,
+            "word": "blyat."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-12828",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=3h33m48s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-12828.mp4"
+    }
   }
 }

@@ -4912,17 +4912,68 @@
         "via": "zernio",
         "post_id": "6b325eae34343d8f590be210",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-28T15:00:00.000Z",
-        "metrics_at": "2026-12-28T15:01:37.967666+00:00"
+        "metrics_at": "2026-12-28T16:01:38.810254+00:00",
+        "sent_at": "2026-12-28T15:07:40.383Z",
+        "link": "https://www.instagram.com/reel/DhfyUBdumni/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b325eb096dcec0417c4c3fc",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-28T15:00:00.000Z",
-        "metrics_at": "2026-12-28T15:01:37.967666+00:00"
+        "metrics_at": "2026-12-28T16:01:38.810254+00:00",
+        "sent_at": "2026-12-28T15:24:57.179Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7724371405248187668"
+      }
+    }
+  },
+  "vod2971119653-12828": {
+    "meta": {
+      "clip_id": "vod2971119653-12828",
+      "clip_url": "https://www.twitch.tv/videos/2971119653?t=3h33m48s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2971119653-12828.mp4",
+      "hook": "Денді не витримав цієї бійки",
+      "caption": "Денді просто в шоці від того, як безглуздо програвся цей заміс! А як ви реагуєте на подібні фейли тиммейтів у пабліку?",
+      "seo_line": "Dendi Bex & Bogg епічний фейл та палання у замісі | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Bex & Bogg",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Денді разом із командою програє заміс біля бази та жорстко емоціонує після смерті.",
+      "reason": "Гучна та кумедна реакція Денді на безглузду поразку в бійці ідеально підходить для формату TikTok.",
+      "window": [
+        19.5,
+        44.5
+      ],
+      "length_s": 27.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-28T16:06:25.613092+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b3289056e31189f3bd426c2",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-28T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b328907f6d563b7e69caf2c",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-28T18:00:00.000Z"
       }
     }
   }
