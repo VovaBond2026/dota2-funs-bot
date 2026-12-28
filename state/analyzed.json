@@ -99187,5 +99187,857 @@
       "score": 29.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-3336.mp4"
     }
+  },
+  "vod2971119653-5790": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді ходить по карті та запитує у чату про свою попередню гру на Магнусі.",
+    "reason": "У кліпі немає жодного яскравого моменту, бійки чи фейлу, лише звичайне переміщення та розмова з чатом.",
+    "best_start": 40.0,
+    "best_end": 50.0,
+    "peak_time": 43.0,
+    "hook": "Денді згадує минулу гру",
+    "seo_line": "Dendi Pudge розповідає про гру на Magnus Dota 2",
+    "caption": "Денді нагадує глядачам про свою минулу катку. А ви пам'ятаєте його фірмового Магнуса?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хлопці, нагадую вам: коли я грав на Магнусі в минулій грі, що сталося?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 41.76,
+        "end": 46.28,
+        "text": "Guys, I remind you, when I was offline Magnus last game, what happened?",
+        "words": [
+          {
+            "start": 41.76,
+            "end": 42.24,
+            "word": "Guys,"
+          },
+          {
+            "start": 42.4,
+            "end": 42.58,
+            "word": "I"
+          },
+          {
+            "start": 42.58,
+            "end": 42.82,
+            "word": "remind"
+          },
+          {
+            "start": 42.82,
+            "end": 43.22,
+            "word": "you,"
+          },
+          {
+            "start": 43.66,
+            "end": 43.76,
+            "word": "when"
+          },
+          {
+            "start": 43.76,
+            "end": 43.94,
+            "word": "I"
+          },
+          {
+            "start": 43.94,
+            "end": 44.16,
+            "word": "was"
+          },
+          {
+            "start": 44.16,
+            "end": 44.54,
+            "word": "offline"
+          },
+          {
+            "start": 44.54,
+            "end": 45.12,
+            "word": "Magnus"
+          },
+          {
+            "start": 45.12,
+            "end": 45.32,
+            "word": "last"
+          },
+          {
+            "start": 45.32,
+            "end": 45.62,
+            "word": "game,"
+          },
+          {
+            "start": 45.78,
+            "end": 45.92,
+            "word": "what"
+          },
+          {
+            "start": 45.92,
+            "end": 46.28,
+            "word": "happened?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-5790",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=1h36m30s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-5790.mp4"
+    }
+  },
+  "vod2971119653-5569": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Денді ходить по карті на Pudge та скаржиться на пасивну гру своїх союзників.",
+    "reason": "У роліку відсутній динамічний геймплей, хайлайти чи гучні емоції, це лише спокійна розмова про проблеми в пабліку.",
+    "best_start": 10.0,
+    "best_end": 29.0,
+    "peak_time": 17.0,
+    "hook": "Денді не витримав гри союзників",
+    "seo_line": "Dendi Pudge скаржиться на тиммейтів у Dota 2",
+    "caption": "Денді вважає, що без допомоги команди виграти в Доту неможливо. А ви часто потрапляєте в подібні пабліки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Краще, коли в тебе є тиммейти. У мене немає тиммейтів."
+      },
+      {
+        "i": 1,
+        "text": "Це якась мавпяча гра, хлопці. Не думаю, що когось вб'ю."
+      },
+      {
+        "i": 2,
+        "text": "Ми могли 25 разів покарати Інвокера, у мене був перевага по рівню."
+      },
+      {
+        "i": 3,
+        "text": "Замість цього карають мене, розумієте? У мене просто немає тиммейтів."
+      },
+      {
+        "i": 4,
+        "text": "Зачекайте хвилинку, я повертаюся."
+      },
+      {
+        "i": 5,
+        "text": "Врандрейнджер мала знищувати Марса ближнього бою."
+      },
+      {
+        "i": 6,
+        "text": "Мій Даззл навіть не поворухнувся, зате вороги закемпили мене на міді."
+      },
+      {
+        "i": 7,
+        "text": "І навіщо мені заходити на хайграунд? Для чого?"
+      },
+      {
+        "i": 8,
+        "text": "Ми просто не можемо грати в Доту."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 10.44,
+        "end": 13.68,
+        "text": "Ledger, better if you have teammates. I don't have teammates.",
+        "words": [
+          {
+            "start": 10.44,
+            "end": 10.88,
+            "word": "Ledger,"
+          },
+          {
+            "start": 10.96,
+            "end": 11.16,
+            "word": "better"
+          },
+          {
+            "start": 11.16,
+            "end": 11.94,
+            "word": "if"
+          },
+          {
+            "start": 11.94,
+            "end": 12.04,
+            "word": "you"
+          },
+          {
+            "start": 12.04,
+            "end": 12.24,
+            "word": "have"
+          },
+          {
+            "start": 12.24,
+            "end": 12.54,
+            "word": "teammates."
+          },
+          {
+            "start": 12.96,
+            "end": 13.08,
+            "word": "I"
+          },
+          {
+            "start": 13.08,
+            "end": 13.18,
+            "word": "don't"
+          },
+          {
+            "start": 13.18,
+            "end": 13.32,
+            "word": "have"
+          },
+          {
+            "start": 13.32,
+            "end": 13.68,
+            "word": "teammates."
+          }
+        ]
+      },
+      {
+        "start": 15.48,
+        "end": 19.4,
+        "text": "It's an ape game, guys. I don't think I'm gonna kill anyone.",
+        "words": [
+          {
+            "start": 15.48,
+            "end": 15.92,
+            "word": "It's"
+          },
+          {
+            "start": 15.92,
+            "end": 16.06,
+            "word": "an"
+          },
+          {
+            "start": 16.06,
+            "end": 16.28,
+            "word": "ape"
+          },
+          {
+            "start": 16.28,
+            "end": 16.54,
+            "word": "game,"
+          },
+          {
+            "start": 16.58,
+            "end": 16.8,
+            "word": "guys."
+          },
+          {
+            "start": 17.42,
+            "end": 17.84,
+            "word": "I"
+          },
+          {
+            "start": 17.84,
+            "end": 18.04,
+            "word": "don't"
+          },
+          {
+            "start": 18.04,
+            "end": 18.54,
+            "word": "think"
+          },
+          {
+            "start": 18.54,
+            "end": 18.72,
+            "word": "I'm"
+          },
+          {
+            "start": 18.72,
+            "end": 18.86,
+            "word": "gonna"
+          },
+          {
+            "start": 18.86,
+            "end": 19.1,
+            "word": "kill"
+          },
+          {
+            "start": 19.1,
+            "end": 19.4,
+            "word": "anyone."
+          }
+        ]
+      },
+      {
+        "start": 20.5,
+        "end": 24.48,
+        "text": "We could expose this in Walker 25 times, I was like over leveled.",
+        "words": [
+          {
+            "start": 20.5,
+            "end": 20.94,
+            "word": "We"
+          },
+          {
+            "start": 20.94,
+            "end": 21.12,
+            "word": "could"
+          },
+          {
+            "start": 21.12,
+            "end": 21.54,
+            "word": "expose"
+          },
+          {
+            "start": 21.54,
+            "end": 21.76,
+            "word": "this"
+          },
+          {
+            "start": 21.76,
+            "end": 21.88,
+            "word": "in"
+          },
+          {
+            "start": 21.88,
+            "end": 22.04,
+            "word": "Walker"
+          },
+          {
+            "start": 22.04,
+            "end": 22.52,
+            "word": "25"
+          },
+          {
+            "start": 22.52,
+            "end": 23.0,
+            "word": "times,"
+          },
+          {
+            "start": 23.32,
+            "end": 23.42,
+            "word": "I"
+          },
+          {
+            "start": 23.42,
+            "end": 23.6,
+            "word": "was"
+          },
+          {
+            "start": 23.6,
+            "end": 23.72,
+            "word": "like"
+          },
+          {
+            "start": 23.72,
+            "end": 23.92,
+            "word": "over"
+          },
+          {
+            "start": 23.92,
+            "end": 24.48,
+            "word": "leveled."
+          }
+        ]
+      },
+      {
+        "start": 25.24,
+        "end": 28.94,
+        "text": "Instead, I'm getting exposed, you know? Like I just don't have teammates.",
+        "words": [
+          {
+            "start": 25.24,
+            "end": 25.64,
+            "word": "Instead,"
+          },
+          {
+            "start": 25.78,
+            "end": 25.96,
+            "word": "I'm"
+          },
+          {
+            "start": 25.96,
+            "end": 26.14,
+            "word": "getting"
+          },
+          {
+            "start": 26.14,
+            "end": 26.54,
+            "word": "exposed,"
+          },
+          {
+            "start": 27.12,
+            "end": 27.3,
+            "word": "you"
+          },
+          {
+            "start": 27.3,
+            "end": 27.42,
+            "word": "know?"
+          },
+          {
+            "start": 27.94,
+            "end": 28.1,
+            "word": "Like"
+          },
+          {
+            "start": 28.1,
+            "end": 28.18,
+            "word": "I"
+          },
+          {
+            "start": 28.18,
+            "end": 28.3,
+            "word": "just"
+          },
+          {
+            "start": 28.3,
+            "end": 28.44,
+            "word": "don't"
+          },
+          {
+            "start": 28.44,
+            "end": 28.58,
+            "word": "have"
+          },
+          {
+            "start": 28.58,
+            "end": 28.94,
+            "word": "teammates."
+          }
+        ]
+      },
+      {
+        "start": 30.0,
+        "end": 31.44,
+        "text": "Wait a minute, I'm coming back.",
+        "words": [
+          {
+            "start": 30.0,
+            "end": 30.5,
+            "word": "Wait"
+          },
+          {
+            "start": 30.5,
+            "end": 30.68,
+            "word": "a"
+          },
+          {
+            "start": 30.68,
+            "end": 30.72,
+            "word": "minute,"
+          },
+          {
+            "start": 30.8,
+            "end": 30.98,
+            "word": "I'm"
+          },
+          {
+            "start": 30.98,
+            "end": 31.2,
+            "word": "coming"
+          },
+          {
+            "start": 31.2,
+            "end": 31.44,
+            "word": "back."
+          }
+        ]
+      },
+      {
+        "start": 35.7,
+        "end": 41.12,
+        "text": "Like Windranger is a ranged hero versus Mili Mars, was destroying him super hard.",
+        "words": [
+          {
+            "start": 35.7,
+            "end": 36.2,
+            "word": "Like"
+          },
+          {
+            "start": 36.2,
+            "end": 36.7,
+            "word": "Windranger"
+          },
+          {
+            "start": 36.7,
+            "end": 37.44,
+            "word": "is"
+          },
+          {
+            "start": 37.44,
+            "end": 37.7,
+            "word": "a"
+          },
+          {
+            "start": 37.7,
+            "end": 37.86,
+            "word": "ranged"
+          },
+          {
+            "start": 37.86,
+            "end": 38.14,
+            "word": "hero"
+          },
+          {
+            "start": 38.14,
+            "end": 38.4,
+            "word": "versus"
+          },
+          {
+            "start": 38.4,
+            "end": 38.72,
+            "word": "Mili"
+          },
+          {
+            "start": 38.72,
+            "end": 39.02,
+            "word": "Mars,"
+          },
+          {
+            "start": 39.4,
+            "end": 39.56,
+            "word": "was"
+          },
+          {
+            "start": 39.56,
+            "end": 40.08,
+            "word": "destroying"
+          },
+          {
+            "start": 40.08,
+            "end": 40.44,
+            "word": "him"
+          },
+          {
+            "start": 40.44,
+            "end": 40.74,
+            "word": "super"
+          },
+          {
+            "start": 40.74,
+            "end": 41.12,
+            "word": "hard."
+          }
+        ]
+      },
+      {
+        "start": 41.78,
+        "end": 45.24,
+        "text": "My Dazzle didn't move. Instead, enemy moved, camped me middle.",
+        "words": [
+          {
+            "start": 41.78,
+            "end": 41.92,
+            "word": "My"
+          },
+          {
+            "start": 41.92,
+            "end": 42.22,
+            "word": "Dazzle"
+          },
+          {
+            "start": 42.22,
+            "end": 42.46,
+            "word": "didn't"
+          },
+          {
+            "start": 42.46,
+            "end": 42.74,
+            "word": "move."
+          },
+          {
+            "start": 43.32,
+            "end": 43.62,
+            "word": "Instead,"
+          },
+          {
+            "start": 43.72,
+            "end": 43.98,
+            "word": "enemy"
+          },
+          {
+            "start": 43.98,
+            "end": 44.38,
+            "word": "moved,"
+          },
+          {
+            "start": 44.56,
+            "end": 44.82,
+            "word": "camped"
+          },
+          {
+            "start": 44.82,
+            "end": 44.92,
+            "word": "me"
+          },
+          {
+            "start": 44.92,
+            "end": 45.24,
+            "word": "middle."
+          }
+        ]
+      },
+      {
+        "start": 45.7,
+        "end": 47.96,
+        "text": "Like, so why do I need to take ledge? For what?",
+        "words": [
+          {
+            "start": 45.7,
+            "end": 45.7,
+            "word": "Like,"
+          },
+          {
+            "start": 45.88,
+            "end": 46.0,
+            "word": "so"
+          },
+          {
+            "start": 46.0,
+            "end": 46.2,
+            "word": "why"
+          },
+          {
+            "start": 46.2,
+            "end": 46.36,
+            "word": "do"
+          },
+          {
+            "start": 46.36,
+            "end": 46.52,
+            "word": "I"
+          },
+          {
+            "start": 46.52,
+            "end": 46.72,
+            "word": "need"
+          },
+          {
+            "start": 46.72,
+            "end": 46.88,
+            "word": "to"
+          },
+          {
+            "start": 46.88,
+            "end": 47.16,
+            "word": "take"
+          },
+          {
+            "start": 47.16,
+            "end": 47.38,
+            "word": "ledge?"
+          },
+          {
+            "start": 47.72,
+            "end": 47.78,
+            "word": "For"
+          },
+          {
+            "start": 47.78,
+            "end": 47.96,
+            "word": "what?"
+          }
+        ]
+      },
+      {
+        "start": 48.82,
+        "end": 49.78,
+        "text": "Like, we cannot play Dota.",
+        "words": [
+          {
+            "start": 48.82,
+            "end": 48.96,
+            "word": "Like,"
+          },
+          {
+            "start": 49.02,
+            "end": 49.08,
+            "word": "we"
+          },
+          {
+            "start": 49.08,
+            "end": 49.28,
+            "word": "cannot"
+          },
+          {
+            "start": 49.28,
+            "end": 49.54,
+            "word": "play"
+          },
+          {
+            "start": 49.54,
+            "end": 49.78,
+            "word": "Dota."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2971119653-5569",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Happy Holidays NEW META",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-28T12:05:28Z",
+      "url": "https://www.twitch.tv/videos/2971119653?t=1h32m49s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2971119653-5569.mp4"
+    }
+  },
+  "FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді потрапляє під ганг на лінії, ховається в кущах та емоційно тікає на телепорті.",
+    "reason": "Звичайний лайнінг епізод, де Денді просто емоційно лається та тікає на ТП після нападу ворогів.",
+    "best_start": 4.5,
+    "best_end": 14.0,
+    "peak_time": 9.2,
+    "hook": "Денді не витримав цього лайнінгу",
+    "seo_line": "Dendi Magnus емоційно тікає з лінії | Dota 2",
+    "caption": "Коли лайнінг перетворюється на справжнє жахіття з перших хвилин. А як ви справляєтеся з важкою лінією?",
+    "hashtags": [
+      "#dota2 offertech",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Та бл*ть!"
+      },
+      {
+        "i": 1,
+        "text": "Уууух!"
+      },
+      {
+        "i": 2,
+        "text": "Єбанашки!"
+      },
+      {
+        "i": 3,
+        "text": "Заберіть мене з цієї лінії."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.98,
+        "end": 6.34,
+        "text": "Oh, blyat!",
+        "words": [
+          {
+            "start": 4.98,
+            "end": 5.66,
+            "word": "Oh,"
+          },
+          {
+            "start": 5.66,
+            "end": 6.34,
+            "word": "blyat!"
+          }
+        ]
+      },
+      {
+        "start": 7.66,
+        "end": 8.34,
+        "text": "Waaaaaaah!",
+        "words": [
+          {
+            "start": 7.66,
+            "end": 8.34,
+            "word": "Waaaaaaah!"
+          }
+        ]
+      },
+      {
+        "start": 9.22,
+        "end": 9.9,
+        "text": "BANASHKI!",
+        "words": [
+          {
+            "start": 9.22,
+            "end": 9.9,
+            "word": "BANASHKI!"
+          }
+        ]
+      },
+      {
+        "start": 11.44,
+        "end": 12.78,
+        "text": "Get me out of this lane.",
+        "words": [
+          {
+            "start": 11.44,
+            "end": 11.78,
+            "word": "Get"
+          },
+          {
+            "start": 11.78,
+            "end": 11.96,
+            "word": "me"
+          },
+          {
+            "start": 11.96,
+            "end": 12.22,
+            "word": "out"
+          },
+          {
+            "start": 12.22,
+            "end": 12.4,
+            "word": "of"
+          },
+          {
+            "start": 12.4,
+            "end": 12.54,
+            "word": "this"
+          },
+          {
+            "start": 12.54,
+            "end": 12.78,
+            "word": "lane."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "OHHHHKHHHYEEEEBANASHKI",
+      "views": 12,
+      "duration": 15.1,
+      "created_at": "2026-12-28T12:56:56Z",
+      "url": "https://www.twitch.tv/dendi/clip/FuriousAntsyMouseDeIlluminati-1UdhB1visQyjDmzu",
+      "language": "en",
+      "score": 7.38
+    }
   }
 }
