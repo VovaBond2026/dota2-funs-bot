@@ -108701,5 +108701,1390 @@
       "score": 24.3,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-3921.mp4"
     }
+  },
+  "vod2972083898-6051": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Dendi скаржиться на суперників, звинувачуючи їх у стрімснайпінгу та використання читів під час гри.",
+    "reason": "У відео немає ігрового екшну або яскравого моменту, це лише монолог-скарга стримера.",
+    "best_start": 17.0,
+    "best_end": 41.0,
+    "peak_time": 23.0,
+    "hook": "Денді згорів через стрімснайперів",
+    "seo_line": "Dendi Magnus згорів на стрімснайперів у Dota 2",
+    "caption": "Dendi впевнений, що суперники дивляться його стрім і грають із читами. Часто зустрічаєте стрімснайперів чи читерів у своїх катках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хлопці, я"
+      },
+      {
+        "i": 1,
+        "text": "не вірю! Я не вірю, що це реально, це неправда, йо."
+      },
+      {
+        "i": 2,
+        "text": "Це нереально, вони щойно пішли, типу..."
+      },
+      {
+        "i": 3,
+        "text": "Це нереально, хіба що вони дивляться стрім. Хлопці, це неправда."
+      },
+      {
+        "i": 4,
+        "text": "Це нереально, люди так не грають на цих рангах! Ви мене не підманете."
+      },
+      {
+        "i": 5,
+        "text": "Я знаю, що ви, чорти, дивитеся стрім! Я ж стою в деревах під T1 вежею!"
+      },
+      {
+        "i": 6,
+        "text": "Ніяк у вас тут немає варду чи чогось подібного! Немає такої комунікації, ніби ви знаєте..."
+      },
+      {
+        "i": 7,
+        "text": "Де я телепортуюся! Ви не дурите мене, дурні..."
+      },
+      {
+        "i": 8,
+        "text": "Блін."
+      },
+      {
+        "i": 9,
+        "text": "Дрібні тупі читери... грайте як люди, грайте в Доту, вчіться чомусь, ставайте кращими!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.11,
+        "end": 2.11,
+        "text": "Guys I",
+        "words": [
+          {
+            "start": 0.11,
+            "end": 0.71,
+            "word": "Guys"
+          },
+          {
+            "start": 0.71,
+            "end": 2.11,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 2.75,
+        "end": 8.09,
+        "text": "Don't believe I do not believe it's real like that's not real yo",
+        "words": [
+          {
+            "start": 2.75,
+            "end": 3.15,
+            "word": "Don't"
+          },
+          {
+            "start": 3.15,
+            "end": 3.51,
+            "word": "believe"
+          },
+          {
+            "start": 3.51,
+            "end": 4.35,
+            "word": "I"
+          },
+          {
+            "start": 4.35,
+            "end": 4.61,
+            "word": "do"
+          },
+          {
+            "start": 4.61,
+            "end": 4.83,
+            "word": "not"
+          },
+          {
+            "start": 4.83,
+            "end": 5.25,
+            "word": "believe"
+          },
+          {
+            "start": 5.25,
+            "end": 5.77,
+            "word": "it's"
+          },
+          {
+            "start": 5.77,
+            "end": 6.07,
+            "word": "real"
+          },
+          {
+            "start": 6.07,
+            "end": 6.43,
+            "word": "like"
+          },
+          {
+            "start": 6.43,
+            "end": 6.87,
+            "word": "that's"
+          },
+          {
+            "start": 6.87,
+            "end": 7.03,
+            "word": "not"
+          },
+          {
+            "start": 7.03,
+            "end": 7.41,
+            "word": "real"
+          },
+          {
+            "start": 7.41,
+            "end": 8.09,
+            "word": "yo"
+          }
+        ]
+      },
+      {
+        "start": 9.87,
+        "end": 12.03,
+        "text": "That's not real we just left like",
+        "words": [
+          {
+            "start": 9.87,
+            "end": 10.45,
+            "word": "That's"
+          },
+          {
+            "start": 10.45,
+            "end": 10.57,
+            "word": "not"
+          },
+          {
+            "start": 10.57,
+            "end": 10.85,
+            "word": "real"
+          },
+          {
+            "start": 10.85,
+            "end": 11.03,
+            "word": "we"
+          },
+          {
+            "start": 11.03,
+            "end": 11.23,
+            "word": "just"
+          },
+          {
+            "start": 11.23,
+            "end": 11.55,
+            "word": "left"
+          },
+          {
+            "start": 11.55,
+            "end": 12.03,
+            "word": "like"
+          }
+        ]
+      },
+      {
+        "start": 13.31,
+        "end": 17.09,
+        "text": "That's not real unless they watch that's not real guys",
+        "words": [
+          {
+            "start": 13.31,
+            "end": 13.89,
+            "word": "That's"
+          },
+          {
+            "start": 13.89,
+            "end": 14.07,
+            "word": "not"
+          },
+          {
+            "start": 14.07,
+            "end": 14.41,
+            "word": "real"
+          },
+          {
+            "start": 14.41,
+            "end": 14.93,
+            "word": "unless"
+          },
+          {
+            "start": 14.93,
+            "end": 15.53,
+            "word": "they"
+          },
+          {
+            "start": 15.53,
+            "end": 15.91,
+            "word": "watch"
+          },
+          {
+            "start": 15.91,
+            "end": 16.43,
+            "word": "that's"
+          },
+          {
+            "start": 16.43,
+            "end": 16.57,
+            "word": "not"
+          },
+          {
+            "start": 16.57,
+            "end": 16.85,
+            "word": "real"
+          },
+          {
+            "start": 16.85,
+            "end": 17.09,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 17.09,
+        "end": 21.69,
+        "text": "That's not real people don't play like is it is ranks you're not gonna trick me",
+        "words": [
+          {
+            "start": 17.09,
+            "end": 17.53,
+            "word": "That's"
+          },
+          {
+            "start": 17.53,
+            "end": 17.67,
+            "word": "not"
+          },
+          {
+            "start": 17.67,
+            "end": 18.03,
+            "word": "real"
+          },
+          {
+            "start": 18.03,
+            "end": 18.55,
+            "word": "people"
+          },
+          {
+            "start": 18.55,
+            "end": 18.83,
+            "word": "don't"
+          },
+          {
+            "start": 18.83,
+            "end": 19.03,
+            "word": "play"
+          },
+          {
+            "start": 19.03,
+            "end": 19.21,
+            "word": "like"
+          },
+          {
+            "start": 19.21,
+            "end": 19.39,
+            "word": "is"
+          },
+          {
+            "start": 19.39,
+            "end": 19.53,
+            "word": "it"
+          },
+          {
+            "start": 19.53,
+            "end": 19.69,
+            "word": "is"
+          },
+          {
+            "start": 19.69,
+            "end": 20.13,
+            "word": "ranks"
+          },
+          {
+            "start": 20.13,
+            "end": 20.75,
+            "word": "you're"
+          },
+          {
+            "start": 20.75,
+            "end": 20.93,
+            "word": "not"
+          },
+          {
+            "start": 20.93,
+            "end": 21.13,
+            "word": "gonna"
+          },
+          {
+            "start": 21.13,
+            "end": 21.43,
+            "word": "trick"
+          },
+          {
+            "start": 21.43,
+            "end": 21.69,
+            "word": "me"
+          }
+        ]
+      },
+      {
+        "start": 21.69,
+        "end": 27.23,
+        "text": "I know you cocksuckers are fucking watching the game. I mean is I under trees under tier one tower",
+        "words": [
+          {
+            "start": 21.69,
+            "end": 21.83,
+            "word": "I"
+          },
+          {
+            "start": 21.83,
+            "end": 22.01,
+            "word": "know"
+          },
+          {
+            "start": 22.01,
+            "end": 22.21,
+            "word": "you"
+          },
+          {
+            "start": 22.21,
+            "end": 22.89,
+            "word": "cocksuckers"
+          },
+          {
+            "start": 22.89,
+            "end": 23.05,
+            "word": "are"
+          },
+          {
+            "start": 23.05,
+            "end": 23.37,
+            "word": "fucking"
+          },
+          {
+            "start": 23.37,
+            "end": 23.71,
+            "word": "watching"
+          },
+          {
+            "start": 23.71,
+            "end": 23.91,
+            "word": "the"
+          },
+          {
+            "start": 23.91,
+            "end": 24.13,
+            "word": "game."
+          },
+          {
+            "start": 24.33,
+            "end": 24.91,
+            "word": "I"
+          },
+          {
+            "start": 24.91,
+            "end": 25.09,
+            "word": "mean"
+          },
+          {
+            "start": 25.09,
+            "end": 25.31,
+            "word": "is"
+          },
+          {
+            "start": 25.31,
+            "end": 25.53,
+            "word": "I"
+          },
+          {
+            "start": 25.53,
+            "end": 25.87,
+            "word": "under"
+          },
+          {
+            "start": 25.87,
+            "end": 26.23,
+            "word": "trees"
+          },
+          {
+            "start": 26.23,
+            "end": 26.49,
+            "word": "under"
+          },
+          {
+            "start": 26.49,
+            "end": 26.73,
+            "word": "tier"
+          },
+          {
+            "start": 26.73,
+            "end": 26.89,
+            "word": "one"
+          },
+          {
+            "start": 26.89,
+            "end": 27.23,
+            "word": "tower"
+          }
+        ]
+      },
+      {
+        "start": 27.23,
+        "end": 33.75,
+        "text": "There is no way you have an ops here, but it or something there is no way there is communication like it's like you know",
+        "words": [
+          {
+            "start": 27.23,
+            "end": 27.51,
+            "word": "There"
+          },
+          {
+            "start": 27.51,
+            "end": 27.61,
+            "word": "is"
+          },
+          {
+            "start": 27.61,
+            "end": 27.77,
+            "word": "no"
+          },
+          {
+            "start": 27.77,
+            "end": 28.03,
+            "word": "way"
+          },
+          {
+            "start": 28.03,
+            "end": 28.17,
+            "word": "you"
+          },
+          {
+            "start": 28.17,
+            "end": 28.31,
+            "word": "have"
+          },
+          {
+            "start": 28.31,
+            "end": 28.53,
+            "word": "an"
+          },
+          {
+            "start": 28.53,
+            "end": 28.75,
+            "word": "ops"
+          },
+          {
+            "start": 28.75,
+            "end": 29.13,
+            "word": "here,"
+          },
+          {
+            "start": 29.13,
+            "end": 29.45,
+            "word": "but"
+          },
+          {
+            "start": 29.45,
+            "end": 29.77,
+            "word": "it"
+          },
+          {
+            "start": 29.77,
+            "end": 30.07,
+            "word": "or"
+          },
+          {
+            "start": 30.07,
+            "end": 30.47,
+            "word": "something"
+          },
+          {
+            "start": 30.47,
+            "end": 31.47,
+            "word": "there"
+          },
+          {
+            "start": 31.47,
+            "end": 31.59,
+            "word": "is"
+          },
+          {
+            "start": 31.59,
+            "end": 31.73,
+            "word": "no"
+          },
+          {
+            "start": 31.73,
+            "end": 31.93,
+            "word": "way"
+          },
+          {
+            "start": 31.93,
+            "end": 32.05,
+            "word": "there"
+          },
+          {
+            "start": 32.05,
+            "end": 32.15,
+            "word": "is"
+          },
+          {
+            "start": 32.15,
+            "end": 32.65,
+            "word": "communication"
+          },
+          {
+            "start": 32.65,
+            "end": 33.03,
+            "word": "like"
+          },
+          {
+            "start": 33.03,
+            "end": 33.29,
+            "word": "it's"
+          },
+          {
+            "start": 33.29,
+            "end": 33.43,
+            "word": "like"
+          },
+          {
+            "start": 33.43,
+            "end": 33.57,
+            "word": "you"
+          },
+          {
+            "start": 33.57,
+            "end": 33.75,
+            "word": "know"
+          }
+        ]
+      },
+      {
+        "start": 33.75,
+        "end": 36.97,
+        "text": "Where I'm tipping or something where is no way you cannot trick me you stupid",
+        "words": [
+          {
+            "start": 33.75,
+            "end": 33.95,
+            "word": "Where"
+          },
+          {
+            "start": 33.95,
+            "end": 34.09,
+            "word": "I'm"
+          },
+          {
+            "start": 34.09,
+            "end": 34.35,
+            "word": "tipping"
+          },
+          {
+            "start": 34.35,
+            "end": 34.63,
+            "word": "or"
+          },
+          {
+            "start": 34.63,
+            "end": 34.87,
+            "word": "something"
+          },
+          {
+            "start": 34.87,
+            "end": 35.13,
+            "word": "where"
+          },
+          {
+            "start": 35.13,
+            "end": 35.27,
+            "word": "is"
+          },
+          {
+            "start": 35.27,
+            "end": 35.47,
+            "word": "no"
+          },
+          {
+            "start": 35.47,
+            "end": 35.71,
+            "word": "way"
+          },
+          {
+            "start": 35.71,
+            "end": 35.87,
+            "word": "you"
+          },
+          {
+            "start": 35.87,
+            "end": 36.13,
+            "word": "cannot"
+          },
+          {
+            "start": 36.13,
+            "end": 36.43,
+            "word": "trick"
+          },
+          {
+            "start": 36.43,
+            "end": 36.57,
+            "word": "me"
+          },
+          {
+            "start": 36.57,
+            "end": 36.69,
+            "word": "you"
+          },
+          {
+            "start": 36.69,
+            "end": 36.97,
+            "word": "stupid"
+          }
+        ]
+      },
+      {
+        "start": 37.67,
+        "end": 38.19,
+        "text": "but",
+        "words": [
+          {
+            "start": 37.67,
+            "end": 38.19,
+            "word": "but"
+          }
+        ]
+      },
+      {
+        "start": 42.48,
+        "end": 49.8,
+        "text": "Little dumb cheaters like play like humans play dot I learned something get better",
+        "words": [
+          {
+            "start": 42.48,
+            "end": 43.0,
+            "word": "Little"
+          },
+          {
+            "start": 43.0,
+            "end": 43.52,
+            "word": "dumb"
+          },
+          {
+            "start": 43.52,
+            "end": 44.06,
+            "word": "cheaters"
+          },
+          {
+            "start": 44.06,
+            "end": 44.4,
+            "word": "like"
+          },
+          {
+            "start": 44.4,
+            "end": 45.18,
+            "word": "play"
+          },
+          {
+            "start": 45.18,
+            "end": 46.14,
+            "word": "like"
+          },
+          {
+            "start": 46.14,
+            "end": 46.86,
+            "word": "humans"
+          },
+          {
+            "start": 46.86,
+            "end": 47.62,
+            "word": "play"
+          },
+          {
+            "start": 47.62,
+            "end": 48.0,
+            "word": "dot"
+          },
+          {
+            "start": 48.0,
+            "end": 48.26,
+            "word": "I"
+          },
+          {
+            "start": 48.26,
+            "end": 48.58,
+            "word": "learned"
+          },
+          {
+            "start": 48.58,
+            "end": 49.06,
+            "word": "something"
+          },
+          {
+            "start": 49.06,
+            "end": 49.36,
+            "word": "get"
+          },
+          {
+            "start": 49.36,
+            "end": 49.8,
+            "word": "better"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-6051",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=1h40m51s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-6051.mp4"
+    }
+  },
+  "vod2972083898-6267": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді скаржиться на глядачів стриму та розповідає про неадекватних тіммейтів у пабліку.",
+    "reason": "Це розмовний момент без яскравого ігрового хайлайту, хоча емоції стримера живі.",
+    "best_start": 0.0,
+    "best_end": 18.0,
+    "peak_time": 5.2,
+    "hook": "Денді розніс токсичних глядачів та тіммейтів",
+    "seo_line": "Dendi Magnus говорить про похмурих стримснайперів Dota 2",
+    "caption": "Денді знову не витримав комунікації з «фанатами» в грі. Часто потрапляєте на таких тіммейтів у пабліку?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Свята ненависть, сука, дика ненависть!"
+      },
+      {
+        "i": 1,
+        "text": "Ти звучить дещо параноїдально щодо стрімснаперів?"
+      },
+      {
+        "i": 2,
+        "text": "Бро, як часто ти дивишся стрім?"
+      },
+      {
+        "i": 3,
+        "text": "Скажи мені, будь ласка."
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 4.98,
+        "end": 7.52,
+        "text": "Holy hate, holy fucking hate man.",
+        "words": [
+          {
+            "start": 4.98,
+            "end": 5.5,
+            "word": "Holy"
+          },
+          {
+            "start": 5.5,
+            "end": 5.84,
+            "word": "hate,"
+          },
+          {
+            "start": 6.06,
+            "end": 6.6,
+            "word": "holy"
+          },
+          {
+            "start": 6.6,
+            "end": 6.88,
+            "word": "fucking"
+          },
+          {
+            "start": 6.88,
+            "end": 7.22,
+            "word": "hate"
+          },
+          {
+            "start": 7.22,
+            "end": 7.52,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 12.28,
+        "end": 14.42,
+        "text": "You sound a bit paranoid about the stream snipers?",
+        "words": [
+          {
+            "start": 12.28,
+            "end": 12.54,
+            "word": "You"
+          },
+          {
+            "start": 12.54,
+            "end": 12.74,
+            "word": "sound"
+          },
+          {
+            "start": 12.74,
+            "end": 12.86,
+            "word": "a"
+          },
+          {
+            "start": 12.86,
+            "end": 12.96,
+            "word": "bit"
+          },
+          {
+            "start": 12.96,
+            "end": 13.24,
+            "word": "paranoid"
+          },
+          {
+            "start": 13.24,
+            "end": 13.56,
+            "word": "about"
+          },
+          {
+            "start": 13.56,
+            "end": 13.74,
+            "word": "the"
+          },
+          {
+            "start": 13.74,
+            "end": 13.96,
+            "word": "stream"
+          },
+          {
+            "start": 13.96,
+            "end": 14.42,
+            "word": "snipers?"
+          }
+        ]
+      },
+      {
+        "start": 14.78,
+        "end": 16.98,
+        "text": "Bro, how often do you watch the stream?",
+        "words": [
+          {
+            "start": 14.78,
+            "end": 15.3,
+            "word": "Bro,"
+          },
+          {
+            "start": 15.5,
+            "end": 15.68,
+            "word": "how"
+          },
+          {
+            "start": 15.68,
+            "end": 16.14,
+            "word": "often"
+          },
+          {
+            "start": 16.14,
+            "end": 16.3,
+            "word": "do"
+          },
+          {
+            "start": 16.3,
+            "end": 16.42,
+            "word": "you"
+          },
+          {
+            "start": 16.42,
+            "end": 16.6,
+            "word": "watch"
+          },
+          {
+            "start": 16.6,
+            "end": 16.72,
+            "word": "the"
+          },
+          {
+            "start": 16.72,
+            "end": 16.98,
+            "word": "stream?"
+          }
+        ]
+      },
+      {
+        "start": 17.16,
+        "end": 18.02,
+        "text": "Tell me, please.",
+        "words": [
+          {
+            "start": 17.16,
+            "end": 17.24,
+            "word": "Tell"
+          },
+          {
+            "start": 17.24,
+            "end": 17.42,
+            "word": "me,"
+          },
+          {
+            "start": 17.6,
+            "end": 18.02,
+            "word": "please."
+          }
+        ]
+      },
+      {
+        "start": 25.38,
+        "end": 32.54,
+        "text": "Last time when I said, hey, I wanna play party with somebody who have 3k rank to play",
+        "words": [
+          {
+            "start": 25.38,
+            "end": 25.84,
+            "word": "Last"
+          },
+          {
+            "start": 25.84,
+            "end": 26.34,
+            "word": "time"
+          },
+          {
+            "start": 26.34,
+            "end": 26.78,
+            "word": "when"
+          },
+          {
+            "start": 26.78,
+            "end": 26.94,
+            "word": "I"
+          },
+          {
+            "start": 26.94,
+            "end": 27.2,
+            "word": "said,"
+          },
+          {
+            "start": 27.4,
+            "end": 27.66,
+            "word": "hey,"
+          },
+          {
+            "start": 28.1,
+            "end": 28.28,
+            "word": "I"
+          },
+          {
+            "start": 28.28,
+            "end": 28.48,
+            "word": "wanna"
+          },
+          {
+            "start": 28.48,
+            "end": 28.82,
+            "word": "play"
+          },
+          {
+            "start": 28.82,
+            "end": 29.2,
+            "word": "party"
+          },
+          {
+            "start": 29.2,
+            "end": 29.5,
+            "word": "with"
+          },
+          {
+            "start": 29.5,
+            "end": 29.98,
+            "word": "somebody"
+          },
+          {
+            "start": 29.98,
+            "end": 30.24,
+            "word": "who"
+          },
+          {
+            "start": 30.24,
+            "end": 30.42,
+            "word": "have"
+          },
+          {
+            "start": 30.42,
+            "end": 30.74,
+            "word": "3k"
+          },
+          {
+            "start": 30.74,
+            "end": 31.1,
+            "word": "rank"
+          },
+          {
+            "start": 31.1,
+            "end": 32.32,
+            "word": "to"
+          },
+          {
+            "start": 32.32,
+            "end": 32.54,
+            "word": "play"
+          }
+        ]
+      },
+      {
+        "start": 32.54,
+        "end": 38.34,
+        "text": "support, after I finished the game there's like 2 or 3 people who said, yeah me, me,",
+        "words": [
+          {
+            "start": 32.54,
+            "end": 33.02,
+            "word": "support,"
+          },
+          {
+            "start": 33.76,
+            "end": 34.42,
+            "word": "after"
+          },
+          {
+            "start": 34.42,
+            "end": 34.6,
+            "word": "I"
+          },
+          {
+            "start": 34.6,
+            "end": 34.84,
+            "word": "finished"
+          },
+          {
+            "start": 34.84,
+            "end": 35.08,
+            "word": "the"
+          },
+          {
+            "start": 35.08,
+            "end": 35.42,
+            "word": "game"
+          },
+          {
+            "start": 35.42,
+            "end": 36.06,
+            "word": "there's"
+          },
+          {
+            "start": 36.06,
+            "end": 36.2,
+            "word": "like"
+          },
+          {
+            "start": 36.2,
+            "end": 36.44,
+            "word": "2"
+          },
+          {
+            "start": 36.44,
+            "end": 36.52,
+            "word": "or"
+          },
+          {
+            "start": 36.52,
+            "end": 36.72,
+            "word": "3"
+          },
+          {
+            "start": 36.72,
+            "end": 37.0,
+            "word": "people"
+          },
+          {
+            "start": 37.0,
+            "end": 37.2,
+            "word": "who"
+          },
+          {
+            "start": 37.2,
+            "end": 37.42,
+            "word": "said,"
+          },
+          {
+            "start": 37.58,
+            "end": 37.8,
+            "word": "yeah"
+          },
+          {
+            "start": 37.8,
+            "end": 38.08,
+            "word": "me,"
+          },
+          {
+            "start": 38.22,
+            "end": 38.34,
+            "word": "me,"
+          }
+        ]
+      },
+      {
+        "start": 38.46,
+        "end": 43.28,
+        "text": "I just played with you in this game, Insta!",
+        "words": [
+          {
+            "start": 38.46,
+            "end": 38.54,
+            "word": "I"
+          },
+          {
+            "start": 38.54,
+            "end": 38.76,
+            "word": "just"
+          },
+          {
+            "start": 38.76,
+            "end": 39.04,
+            "word": "played"
+          },
+          {
+            "start": 39.04,
+            "end": 39.28,
+            "word": "with"
+          },
+          {
+            "start": 39.28,
+            "end": 39.48,
+            "word": "you"
+          },
+          {
+            "start": 39.48,
+            "end": 39.64,
+            "word": "in"
+          },
+          {
+            "start": 39.64,
+            "end": 39.84,
+            "word": "this"
+          },
+          {
+            "start": 39.84,
+            "end": 40.2,
+            "word": "game,"
+          },
+          {
+            "start": 42.5,
+            "end": 43.28,
+            "word": "Insta!"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-6267",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=1h44m27s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-6267.mp4"
+    }
+  },
+  "SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Necrophos",
+    "hero_source": "hud",
+    "what_happens": "Gorgc під час командної бійки намагається дати ультимейт Necrophos, але випадково цілиться в кріпа та втрачає момент.",
+    "reason": "Кумедний про-фейл із промахом ультимейта, проте реакція стримера стримана і моменту трохи бракує видовищності.",
+    "best_start": 15.0,
+    "best_end": 28.5,
+    "peak_time": 22.0,
+    "hook": "Gorgc зафейлив найпростіший ультимейт",
+    "seo_line": "Gorgc Necrophos промахнувся ультимейтом у замісі Dota 2",
+    "caption": "Gorgc намагався дати косу ворогові, але потрапив по кріпу в найвідповідальніший момент. Часто у вас бувають такі міскліки?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "gorgc"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Потрібно вижити ці два кроки..."
+      },
+      {
+        "i": 1,
+        "text": "Мене заблокували фісурою! Подивіться на нього. Хочу захистити вард. Ульта? Я не зміг! Я не можу дати косу! Блін, вибачте, це мій фейл."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.48,
+        "text": "two steps need to survive those two steps too yeah yes like we're shaped",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "two"
+          },
+          {
+            "start": 0.14,
+            "end": 0.36,
+            "word": "steps"
+          },
+          {
+            "start": 0.36,
+            "end": 0.6,
+            "word": "need"
+          },
+          {
+            "start": 0.6,
+            "end": 0.72,
+            "word": "to"
+          },
+          {
+            "start": 0.72,
+            "end": 1.04,
+            "word": "survive"
+          },
+          {
+            "start": 1.04,
+            "end": 1.3,
+            "word": "those"
+          },
+          {
+            "start": 1.3,
+            "end": 1.74,
+            "word": "two"
+          },
+          {
+            "start": 1.74,
+            "end": 1.94,
+            "word": "steps"
+          },
+          {
+            "start": 1.94,
+            "end": 2.22,
+            "word": "too"
+          },
+          {
+            "start": 2.22,
+            "end": 3.06,
+            "word": "yeah"
+          },
+          {
+            "start": 3.06,
+            "end": 3.92,
+            "word": "yes"
+          },
+          {
+            "start": 3.92,
+            "end": 4.16,
+            "word": "like"
+          },
+          {
+            "start": 4.16,
+            "end": 4.32,
+            "word": "we're"
+          },
+          {
+            "start": 4.32,
+            "end": 4.48,
+            "word": "shaped"
+          }
+        ]
+      },
+      {
+        "start": 4.48,
+        "end": 29.94,
+        "text": "so we're really quick yeah I just was",
+        "words": [
+          {
+            "start": 4.48,
+            "end": 4.88,
+            "word": "so"
+          },
+          {
+            "start": 4.88,
+            "end": 5.34,
+            "word": "we're"
+          },
+          {
+            "start": 5.34,
+            "end": 5.54,
+            "word": "really"
+          },
+          {
+            "start": 5.54,
+            "end": 5.88,
+            "word": "quick"
+          },
+          {
+            "start": 5.88,
+            "end": 7.54,
+            "word": "yeah"
+          },
+          {
+            "start": 9.52,
+            "end": 29.94,
+            "word": "I"
+          },
+          {
+            "start": 29.94,
+            "end": 29.94,
+            "word": "just"
+          },
+          {
+            "start": 29.94,
+            "end": 29.94,
+            "word": "was"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv",
+      "streamer": "Gorgc",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "noob",
+      "views": 270,
+      "duration": 29.9,
+      "created_at": "2026-12-23T18:54:42Z",
+      "url": "https://www.twitch.tv/gorgc/clip/SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv",
+      "language": "en",
+      "score": 0.43
+    }
   }
 }
