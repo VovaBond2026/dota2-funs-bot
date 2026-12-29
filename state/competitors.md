@@ -1,51 +1,43 @@
-<!-- competitor research 2026-12-28 07:03 UTC: 67 winners, 23 flops from 9 channels -->
+<!-- competitor research 2026-12-29 03:31 UTC: 71 winners, 25 flops from 9 channels -->
 ## Що повторювати
-
-* **Обрізати розгони: починати ролик за 0.5–1.5 с до входу або касту ультимейту (загальна тривалість 10–25 с).** Бот має вирізати будь-яку ходьбу лісом і залишати тільки моментальну ініціацію або контратаку.
-  *Доказ: 38 переможців проти 6 флопів. Переможці одразу кидають глядача в кульмінацію: [Sven 13s](https://www.youtube.com/watch?v=Ooa8Otfp5a4), [Faceless Void 17s](https://www.youtube.com/watch?v=t7S5aiuHw7o).*
-* **Акцентувати увагу на передчасних паузах, токсичному чаті та миттєвій кармі.** Показувати момент, коли ворог паузить/пише у чат, роблячи наїзд камери (zoom) на вікно чату перед тем, як стрімер перевертає бій.
-  *Доказ: 8 переможців проти 0 флопів. Сюжети з покаранням за передчасний пауз або токсичність дають найвищий відсоток переглядів: [Shadow Fiend karma](https://www.youtube.com/watch?v=_YaqUfQ1JOg), [Gorgc / Ammar Black Hole](https://www.youtube.com/watch?v=VdHfEKA-asRw).*
-* **Показувати візуальні аномалії, баги або прев'ю інвентарю у перші 2 секунди.** Якщо у кліпі є баг із золотом або незвичний збір предметів, бот повинен починати ролик з акценту на лічильнику золота або сітці інвентарю.
-  *Доказ: 6 переможців проти 0 флопів. Незвичний візуальний тригер на початку створює миттєву цікавість: [Gold bug counter](https://www.youtube.com/watch?v=oDbq0cB0cyE), [TB illusion bug](https://www.youtube.com/watch?v=qc_M05xmR3k).*
-* **Зберігати оригінальний оเสียง анонсера серій вбивств (Double Kill -> Rampage).** Не накладати сторонню музику поверх диктора Доти — наростання інтонацій анонсера є головним рушієм утримання до останньої секунди.
-  *Доказ: 22 переможці проти 2 флопів. Ритмічні вигуки анонсера тримають retention до фіналу: [Rubick Rampage](https://www.youtube.com/watch?v=BYrFLXcqsf8), [Windranger Rampage](https://www.youtube.com/watch?v=8b1Pq5gS4CI).*
-* **Використовувати сюжети з сапортами-керрі та сейвами на 1–18 HP.** Моменти, де сапорт робить рампагу або герой виживає на критичних HP, викликають сильну емоційну реакцію.
-  *Доказ: 10 переможців проти 1 флопу. Контраст виживання або нетипової ролі збирає високий охоплення: [CM Rampage](https://www.youtube.com/watch?v=Y7gpoT_Z3B0), [Bristleback 18 HP](https://www.youtube.com/watch?v=yypDp3A0FzY).*
-* **Шаблон верстки: верхні 35% — вебкамера + хук-текст, нижні 65% — центрований ґеймплей.** Текст хука має бути великим, контрастним і з'являтися в першу ж секунду.
-  *Доказ: 15 переможців проти 3 флопів. Чітке розділення кадру та наявність емоції стрімера зупиняють стрічку: [Topson broke new hero](https://www.youtube.com/watch?v=XocdwM-399A), [Gorgc reacts](https://www.youtube.com/watch?v=BfsPT_DpbS0).*
-* **Кліпати легендарні хайлайти про-гравців (Miracle-, Topson) із збереженням емоційного англомовного коментаря.** Професійний кастинг турнірів створює високий рівень напруги без додаткового монтажу.
-  *Доказ: 4 переможці проти 1 флопу. Емоційні вигуки коментаторів на про-сцені піднімають залучення: [Miracle Arc Warden](https://www.youtube.com/watch?v=jCU4YyZds5k), [Miracle TI7 Aegis snatch](https://www.youtube.com/watch?v=ixaUUnysQ7Q).*
+1. **Починати з моменту ініціації чи зіткнення без будь-яких вступів.** Завжди обрізати довгий хід по лінії чи блукання в лісі, щоб дія починалася в першій же секунді.
+   * *Переможців: 28, Флопів: 2. Приклади: [https://www.youtube.com/watch?v=_LkQgqsmyNw](https://www.youtube.com/watch?v=_LkQgqsmyNw), [https://www.youtube.com/watch?v=Ooa8Otfp5a4](https://www.youtube.com/watch?v=Ooa8Otfp5a4)*
+2. **Зберігати повну лінійку аннонсера (Double -> Triple -> Ultra -> Rampage).** Не обривати серію вбивств поспіхом; природне зростання голосу та закликів аннонсера утримує глядача до фіналу.
+   * *Переможців: 18, Флопів: 1. Приклади: [https://www.youtube.com/watch?v=R0L5BWDxTog](https://www.youtube.com/watch?v=R0L5BWDxTog), [https://www.youtube.com/watch?v=_mtn6EOLDv0](https://www.youtube.com/watch?v=_mtn6EOLDv0)*
+3. **Використовувати спліт-екран із вебкам-реакцією стримера (Topson, Dendi, Gorgc, Travoman).** Розміщувати емоційне обличчя гравця вгорі, а чистий геймплей знизу для максимальної людяності й залучення.
+   * *Переможців: 12, Флопів: 2. Приклади: [https://www.youtube.com/watch?v=XocdwM-399A](https://www.youtube.com/watch?v=XocdwM-399A), [https://www.youtube.com/watch?v=BfsPT_DpbS0](https://www.youtube.com/watch?v=BfsPT_DpbS0)*
+4. **Додавати великий контрастний текст-хук українською у перші 1-2 секунди.** Фрази, що ставлять інтригуюче питання або кажуть про неможливе (наприклад, імба-герой чи смішна помилка), дають найкращий утримання.
+   * *Переможців: 10, Флопів: 1. Приклади: [https://www.youtube.com/watch?v=XocdwM-399A](https://www.youtube.com/watch?v=XocdwM-399A), [https://www.youtube.com/watch?v=bbkshL2FTgE](https://www.youtube.com/watch?v=bbkshL2FTgE)*
+5. **Тримати хронометраж коротшим за 25-30 секунд (ідеал 12-22 с).** Різкі, стрімкі нарізки без пауз змушують додивлятися шорт до самого кінця або переглядати по колу.
+   * *Переможців: 25, Флопів: 5. Приклади: [https://www.youtube.com/watch?v=_LkQgqsmyNw](https://www.youtube.com/watch?v=_LkQgqsmyNw), [https://www.youtube.com/watch?v=BFQj1H57j2U](https://www.youtube.com/watch?v=BFQj1H57j2U)*
+6. **Робити акцент на екстремальному виживанні на 1 HP або неймовірному поверненні.** Моменти, коли герой балансує на межі смерті (як Bristleback, Alchemist чи Carry CM) і робить камбек, створюють неймовірний допаміновий ефект.
+   * *Переможців: 14, Флопів: 0. Приклади: [https://www.youtube.com/watch?v=R0L5BWDxTog](https://www.youtube.com/watch?v=R0L5BWDxTog), [https://www.youtube.com/watch?v=Y7gpoT_Z3B0](https://www.youtube.com/watch?v=Y7gpoT_Z3B0)*
+7. **Збільшувати масштаб або робити зум на чаті під час «карми» або токсичних пауз.** Коли суперник пише в чат «?» або занадто рано стає на паузу, швидкий зум на чат перед розгромом викликає ідеальний schadenfreude.
+   * *Переможців: 6, Флопів: 0. Приклади: [https://www.youtube.com/watch?v=F5EHpz3vG_k](https://www.youtube.com/watch?v=_YaqUfQ1JOg)*
 
 ## Чого уникати
-
-* **Ніколи не залишати/вставляти рекламні плашки та спонсорські оверлеї всередині клімаксу.** Будь-яке перекриття екрана рекламою під час бійки руйнує перегляд.
-  *Доказ: 0 переможців проти 7 флопів. Поява спонсорського банера під час розв'язки знищує утримання: [Topson Juggernaut](https://www.youtube.com/watch?v=G-R1liiycWg), [Topson Razor](https://www.youtube.com/watch?v=ZC5E9Bg3MsM).*
-* **Не використовувати масивні статичні банери каналу (>25% екрана) та штучну озвучку поверх стрімера.** Масивні рамки обрізають ґеймплей, а чужий голос поверх вебкамери викликає відторгнення.
-  *Доказ: 0 переможців проти 3 флопів. Захаращення екрана рамками повністю псує картинку: [Miracle SF Cheese](https://www.youtube.com/watch?v=Dys-m-fGwUQ), [Vengeful Spirit](https://www.youtube.com/watch?v=QD2P2vXvsGo).*
-* **Уникати постановочних 3D SFM-анімацій та переозвучок зі сторонніх мультфільмів.** Глядачі Dota Shorts шукають реальний ґеймплей та щирі реакції стрімерів.
-  *Доказ: 0 переможців проти 2 флопів (слабкий доказ за кількістю). Скриптовані 3D-ролики не отримують органічного охоплення: [Anti-Mage SFM](https://www.youtube.com/watch?v=8Prn3gJ3yxU), [Meepo South Park SFM](https://www.youtube.com/watch?v=dMGYN05AnF0).*
-* **Не залишати "мертвий час" (понад 3-5 секунд) після завершення розв'язки або смерті стрімера.** Ролик має обрізатися одразу після реакції або фінального вбивства.
-  *Доказ: 1 переможець проти 4 флопів. Продовження ґеймплею після розв'язки провокує негайний свайп: [w33ha TA Rampage](https://www.youtube.com/watch?v=npnHHPV9txs), [w33haa Lion deleted](https://www.youtube.com/watch?v=xOnAwZLk1hM).*
-* **Не публікувати віддалені 16:9 спектаторські записи 5v5 без динамічного зуму на головного героя.** На екрані смартфона неможливо роздивитися дрібні моделі героїв без фокусування камери.
-  *Доказ: 0 переможців проти 3 флопів. Загальний план бійки без акценту лякає хаосом: [Liquid Kez replay](https://www.youtube.com/watch?v=L3xRYyHMlCM), [Miracle Rapier Raid](https://www.youtube.com/watch?v=E6l6n6XsMlA).*
+1. **Інтегрувати сторонні рулетки, казино або повнорозмірні рекламні банери всередині ролика.** Будь-який рекламний поп-ап посеред кліпу вбиває утримання в нуль через миттєве роздратування глядачів.
+   * *Переможців: 0, Флопів: 7. Приклади: [https://www.youtube.com/watch?v=G-R1liiycWg](https://www.youtube.com/watch?v=G-R1liiycWg), [https://www.youtube.com/watch?v=CnXCyyaVJf0](https://www.youtube.com/watch?v=CnXCyyaVJf0)*
+2. **Публікувати незграбні, довгі туторіали чи розбори мета-патчів без емоцій.** Аудиторія шортів не дивиться навчальні таблиці чи розбори помилок на 40+ секунд; їй потрібні живі емоції та екшн.
+   * *Переможців: 0, Флопів: 3. Приклади: [https://www.youtube.com/watch?v=KuHvnNOdcRQ](https://www.youtube.com/watch?v=KuHvnNOdcRQ), [https://www.youtube.com/watch?v=iILcS5zyYkM](https://www.youtube.com/watch?v=iILcS5zyYkM)*
+3. **Залишати мертву зону після смерті або розв'язки (довге тупцяння на екрані смерті).** Якщо стример помер або бій закінчився, а ролик триває ще 8–10 секунд без чіткої реакції — глядач свайпає далі.
+   * *Переможців: 1, Флопів: 4. Приклади: [https://www.youtube.com/watch?v=npnHHPV9txs](https://www.youtube.com/watch?v=xOnAwZLk1hM)*
+4. **Використовувати величезні брендовані рамки та статичні логотипи, що з'їдають 30% екрану.** Громіздкі зелені плашки чи вотермарки зверху й знизу перетворюють мобільний вертикальний формат на мікроскопічне вікно.
+   * *Переможців: 2, Флопів: 4. Приклади: [https://www.youtube.com/watch?v=QD2P2vXvsGo](https://www.youtube.com/watch?v=QD2P2vXvsGo), [https://www.youtube.com/watch?v=E6l6n6XsMlA](https://www.youtube.com/watch?v=E6l6n6XsMlA)*
 
 ## Що зараз в тренді
-
-* **Sven ( God's Strength + Cleave під Phonk):** Моментальні стирання ворожих команд одним ударом під агресивний Phonk-трек.
-  *Приклад:* [Ooa8Otfp5a4](https://www.youtube.com/watch?v=Ooa8Otfp5a4), [4OtoMMkCKeA](https://www.youtube.com/watch?v=4OtoMMkCKeA)
-* **Faceless Void (Solo Chronosphere Rampages):** Сольні входи через Time Walk і закриття 3+ героїв у купол.
-  *Приклад:* [t7S5aiuHw7o](https://www.youtube.com/watch?v=t7S5aiuHw7o), [NAEhdDvtDwY](https://www.youtube.com/watch?v=NAEhdDvtDwY)
-* **Сапорти у ролі керрі (Support Carries):** Нетипові рампаги та сейви (Lion з 24+ стаками Finger of Death, Crystal Maiden Rampage, Support Tinker з Defense Matrix).
-  *Приклад:* [LXjhGQJKZec](https://www.youtube.com/watch?v=LXjhGQJKZec), [Y7gpoT_Z3B0](https://www.youtube.com/watch?v=Y7gpoT_Z3B0), [Y_UkuYqHa4Y](https://www.youtube.com/watch?v=Y_UkuYqHa4Y)
-* **Miracle- (Турнірний камбек та Aegis Snatch):** Ностальгічні хайлайти з змагань TI з збереженням звуку коментаторів.
-  *Приклад:* [jCU4YyZds5k](https://www.youtube.com/watch?v=jCU4YyZds5k), [ixaUUnysQ7Q](https://www.youtube.com/watch?v=ixaUUnysQ7Q)
-* **Передчасні паузи та відповідь символом "?":** Моменти, де ворог ставить паузу для знущання, але стрімер робить камбек і відповідає паузою зі знаком "?".
-  *Приклад:* [_YaqUfQ1JOg](https://www.youtube.com/watch?v=_YaqUfQ1JOg), [pEcZw0hLQaY](https://www.youtube.com/watch?v=pEcZw0hLQaY)
+1. **Кастомні герої та нові мета-персонажі (Бекс / Kez / Ringmaster).** Будь-які відео з експериментами на нових чи кастомних героях збирають у 3–5 разів більше переглядів через загальну цікавість спільноти.
+   * *Посилання: [https://www.youtube.com/watch?v=aVb3rxCWur4](https://www.youtube.com/watch?v=aVb3rxCWur4), [https://www.youtube.com/watch?v=HMB8WO43b_E](https://www.youtube.com/watch?v=HMB8WO43b_E)*
+2. **Абсурдні баги та зламані механіки предметів.** Відео про нескінченне золото, предмети на ілюзіях чи баги з продажем товарів викликають шквал обговорень і репостів.
+   * *Посилання: [https://www.youtube.com/watch?v=oDbq0cB0cyE](https://www.youtube.com/watch?v=qc_M05xmR3k)*
+3. **Реакції стримерів-ветеранів на дивні драфти та міскліки (Topson, Dendi, Gorgc).** Живі емоції та смішні діалоги про те, як хтось зробив дурницю під час драфту або гри.
+   * *Посилання: [https://www.youtube.com/watch?v=7pCxvUosbuw](https://www.youtube.com/watch?v=0FJQCJn4iWI)*
+4. **Смішна карма / булінг у чаті (паузи, скасування дій, тіпінг).** Моменти, коли хтось стає на паузу завчасно або пише «?», а потім програє гру або вмирає на 1 HP.
+   * *Посилання: [https://www.youtube.com/watch?v=_YaqUfQ1JOg](https://www.youtube.com/watch?v=pEcZw0hLQaY)*
 
 ## Формули хуків
-
-1. `[Стрімер] зламав нового героя в Дота 2`
-2. `Кожен [Герой] мріє про цей момент`
-3. `Поставив паузу раніше часу — отримав карму`
-4. `POV: Твій керрі залишився на 1 HP`
-5. `Коли сапорт грає краще за керрі`
+1. **Виграв лайв? Отримав карму!**
+2. **Він реально зробив це на 1 ХП?!**
+3. **Як законтрити нового героя за 15 секунд?**
+4. **Кожен Рубік мріє про цей момент 🥹**
+5. **Топсон у шоці від цієї імби!**
