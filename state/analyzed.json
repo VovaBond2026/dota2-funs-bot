@@ -106014,5 +106014,248 @@
       "language": "uk",
       "score": 0.8
     }
+  },
+  "ObedientDignifiedLeopardBrainSlug-fKx0YTTmwlRMtix9": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Invoker",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva готується до матчу на Інвокері перед початком гри.",
+    "reason": "Кліп містить лише початковий вибір предметів і очікування старту гри на базі, немає жодної активної дії чи хайлайту.",
+    "best_start": 0.0,
+    "best_end": 10.0,
+    "peak_time": 8.0,
+    "hook": "Очікування гри на Інвокері",
+    "seo_line": "qojqva Invoker грає в Dota 2",
+    "caption": "Початок чергової катки від qojqva. Як часто вам доводиться чекати на старт гри?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "invoker"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "І"
+      },
+      {
+        "i": 1,
+        "text": "Так"
+      },
+      {
+        "i": 2,
+        "text": "Соу топсон і топсон просто грає на оракулі кожну гру, бро"
+      },
+      {
+        "i": 3,
+        "text": "Це момент бро просто грає на оракулі кожну довбану гру поверх твого"
+      },
+      {
+        "i": 4,
+        "text": "Ти"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.2,
+        "end": 2.22,
+        "text": "I",
+        "words": [
+          {
+            "start": 1.2,
+            "end": 2.22,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 7.18,
+        "end": 7.57,
+        "text": "Yeah",
+        "words": [
+          {
+            "start": 7.18,
+            "end": 7.57,
+            "word": "Yeah"
+          }
+        ]
+      },
+      {
+        "start": 9.03,
+        "end": 16.43,
+        "text": "So the tops and tops of just playing Oracle every game, bro",
+        "words": [
+          {
+            "start": 9.03,
+            "end": 9.81,
+            "word": "So"
+          },
+          {
+            "start": 12.37,
+            "end": 12.91,
+            "word": "the"
+          },
+          {
+            "start": 12.91,
+            "end": 13.69,
+            "word": "tops"
+          },
+          {
+            "start": 13.69,
+            "end": 13.99,
+            "word": "and"
+          },
+          {
+            "start": 13.99,
+            "end": 14.43,
+            "word": "tops"
+          },
+          {
+            "start": 14.43,
+            "end": 14.61,
+            "word": "of"
+          },
+          {
+            "start": 14.61,
+            "end": 14.75,
+            "word": "just"
+          },
+          {
+            "start": 14.75,
+            "end": 14.97,
+            "word": "playing"
+          },
+          {
+            "start": 14.97,
+            "end": 15.25,
+            "word": "Oracle"
+          },
+          {
+            "start": 15.25,
+            "end": 15.59,
+            "word": "every"
+          },
+          {
+            "start": 15.59,
+            "end": 15.83,
+            "word": "game,"
+          },
+          {
+            "start": 15.83,
+            "end": 16.43,
+            "word": "bro"
+          }
+        ]
+      },
+      {
+        "start": 17.85,
+        "end": 24.03,
+        "text": "This is a point bro is just playing oracle every fucking game over your",
+        "words": [
+          {
+            "start": 17.85,
+            "end": 18.63,
+            "word": "This"
+          },
+          {
+            "start": 18.63,
+            "end": 19.41,
+            "word": "is"
+          },
+          {
+            "start": 19.41,
+            "end": 19.53,
+            "word": "a"
+          },
+          {
+            "start": 19.53,
+            "end": 19.87,
+            "word": "point"
+          },
+          {
+            "start": 19.87,
+            "end": 20.19,
+            "word": "bro"
+          },
+          {
+            "start": 20.19,
+            "end": 20.43,
+            "word": "is"
+          },
+          {
+            "start": 20.43,
+            "end": 20.63,
+            "word": "just"
+          },
+          {
+            "start": 20.63,
+            "end": 20.85,
+            "word": "playing"
+          },
+          {
+            "start": 20.85,
+            "end": 21.29,
+            "word": "oracle"
+          },
+          {
+            "start": 21.29,
+            "end": 21.55,
+            "word": "every"
+          },
+          {
+            "start": 21.55,
+            "end": 21.75,
+            "word": "fucking"
+          },
+          {
+            "start": 21.75,
+            "end": 22.19,
+            "word": "game"
+          },
+          {
+            "start": 22.19,
+            "end": 23.59,
+            "word": "over"
+          },
+          {
+            "start": 23.59,
+            "end": 24.03,
+            "word": "your"
+          }
+        ]
+      },
+      {
+        "start": 55.05,
+        "end": 58.46,
+        "text": "T you",
+        "words": [
+          {
+            "start": 55.05,
+            "end": 55.44,
+            "word": "T"
+          },
+          {
+            "start": 57.68,
+            "end": 58.46,
+            "word": "you"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ObedientDignifiedLeopardBrainSlug-fKx0YTTmwlRMtix9",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "type 4 for good luck in 2027",
+      "views": 53,
+      "duration": 60,
+      "created_at": "2026-12-28T16:33:45Z",
+      "url": "https://www.twitch.tv/qojqva/clip/ObedientDignifiedLeopardBrainSlug-fKx0YTTmwlRMtix9",
+      "language": "en",
+      "score": 1.7
+    }
   }
 }
