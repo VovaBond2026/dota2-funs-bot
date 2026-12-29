@@ -112378,5 +112378,1686 @@
       "score": 7.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-9273.mp4"
     }
+  },
+  "vod2972083898-11844": {
+    "highlight_score": 9,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді на новому герої Bex & Bogg жорстко зривається на союзника, який прийшов на його лінію.",
+    "reason": "Рідкісний та шалений рейдж зазвичай незворушного Денді на тіммейта у поєднанні з драмою в чаті ідеально залітає в рекомендації.",
+    "best_start": 26.5,
+    "best_end": 42.0,
+    "peak_time": 33.5,
+    "hook": "Денді жорстко згорів на тіммейта",
+    "seo_line": "Dendi Bex & Bogg згорів на тіммейта на лінії | Dota 2",
+    "caption": "Денді не витримав геніальних дій свого союзника й зірвався прямо під час гри. Часто зустрічаєте таких помічників у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Клянусь. Я не дуже про це думав. Усе добре, я затягну його."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.3,
+        "end": 16.22,
+        "text": "I swear. I didn't give it much thought. It's okay. I can carry him.",
+        "words": [
+          {
+            "start": 0.3,
+            "end": 0.3,
+            "word": "I"
+          },
+          {
+            "start": 0.3,
+            "end": 0.52,
+            "word": "swear."
+          },
+          {
+            "start": 8.06,
+            "end": 8.42,
+            "word": "I"
+          },
+          {
+            "start": 8.42,
+            "end": 8.6,
+            "word": "didn't"
+          },
+          {
+            "start": 8.6,
+            "end": 8.72,
+            "word": "give"
+          },
+          {
+            "start": 8.72,
+            "end": 8.8,
+            "word": "it"
+          },
+          {
+            "start": 8.8,
+            "end": 8.96,
+            "word": "much"
+          },
+          {
+            "start": 8.96,
+            "end": 9.28,
+            "word": "thought."
+          },
+          {
+            "start": 14.82,
+            "end": 15.18,
+            "word": "It's"
+          },
+          {
+            "start": 15.18,
+            "end": 15.28,
+            "word": "okay."
+          },
+          {
+            "start": 15.6,
+            "end": 15.68,
+            "word": "I"
+          },
+          {
+            "start": 15.68,
+            "end": 15.82,
+            "word": "can"
+          },
+          {
+            "start": 15.82,
+            "end": 16.08,
+            "word": "carry"
+          },
+          {
+            "start": 16.08,
+            "end": 16.22,
+            "word": "him."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-11844",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=3h17m24s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-11844.mp4"
+    }
+  },
+  "vod2972083898-12043": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді під час тривалої паузи бідкається на пабліки та радить опустити очікування до рівня бункера.",
+    "reason": "Весь ролик гра стоїть на паузі, екшн відсутній, лише розмірковування стримера.",
+    "best_start": 17.0,
+    "best_end": 41.0,
+    "peak_time": 34.0,
+    "hook": "Денді просить опустити очікування до бункера",
+    "seo_line": "Dendi Bex & Bogg розмірковує про пабліки в Dota 2",
+    "caption": "Коли пабліки в Доті змушують опустити очікування нижче землі. Як ви зберігаєте спокій у таких катках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Гру в Доту, коли заходиш у ці паби,"
+      },
+      {
+        "i": 1,
+        "text": "кожного разу хочеться просто видалити гру, кожного разу."
+      },
+      {
+        "i": 2,
+        "text": "Ось так завжди. Хочеться нормальної Доти, де люди - це люди,"
+      },
+      {
+        "i": 3,
+        "text": "і вони розуміють, що роблять. А коли заходиш сюди, то такий: ну ок..."
+      },
+      {
+        "i": 4,
+        "text": "Треба просто вимкнути мозок повністю і заплющити очі на все."
+      },
+      {
+        "i": 5,
+        "text": "Опусти свої очікування аж під землю, в бункер."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.59,
+        "end": 5.15,
+        "text": "A game of daughter going into those pubs. I",
+        "words": [
+          {
+            "start": 0.59,
+            "end": 1.09,
+            "word": "A"
+          },
+          {
+            "start": 1.09,
+            "end": 1.31,
+            "word": "game"
+          },
+          {
+            "start": 1.31,
+            "end": 1.45,
+            "word": "of"
+          },
+          {
+            "start": 1.45,
+            "end": 1.75,
+            "word": "daughter"
+          },
+          {
+            "start": 1.75,
+            "end": 2.81,
+            "word": "going"
+          },
+          {
+            "start": 2.81,
+            "end": 3.09,
+            "word": "into"
+          },
+          {
+            "start": 3.09,
+            "end": 3.37,
+            "word": "those"
+          },
+          {
+            "start": 3.37,
+            "end": 4.11,
+            "word": "pubs."
+          },
+          {
+            "start": 4.67,
+            "end": 5.15,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 5.15,
+        "end": 9.91,
+        "text": "Just want to delete game every time every time every time. I just want to delete game",
+        "words": [
+          {
+            "start": 5.15,
+            "end": 5.29,
+            "word": "Just"
+          },
+          {
+            "start": 5.29,
+            "end": 5.51,
+            "word": "want"
+          },
+          {
+            "start": 5.51,
+            "end": 5.65,
+            "word": "to"
+          },
+          {
+            "start": 5.65,
+            "end": 5.89,
+            "word": "delete"
+          },
+          {
+            "start": 5.89,
+            "end": 6.21,
+            "word": "game"
+          },
+          {
+            "start": 6.21,
+            "end": 6.49,
+            "word": "every"
+          },
+          {
+            "start": 6.49,
+            "end": 6.81,
+            "word": "time"
+          },
+          {
+            "start": 6.81,
+            "end": 7.35,
+            "word": "every"
+          },
+          {
+            "start": 7.35,
+            "end": 7.71,
+            "word": "time"
+          },
+          {
+            "start": 7.71,
+            "end": 8.27,
+            "word": "every"
+          },
+          {
+            "start": 8.27,
+            "end": 8.67,
+            "word": "time."
+          },
+          {
+            "start": 8.83,
+            "end": 8.83,
+            "word": "I"
+          },
+          {
+            "start": 8.83,
+            "end": 8.99,
+            "word": "just"
+          },
+          {
+            "start": 8.99,
+            "end": 9.21,
+            "word": "want"
+          },
+          {
+            "start": 9.21,
+            "end": 9.37,
+            "word": "to"
+          },
+          {
+            "start": 9.37,
+            "end": 9.55,
+            "word": "delete"
+          },
+          {
+            "start": 9.55,
+            "end": 9.91,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 13.14,
+        "end": 19.0,
+        "text": "That's all that happens or every time every time like I watch it normal daughter where people are humans",
+        "words": [
+          {
+            "start": 13.14,
+            "end": 13.62,
+            "word": "That's"
+          },
+          {
+            "start": 13.62,
+            "end": 13.92,
+            "word": "all"
+          },
+          {
+            "start": 13.92,
+            "end": 14.08,
+            "word": "that"
+          },
+          {
+            "start": 14.08,
+            "end": 14.44,
+            "word": "happens"
+          },
+          {
+            "start": 14.44,
+            "end": 15.04,
+            "word": "or"
+          },
+          {
+            "start": 15.04,
+            "end": 15.44,
+            "word": "every"
+          },
+          {
+            "start": 15.44,
+            "end": 15.74,
+            "word": "time"
+          },
+          {
+            "start": 15.74,
+            "end": 16.26,
+            "word": "every"
+          },
+          {
+            "start": 16.26,
+            "end": 16.62,
+            "word": "time"
+          },
+          {
+            "start": 16.62,
+            "end": 17.04,
+            "word": "like"
+          },
+          {
+            "start": 17.04,
+            "end": 17.18,
+            "word": "I"
+          },
+          {
+            "start": 17.18,
+            "end": 17.38,
+            "word": "watch"
+          },
+          {
+            "start": 17.38,
+            "end": 17.52,
+            "word": "it"
+          },
+          {
+            "start": 17.52,
+            "end": 17.76,
+            "word": "normal"
+          },
+          {
+            "start": 17.76,
+            "end": 18.08,
+            "word": "daughter"
+          },
+          {
+            "start": 18.08,
+            "end": 18.28,
+            "word": "where"
+          },
+          {
+            "start": 18.28,
+            "end": 18.56,
+            "word": "people"
+          },
+          {
+            "start": 18.56,
+            "end": 18.78,
+            "word": "are"
+          },
+          {
+            "start": 18.78,
+            "end": 19.0,
+            "word": "humans"
+          }
+        ]
+      },
+      {
+        "start": 19.0,
+        "end": 22.78,
+        "text": "And they actually know what we're doing and when I join this and I'm like, okay",
+        "words": [
+          {
+            "start": 19.0,
+            "end": 19.32,
+            "word": "And"
+          },
+          {
+            "start": 19.32,
+            "end": 19.5,
+            "word": "they"
+          },
+          {
+            "start": 19.5,
+            "end": 19.76,
+            "word": "actually"
+          },
+          {
+            "start": 19.76,
+            "end": 19.92,
+            "word": "know"
+          },
+          {
+            "start": 19.92,
+            "end": 20.08,
+            "word": "what"
+          },
+          {
+            "start": 20.08,
+            "end": 20.26,
+            "word": "we're"
+          },
+          {
+            "start": 20.26,
+            "end": 20.44,
+            "word": "doing"
+          },
+          {
+            "start": 20.44,
+            "end": 20.64,
+            "word": "and"
+          },
+          {
+            "start": 20.64,
+            "end": 20.8,
+            "word": "when"
+          },
+          {
+            "start": 20.8,
+            "end": 20.94,
+            "word": "I"
+          },
+          {
+            "start": 20.94,
+            "end": 21.16,
+            "word": "join"
+          },
+          {
+            "start": 21.16,
+            "end": 21.5,
+            "word": "this"
+          },
+          {
+            "start": 21.5,
+            "end": 21.72,
+            "word": "and"
+          },
+          {
+            "start": 21.72,
+            "end": 21.84,
+            "word": "I'm"
+          },
+          {
+            "start": 21.84,
+            "end": 21.98,
+            "word": "like,"
+          },
+          {
+            "start": 22.04,
+            "end": 22.78,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 24.26,
+        "end": 30.66,
+        "text": "Just need to brain off, you know, I completely and just you know close eyes and everything that's going on",
+        "words": [
+          {
+            "start": 24.26,
+            "end": 24.74,
+            "word": "Just"
+          },
+          {
+            "start": 24.74,
+            "end": 25.22,
+            "word": "need"
+          },
+          {
+            "start": 25.22,
+            "end": 25.4,
+            "word": "to"
+          },
+          {
+            "start": 25.4,
+            "end": 25.78,
+            "word": "brain"
+          },
+          {
+            "start": 25.78,
+            "end": 26.08,
+            "word": "off,"
+          },
+          {
+            "start": 26.18,
+            "end": 26.32,
+            "word": "you"
+          },
+          {
+            "start": 26.32,
+            "end": 26.46,
+            "word": "know,"
+          },
+          {
+            "start": 26.5,
+            "end": 26.68,
+            "word": "I"
+          },
+          {
+            "start": 26.68,
+            "end": 27.1,
+            "word": "completely"
+          },
+          {
+            "start": 27.1,
+            "end": 27.72,
+            "word": "and"
+          },
+          {
+            "start": 27.72,
+            "end": 28.02,
+            "word": "just"
+          },
+          {
+            "start": 28.02,
+            "end": 28.2,
+            "word": "you"
+          },
+          {
+            "start": 28.2,
+            "end": 28.36,
+            "word": "know"
+          },
+          {
+            "start": 28.36,
+            "end": 28.88,
+            "word": "close"
+          },
+          {
+            "start": 28.88,
+            "end": 29.26,
+            "word": "eyes"
+          },
+          {
+            "start": 29.26,
+            "end": 29.46,
+            "word": "and"
+          },
+          {
+            "start": 29.46,
+            "end": 29.66,
+            "word": "everything"
+          },
+          {
+            "start": 29.66,
+            "end": 30.04,
+            "word": "that's"
+          },
+          {
+            "start": 30.04,
+            "end": 30.2,
+            "word": "going"
+          },
+          {
+            "start": 30.2,
+            "end": 30.66,
+            "word": "on"
+          }
+        ]
+      },
+      {
+        "start": 31.92,
+        "end": 34.88,
+        "text": "Lower your expectations to the underground",
+        "words": [
+          {
+            "start": 31.92,
+            "end": 32.84,
+            "word": "Lower"
+          },
+          {
+            "start": 32.84,
+            "end": 33.04,
+            "word": "your"
+          },
+          {
+            "start": 33.04,
+            "end": 33.62,
+            "word": "expectations"
+          },
+          {
+            "start": 33.62,
+            "end": 33.96,
+            "word": "to"
+          },
+          {
+            "start": 33.96,
+            "end": 34.18,
+            "word": "the"
+          },
+          {
+            "start": 34.18,
+            "end": 34.88,
+            "word": "underground"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-12043",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=3h20m43s",
+      "login": "dendi",
+      "language": "en",
+      "score": 31.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-12043.mp4"
+    }
+  },
+  "vod2972079989-7671": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стример qojqva програє в браузерній вікторині під час стадії піків у Dota 2.",
+    "reason": "Кліп не містить ігрового процесу Dota 2, а стример qojqva не показує яскравих емоцій чи цікавого моменту.",
+    "best_start": 23.0,
+    "best_end": 35.0,
+    "peak_time": 28.0,
+    "hook": "qojqva зафейлив у вікторині",
+    "seo_line": "qojqva зафейлив у вікторині під час піків Dota 2",
+    "caption": "qojqva занадто поспішив із відповіддю у вікторині під час драфту. А чим ви займаєтеся під час піку героїв?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не знаю."
+      },
+      {
+        "i": 1,
+        "text": "Я так сильно переплутав запитання."
+      },
+      {
+        "i": 2,
+        "text": "О Боже мій."
+      },
+      {
+        "i": 3,
+        "text": "О Боже мій."
+      },
+      {
+        "i": 4,
+        "text": "Це просто..."
+      },
+      {
+        "i": 5,
+        "text": "Я..."
+      },
+      {
+        "i": 6,
+        "text": "Ладно."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.2,
+        "end": 2.6,
+        "text": "I don't know.",
+        "words": [
+          {
+            "start": 1.2,
+            "end": 1.66,
+            "word": "I"
+          },
+          {
+            "start": 1.66,
+            "end": 1.8,
+            "word": "don't"
+          },
+          {
+            "start": 1.8,
+            "end": 2.6,
+            "word": "know."
+          }
+        ]
+      },
+      {
+        "start": 24.02,
+        "end": 27.2,
+        "text": "I misread the question so hard.",
+        "words": [
+          {
+            "start": 24.02,
+            "end": 24.66,
+            "word": "I"
+          },
+          {
+            "start": 24.66,
+            "end": 25.28,
+            "word": "misread"
+          },
+          {
+            "start": 25.28,
+            "end": 25.5,
+            "word": "the"
+          },
+          {
+            "start": 25.5,
+            "end": 25.98,
+            "word": "question"
+          },
+          {
+            "start": 25.98,
+            "end": 26.64,
+            "word": "so"
+          },
+          {
+            "start": 26.64,
+            "end": 27.2,
+            "word": "hard."
+          }
+        ]
+      },
+      {
+        "start": 27.88,
+        "end": 29.98,
+        "text": "Oh my god.",
+        "words": [
+          {
+            "start": 27.88,
+            "end": 28.86,
+            "word": "Oh"
+          },
+          {
+            "start": 28.86,
+            "end": 29.42,
+            "word": "my"
+          },
+          {
+            "start": 29.42,
+            "end": 29.98,
+            "word": "god."
+          }
+        ]
+      },
+      {
+        "start": 33.21,
+        "end": 35.13,
+        "text": "Oh my god.",
+        "words": [
+          {
+            "start": 33.21,
+            "end": 33.63,
+            "word": "Oh"
+          },
+          {
+            "start": 33.63,
+            "end": 34.55,
+            "word": "my"
+          },
+          {
+            "start": 34.55,
+            "end": 35.13,
+            "word": "god."
+          }
+        ]
+      },
+      {
+        "start": 36.37,
+        "end": 38.23,
+        "text": "That will...",
+        "words": [
+          {
+            "start": 36.37,
+            "end": 37.01,
+            "word": "That"
+          },
+          {
+            "start": 37.01,
+            "end": 38.23,
+            "word": "will..."
+          }
+        ]
+      },
+      {
+        "start": 38.23,
+        "end": 39.19,
+        "text": "I...",
+        "words": [
+          {
+            "start": 38.23,
+            "end": 39.19,
+            "word": "I..."
+          }
+        ]
+      },
+      {
+        "start": 39.19,
+        "end": 39.81,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 39.19,
+            "end": 39.81,
+            "word": "Okay."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972079989-7671",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "type 4 for good luck in 2027",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:00:04Z",
+      "url": "https://www.twitch.tv/videos/2972079989?t=2h7m51s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 28.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972079989-7671.mp4"
+    }
+  },
+  "vod2972079989-6062": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стример qojqva грає в географічну вікторину та драфтить у Dota 2 без будь-яких яскравих ігрових моментів чи сутичок.",
+    "reason": "Ролик містить лише меню вибору героя в Dota 2 та гру у вікторину в браузері. Відсутній будь-який геймплейний екшн, бійка чи яскравий факап.",
+    "best_start": 0.0,
+    "best_end": 7.0,
+    "peak_time": 4.2,
+    "hook": "Qojqva грає у вікторину",
+    "seo_line": "qojqva грає у вікторину Dota 2",
+    "caption": "Коли вирішив відпочити від пабліків у Dota 2. Як вам такі квізи?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Are you cheating? Why are you not answering?"
+      },
+      {
+        "i": 1,
+        "text": "Radiant team pick."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 4.16,
+        "end": 6.2,
+        "text": "Are you cheating? Why are you not answering?",
+        "words": [
+          {
+            "start": 4.16,
+            "end": 4.72,
+            "word": "Are"
+          },
+          {
+            "start": 4.72,
+            "end": 4.82,
+            "word": "you"
+          },
+          {
+            "start": 4.82,
+            "end": 5.16,
+            "word": "cheating?"
+          },
+          {
+            "start": 5.44,
+            "end": 5.5,
+            "word": "Why"
+          },
+          {
+            "start": 5.5,
+            "end": 5.62,
+            "word": "are"
+          },
+          {
+            "start": 5.62,
+            "end": 5.68,
+            "word": "you"
+          },
+          {
+            "start": 5.68,
+            "end": 5.82,
+            "word": "not"
+          },
+          {
+            "start": 5.82,
+            "end": 6.2,
+            "word": "answering?"
+          }
+        ]
+      },
+      {
+        "start": 13.97,
+        "end": 15.31,
+        "text": "Radiant team pick.",
+        "words": [
+          {
+            "start": 13.97,
+            "end": 14.53,
+            "word": "Radiant"
+          },
+          {
+            "start": 14.53,
+            "end": 14.87,
+            "word": "team"
+          },
+          {
+            "start": 14.87,
+            "end": 15.31,
+            "word": "pick."
+          }
+        ]
+      },
+      {
+        "start": 37.37,
+        "end": 40.13,
+        "text": "I feel like I'm just like better than you.",
+        "words": [
+          {
+            "start": 37.37,
+            "end": 37.93,
+            "word": "I"
+          },
+          {
+            "start": 37.93,
+            "end": 38.49,
+            "word": "feel"
+          },
+          {
+            "start": 38.49,
+            "end": 38.67,
+            "word": "like"
+          },
+          {
+            "start": 38.67,
+            "end": 38.81,
+            "word": "I'm"
+          },
+          {
+            "start": 38.81,
+            "end": 39.03,
+            "word": "just"
+          },
+          {
+            "start": 39.03,
+            "end": 39.23,
+            "word": "like"
+          },
+          {
+            "start": 39.23,
+            "end": 39.55,
+            "word": "better"
+          },
+          {
+            "start": 39.55,
+            "end": 39.85,
+            "word": "than"
+          },
+          {
+            "start": 39.85,
+            "end": 40.13,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 40.93,
+        "end": 42.91,
+        "text": "I feel like I just know...",
+        "words": [
+          {
+            "start": 40.93,
+            "end": 41.39,
+            "word": "I"
+          },
+          {
+            "start": 41.39,
+            "end": 41.55,
+            "word": "feel"
+          },
+          {
+            "start": 41.55,
+            "end": 41.67,
+            "word": "like"
+          },
+          {
+            "start": 41.67,
+            "end": 41.79,
+            "word": "I"
+          },
+          {
+            "start": 41.79,
+            "end": 41.95,
+            "word": "just"
+          },
+          {
+            "start": 41.95,
+            "end": 42.91,
+            "word": "know..."
+          }
+        ]
+      },
+      {
+        "start": 42.91,
+        "end": 47.27,
+        "text": "Nah, I'm good dude. Another 2-0.",
+        "words": [
+          {
+            "start": 42.91,
+            "end": 43.33,
+            "word": "Nah,"
+          },
+          {
+            "start": 43.39,
+            "end": 43.47,
+            "word": "I'm"
+          },
+          {
+            "start": 43.47,
+            "end": 43.67,
+            "word": "good"
+          },
+          {
+            "start": 43.67,
+            "end": 43.91,
+            "word": "dude."
+          },
+          {
+            "start": 46.35,
+            "end": 46.55,
+            "word": "Another"
+          },
+          {
+            "start": 46.55,
+            "end": 46.93,
+            "word": "2"
+          },
+          {
+            "start": 46.93,
+            "end": 47.27,
+            "word": "-0."
+          }
+        ]
+      },
+      {
+        "start": 47.87,
+        "end": 49.95,
+        "text": "I feel like I just know...",
+        "words": [
+          {
+            "start": 47.87,
+            "end": 48.21,
+            "word": "I"
+          },
+          {
+            "start": 48.21,
+            "end": 49.45,
+            "word": "feel"
+          },
+          {
+            "start": 49.45,
+            "end": 49.57,
+            "word": "like"
+          },
+          {
+            "start": 49.57,
+            "end": 49.67,
+            "word": "I"
+          },
+          {
+            "start": 49.67,
+            "end": 49.79,
+            "word": "just"
+          },
+          {
+            "start": 49.79,
+            "end": 49.95,
+            "word": "know..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972079989-6062",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "type 4 for good luck in 2027",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:00:04Z",
+      "url": "https://www.twitch.tv/videos/2972079989?t=1h41m2s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 27.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972079989-6062.mp4"
+    }
+  },
+  "CheerfulAnnoyingBeanHeyGuys-mGn54eWmq2Zmbmt4": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Lycan",
+    "hero_source": "hud",
+    "what_happens": "Стример qojqva фармить перші пачки кріпів на Lycan та спокійно розмірковує про ворожий пік.",
+    "reason": "Звичайний фрагмент початку матчу без бійок, вбивств, хайлайтів чи яскравих реакцій стримера.",
+    "best_start": 42.0,
+    "best_end": 58.0,
+    "peak_time": 48.0,
+    "hook": "Qojqva перевіряє склад суперників",
+    "seo_line": "qojqva Lycan спокійний початок матчу Dota 2",
+    "caption": "qojqva аналізує ворожий пік ще на перших хвилинах гри. А ви слідкуєте за позиціями суперників? Діліться в коментарях!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "Не знаю, як мені до цього ставитися, чат"
+      },
+      {
+        "i": 2,
+        "text": "Не думаю, що Домінатор тут дуже хороша ідея"
+      },
+      {
+        "i": 3,
+        "text": "Перевіримо їхню четверту позицію"
+      },
+      {
+        "i": 4,
+        "text": "Не знаю"
+      },
+      {
+        "i": 5,
+        "text": "А, у них взагалі немає четвертої позиції"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.06,
+        "end": 7.56,
+        "text": "try to take more runs",
+        "words": [
+          {
+            "start": 5.06,
+            "end": 5.48,
+            "word": "try"
+          },
+          {
+            "start": 5.48,
+            "end": 5.6,
+            "word": "to"
+          },
+          {
+            "start": 5.6,
+            "end": 5.76,
+            "word": "take"
+          },
+          {
+            "start": 5.76,
+            "end": 5.96,
+            "word": "more"
+          },
+          {
+            "start": 5.96,
+            "end": 7.56,
+            "word": "runs"
+          }
+        ]
+      },
+      {
+        "start": 19.57,
+        "end": 21.53,
+        "text": "I don't know how I feel about that chat",
+        "words": [
+          {
+            "start": 19.57,
+            "end": 19.99,
+            "word": "I"
+          },
+          {
+            "start": 19.99,
+            "end": 20.41,
+            "word": "don't"
+          },
+          {
+            "start": 20.41,
+            "end": 20.47,
+            "word": "know"
+          },
+          {
+            "start": 20.47,
+            "end": 20.55,
+            "word": "how"
+          },
+          {
+            "start": 20.55,
+            "end": 20.59,
+            "word": "I"
+          },
+          {
+            "start": 20.59,
+            "end": 20.69,
+            "word": "feel"
+          },
+          {
+            "start": 20.69,
+            "end": 20.85,
+            "word": "about"
+          },
+          {
+            "start": 20.85,
+            "end": 21.07,
+            "word": "that"
+          },
+          {
+            "start": 21.07,
+            "end": 21.53,
+            "word": "chat"
+          }
+        ]
+      },
+      {
+        "start": 25.73,
+        "end": 30.64,
+        "text": "I don't feel like Dom is very good",
+        "words": [
+          {
+            "start": 25.73,
+            "end": 26.15,
+            "word": "I"
+          },
+          {
+            "start": 28.42,
+            "end": 28.84,
+            "word": "don't"
+          },
+          {
+            "start": 28.84,
+            "end": 28.98,
+            "word": "feel"
+          },
+          {
+            "start": 28.98,
+            "end": 29.14,
+            "word": "like"
+          },
+          {
+            "start": 29.14,
+            "end": 29.3,
+            "word": "Dom"
+          },
+          {
+            "start": 29.3,
+            "end": 29.5,
+            "word": "is"
+          },
+          {
+            "start": 29.5,
+            "end": 29.7,
+            "word": "very"
+          },
+          {
+            "start": 29.7,
+            "end": 30.64,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 49.28,
+        "end": 50.64,
+        "text": "Let's shake your POS4",
+        "words": [
+          {
+            "start": 49.28,
+            "end": 49.7,
+            "word": "Let's"
+          },
+          {
+            "start": 49.7,
+            "end": 49.96,
+            "word": "shake"
+          },
+          {
+            "start": 49.96,
+            "end": 50.18,
+            "word": "your"
+          },
+          {
+            "start": 50.18,
+            "end": 50.64,
+            "word": "POS4"
+          }
+        ]
+      },
+      {
+        "start": 50.64,
+        "end": 51.02,
+        "text": "I don't know",
+        "words": [
+          {
+            "start": 50.64,
+            "end": 50.64,
+            "word": "I"
+          },
+          {
+            "start": 50.64,
+            "end": 51.02,
+            "word": "don't"
+          },
+          {
+            "start": 51.02,
+            "end": 51.02,
+            "word": "know"
+          }
+        ]
+      },
+      {
+        "start": 53.72,
+        "end": 55.22,
+        "text": "AK, they don't have a POS4",
+        "words": [
+          {
+            "start": 53.72,
+            "end": 54.08,
+            "word": "AK,"
+          },
+          {
+            "start": 54.28,
+            "end": 54.36,
+            "word": "they"
+          },
+          {
+            "start": 54.36,
+            "end": 54.52,
+            "word": "don't"
+          },
+          {
+            "start": 54.52,
+            "end": 54.64,
+            "word": "have"
+          },
+          {
+            "start": 54.64,
+            "end": 54.74,
+            "word": "a"
+          },
+          {
+            "start": 54.74,
+            "end": 55.22,
+            "word": "POS4"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CheerfulAnnoyingBeanHeyGuys-mGn54eWmq2Zmbmt4",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-29",
+      "title": "type 4 for good luck in 2027(shorter stream going dinner)",
+      "views": 17,
+      "duration": 60,
+      "created_at": "2026-12-29T12:39:30Z",
+      "url": "https://www.twitch.tv/qojqva/clip/CheerfulAnnoyingBeanHeyGuys-mGn54eWmq2Zmbmt4",
+      "language": "en",
+      "score": 1.38
+    }
+  },
+  "EntertainingHyperGooseLeeroyJenkins-AD3qlAiCRnk59t61": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Dark Seer",
+    "hero_source": "hud",
+    "what_happens": "Стример qojqva аналізує вигоду по золоту після стартової бійки за руни баунті.",
+    "reason": "Звичайна розмова про економіку першої хвилини гри без яскравих кілів, фейлів чи гучних емоцій.",
+    "best_start": 0.0,
+    "best_end": 18.0,
+    "peak_time": 7.0,
+    "hook": "Вигідний розмін голди на першій хвилині",
+    "seo_line": "qojqva Dark Seer аналізує вигоду від бійки за руни Dota 2",
+    "caption": "qojqva підраховує вигоду по золоту після першої сутички на рунах. Чи варто забирати руни ціною файту на 1 рівні?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Здається, ми реально виграли цей розмін по золоту, до речі."
+      },
+      {
+        "i": 1,
+        "text": "Ми забрали три руни баунті, а вони знищили одну."
+      },
+      {
+        "i": 2,
+        "text": "Це солідний плюс по голді для нас."
+      },
+      {
+        "i": 3,
+        "text": "Без жартів прямо зараз."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 15.99,
+        "end": 19.41,
+        "text": "I think we actually won that in gold exchange by the way.",
+        "words": [
+          {
+            "start": 15.99,
+            "end": 16.59,
+            "word": "I"
+          },
+          {
+            "start": 16.59,
+            "end": 16.73,
+            "word": "think"
+          },
+          {
+            "start": 16.73,
+            "end": 16.87,
+            "word": "we"
+          },
+          {
+            "start": 16.87,
+            "end": 17.11,
+            "word": "actually"
+          },
+          {
+            "start": 17.11,
+            "end": 17.37,
+            "word": "won"
+          },
+          {
+            "start": 17.37,
+            "end": 17.55,
+            "word": "that"
+          },
+          {
+            "start": 17.55,
+            "end": 17.75,
+            "word": "in"
+          },
+          {
+            "start": 17.75,
+            "end": 17.99,
+            "word": "gold"
+          },
+          {
+            "start": 17.99,
+            "end": 18.67,
+            "word": "exchange"
+          },
+          {
+            "start": 18.67,
+            "end": 19.01,
+            "word": "by"
+          },
+          {
+            "start": 19.01,
+            "end": 19.05,
+            "word": "the"
+          },
+          {
+            "start": 19.05,
+            "end": 19.41,
+            "word": "way."
+          }
+        ]
+      },
+      {
+        "start": 19.73,
+        "end": 23.17,
+        "text": "We got three bounties and they destroyed one bounty.",
+        "words": [
+          {
+            "start": 19.73,
+            "end": 20.23,
+            "word": "We"
+          },
+          {
+            "start": 20.23,
+            "end": 20.39,
+            "word": "got"
+          },
+          {
+            "start": 20.39,
+            "end": 20.65,
+            "word": "three"
+          },
+          {
+            "start": 20.65,
+            "end": 21.15,
+            "word": "bounties"
+          },
+          {
+            "start": 21.15,
+            "end": 22.09,
+            "word": "and"
+          },
+          {
+            "start": 22.09,
+            "end": 22.21,
+            "word": "they"
+          },
+          {
+            "start": 22.21,
+            "end": 22.55,
+            "word": "destroyed"
+          },
+          {
+            "start": 22.55,
+            "end": 22.85,
+            "word": "one"
+          },
+          {
+            "start": 22.85,
+            "end": 23.17,
+            "word": "bounty."
+          }
+        ]
+      },
+      {
+        "start": 25.19,
+        "end": 26.85,
+        "text": "That's a big gold effect for us.",
+        "words": [
+          {
+            "start": 25.19,
+            "end": 25.67,
+            "word": "That's"
+          },
+          {
+            "start": 25.67,
+            "end": 25.75,
+            "word": "a"
+          },
+          {
+            "start": 25.75,
+            "end": 25.85,
+            "word": "big"
+          },
+          {
+            "start": 25.85,
+            "end": 26.07,
+            "word": "gold"
+          },
+          {
+            "start": 26.07,
+            "end": 26.29,
+            "word": "effect"
+          },
+          {
+            "start": 26.29,
+            "end": 26.63,
+            "word": "for"
+          },
+          {
+            "start": 26.63,
+            "end": 26.85,
+            "word": "us."
+          }
+        ]
+      },
+      {
+        "start": 29.15,
+        "end": 30.75,
+        "text": "Not even capping right now.",
+        "words": [
+          {
+            "start": 29.15,
+            "end": 29.53,
+            "word": "Not"
+          },
+          {
+            "start": 29.53,
+            "end": 29.91,
+            "word": "even"
+          },
+          {
+            "start": 29.91,
+            "end": 30.31,
+            "word": "capping"
+          },
+          {
+            "start": 30.31,
+            "end": 30.53,
+            "word": "right"
+          },
+          {
+            "start": 30.53,
+            "end": 30.75,
+            "word": "now."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "EntertainingHyperGooseLeeroyJenkins-AD3qlAiCRnk59t61",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-29",
+      "title": "type 4 for good luck in 2027(shorter stream going dinner)",
+      "views": 9,
+      "duration": 60,
+      "created_at": "2026-12-29T14:12:34Z",
+      "url": "https://www.twitch.tv/qojqva/clip/EntertainingHyperGooseLeeroyJenkins-AD3qlAiCRnk59t61",
+      "language": "en",
+      "score": 1.11
+    }
   }
 }

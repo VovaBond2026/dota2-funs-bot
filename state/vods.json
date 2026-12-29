@@ -743,7 +743,7 @@
  },
  "2972083898": {
   "streamer": "Dendi",
-  "scanned": 10509,
+  "scanned": 13435,
   "cut": [
    763,
    1004,
@@ -756,8 +756,19 @@
    7137,
    7578,
    10508,
-   9308
+   9308,
+   11879,
+   12078
   ],
   "title": "Chilling DOTA. HookRoyale? etc"
+ },
+ "2972079989": {
+  "streamer": "qojqva",
+  "scanned": 11000,
+  "cut": [
+   7706,
+   6097
+  ],
+  "title": "type 4 for good luck in 2027"
  }
 }

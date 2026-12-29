@@ -5237,5 +5237,52 @@
         "metrics_at": "2026-12-29T15:01:42.273597+00:00"
       }
     }
+  },
+  "vod2972083898-11844": {
+    "meta": {
+      "clip_id": "vod2972083898-11844",
+      "clip_url": "https://www.twitch.tv/videos/2972083898?t=3h17m24s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2972083898-11844.mp4",
+      "hook": "Денді жорстко згорів на тіммейта",
+      "caption": "Денді не витримав геніальних дій свого союзника й зірвався прямо під час гри. Часто зустрічаєте таких помічників у пабліках?",
+      "seo_line": "Dendi Bex & Bogg згорів на тіммейта на лінії | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Bex & Bogg",
+      "hero_source": "hud",
+      "score": 9,
+      "what_happens": "Денді на новому герої Bex & Bogg жорстко зривається на союзника, який прийшов на його лінію.",
+      "reason": "Рідкісний та шалений рейдж зазвичай незворушного Денді на тіммейта у поєднанні з драмою в чаті ідеально залітає в рекомендації.",
+      "window": [
+        26.0,
+        42.5
+      ],
+      "length_s": 19.0,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-29T16:04:19.775587+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b33da07ed159c5a9f79227c",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-29T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b33da0ab9d2c2ff3dfb4b42",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-29T18:00:00.000Z"
+      }
+    }
   }
 }
