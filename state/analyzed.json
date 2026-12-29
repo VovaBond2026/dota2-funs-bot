@@ -110086,5 +110086,531 @@
       "language": "en",
       "score": 0.43
     }
+  },
+  "vod2972083898-7102": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Денді під час гри на Magnus вираховує таймінги Орхідеї та RP замість активних дій.",
+    "reason": "У ролику немає яскравого моментy чи фейлу, стример просто вираховує секунди здібностей на тултіпах.",
+    "best_start": 7.0,
+    "best_end": 26.0,
+    "peak_time": 17.0,
+    "hook": "Денді рахує таймінги прямо у грі",
+    "seo_line": "Dendi Magnus математика та розрахунок таймінгів Dota 2",
+    "caption": "Денді вирішив зайнятися математикою прямо під час матчу. А ви вираховуєте секунди кулдаунів чи граєте на інтуїції?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чи може він використати Орхідею під час RP?"
+      },
+      {
+        "i": 1,
+        "text": "А, ось у чому річ."
+      },
+      {
+        "i": 2,
+        "text": "Окей, давай порахуємо."
+      },
+      {
+        "i": 3,
+        "text": "Орхідея спрацьовує через скільки секунд?"
+      },
+      {
+        "i": 4,
+        "text": "П'ять."
+      },
+      {
+        "i": 5,
+        "text": "RP?"
+      },
+      {
+        "i": 6,
+        "text": "Скільки секунд?"
+      },
+      {
+        "i": 7,
+        "text": "3.5."
+      },
+      {
+        "i": 8,
+        "text": "Скільки секунд залишається, щоб натиснути ілюзію?"
+      },
+      {
+        "i": 9,
+        "text": "1.5."
+      },
+      {
+        "i": 10,
+        "text": "Вау."
+      },
+      {
+        "i": 11,
+        "text": "Окей."
+      },
+      {
+        "i": 12,
+        "text": "Хлопці, може не битися 4 в 5?"
+      },
+      {
+        "i": 13,
+        "text": "Давайте битися разом."
+      },
+      {
+        "i": 14,
+        "text": "Я дав вам Емпавер, щоб ви влетіли зі спіритом."
+      },
+      {
+        "i": 15,
+        "text": "Б'ємося наскільки можливо."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.48,
+        "end": 10.08,
+        "text": "Can he use Orchi during RP?",
+        "words": [
+          {
+            "start": 7.48,
+            "end": 8.2,
+            "word": "Can"
+          },
+          {
+            "start": 8.2,
+            "end": 8.38,
+            "word": "he"
+          },
+          {
+            "start": 8.38,
+            "end": 8.86,
+            "word": "use"
+          },
+          {
+            "start": 8.86,
+            "end": 9.58,
+            "word": "Orchi"
+          },
+          {
+            "start": 9.58,
+            "end": 9.82,
+            "word": "during"
+          },
+          {
+            "start": 9.82,
+            "end": 10.08,
+            "word": "RP?"
+          }
+        ]
+      },
+      {
+        "start": 10.28,
+        "end": 11.44,
+        "text": "Ah, that's a thing.",
+        "words": [
+          {
+            "start": 10.28,
+            "end": 10.66,
+            "word": "Ah,"
+          },
+          {
+            "start": 10.9,
+            "end": 11.22,
+            "word": "that's"
+          },
+          {
+            "start": 11.22,
+            "end": 11.32,
+            "word": "a"
+          },
+          {
+            "start": 11.32,
+            "end": 11.44,
+            "word": "thing."
+          }
+        ]
+      },
+      {
+        "start": 11.52,
+        "end": 12.42,
+        "text": "Okay, let's calculate.",
+        "words": [
+          {
+            "start": 11.52,
+            "end": 11.74,
+            "word": "Okay,"
+          },
+          {
+            "start": 11.82,
+            "end": 12.14,
+            "word": "let's"
+          },
+          {
+            "start": 12.14,
+            "end": 12.42,
+            "word": "calculate."
+          }
+        ]
+      },
+      {
+        "start": 13.2,
+        "end": 15.78,
+        "text": "Orchi pops in how many seconds?",
+        "words": [
+          {
+            "start": 13.2,
+            "end": 13.5,
+            "word": "Orchi"
+          },
+          {
+            "start": 13.5,
+            "end": 14.18,
+            "word": "pops"
+          },
+          {
+            "start": 14.18,
+            "end": 14.72,
+            "word": "in"
+          },
+          {
+            "start": 14.72,
+            "end": 15.22,
+            "word": "how"
+          },
+          {
+            "start": 15.22,
+            "end": 15.42,
+            "word": "many"
+          },
+          {
+            "start": 15.42,
+            "end": 15.78,
+            "word": "seconds?"
+          }
+        ]
+      },
+      {
+        "start": 16.84,
+        "end": 17.2,
+        "text": "5.",
+        "words": [
+          {
+            "start": 16.84,
+            "end": 17.2,
+            "word": "5."
+          }
+        ]
+      },
+      {
+        "start": 17.86,
+        "end": 18.34,
+        "text": "RP?",
+        "words": [
+          {
+            "start": 17.86,
+            "end": 18.34,
+            "word": "RP?"
+          }
+        ]
+      },
+      {
+        "start": 19.1,
+        "end": 20.12,
+        "text": "How many seconds?",
+        "words": [
+          {
+            "start": 19.1,
+            "end": 19.4,
+            "word": "How"
+          },
+          {
+            "start": 19.4,
+            "end": 19.64,
+            "word": "many"
+          },
+          {
+            "start": 19.64,
+            "end": 20.12,
+            "word": "seconds?"
+          }
+        ]
+      },
+      {
+        "start": 20.58,
+        "end": 21.54,
+        "text": "3.5.",
+        "words": [
+          {
+            "start": 20.58,
+            "end": 20.82,
+            "word": "3"
+          },
+          {
+            "start": 20.82,
+            "end": 21.54,
+            "word": ".5."
+          }
+        ]
+      },
+      {
+        "start": 21.86,
+        "end": 24.84,
+        "text": "How many seconds left to click illusion?",
+        "words": [
+          {
+            "start": 21.86,
+            "end": 22.2,
+            "word": "How"
+          },
+          {
+            "start": 22.2,
+            "end": 22.46,
+            "word": "many"
+          },
+          {
+            "start": 22.46,
+            "end": 22.9,
+            "word": "seconds"
+          },
+          {
+            "start": 22.9,
+            "end": 23.48,
+            "word": "left"
+          },
+          {
+            "start": 23.48,
+            "end": 24.2,
+            "word": "to"
+          },
+          {
+            "start": 24.2,
+            "end": 24.46,
+            "word": "click"
+          },
+          {
+            "start": 24.46,
+            "end": 24.84,
+            "word": "illusion?"
+          }
+        ]
+      },
+      {
+        "start": 33.56,
+        "end": 35.0,
+        "text": "1.5.",
+        "words": [
+          {
+            "start": 33.56,
+            "end": 34.28,
+            "word": "1"
+          },
+          {
+            "start": 34.28,
+            "end": 35.0,
+            "word": ".5."
+          }
+        ]
+      },
+      {
+        "start": 35.58,
+        "end": 36.0,
+        "text": "Wow.",
+        "words": [
+          {
+            "start": 35.58,
+            "end": 36.0,
+            "word": "Wow."
+          }
+        ]
+      },
+      {
+        "start": 36.74,
+        "end": 37.26,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 36.74,
+            "end": 37.26,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 42.42,
+        "end": 44.12,
+        "text": "Guys, maybe don't fight for your 5.",
+        "words": [
+          {
+            "start": 42.42,
+            "end": 42.88,
+            "word": "Guys,"
+          },
+          {
+            "start": 42.94,
+            "end": 43.14,
+            "word": "maybe"
+          },
+          {
+            "start": 43.14,
+            "end": 43.38,
+            "word": "don't"
+          },
+          {
+            "start": 43.38,
+            "end": 43.58,
+            "word": "fight"
+          },
+          {
+            "start": 43.58,
+            "end": 43.82,
+            "word": "for"
+          },
+          {
+            "start": 43.82,
+            "end": 43.94,
+            "word": "your"
+          },
+          {
+            "start": 43.94,
+            "end": 44.12,
+            "word": "5."
+          }
+        ]
+      },
+      {
+        "start": 44.84,
+        "end": 45.82,
+        "text": "Let's fight together.",
+        "words": [
+          {
+            "start": 44.84,
+            "end": 45.36,
+            "word": "Let's"
+          },
+          {
+            "start": 45.36,
+            "end": 45.48,
+            "word": "fight"
+          },
+          {
+            "start": 45.48,
+            "end": 45.82,
+            "word": "together."
+          }
+        ]
+      },
+      {
+        "start": 46.48,
+        "end": 49.14,
+        "text": "I give you empowers to sank into with spirit.",
+        "words": [
+          {
+            "start": 46.48,
+            "end": 47.0,
+            "word": "I"
+          },
+          {
+            "start": 47.0,
+            "end": 47.18,
+            "word": "give"
+          },
+          {
+            "start": 47.18,
+            "end": 47.3,
+            "word": "you"
+          },
+          {
+            "start": 47.3,
+            "end": 47.82,
+            "word": "empowers"
+          },
+          {
+            "start": 47.82,
+            "end": 48.12,
+            "word": "to"
+          },
+          {
+            "start": 48.12,
+            "end": 48.4,
+            "word": "sank"
+          },
+          {
+            "start": 48.4,
+            "end": 48.68,
+            "word": "into"
+          },
+          {
+            "start": 48.68,
+            "end": 48.82,
+            "word": "with"
+          },
+          {
+            "start": 48.82,
+            "end": 49.14,
+            "word": "spirit."
+          }
+        ]
+      },
+      {
+        "start": 49.28,
+        "end": 49.9,
+        "text": "We fight as far as possible.",
+        "words": [
+          {
+            "start": 49.28,
+            "end": 49.36,
+            "word": "We"
+          },
+          {
+            "start": 49.36,
+            "end": 49.6,
+            "word": "fight"
+          },
+          {
+            "start": 49.6,
+            "end": 49.76,
+            "word": "as"
+          },
+          {
+            "start": 49.76,
+            "end": 49.9,
+            "word": "far"
+          },
+          {
+            "start": 49.9,
+            "end": 49.9,
+            "word": "as"
+          },
+          {
+            "start": 49.9,
+            "end": 49.9,
+            "word": "possible."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-7102",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=1h58m22s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-7102.mp4"
+    }
   }
 }
