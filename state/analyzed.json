@@ -110612,5 +110612,1771 @@
       "score": 28.1,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-7102.mp4"
     }
+  },
+  "vod2972083898-10473": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді аналізує командний бій у реплеї та критикує марне використання ультимейта Абаддона.",
+    "reason": "Звичайний спокійний аналіз реплею англійською мовою без яскравих емоцій, мовних фейлів чи видовищних моментів.",
+    "best_start": 25.0,
+    "best_end": 44.0,
+    "peak_time": 33.0,
+    "hook": "Денді розбирає помилки у командному бою",
+    "seo_line": "Dendi аналізує командну бійку та ульті Абаддона Dota 2",
+    "caption": "Денді розбирає реплей і вважає, що ультимейт Абаддона було використано даремно. А як ви оцінюєте цей файл у пабліку?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Добре, давайте трохи прискоримо"
+      },
+      {
+        "i": 1,
+        "text": "Отже, 19-та хвилина, настає день, 20-та хвилина — активна руна"
+      },
+      {
+        "i": 2,
+        "text": "Оскільки Брю помер"
+      },
+      {
+        "i": 3,
+        "text": "Карта трохи розвалюється, знову проблема для Dire, у них немає гарного пушу ліній"
+      },
+      {
+        "i": 4,
+        "text": "Тож"
+      },
+      {
+        "i": 5,
+        "text": "Radiant набагато простіше, бачите, ми групуємося, лінії заштовхані для Navi, лінія пушиться"
+      },
+      {
+        "i": 6,
+        "text": "Тож ми просто збираємося вп'ятьох. Спочатку знайшли Брю. Аба танкує"
+      },
+      {
+        "i": 7,
+        "text": "Аба прийняв ульт Брю, Худвінк померла за це, але"
+      },
+      {
+        "i": 8,
+        "text": "Проблема в тому, що ульт Аби змарнували, чесно кажучи. Ми все ще можемо битися, але навряд чи будемо. Мені не подобається, ульт витрачено даремно"
+      },
+      {
+        "i": 9,
+        "text": "Худвінк померла, у Брю немає ульти"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.19,
+        "end": 7.93,
+        "text": "All right, let's speed up a bit",
+        "words": [
+          {
+            "start": 5.19,
+            "end": 5.67,
+            "word": "All"
+          },
+          {
+            "start": 5.67,
+            "end": 6.15,
+            "word": "right,"
+          },
+          {
+            "start": 6.15,
+            "end": 7.35,
+            "word": "let's"
+          },
+          {
+            "start": 7.35,
+            "end": 7.49,
+            "word": "speed"
+          },
+          {
+            "start": 7.49,
+            "end": 7.67,
+            "word": "up"
+          },
+          {
+            "start": 7.67,
+            "end": 7.77,
+            "word": "a"
+          },
+          {
+            "start": 7.77,
+            "end": 7.93,
+            "word": "bit"
+          }
+        ]
+      },
+      {
+        "start": 8.87,
+        "end": 12.93,
+        "text": "So it's minute 19 is getting to daytime 20 minute active rune",
+        "words": [
+          {
+            "start": 8.87,
+            "end": 9.35,
+            "word": "So"
+          },
+          {
+            "start": 9.35,
+            "end": 9.47,
+            "word": "it's"
+          },
+          {
+            "start": 9.47,
+            "end": 9.63,
+            "word": "minute"
+          },
+          {
+            "start": 9.63,
+            "end": 10.19,
+            "word": "19"
+          },
+          {
+            "start": 10.19,
+            "end": 10.53,
+            "word": "is"
+          },
+          {
+            "start": 10.53,
+            "end": 10.77,
+            "word": "getting"
+          },
+          {
+            "start": 10.77,
+            "end": 11.01,
+            "word": "to"
+          },
+          {
+            "start": 11.01,
+            "end": 11.35,
+            "word": "daytime"
+          },
+          {
+            "start": 11.35,
+            "end": 12.13,
+            "word": "20"
+          },
+          {
+            "start": 12.13,
+            "end": 12.33,
+            "word": "minute"
+          },
+          {
+            "start": 12.33,
+            "end": 12.63,
+            "word": "active"
+          },
+          {
+            "start": 12.63,
+            "end": 12.93,
+            "word": "rune"
+          }
+        ]
+      },
+      {
+        "start": 14.07,
+        "end": 15.19,
+        "text": "Since brew that",
+        "words": [
+          {
+            "start": 14.07,
+            "end": 14.55,
+            "word": "Since"
+          },
+          {
+            "start": 14.55,
+            "end": 14.83,
+            "word": "brew"
+          },
+          {
+            "start": 14.83,
+            "end": 15.19,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 16.03,
+        "end": 20.35,
+        "text": "Map is crumbling a bit again problem for dire. We don't really have good lane showers",
+        "words": [
+          {
+            "start": 16.03,
+            "end": 16.51,
+            "word": "Map"
+          },
+          {
+            "start": 16.51,
+            "end": 16.71,
+            "word": "is"
+          },
+          {
+            "start": 16.71,
+            "end": 16.97,
+            "word": "crumbling"
+          },
+          {
+            "start": 16.97,
+            "end": 17.23,
+            "word": "a"
+          },
+          {
+            "start": 17.23,
+            "end": 17.31,
+            "word": "bit"
+          },
+          {
+            "start": 17.31,
+            "end": 17.57,
+            "word": "again"
+          },
+          {
+            "start": 17.57,
+            "end": 17.99,
+            "word": "problem"
+          },
+          {
+            "start": 17.99,
+            "end": 18.29,
+            "word": "for"
+          },
+          {
+            "start": 18.29,
+            "end": 18.61,
+            "word": "dire."
+          },
+          {
+            "start": 18.71,
+            "end": 18.83,
+            "word": "We"
+          },
+          {
+            "start": 18.83,
+            "end": 18.97,
+            "word": "don't"
+          },
+          {
+            "start": 18.97,
+            "end": 19.23,
+            "word": "really"
+          },
+          {
+            "start": 19.23,
+            "end": 19.47,
+            "word": "have"
+          },
+          {
+            "start": 19.47,
+            "end": 19.69,
+            "word": "good"
+          },
+          {
+            "start": 19.69,
+            "end": 19.91,
+            "word": "lane"
+          },
+          {
+            "start": 19.91,
+            "end": 20.35,
+            "word": "showers"
+          }
+        ]
+      },
+      {
+        "start": 21.83,
+        "end": 22.31,
+        "text": "So",
+        "words": [
+          {
+            "start": 21.83,
+            "end": 22.31,
+            "word": "So"
+          }
+        ]
+      },
+      {
+        "start": 22.89,
+        "end": 28.77,
+        "text": "It's much easier for radiant you see we group up lanes are pushed for Navi Lane is pushed Lane is pushed Lane is pushed",
+        "words": [
+          {
+            "start": 22.89,
+            "end": 23.37,
+            "word": "It's"
+          },
+          {
+            "start": 23.37,
+            "end": 23.55,
+            "word": "much"
+          },
+          {
+            "start": 23.55,
+            "end": 23.83,
+            "word": "easier"
+          },
+          {
+            "start": 23.83,
+            "end": 24.05,
+            "word": "for"
+          },
+          {
+            "start": 24.05,
+            "end": 24.25,
+            "word": "radiant"
+          },
+          {
+            "start": 24.25,
+            "end": 24.45,
+            "word": "you"
+          },
+          {
+            "start": 24.45,
+            "end": 24.59,
+            "word": "see"
+          },
+          {
+            "start": 24.59,
+            "end": 24.71,
+            "word": "we"
+          },
+          {
+            "start": 24.71,
+            "end": 24.89,
+            "word": "group"
+          },
+          {
+            "start": 24.89,
+            "end": 25.17,
+            "word": "up"
+          },
+          {
+            "start": 25.17,
+            "end": 25.47,
+            "word": "lanes"
+          },
+          {
+            "start": 25.47,
+            "end": 25.65,
+            "word": "are"
+          },
+          {
+            "start": 25.65,
+            "end": 25.89,
+            "word": "pushed"
+          },
+          {
+            "start": 25.89,
+            "end": 26.11,
+            "word": "for"
+          },
+          {
+            "start": 26.11,
+            "end": 26.75,
+            "word": "Navi"
+          },
+          {
+            "start": 26.75,
+            "end": 27.01,
+            "word": "Lane"
+          },
+          {
+            "start": 27.01,
+            "end": 27.17,
+            "word": "is"
+          },
+          {
+            "start": 27.17,
+            "end": 27.39,
+            "word": "pushed"
+          },
+          {
+            "start": 27.39,
+            "end": 27.63,
+            "word": "Lane"
+          },
+          {
+            "start": 27.63,
+            "end": 27.77,
+            "word": "is"
+          },
+          {
+            "start": 27.77,
+            "end": 28.07,
+            "word": "pushed"
+          },
+          {
+            "start": 28.07,
+            "end": 28.37,
+            "word": "Lane"
+          },
+          {
+            "start": 28.37,
+            "end": 28.51,
+            "word": "is"
+          },
+          {
+            "start": 28.51,
+            "end": 28.77,
+            "word": "pushed"
+          }
+        ]
+      },
+      {
+        "start": 28.77,
+        "end": 32.65,
+        "text": "So we just group up as five. We found brew first. Aba is tanking",
+        "words": [
+          {
+            "start": 28.77,
+            "end": 28.99,
+            "word": "So"
+          },
+          {
+            "start": 28.99,
+            "end": 29.11,
+            "word": "we"
+          },
+          {
+            "start": 29.11,
+            "end": 29.25,
+            "word": "just"
+          },
+          {
+            "start": 29.25,
+            "end": 29.43,
+            "word": "group"
+          },
+          {
+            "start": 29.43,
+            "end": 29.63,
+            "word": "up"
+          },
+          {
+            "start": 29.63,
+            "end": 29.79,
+            "word": "as"
+          },
+          {
+            "start": 29.79,
+            "end": 30.07,
+            "word": "five."
+          },
+          {
+            "start": 30.15,
+            "end": 30.31,
+            "word": "We"
+          },
+          {
+            "start": 30.31,
+            "end": 30.61,
+            "word": "found"
+          },
+          {
+            "start": 30.61,
+            "end": 30.85,
+            "word": "brew"
+          },
+          {
+            "start": 30.85,
+            "end": 31.35,
+            "word": "first."
+          },
+          {
+            "start": 31.53,
+            "end": 31.95,
+            "word": "Aba"
+          },
+          {
+            "start": 31.95,
+            "end": 32.07,
+            "word": "is"
+          },
+          {
+            "start": 32.07,
+            "end": 32.65,
+            "word": "tanking"
+          }
+        ]
+      },
+      {
+        "start": 34.51,
+        "end": 38.33,
+        "text": "Aba tanked some brew ulti who doing gonna die for it, but",
+        "words": [
+          {
+            "start": 34.51,
+            "end": 34.99,
+            "word": "Aba"
+          },
+          {
+            "start": 34.99,
+            "end": 35.47,
+            "word": "tanked"
+          },
+          {
+            "start": 35.47,
+            "end": 35.55,
+            "word": "some"
+          },
+          {
+            "start": 35.55,
+            "end": 35.93,
+            "word": "brew"
+          },
+          {
+            "start": 35.93,
+            "end": 36.45,
+            "word": "ulti"
+          },
+          {
+            "start": 36.45,
+            "end": 37.21,
+            "word": "who"
+          },
+          {
+            "start": 37.21,
+            "end": 37.33,
+            "word": "doing"
+          },
+          {
+            "start": 37.33,
+            "end": 37.51,
+            "word": "gonna"
+          },
+          {
+            "start": 37.51,
+            "end": 37.77,
+            "word": "die"
+          },
+          {
+            "start": 37.77,
+            "end": 37.97,
+            "word": "for"
+          },
+          {
+            "start": 37.97,
+            "end": 38.11,
+            "word": "it,"
+          },
+          {
+            "start": 38.13,
+            "end": 38.33,
+            "word": "but"
+          }
+        ]
+      },
+      {
+        "start": 38.89,
+        "end": 46.15,
+        "text": "Problem we wasted a ulti honestly. We still can fight, but we probably not gonna do I don't like his a ulti was a waste ulti",
+        "words": [
+          {
+            "start": 38.89,
+            "end": 39.37,
+            "word": "Problem"
+          },
+          {
+            "start": 39.37,
+            "end": 39.59,
+            "word": "we"
+          },
+          {
+            "start": 39.59,
+            "end": 39.87,
+            "word": "wasted"
+          },
+          {
+            "start": 39.87,
+            "end": 40.13,
+            "word": "a"
+          },
+          {
+            "start": 40.13,
+            "end": 40.45,
+            "word": "ulti"
+          },
+          {
+            "start": 40.45,
+            "end": 40.83,
+            "word": "honestly."
+          },
+          {
+            "start": 41.37,
+            "end": 41.85,
+            "word": "We"
+          },
+          {
+            "start": 41.85,
+            "end": 42.07,
+            "word": "still"
+          },
+          {
+            "start": 42.07,
+            "end": 42.49,
+            "word": "can"
+          },
+          {
+            "start": 42.49,
+            "end": 42.77,
+            "word": "fight,"
+          },
+          {
+            "start": 42.87,
+            "end": 42.99,
+            "word": "but"
+          },
+          {
+            "start": 42.99,
+            "end": 43.15,
+            "word": "we"
+          },
+          {
+            "start": 43.15,
+            "end": 43.41,
+            "word": "probably"
+          },
+          {
+            "start": 43.41,
+            "end": 43.59,
+            "word": "not"
+          },
+          {
+            "start": 43.59,
+            "end": 43.83,
+            "word": "gonna"
+          },
+          {
+            "start": 43.83,
+            "end": 44.07,
+            "word": "do"
+          },
+          {
+            "start": 44.07,
+            "end": 44.41,
+            "word": "I"
+          },
+          {
+            "start": 44.41,
+            "end": 44.61,
+            "word": "don't"
+          },
+          {
+            "start": 44.61,
+            "end": 44.71,
+            "word": "like"
+          },
+          {
+            "start": 44.71,
+            "end": 44.89,
+            "word": "his"
+          },
+          {
+            "start": 44.89,
+            "end": 45.05,
+            "word": "a"
+          },
+          {
+            "start": 45.05,
+            "end": 45.33,
+            "word": "ulti"
+          },
+          {
+            "start": 45.33,
+            "end": 45.47,
+            "word": "was"
+          },
+          {
+            "start": 45.47,
+            "end": 45.57,
+            "word": "a"
+          },
+          {
+            "start": 45.57,
+            "end": 45.81,
+            "word": "waste"
+          },
+          {
+            "start": 45.81,
+            "end": 46.15,
+            "word": "ulti"
+          }
+        ]
+      },
+      {
+        "start": 47.65,
+        "end": 49.69,
+        "text": "Who doing died Bruno ulti?",
+        "words": [
+          {
+            "start": 47.65,
+            "end": 48.13,
+            "word": "Who"
+          },
+          {
+            "start": 48.13,
+            "end": 48.31,
+            "word": "doing"
+          },
+          {
+            "start": 48.31,
+            "end": 48.63,
+            "word": "died"
+          },
+          {
+            "start": 48.63,
+            "end": 49.21,
+            "word": "Bruno"
+          },
+          {
+            "start": 49.21,
+            "end": 49.69,
+            "word": "ulti?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-10473",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=2h54m33s",
+      "login": "dendi",
+      "language": "en",
+      "score": 7.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-10473.mp4"
+    }
+  },
+  "vod2972083898-9273": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Dendi пояснює значення глибокого вардингу та як інформація з вардів допомагає читати гру.",
+    "reason": "Це звичайний теоретичний монолог Dendi про вардинг без видовищного геймплею, екшену чи смішних реакцій.",
+    "best_start": 16.7,
+    "best_end": 38.0,
+    "peak_time": 21.0,
+    "hook": "Чому глибокі варди вирішують у Доті",
+    "seo_line": "Dendi пояснює важливість глибокого вардингу | Dota 2",
+    "caption": "Dendi розповідає, як один правильний вард дає купу інформації про ворогів. А ви часто ставите глибокі варди у своїх катках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Глибокий огляд. Завдяки такому варду можна чудово читати карту."
+      },
+      {
+        "i": 1,
+        "text": "Глибокі варди мають один із найвищих вінрейтів у Доті, хлопці. І справа навіть не в тому, що ти бачиш на лайні,"
+      },
+      {
+        "i": 2,
+        "text": "очевидно, що на початку ніхто не фармить ліс, кері фармить лінію тощо. Але ти можеш побачити,"
+      },
+      {
+        "i": 3,
+        "text": "скажімо, як пролітає кур'єр, так? І просто побачивши кур'єра, ти вже можеш"
+      },
+      {
+        "i": 4,
+        "text": "зрозуміти стільки інформації, якщо ти хороший гравець. Бо хороші гравці"
+      },
+      {
+        "i": 5,
+        "text": "не просто грають, вони постійно клікають на все підряд, перевіряють шмотки ворогів,"
+      },
+      {
+        "i": 6,
+        "text": "бачать кур'єра, клікають на нього і одразу розуміють:"
+      },
+      {
+        "i": 7,
+        "text": "«О, цей предмет, зрозуміло, зараз цей герой зробить те й те», розумієте? Тож цей глибокий огляд"
+      },
+      {
+        "i": 8,
+        "text": "завжди надзвичайно важливий, він дає дуже багато інформації. Майже в кожній грі,"
+      },
+      {
+        "i": 9,
+        "text": "навіть якщо ти не можеш грати агресивно, хоча б один глибокий вард завжди принесе тобі користь,"
+      },
+      {
+        "i": 10,
+        "text": "зрозуміло?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.5,
+        "text": "deep vision. We can read the map a lot out of this deep vision. Deep vision have one of the highest",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.32,
+            "word": "deep"
+          },
+          {
+            "start": 0.32,
+            "end": 0.72,
+            "word": "vision."
+          },
+          {
+            "start": 1.04,
+            "end": 1.14,
+            "word": "We"
+          },
+          {
+            "start": 1.14,
+            "end": 1.36,
+            "word": "can"
+          },
+          {
+            "start": 1.36,
+            "end": 1.7,
+            "word": "read"
+          },
+          {
+            "start": 1.7,
+            "end": 1.88,
+            "word": "the"
+          },
+          {
+            "start": 1.88,
+            "end": 2.12,
+            "word": "map"
+          },
+          {
+            "start": 2.12,
+            "end": 2.42,
+            "word": "a"
+          },
+          {
+            "start": 2.42,
+            "end": 2.56,
+            "word": "lot"
+          },
+          {
+            "start": 2.56,
+            "end": 2.92,
+            "word": "out"
+          },
+          {
+            "start": 2.92,
+            "end": 3.06,
+            "word": "of"
+          },
+          {
+            "start": 3.06,
+            "end": 3.18,
+            "word": "this"
+          },
+          {
+            "start": 3.18,
+            "end": 3.36,
+            "word": "deep"
+          },
+          {
+            "start": 3.36,
+            "end": 3.6,
+            "word": "vision."
+          },
+          {
+            "start": 3.9,
+            "end": 4.16,
+            "word": "Deep"
+          },
+          {
+            "start": 4.16,
+            "end": 4.42,
+            "word": "vision"
+          },
+          {
+            "start": 4.42,
+            "end": 4.68,
+            "word": "have"
+          },
+          {
+            "start": 4.68,
+            "end": 5.1,
+            "word": "one"
+          },
+          {
+            "start": 5.1,
+            "end": 5.2,
+            "word": "of"
+          },
+          {
+            "start": 5.2,
+            "end": 5.3,
+            "word": "the"
+          },
+          {
+            "start": 5.3,
+            "end": 5.5,
+            "word": "highest"
+          }
+        ]
+      },
+      {
+        "start": 5.5,
+        "end": 11.88,
+        "text": "win rates in the game of Dota guys. Because it's not even about what you see, let's say early game,",
+        "words": [
+          {
+            "start": 5.5,
+            "end": 5.7,
+            "word": "win"
+          },
+          {
+            "start": 5.7,
+            "end": 5.9,
+            "word": "rates"
+          },
+          {
+            "start": 5.9,
+            "end": 6.28,
+            "word": "in"
+          },
+          {
+            "start": 6.28,
+            "end": 6.4,
+            "word": "the"
+          },
+          {
+            "start": 6.4,
+            "end": 6.62,
+            "word": "game"
+          },
+          {
+            "start": 6.62,
+            "end": 6.74,
+            "word": "of"
+          },
+          {
+            "start": 6.74,
+            "end": 6.9,
+            "word": "Dota"
+          },
+          {
+            "start": 6.9,
+            "end": 7.26,
+            "word": "guys."
+          },
+          {
+            "start": 8.04,
+            "end": 8.28,
+            "word": "Because"
+          },
+          {
+            "start": 8.28,
+            "end": 9.32,
+            "word": "it's"
+          },
+          {
+            "start": 9.32,
+            "end": 9.46,
+            "word": "not"
+          },
+          {
+            "start": 9.46,
+            "end": 9.62,
+            "word": "even"
+          },
+          {
+            "start": 9.62,
+            "end": 9.92,
+            "word": "about"
+          },
+          {
+            "start": 9.92,
+            "end": 10.14,
+            "word": "what"
+          },
+          {
+            "start": 10.14,
+            "end": 10.3,
+            "word": "you"
+          },
+          {
+            "start": 10.3,
+            "end": 10.6,
+            "word": "see,"
+          },
+          {
+            "start": 11.06,
+            "end": 11.34,
+            "word": "let's"
+          },
+          {
+            "start": 11.34,
+            "end": 11.46,
+            "word": "say"
+          },
+          {
+            "start": 11.46,
+            "end": 11.68,
+            "word": "early"
+          },
+          {
+            "start": 11.68,
+            "end": 11.88,
+            "word": "game,"
+          }
+        ]
+      },
+      {
+        "start": 11.94,
+        "end": 16.68,
+        "text": "obviously no one is farming jungle, right? Kes gonna farm lane, la la la, but you can see,",
+        "words": [
+          {
+            "start": 11.94,
+            "end": 12.24,
+            "word": "obviously"
+          },
+          {
+            "start": 12.24,
+            "end": 12.44,
+            "word": "no"
+          },
+          {
+            "start": 12.44,
+            "end": 12.6,
+            "word": "one"
+          },
+          {
+            "start": 12.6,
+            "end": 12.72,
+            "word": "is"
+          },
+          {
+            "start": 12.72,
+            "end": 12.94,
+            "word": "farming"
+          },
+          {
+            "start": 12.94,
+            "end": 13.32,
+            "word": "jungle,"
+          },
+          {
+            "start": 13.62,
+            "end": 13.64,
+            "word": "right?"
+          },
+          {
+            "start": 13.78,
+            "end": 13.9,
+            "word": "Kes"
+          },
+          {
+            "start": 13.9,
+            "end": 14.1,
+            "word": "gonna"
+          },
+          {
+            "start": 14.1,
+            "end": 14.34,
+            "word": "farm"
+          },
+          {
+            "start": 14.34,
+            "end": 14.68,
+            "word": "lane,"
+          },
+          {
+            "start": 15.02,
+            "end": 15.12,
+            "word": "la"
+          },
+          {
+            "start": 15.12,
+            "end": 15.24,
+            "word": "la"
+          },
+          {
+            "start": 15.24,
+            "end": 15.42,
+            "word": "la,"
+          },
+          {
+            "start": 15.8,
+            "end": 16.04,
+            "word": "but"
+          },
+          {
+            "start": 16.04,
+            "end": 16.34,
+            "word": "you"
+          },
+          {
+            "start": 16.34,
+            "end": 16.5,
+            "word": "can"
+          },
+          {
+            "start": 16.5,
+            "end": 16.68,
+            "word": "see,"
+          }
+        ]
+      },
+      {
+        "start": 16.72,
+        "end": 20.82,
+        "text": "let's say, courier flying pass by, right? And by just seeing the courier, you already can",
+        "words": [
+          {
+            "start": 16.72,
+            "end": 16.88,
+            "word": "let's"
+          },
+          {
+            "start": 16.88,
+            "end": 17.0,
+            "word": "say,"
+          },
+          {
+            "start": 17.06,
+            "end": 17.28,
+            "word": "courier"
+          },
+          {
+            "start": 17.28,
+            "end": 17.62,
+            "word": "flying"
+          },
+          {
+            "start": 17.62,
+            "end": 18.06,
+            "word": "pass"
+          },
+          {
+            "start": 18.06,
+            "end": 18.3,
+            "word": "by,"
+          },
+          {
+            "start": 18.42,
+            "end": 18.52,
+            "word": "right?"
+          },
+          {
+            "start": 18.8,
+            "end": 18.88,
+            "word": "And"
+          },
+          {
+            "start": 18.88,
+            "end": 19.04,
+            "word": "by"
+          },
+          {
+            "start": 19.04,
+            "end": 19.42,
+            "word": "just"
+          },
+          {
+            "start": 19.42,
+            "end": 19.7,
+            "word": "seeing"
+          },
+          {
+            "start": 19.7,
+            "end": 19.82,
+            "word": "the"
+          },
+          {
+            "start": 19.82,
+            "end": 20.06,
+            "word": "courier,"
+          },
+          {
+            "start": 20.16,
+            "end": 20.24,
+            "word": "you"
+          },
+          {
+            "start": 20.24,
+            "end": 20.5,
+            "word": "already"
+          },
+          {
+            "start": 20.5,
+            "end": 20.82,
+            "word": "can"
+          }
+        ]
+      },
+      {
+        "start": 20.82,
+        "end": 24.84,
+        "text": "understand so much information if you're a good player. Because good players, we're not",
+        "words": [
+          {
+            "start": 20.82,
+            "end": 21.42,
+            "word": "understand"
+          },
+          {
+            "start": 21.42,
+            "end": 21.88,
+            "word": "so"
+          },
+          {
+            "start": 21.88,
+            "end": 22.1,
+            "word": "much"
+          },
+          {
+            "start": 22.1,
+            "end": 22.5,
+            "word": "information"
+          },
+          {
+            "start": 22.5,
+            "end": 22.78,
+            "word": "if"
+          },
+          {
+            "start": 22.78,
+            "end": 22.98,
+            "word": "you're"
+          },
+          {
+            "start": 22.98,
+            "end": 23.0,
+            "word": "a"
+          },
+          {
+            "start": 23.0,
+            "end": 23.1,
+            "word": "good"
+          },
+          {
+            "start": 23.1,
+            "end": 23.38,
+            "word": "player."
+          },
+          {
+            "start": 23.44,
+            "end": 23.6,
+            "word": "Because"
+          },
+          {
+            "start": 23.6,
+            "end": 23.82,
+            "word": "good"
+          },
+          {
+            "start": 23.82,
+            "end": 24.16,
+            "word": "players,"
+          },
+          {
+            "start": 24.56,
+            "end": 24.76,
+            "word": "we're"
+          },
+          {
+            "start": 24.76,
+            "end": 24.84,
+            "word": "not"
+          }
+        ]
+      },
+      {
+        "start": 24.84,
+        "end": 28.92,
+        "text": "only playing, we're also clicking on top all the time, we're checking heroes items,",
+        "words": [
+          {
+            "start": 24.84,
+            "end": 25.02,
+            "word": "only"
+          },
+          {
+            "start": 25.02,
+            "end": 25.34,
+            "word": "playing,"
+          },
+          {
+            "start": 25.46,
+            "end": 25.56,
+            "word": "we're"
+          },
+          {
+            "start": 25.56,
+            "end": 25.78,
+            "word": "also"
+          },
+          {
+            "start": 25.78,
+            "end": 26.12,
+            "word": "clicking"
+          },
+          {
+            "start": 26.12,
+            "end": 26.34,
+            "word": "on"
+          },
+          {
+            "start": 26.34,
+            "end": 26.52,
+            "word": "top"
+          },
+          {
+            "start": 26.52,
+            "end": 26.76,
+            "word": "all"
+          },
+          {
+            "start": 26.76,
+            "end": 26.88,
+            "word": "the"
+          },
+          {
+            "start": 26.88,
+            "end": 27.28,
+            "word": "time,"
+          },
+          {
+            "start": 27.64,
+            "end": 27.88,
+            "word": "we're"
+          },
+          {
+            "start": 27.88,
+            "end": 28.06,
+            "word": "checking"
+          },
+          {
+            "start": 28.06,
+            "end": 28.44,
+            "word": "heroes"
+          },
+          {
+            "start": 28.44,
+            "end": 28.92,
+            "word": "items,"
+          }
+        ]
+      },
+      {
+        "start": 28.92,
+        "end": 32.5,
+        "text": "we're looking courier flying, we're gonna click on courier and we're gonna understand,",
+        "words": [
+          {
+            "start": 28.92,
+            "end": 29.66,
+            "word": "we're"
+          },
+          {
+            "start": 29.66,
+            "end": 29.9,
+            "word": "looking"
+          },
+          {
+            "start": 29.9,
+            "end": 30.24,
+            "word": "courier"
+          },
+          {
+            "start": 30.24,
+            "end": 30.54,
+            "word": "flying,"
+          },
+          {
+            "start": 30.7,
+            "end": 30.8,
+            "word": "we're"
+          },
+          {
+            "start": 30.8,
+            "end": 30.94,
+            "word": "gonna"
+          },
+          {
+            "start": 30.94,
+            "end": 31.16,
+            "word": "click"
+          },
+          {
+            "start": 31.16,
+            "end": 31.32,
+            "word": "on"
+          },
+          {
+            "start": 31.32,
+            "end": 31.72,
+            "word": "courier"
+          },
+          {
+            "start": 31.72,
+            "end": 31.86,
+            "word": "and"
+          },
+          {
+            "start": 31.86,
+            "end": 32.02,
+            "word": "we're"
+          },
+          {
+            "start": 32.02,
+            "end": 32.1,
+            "word": "gonna"
+          },
+          {
+            "start": 32.1,
+            "end": 32.5,
+            "word": "understand,"
+          }
+        ]
+      },
+      {
+        "start": 32.62,
+        "end": 37.86,
+        "text": "oh this item, okay, when this hero gonna do that and that, you understand? So this deep vision",
+        "words": [
+          {
+            "start": 32.62,
+            "end": 32.78,
+            "word": "oh"
+          },
+          {
+            "start": 32.78,
+            "end": 33.06,
+            "word": "this"
+          },
+          {
+            "start": 33.06,
+            "end": 33.3,
+            "word": "item,"
+          },
+          {
+            "start": 33.36,
+            "end": 33.62,
+            "word": "okay,"
+          },
+          {
+            "start": 33.7,
+            "end": 33.8,
+            "word": "when"
+          },
+          {
+            "start": 33.8,
+            "end": 34.02,
+            "word": "this"
+          },
+          {
+            "start": 34.02,
+            "end": 34.5,
+            "word": "hero"
+          },
+          {
+            "start": 34.5,
+            "end": 34.74,
+            "word": "gonna"
+          },
+          {
+            "start": 34.74,
+            "end": 34.92,
+            "word": "do"
+          },
+          {
+            "start": 34.92,
+            "end": 35.12,
+            "word": "that"
+          },
+          {
+            "start": 35.12,
+            "end": 35.24,
+            "word": "and"
+          },
+          {
+            "start": 35.24,
+            "end": 35.48,
+            "word": "that,"
+          },
+          {
+            "start": 35.96,
+            "end": 36.1,
+            "word": "you"
+          },
+          {
+            "start": 36.1,
+            "end": 36.32,
+            "word": "understand?"
+          },
+          {
+            "start": 37.02,
+            "end": 37.2,
+            "word": "So"
+          },
+          {
+            "start": 37.2,
+            "end": 37.38,
+            "word": "this"
+          },
+          {
+            "start": 37.38,
+            "end": 37.54,
+            "word": "deep"
+          },
+          {
+            "start": 37.54,
+            "end": 37.86,
+            "word": "vision"
+          }
+        ]
+      },
+      {
+        "start": 37.86,
+        "end": 42.56,
+        "text": "is always like super crucial, like it's just giving so much information. Almost in any game,",
+        "words": [
+          {
+            "start": 37.86,
+            "end": 38.08,
+            "word": "is"
+          },
+          {
+            "start": 38.08,
+            "end": 38.46,
+            "word": "always"
+          },
+          {
+            "start": 38.46,
+            "end": 38.68,
+            "word": "like"
+          },
+          {
+            "start": 38.68,
+            "end": 39.04,
+            "word": "super"
+          },
+          {
+            "start": 39.04,
+            "end": 39.46,
+            "word": "crucial,"
+          },
+          {
+            "start": 39.78,
+            "end": 39.9,
+            "word": "like"
+          },
+          {
+            "start": 39.9,
+            "end": 40.14,
+            "word": "it's"
+          },
+          {
+            "start": 40.14,
+            "end": 40.28,
+            "word": "just"
+          },
+          {
+            "start": 40.28,
+            "end": 40.46,
+            "word": "giving"
+          },
+          {
+            "start": 40.46,
+            "end": 40.76,
+            "word": "so"
+          },
+          {
+            "start": 40.76,
+            "end": 40.98,
+            "word": "much"
+          },
+          {
+            "start": 40.98,
+            "end": 41.46,
+            "word": "information."
+          },
+          {
+            "start": 41.74,
+            "end": 41.94,
+            "word": "Almost"
+          },
+          {
+            "start": 41.94,
+            "end": 42.18,
+            "word": "in"
+          },
+          {
+            "start": 42.18,
+            "end": 42.32,
+            "word": "any"
+          },
+          {
+            "start": 42.32,
+            "end": 42.56,
+            "word": "game,"
+          }
+        ]
+      },
+      {
+        "start": 42.62,
+        "end": 47.88,
+        "text": "even if you cannot play aggressive, having at least one deep ward can always be like beneficial",
+        "words": [
+          {
+            "start": 42.62,
+            "end": 42.8,
+            "word": "even"
+          },
+          {
+            "start": 42.8,
+            "end": 42.98,
+            "word": "if"
+          },
+          {
+            "start": 42.98,
+            "end": 43.08,
+            "word": "you"
+          },
+          {
+            "start": 43.08,
+            "end": 43.32,
+            "word": "cannot"
+          },
+          {
+            "start": 43.32,
+            "end": 43.56,
+            "word": "play"
+          },
+          {
+            "start": 43.56,
+            "end": 43.98,
+            "word": "aggressive,"
+          },
+          {
+            "start": 44.42,
+            "end": 44.62,
+            "word": "having"
+          },
+          {
+            "start": 44.62,
+            "end": 44.8,
+            "word": "at"
+          },
+          {
+            "start": 44.8,
+            "end": 45.0,
+            "word": "least"
+          },
+          {
+            "start": 45.0,
+            "end": 45.68,
+            "word": "one"
+          },
+          {
+            "start": 45.68,
+            "end": 45.92,
+            "word": "deep"
+          },
+          {
+            "start": 45.92,
+            "end": 46.16,
+            "word": "ward"
+          },
+          {
+            "start": 46.16,
+            "end": 46.36,
+            "word": "can"
+          },
+          {
+            "start": 46.36,
+            "end": 46.66,
+            "word": "always"
+          },
+          {
+            "start": 46.66,
+            "end": 46.98,
+            "word": "be"
+          },
+          {
+            "start": 46.98,
+            "end": 47.36,
+            "word": "like"
+          },
+          {
+            "start": 47.36,
+            "end": 47.88,
+            "word": "beneficial"
+          }
+        ]
+      },
+      {
+        "start": 47.88,
+        "end": 48.94,
+        "text": "for you, all right?",
+        "words": [
+          {
+            "start": 47.88,
+            "end": 48.18,
+            "word": "for"
+          },
+          {
+            "start": 48.18,
+            "end": 48.32,
+            "word": "you,"
+          },
+          {
+            "start": 48.64,
+            "end": 48.8,
+            "word": "all"
+          },
+          {
+            "start": 48.8,
+            "end": 48.94,
+            "word": "right?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-9273",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=2h34m33s",
+      "login": "dendi",
+      "language": "en",
+      "score": 7.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-9273.mp4"
+    }
   }
 }
