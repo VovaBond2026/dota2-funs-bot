@@ -106257,5 +106257,292 @@
       "language": "en",
       "score": 1.7
     }
+  },
+  "RepleteCorrectTomatoJKanStyle-MrTyQhb0t5pdy5l_": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Earthshaker",
+    "hero_source": "hud",
+    "what_happens": "Стример qojqva грає в браузерну вікторину під час стадії піків у Dota 2.",
+    "reason": "Низький рейтинг: у кліпі немає геймплею Dota 2, стример лише відповідає на питання у браузерній міні-грі під час стадії вибору героїв.",
+    "best_start": 12.0,
+    "best_end": 35.0,
+    "peak_time": 28.0,
+    "hook": "Qojqva грає в браузерку під час драфту",
+    "seo_line": "qojqva Earthshaker грає в вікторину під час стадії піків Dota 2",
+    "caption": "Qojqva вирішив розігріти мізки у вікторині прямо під час вибору героїв в Dota 2. А чим ви займаєтеся під час піків?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чат, я хочу швидко зіграти ще одну катку."
+      },
+      {
+        "i": 1,
+        "text": "Хочу встигнути ще одну. Сьогодні граю тільки проти французів."
+      },
+      {
+        "i": 2,
+        "text": "Замбія?"
+      },
+      {
+        "i": 3,
+        "text": "Він вгадав? Та не може бути. Ну, Nut звучить смішно."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 10.16,
+        "end": 13.92,
+        "text": "Chad I kind of want to I can't want to queue one more very quick. I",
+        "words": [
+          {
+            "start": 10.16,
+            "end": 10.64,
+            "word": "Chad"
+          },
+          {
+            "start": 10.64,
+            "end": 10.78,
+            "word": "I"
+          },
+          {
+            "start": 10.78,
+            "end": 10.92,
+            "word": "kind"
+          },
+          {
+            "start": 10.92,
+            "end": 11.0,
+            "word": "of"
+          },
+          {
+            "start": 11.0,
+            "end": 11.06,
+            "word": "want"
+          },
+          {
+            "start": 11.06,
+            "end": 11.16,
+            "word": "to"
+          },
+          {
+            "start": 11.16,
+            "end": 11.34,
+            "word": "I"
+          },
+          {
+            "start": 11.34,
+            "end": 11.74,
+            "word": "can't"
+          },
+          {
+            "start": 11.74,
+            "end": 11.76,
+            "word": "want"
+          },
+          {
+            "start": 11.76,
+            "end": 11.82,
+            "word": "to"
+          },
+          {
+            "start": 11.82,
+            "end": 11.96,
+            "word": "queue"
+          },
+          {
+            "start": 11.96,
+            "end": 12.12,
+            "word": "one"
+          },
+          {
+            "start": 12.12,
+            "end": 12.26,
+            "word": "more"
+          },
+          {
+            "start": 12.26,
+            "end": 12.46,
+            "word": "very"
+          },
+          {
+            "start": 12.46,
+            "end": 12.68,
+            "word": "quick."
+          },
+          {
+            "start": 13.44,
+            "end": 13.92,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 13.92,
+        "end": 19.17,
+        "text": "Want to sneak one in I'm only playing against French people today",
+        "words": [
+          {
+            "start": 13.92,
+            "end": 14.02,
+            "word": "Want"
+          },
+          {
+            "start": 14.02,
+            "end": 14.12,
+            "word": "to"
+          },
+          {
+            "start": 14.12,
+            "end": 14.46,
+            "word": "sneak"
+          },
+          {
+            "start": 14.46,
+            "end": 14.78,
+            "word": "one"
+          },
+          {
+            "start": 14.78,
+            "end": 14.96,
+            "word": "in"
+          },
+          {
+            "start": 16.37,
+            "end": 17.35,
+            "word": "I'm"
+          },
+          {
+            "start": 17.35,
+            "end": 17.55,
+            "word": "only"
+          },
+          {
+            "start": 17.55,
+            "end": 17.77,
+            "word": "playing"
+          },
+          {
+            "start": 17.77,
+            "end": 18.01,
+            "word": "against"
+          },
+          {
+            "start": 18.01,
+            "end": 18.27,
+            "word": "French"
+          },
+          {
+            "start": 18.27,
+            "end": 18.67,
+            "word": "people"
+          },
+          {
+            "start": 18.67,
+            "end": 19.17,
+            "word": "today"
+          }
+        ]
+      },
+      {
+        "start": 28.61,
+        "end": 29.09,
+        "text": "Zambia",
+        "words": [
+          {
+            "start": 28.61,
+            "end": 29.09,
+            "word": "Zambia"
+          }
+        ]
+      },
+      {
+        "start": 30.95,
+        "end": 40.14,
+        "text": "He got that there's no way I mean not just sounds funny",
+        "words": [
+          {
+            "start": 30.95,
+            "end": 31.43,
+            "word": "He"
+          },
+          {
+            "start": 31.43,
+            "end": 31.91,
+            "word": "got"
+          },
+          {
+            "start": 31.91,
+            "end": 32.17,
+            "word": "that"
+          },
+          {
+            "start": 32.17,
+            "end": 32.45,
+            "word": "there's"
+          },
+          {
+            "start": 32.45,
+            "end": 32.69,
+            "word": "no"
+          },
+          {
+            "start": 32.69,
+            "end": 33.03,
+            "word": "way"
+          },
+          {
+            "start": 33.03,
+            "end": 33.51,
+            "word": "I"
+          },
+          {
+            "start": 38.82,
+            "end": 39.2,
+            "word": "mean"
+          },
+          {
+            "start": 39.2,
+            "end": 39.42,
+            "word": "not"
+          },
+          {
+            "start": 39.42,
+            "end": 39.6,
+            "word": "just"
+          },
+          {
+            "start": 39.6,
+            "end": 39.84,
+            "word": "sounds"
+          },
+          {
+            "start": 39.84,
+            "end": 40.14,
+            "word": "funny"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "RepleteCorrectTomatoJKanStyle-MrTyQhb0t5pdy5l_",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-28",
+      "title": "type 4 for good luck in 2027",
+      "views": 33,
+      "duration": 60,
+      "created_at": "2026-12-28T19:12:06Z",
+      "url": "https://www.twitch.tv/qojqva/clip/RepleteCorrectTomatoJKanStyle-MrTyQhb0t5pdy5l_",
+      "language": "en",
+      "score": 0.99
+    }
   }
 }
