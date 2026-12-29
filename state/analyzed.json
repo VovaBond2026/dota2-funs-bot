@@ -107341,5 +107341,770 @@
       "score": 32.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-969.mp4"
     }
+  },
+  "vod2972083898-3261": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді обурюється через пасивність Морфлінга з Аегісом і емоційно висловлюється на його адресу.",
+    "reason": "Емоційна та кумедна реакція Денді на помилку союзника, проте кліп містить переважно роздуми та коментарі без динамічного екшену.",
+    "best_start": 19.0,
+    "best_end": 32.0,
+    "peak_time": 29.5,
+    "hook": "Денді в шоці від Морфа з Аегісом",
+    "seo_line": "Dendi Queen of Pain згорів через Морфлінга з Аегісом Dota 2",
+    "caption": "Денді не зрозумів, чому Морфлінг із Аегісом вирішив просто втекти з бійки. Часто потрапляєте на таких обережних керрі у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Морф убивав себе раніше, він це робив... Не знаю, чому він не зробив це тут."
+      },
+      {
+        "i": 1,
+        "text": "У нього є Аегіс! Чому він не вбиває свою ілюзію? Я зонив Сайленсера, зонив Гріма,"
+      },
+      {
+        "i": 2,
+        "text": "зонив Бістмастера!"
+      },
+      {
+        "i": 3,
+        "text": "Там не було героїв, які б становили небезпеку для цього хлопця! У нього є Аегіс, Грім вибив його ілюзію,"
+      },
+      {
+        "i": 4,
+        "text": "і він просто тікає!"
+      },
+      {
+        "i": 5,
+        "text": "Як ідіот, бля! Тупо зассав!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 7.86,
+        "end": 12.36,
+        "text": "Morph has carried on himself before he was doing that like I don't know why he didn't do it here",
+        "words": [
+          {
+            "start": 7.86,
+            "end": 8.44,
+            "word": "Morph"
+          },
+          {
+            "start": 8.44,
+            "end": 8.58,
+            "word": "has"
+          },
+          {
+            "start": 8.58,
+            "end": 8.76,
+            "word": "carried"
+          },
+          {
+            "start": 8.76,
+            "end": 8.9,
+            "word": "on"
+          },
+          {
+            "start": 8.9,
+            "end": 9.2,
+            "word": "himself"
+          },
+          {
+            "start": 9.2,
+            "end": 9.7,
+            "word": "before"
+          },
+          {
+            "start": 9.7,
+            "end": 9.94,
+            "word": "he"
+          },
+          {
+            "start": 9.94,
+            "end": 10.1,
+            "word": "was"
+          },
+          {
+            "start": 10.1,
+            "end": 10.3,
+            "word": "doing"
+          },
+          {
+            "start": 10.3,
+            "end": 10.56,
+            "word": "that"
+          },
+          {
+            "start": 10.56,
+            "end": 10.72,
+            "word": "like"
+          },
+          {
+            "start": 10.72,
+            "end": 10.84,
+            "word": "I"
+          },
+          {
+            "start": 10.84,
+            "end": 10.96,
+            "word": "don't"
+          },
+          {
+            "start": 10.96,
+            "end": 11.04,
+            "word": "know"
+          },
+          {
+            "start": 11.04,
+            "end": 11.2,
+            "word": "why"
+          },
+          {
+            "start": 11.2,
+            "end": 11.4,
+            "word": "he"
+          },
+          {
+            "start": 11.4,
+            "end": 11.7,
+            "word": "didn't"
+          },
+          {
+            "start": 11.7,
+            "end": 11.86,
+            "word": "do"
+          },
+          {
+            "start": 11.86,
+            "end": 12.02,
+            "word": "it"
+          },
+          {
+            "start": 12.02,
+            "end": 12.36,
+            "word": "here"
+          }
+        ]
+      },
+      {
+        "start": 12.36,
+        "end": 17.64,
+        "text": "He have a yegis like why he's not killing his illusion. I don't out silencer. I don't out grim",
+        "words": [
+          {
+            "start": 12.36,
+            "end": 12.86,
+            "word": "He"
+          },
+          {
+            "start": 12.86,
+            "end": 13.04,
+            "word": "have"
+          },
+          {
+            "start": 13.04,
+            "end": 13.14,
+            "word": "a"
+          },
+          {
+            "start": 13.14,
+            "end": 13.54,
+            "word": "yegis"
+          },
+          {
+            "start": 13.54,
+            "end": 13.96,
+            "word": "like"
+          },
+          {
+            "start": 13.96,
+            "end": 14.26,
+            "word": "why"
+          },
+          {
+            "start": 14.26,
+            "end": 14.48,
+            "word": "he's"
+          },
+          {
+            "start": 14.48,
+            "end": 14.58,
+            "word": "not"
+          },
+          {
+            "start": 14.58,
+            "end": 14.8,
+            "word": "killing"
+          },
+          {
+            "start": 14.8,
+            "end": 14.98,
+            "word": "his"
+          },
+          {
+            "start": 14.98,
+            "end": 15.28,
+            "word": "illusion."
+          },
+          {
+            "start": 15.42,
+            "end": 15.86,
+            "word": "I"
+          },
+          {
+            "start": 15.86,
+            "end": 16.16,
+            "word": "don't"
+          },
+          {
+            "start": 16.16,
+            "end": 16.28,
+            "word": "out"
+          },
+          {
+            "start": 16.28,
+            "end": 16.76,
+            "word": "silencer."
+          },
+          {
+            "start": 16.84,
+            "end": 17.0,
+            "word": "I"
+          },
+          {
+            "start": 17.0,
+            "end": 17.24,
+            "word": "don't"
+          },
+          {
+            "start": 17.24,
+            "end": 17.36,
+            "word": "out"
+          },
+          {
+            "start": 17.36,
+            "end": 17.64,
+            "word": "grim"
+          }
+        ]
+      },
+      {
+        "start": 17.64,
+        "end": 19.2,
+        "text": "I don't out beast master",
+        "words": [
+          {
+            "start": 17.64,
+            "end": 18.26,
+            "word": "I"
+          },
+          {
+            "start": 18.26,
+            "end": 18.52,
+            "word": "don't"
+          },
+          {
+            "start": 18.52,
+            "end": 18.62,
+            "word": "out"
+          },
+          {
+            "start": 18.62,
+            "end": 18.78,
+            "word": "beast"
+          },
+          {
+            "start": 18.78,
+            "end": 19.2,
+            "word": "master"
+          }
+        ]
+      },
+      {
+        "start": 19.88,
+        "end": 25.82,
+        "text": "Like we're no heroes who do in any harm or danger to this guy. He have a yegis green pop his illusion",
+        "words": [
+          {
+            "start": 19.88,
+            "end": 20.32,
+            "word": "Like"
+          },
+          {
+            "start": 20.32,
+            "end": 20.76,
+            "word": "we're"
+          },
+          {
+            "start": 20.76,
+            "end": 20.96,
+            "word": "no"
+          },
+          {
+            "start": 20.96,
+            "end": 21.3,
+            "word": "heroes"
+          },
+          {
+            "start": 21.3,
+            "end": 21.52,
+            "word": "who"
+          },
+          {
+            "start": 21.52,
+            "end": 21.66,
+            "word": "do"
+          },
+          {
+            "start": 21.66,
+            "end": 21.78,
+            "word": "in"
+          },
+          {
+            "start": 21.78,
+            "end": 22.04,
+            "word": "any"
+          },
+          {
+            "start": 22.04,
+            "end": 22.28,
+            "word": "harm"
+          },
+          {
+            "start": 22.28,
+            "end": 22.44,
+            "word": "or"
+          },
+          {
+            "start": 22.44,
+            "end": 22.66,
+            "word": "danger"
+          },
+          {
+            "start": 22.66,
+            "end": 22.9,
+            "word": "to"
+          },
+          {
+            "start": 22.9,
+            "end": 23.06,
+            "word": "this"
+          },
+          {
+            "start": 23.06,
+            "end": 23.24,
+            "word": "guy."
+          },
+          {
+            "start": 23.3,
+            "end": 23.44,
+            "word": "He"
+          },
+          {
+            "start": 23.44,
+            "end": 23.62,
+            "word": "have"
+          },
+          {
+            "start": 23.62,
+            "end": 23.7,
+            "word": "a"
+          },
+          {
+            "start": 23.7,
+            "end": 24.46,
+            "word": "yegis"
+          },
+          {
+            "start": 24.46,
+            "end": 25.0,
+            "word": "green"
+          },
+          {
+            "start": 25.0,
+            "end": 25.24,
+            "word": "pop"
+          },
+          {
+            "start": 25.24,
+            "end": 25.48,
+            "word": "his"
+          },
+          {
+            "start": 25.48,
+            "end": 25.82,
+            "word": "illusion"
+          }
+        ]
+      },
+      {
+        "start": 25.82,
+        "end": 26.8,
+        "text": "He's running away",
+        "words": [
+          {
+            "start": 25.82,
+            "end": 26.16,
+            "word": "He's"
+          },
+          {
+            "start": 26.16,
+            "end": 26.36,
+            "word": "running"
+          },
+          {
+            "start": 26.36,
+            "end": 26.8,
+            "word": "away"
+          }
+        ]
+      },
+      {
+        "start": 28.22,
+        "end": 30.84,
+        "text": "Like idiot, but yet to buzz over",
+        "words": [
+          {
+            "start": 28.22,
+            "end": 28.66,
+            "word": "Like"
+          },
+          {
+            "start": 28.66,
+            "end": 29.1,
+            "word": "idiot,"
+          },
+          {
+            "start": 29.28,
+            "end": 29.4,
+            "word": "but"
+          },
+          {
+            "start": 29.4,
+            "end": 29.7,
+            "word": "yet"
+          },
+          {
+            "start": 29.7,
+            "end": 30.3,
+            "word": "to"
+          },
+          {
+            "start": 30.3,
+            "end": 30.52,
+            "word": "buzz"
+          },
+          {
+            "start": 30.52,
+            "end": 30.84,
+            "word": "over"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-3261",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=0h54m21s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-3261.mp4"
+    }
+  },
+  "vod2972083898-1537": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді грає на Queen of Pain і розмовляє з чатом про CS2 та нове життя.",
+    "reason": "У кліпі немає яскравих вбивств, фейлів або конфліктів, лише звичайна розмова стримера під час переміщення по карті.",
+    "best_start": 24.0,
+    "best_end": 44.0,
+    "peak_time": 27.0,
+    "hook": "Денді знайшов нове життя в Dota 2",
+    "seo_line": "Dendi Queen of Pain розмовляє про CS2 у матчі Dota 2",
+    "caption": "Денді розмірковує про CS2 та нове життя просто під час катки. Часто спілкуєтесь у чаті під час гри?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Axe дуже затримується. О боже, це TOTUS у чаті! Як справи?"
+      },
+      {
+        "i": 1,
+        "text": "Це Counter-Strike Global Offensive 2. Нова гра, нове життя, новий рай."
+      },
+      {
+        "i": 2,
+        "text": "Fancy як хард? Найс, найс. AWP зайнятий."
+      },
+      {
+        "i": 3,
+        "text": "Роль снайпера. Могг."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.17,
+        "end": 19.33,
+        "text": "The axe is very delayed. Oh my god, it's TOTUS in a shot. What's up?",
+        "words": [
+          {
+            "start": 1.17,
+            "end": 1.67,
+            "word": "The"
+          },
+          {
+            "start": 1.67,
+            "end": 1.83,
+            "word": "axe"
+          },
+          {
+            "start": 1.83,
+            "end": 1.97,
+            "word": "is"
+          },
+          {
+            "start": 1.97,
+            "end": 2.15,
+            "word": "very"
+          },
+          {
+            "start": 2.15,
+            "end": 2.47,
+            "word": "delayed."
+          },
+          {
+            "start": 15.85,
+            "end": 16.29,
+            "word": "Oh"
+          },
+          {
+            "start": 16.29,
+            "end": 16.41,
+            "word": "my"
+          },
+          {
+            "start": 16.41,
+            "end": 16.61,
+            "word": "god,"
+          },
+          {
+            "start": 16.63,
+            "end": 16.83,
+            "word": "it's"
+          },
+          {
+            "start": 16.83,
+            "end": 17.31,
+            "word": "TOTUS"
+          },
+          {
+            "start": 17.31,
+            "end": 18.17,
+            "word": "in"
+          },
+          {
+            "start": 18.17,
+            "end": 18.29,
+            "word": "a"
+          },
+          {
+            "start": 18.29,
+            "end": 18.59,
+            "word": "shot."
+          },
+          {
+            "start": 18.89,
+            "end": 19.11,
+            "word": "What's"
+          },
+          {
+            "start": 19.11,
+            "end": 19.33,
+            "word": "up?"
+          }
+        ]
+      },
+      {
+        "start": 25.09,
+        "end": 33.07,
+        "text": "That's a counter-strike gobl offensive 2. New game, new life, new paradise.",
+        "words": [
+          {
+            "start": 25.09,
+            "end": 25.39,
+            "word": "That's"
+          },
+          {
+            "start": 25.39,
+            "end": 25.47,
+            "word": "a"
+          },
+          {
+            "start": 25.47,
+            "end": 25.79,
+            "word": "counter"
+          },
+          {
+            "start": 25.79,
+            "end": 26.15,
+            "word": "-strike"
+          },
+          {
+            "start": 26.15,
+            "end": 26.53,
+            "word": "gobl"
+          },
+          {
+            "start": 26.53,
+            "end": 26.85,
+            "word": "offensive"
+          },
+          {
+            "start": 26.85,
+            "end": 27.19,
+            "word": "2."
+          },
+          {
+            "start": 30.21,
+            "end": 30.53,
+            "word": "New"
+          },
+          {
+            "start": 30.53,
+            "end": 30.81,
+            "word": "game,"
+          },
+          {
+            "start": 31.17,
+            "end": 31.33,
+            "word": "new"
+          },
+          {
+            "start": 31.33,
+            "end": 31.67,
+            "word": "life,"
+          },
+          {
+            "start": 32.03,
+            "end": 32.57,
+            "word": "new"
+          },
+          {
+            "start": 32.57,
+            "end": 33.07,
+            "word": "paradise."
+          }
+        ]
+      },
+      {
+        "start": 39.92,
+        "end": 44.18,
+        "text": "Fancy as hard? Nice, nice. AWP is busy.",
+        "words": [
+          {
+            "start": 39.92,
+            "end": 40.56,
+            "word": "Fancy"
+          },
+          {
+            "start": 40.56,
+            "end": 40.8,
+            "word": "as"
+          },
+          {
+            "start": 40.8,
+            "end": 41.04,
+            "word": "hard?"
+          },
+          {
+            "start": 41.22,
+            "end": 41.52,
+            "word": "Nice,"
+          },
+          {
+            "start": 41.64,
+            "end": 41.82,
+            "word": "nice."
+          },
+          {
+            "start": 42.7,
+            "end": 43.34,
+            "word": "AWP"
+          },
+          {
+            "start": 43.34,
+            "end": 43.88,
+            "word": "is"
+          },
+          {
+            "start": 43.88,
+            "end": 44.18,
+            "word": "busy."
+          }
+        ]
+      },
+      {
+        "start": 45.8,
+        "end": 49.76,
+        "text": "Sniper role. Moga.",
+        "words": [
+          {
+            "start": 45.8,
+            "end": 46.44,
+            "word": "Sniper"
+          },
+          {
+            "start": 46.44,
+            "end": 46.98,
+            "word": "role."
+          },
+          {
+            "start": 49.24,
+            "end": 49.76,
+            "word": "Moga."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-1537",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=0h25m37s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-1537.mp4"
+    }
   }
 }

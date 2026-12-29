@@ -738,15 +738,17 @@
  },
  "2971984316": {
   "streamer": "AdmiralBulldog",
-  "scanned": 16154,
+  "scanned": 18007,
   "cut": []
  },
  "2972083898": {
   "streamer": "Dendi",
-  "scanned": 1480,
+  "scanned": 3297,
   "cut": [
    763,
-   1004
+   1004,
+   3296,
+   1572
   ],
   "title": "Chilling DOTA. HookRoyale? etc"
  }
