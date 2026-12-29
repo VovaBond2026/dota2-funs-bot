@@ -5333,14 +5333,16 @@
         "post_id": "6b33e54f924106d66075b9e3",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-29T20:30:00.000Z"
+        "due": "2026-12-29T20:30:00.000Z",
+        "metrics_at": "2026-12-29T20:31:21.097612+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b33e551a8c64ef5b5ec95a3",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-29T20:30:00.000Z"
+        "due": "2026-12-29T20:30:00.000Z",
+        "metrics_at": "2026-12-29T20:31:21.097612+00:00"
       }
     }
   },
@@ -5388,6 +5390,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-30T08:00:00.000Z"
+      }
+    }
+  },
+  "ThoughtfulFrozenGorillaKippa-QAC-nHkrnlYLseIQ": {
+    "meta": {
+      "clip_id": "ThoughtfulFrozenGorillaKippa-QAC-nHkrnlYLseIQ",
+      "clip_url": "https://www.twitch.tv/dendi/clip/ThoughtfulFrozenGorillaKippa-QAC-nHkrnlYLseIQ",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/ThoughtfulFrozenGorillaKippa-QAC-nHkrnlYLseIQ.mp4",
+      "hook": "Денді випав від цього фб",
+      "caption": "Ворожий Магнус вирішив залетіти під вежу на першому рівні. Часто зустрічаєте такий мув у пабліках?",
+      "seo_line": "Dendi Pudge сміється з фейлу ворога | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Pudge",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Ворожий Magnus на першому рівні привіз себе Ск'ювером під вишку до Pudge і безглуздо віддав First Blood, розсмішивши Денді.",
+      "reason": "Епічний фейл ворожого мідлейнера на першій хвилині та фірмовий щирий сміх Dendi роблять момент кумедним і зрозумілим без зайвого контексту.",
+      "window": [
+        17.0,
+        30.0
+      ],
+      "length_s": 15.5,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-29T20:39:08.923221+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b341a7048c85fd88818c630",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-30T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b341a71f9703b8dbecdf38d",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-30T11:30:00.000Z"
       }
     }
   }

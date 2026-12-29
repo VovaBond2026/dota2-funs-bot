@@ -743,7 +743,7 @@
  },
  "2972083898": {
   "streamer": "Dendi",
-  "scanned": 23075,
+  "scanned": 28440,
   "cut": [
    763,
    1004,
@@ -764,7 +764,9 @@
    17646,
    20709,
    21768,
-   22359
+   22359,
+   25769,
+   28033
   ],
   "title": "Chilling DOTA. HookRoyale? etc"
  },
@@ -776,5 +778,17 @@
    6097
   ],
   "title": "type 4 for good luck in 2027"
+ },
+ "2972255556": {
+  "streamer": "Ghostik",
+  "scanned": 12250,
+  "cut": [],
+  "title": "🔥PvP рейд на АЛЬЯНС СТОЛИЦІ СЬОГОДНІ 🔥"
+ },
+ "2972022400": {
+  "streamer": "SingSing",
+  "scanned": 31540,
+  "cut": [],
+  "title": "HARDCORE GROUP FOUND - IDK WHAT CLASS, CONTAGION LICH?"
  }
 }
