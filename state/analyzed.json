@@ -108106,5 +108106,600 @@
       "score": 24.7,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-1537.mp4"
     }
+  },
+  "vod2972083898-4290": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Одразу після завершення гри у Dendi несподівано вилітає Dota 2, що викликає у нього здивування.",
+    "reason": "У кліпі немає яскравого геймплею чи великої драми, лише побутовий виліт клієнта гри після матчу.",
+    "best_start": 31.0,
+    "best_end": 46.0,
+    "peak_time": 34.0,
+    "hook": "Чому Дота вирішила закритися сама",
+    "seo_line": "Dendi Queen of Pain виліт клієнта гри після матчу Dota 2",
+    "caption": "У Dendi одразу після закінчення катки раптово закрився клієнт Доти. А у вас часто вилітає гра після оновлень?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Наш Трон паде"
+      },
+      {
+        "i": 1,
+        "text": "Чому вона закрилася? Що за х*йня, я нічого не натискав!"
+      },
+      {
+        "i": 2,
+        "text": "Поверніть мені гру! Добре, хлопці, так, розігрів."
+      },
+      {
+        "i": 3,
+        "text": "Розігрів, і у нас ще одна гра для розігріву."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.82,
+        "end": 2.12,
+        "text": "Nice Tron is falling",
+        "words": [
+          {
+            "start": 0.82,
+            "end": 1.54,
+            "word": "Nice"
+          },
+          {
+            "start": 1.54,
+            "end": 1.78,
+            "word": "Tron"
+          },
+          {
+            "start": 1.78,
+            "end": 1.9,
+            "word": "is"
+          },
+          {
+            "start": 1.9,
+            "end": 2.12,
+            "word": "falling"
+          }
+        ]
+      },
+      {
+        "start": 33.57,
+        "end": 36.03,
+        "text": "Why it's closed what the fuck I didn't click anything",
+        "words": [
+          {
+            "start": 33.57,
+            "end": 34.03,
+            "word": "Why"
+          },
+          {
+            "start": 34.03,
+            "end": 34.49,
+            "word": "it's"
+          },
+          {
+            "start": 34.49,
+            "end": 34.71,
+            "word": "closed"
+          },
+          {
+            "start": 34.71,
+            "end": 34.99,
+            "word": "what"
+          },
+          {
+            "start": 34.99,
+            "end": 35.09,
+            "word": "the"
+          },
+          {
+            "start": 35.09,
+            "end": 35.23,
+            "word": "fuck"
+          },
+          {
+            "start": 35.23,
+            "end": 35.39,
+            "word": "I"
+          },
+          {
+            "start": 35.39,
+            "end": 35.55,
+            "word": "didn't"
+          },
+          {
+            "start": 35.55,
+            "end": 35.69,
+            "word": "click"
+          },
+          {
+            "start": 35.69,
+            "end": 36.03,
+            "word": "anything"
+          }
+        ]
+      },
+      {
+        "start": 37.17,
+        "end": 42.42,
+        "text": "Give me a game back. Okay guys. Yes warm up",
+        "words": [
+          {
+            "start": 37.17,
+            "end": 37.63,
+            "word": "Give"
+          },
+          {
+            "start": 37.63,
+            "end": 37.77,
+            "word": "me"
+          },
+          {
+            "start": 37.77,
+            "end": 37.87,
+            "word": "a"
+          },
+          {
+            "start": 37.87,
+            "end": 38.01,
+            "word": "game"
+          },
+          {
+            "start": 38.01,
+            "end": 38.25,
+            "word": "back."
+          },
+          {
+            "start": 40.33,
+            "end": 40.79,
+            "word": "Okay"
+          },
+          {
+            "start": 40.79,
+            "end": 41.15,
+            "word": "guys."
+          },
+          {
+            "start": 41.21,
+            "end": 41.65,
+            "word": "Yes"
+          },
+          {
+            "start": 41.65,
+            "end": 42.19,
+            "word": "warm"
+          },
+          {
+            "start": 42.19,
+            "end": 42.42,
+            "word": "up"
+          }
+        ]
+      },
+      {
+        "start": 44.19,
+        "end": 49.93,
+        "text": "Warm up and we have another game to warm up",
+        "words": [
+          {
+            "start": 44.19,
+            "end": 44.65,
+            "word": "Warm"
+          },
+          {
+            "start": 44.65,
+            "end": 45.11,
+            "word": "up"
+          },
+          {
+            "start": 47.19,
+            "end": 48.23,
+            "word": "and"
+          },
+          {
+            "start": 48.23,
+            "end": 48.71,
+            "word": "we"
+          },
+          {
+            "start": 48.71,
+            "end": 48.89,
+            "word": "have"
+          },
+          {
+            "start": 48.89,
+            "end": 49.09,
+            "word": "another"
+          },
+          {
+            "start": 49.09,
+            "end": 49.41,
+            "word": "game"
+          },
+          {
+            "start": 49.41,
+            "end": 49.57,
+            "word": "to"
+          },
+          {
+            "start": 49.57,
+            "end": 49.73,
+            "word": "warm"
+          },
+          {
+            "start": 49.73,
+            "end": 49.93,
+            "word": "up"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-4290",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=1h11m30s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-4290.mp4"
+    }
+  },
+  "vod2972083898-3921": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді просить команду почекати 30 секунд, але тиммейти одразу вступають у бій та помирають.",
+    "reason": "Забавна емоційна реакція Денді на помилки тиммейтів, але сама бійка хаотична та без яскравого хайлайту.",
+    "best_start": 31.0,
+    "best_end": 46.0,
+    "peak_time": 36.0,
+    "hook": "Денді просить зачекати але тиммейти",
+    "seo_line": "Dendi Queen of Pain згорає з тиммейтів | Dota 2",
+    "caption": "Коли попросив команду почекати 30 секунд, але вони все одно лізуть у бій. Денді не стримав емоцій! Часто у вас такі тиммейти в пабліку?",
+    "hashtags": [
+      "#dota2 offer",
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "І той хлопець намагається перекласти відповідальність на когось..."
+      },
+      {
+        "i": 1,
+        "text": "Морф сказав вистрибнути з вікна третього поверху, і я це зробив."
+      },
+      {
+        "i": 2,
+        "text": "Не йдіть, зачекайте 30 секунд. Я не хочу тиснути байбек. Не йдіть..."
+      },
+      {
+        "i": 3,
+        "text": "Придурки..."
+      },
+      {
+        "i": 4,
+        "text": "Просто чекайте, у нас є гліф, просто чекайте."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 9.62,
+        "end": 13.26,
+        "text": "And the guy trying to replace responsibility on someone more said back",
+        "words": [
+          {
+            "start": 9.62,
+            "end": 10.16,
+            "word": "And"
+          },
+          {
+            "start": 10.16,
+            "end": 10.26,
+            "word": "the"
+          },
+          {
+            "start": 10.26,
+            "end": 10.4,
+            "word": "guy"
+          },
+          {
+            "start": 10.4,
+            "end": 10.62,
+            "word": "trying"
+          },
+          {
+            "start": 10.62,
+            "end": 10.84,
+            "word": "to"
+          },
+          {
+            "start": 10.84,
+            "end": 11.22,
+            "word": "replace"
+          },
+          {
+            "start": 11.22,
+            "end": 11.82,
+            "word": "responsibility"
+          },
+          {
+            "start": 11.82,
+            "end": 12.08,
+            "word": "on"
+          },
+          {
+            "start": 12.08,
+            "end": 12.32,
+            "word": "someone"
+          },
+          {
+            "start": 12.32,
+            "end": 12.6,
+            "word": "more"
+          },
+          {
+            "start": 12.6,
+            "end": 12.88,
+            "word": "said"
+          },
+          {
+            "start": 12.88,
+            "end": 13.26,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 13.92,
+        "end": 17.4,
+        "text": "Morph said jump out of window from third floor and I did",
+        "words": [
+          {
+            "start": 13.92,
+            "end": 14.44,
+            "word": "Morph"
+          },
+          {
+            "start": 14.44,
+            "end": 14.6,
+            "word": "said"
+          },
+          {
+            "start": 14.6,
+            "end": 14.82,
+            "word": "jump"
+          },
+          {
+            "start": 14.82,
+            "end": 15.1,
+            "word": "out"
+          },
+          {
+            "start": 15.1,
+            "end": 15.28,
+            "word": "of"
+          },
+          {
+            "start": 15.28,
+            "end": 15.56,
+            "word": "window"
+          },
+          {
+            "start": 15.56,
+            "end": 15.84,
+            "word": "from"
+          },
+          {
+            "start": 15.84,
+            "end": 16.22,
+            "word": "third"
+          },
+          {
+            "start": 16.22,
+            "end": 16.5,
+            "word": "floor"
+          },
+          {
+            "start": 16.5,
+            "end": 17.0,
+            "word": "and"
+          },
+          {
+            "start": 17.0,
+            "end": 17.16,
+            "word": "I"
+          },
+          {
+            "start": 17.16,
+            "end": 17.4,
+            "word": "did"
+          }
+        ]
+      },
+      {
+        "start": 31.16,
+        "end": 35.04,
+        "text": "Don't go wait 30 seconds. I don't want to click my bye-bye guys. Don't go",
+        "words": [
+          {
+            "start": 31.16,
+            "end": 31.68,
+            "word": "Don't"
+          },
+          {
+            "start": 31.68,
+            "end": 31.86,
+            "word": "go"
+          },
+          {
+            "start": 31.86,
+            "end": 32.18,
+            "word": "wait"
+          },
+          {
+            "start": 32.18,
+            "end": 32.48,
+            "word": "30"
+          },
+          {
+            "start": 32.48,
+            "end": 32.76,
+            "word": "seconds."
+          },
+          {
+            "start": 32.76,
+            "end": 33.02,
+            "word": "I"
+          },
+          {
+            "start": 33.02,
+            "end": 33.18,
+            "word": "don't"
+          },
+          {
+            "start": 33.18,
+            "end": 33.26,
+            "word": "want"
+          },
+          {
+            "start": 33.26,
+            "end": 33.34,
+            "word": "to"
+          },
+          {
+            "start": 33.34,
+            "end": 33.48,
+            "word": "click"
+          },
+          {
+            "start": 33.48,
+            "end": 33.64,
+            "word": "my"
+          },
+          {
+            "start": 33.64,
+            "end": 33.8,
+            "word": "bye"
+          },
+          {
+            "start": 33.8,
+            "end": 33.9,
+            "word": "-bye"
+          },
+          {
+            "start": 33.9,
+            "end": 34.14,
+            "word": "guys."
+          },
+          {
+            "start": 34.14,
+            "end": 34.56,
+            "word": "Don't"
+          },
+          {
+            "start": 34.56,
+            "end": 35.04,
+            "word": "go"
+          }
+        ]
+      },
+      {
+        "start": 35.86,
+        "end": 36.38,
+        "text": "fuckers",
+        "words": [
+          {
+            "start": 35.86,
+            "end": 36.38,
+            "word": "fuckers"
+          }
+        ]
+      },
+      {
+        "start": 46.33,
+        "end": 48.41,
+        "text": "Just wait we have glee if just wait",
+        "words": [
+          {
+            "start": 46.33,
+            "end": 46.85,
+            "word": "Just"
+          },
+          {
+            "start": 46.85,
+            "end": 47.21,
+            "word": "wait"
+          },
+          {
+            "start": 47.21,
+            "end": 47.39,
+            "word": "we"
+          },
+          {
+            "start": 47.39,
+            "end": 47.57,
+            "word": "have"
+          },
+          {
+            "start": 47.57,
+            "end": 47.75,
+            "word": "glee"
+          },
+          {
+            "start": 47.75,
+            "end": 47.85,
+            "word": "if"
+          },
+          {
+            "start": 47.85,
+            "end": 48.07,
+            "word": "just"
+          },
+          {
+            "start": 48.07,
+            "end": 48.41,
+            "word": "wait"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-3921",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=1h5m21s",
+      "login": "dendi",
+      "language": "en",
+      "score": 24.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-3921.mp4"
+    }
   }
 }
