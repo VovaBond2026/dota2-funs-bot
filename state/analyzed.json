@@ -114059,5 +114059,216 @@
       "language": "en",
       "score": 1.11
     }
+  },
+  "vod2972083898-14112": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Dragon Knight",
+    "hero_source": "hud",
+    "what_happens": "Денді на Dragon Knight вривається у масовий заміс у лісі, швидко помирає під фокусом ворогів та кумедно співає від розпачу.",
+    "reason": "Епічна та кумедна реакція легендарного Денді на свою смерть у замісі — чудовий момент для короткого ролику.",
+    "best_start": 19.0,
+    "best_end": 35.0,
+    "peak_time": 28.0,
+    "hook": "Денді епічно згорів у замісі",
+    "seo_line": "Dendi Dragon Knight епічний фейл та реакція Dota 2",
+    "caption": "Денді залетів у замес, але вороги виявилися сильнішими. Реакція після смерті просто безцінна! Часто потрапляєте в такі бійки?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я так похілю"
+      },
+      {
+        "i": 1,
+        "text": "А ні, нам габелла, тікаємо"
+      },
+      {
+        "i": 2,
+        "text": "FeelsBadMan"
+      },
+      {
+        "i": 3,
+        "text": "FeelsBadMan!"
+      },
+      {
+        "i": 4,
+        "text": "Це ніби змагання"
+      },
+      {
+        "i": 5,
+        "text": "Не анти-матчі"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.78,
+        "text": "I'll take you to hell.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.38,
+            "word": "I'll"
+          },
+          {
+            "start": 0.38,
+            "end": 0.42,
+            "word": "take"
+          },
+          {
+            "start": 0.42,
+            "end": 0.6,
+            "word": "you"
+          },
+          {
+            "start": 0.6,
+            "end": 0.6,
+            "word": "to"
+          },
+          {
+            "start": 0.6,
+            "end": 0.78,
+            "word": "hell."
+          }
+        ]
+      },
+      {
+        "start": 3.04,
+        "end": 4.42,
+        "text": "Oh no, we're running out of Gabela.",
+        "words": [
+          {
+            "start": 3.04,
+            "end": 3.46,
+            "word": "Oh"
+          },
+          {
+            "start": 3.46,
+            "end": 3.58,
+            "word": "no,"
+          },
+          {
+            "start": 3.86,
+            "end": 4.0,
+            "word": "we're"
+          },
+          {
+            "start": 4.0,
+            "end": 4.06,
+            "word": "running"
+          },
+          {
+            "start": 4.06,
+            "end": 4.06,
+            "word": "out"
+          },
+          {
+            "start": 4.06,
+            "end": 4.06,
+            "word": "of"
+          },
+          {
+            "start": 4.06,
+            "end": 4.42,
+            "word": "Gabela."
+          }
+        ]
+      },
+      {
+        "start": 27.86,
+        "end": 28.7,
+        "text": "FeelsBadMan.",
+        "words": [
+          {
+            "start": 27.86,
+            "end": 28.7,
+            "word": "FeelsBadMan."
+          }
+        ]
+      },
+      {
+        "start": 31.38,
+        "end": 32.22,
+        "text": "FeelsBadMan!",
+        "words": [
+          {
+            "start": 31.38,
+            "end": 32.22,
+            "word": "FeelsBadMan!"
+          }
+        ]
+      },
+      {
+        "start": 44.34,
+        "end": 46.88,
+        "text": "It's like a competition.",
+        "words": [
+          {
+            "start": 44.34,
+            "end": 45.18,
+            "word": "It's"
+          },
+          {
+            "start": 45.18,
+            "end": 45.38,
+            "word": "like"
+          },
+          {
+            "start": 45.38,
+            "end": 45.82,
+            "word": "a"
+          },
+          {
+            "start": 45.82,
+            "end": 46.88,
+            "word": "competition."
+          }
+        ]
+      },
+      {
+        "start": 48.0,
+        "end": 48.82,
+        "text": "Not anti-matches.",
+        "words": [
+          {
+            "start": 48.0,
+            "end": 48.1,
+            "word": "Not"
+          },
+          {
+            "start": 48.1,
+            "end": 48.4,
+            "word": "anti"
+          },
+          {
+            "start": 48.4,
+            "end": 48.82,
+            "word": "-matches."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-14112",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=3h55m12s",
+      "login": "dendi",
+      "language": "en",
+      "score": 33.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-14112.mp4"
+    }
   }
 }

@@ -5288,5 +5288,52 @@
         "due": "2026-12-29T18:00:00.000Z"
       }
     }
+  },
+  "vod2972083898-14112": {
+    "meta": {
+      "clip_id": "vod2972083898-14112",
+      "clip_url": "https://www.twitch.tv/videos/2972083898?t=3h55m12s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2972083898-14112.mp4",
+      "hook": "Денді епічно згорів у замісі",
+      "caption": "Денді залетів у замес, але вороги виявилися сильнішими. Реакція після смерті просто безцінна! Часто потрапляєте в такі бійки?",
+      "seo_line": "Dendi Dragon Knight епічний фейл та реакція Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#dendi"
+      ],
+      "hero": "Dragon Knight",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді на Dragon Knight вривається у масовий заміс у лісі, швидко помирає під фокусом ворогів та кумедно співає від розпачу.",
+      "reason": "Епічна та кумедна реакція легендарного Денді на свою смерть у замісі — чудовий момент для короткого ролику.",
+      "window": [
+        18.5,
+        35.5
+      ],
+      "length_s": 19.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-29T16:52:28.226695+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b33e54f924106d66075b9e3",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-29T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b33e551a8c64ef5b5ec95a3",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-29T20:30:00.000Z"
+      }
+    }
   }
 }
