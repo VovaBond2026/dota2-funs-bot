@@ -32926,6 +32926,208 @@
    ],
    "language": "en",
    "who": "Dendi"
+  },
+  "2xo7D3_Xa-U": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=2xo7D3_Xa-U",
+   "channel": "Mr. ABC Dota 2",
+   "title": "When Roshan Joins Your Discord Call | Dota 2",
+   "published": "2026-12-24T15:30:17+00:00",
+   "views": 980,
+   "ratio": 0.16,
+   "analysed_at": "2026-12-29T00:32:17+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 23,
+   "content_type": "meme edit",
+   "first_2s_visual": "Simulated Discord chat UI showing Pudge messaging that the enemy is doing Roshan and Crystal Maiden asking how he knows.",
+   "first_2s_audio": "Discord notification sound effect accompanied by lighthearted background music.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Pudge sends a Discord message saying 'they're doing rosh'."
+    },
+    {
+     "t": 1,
+     "what": "Crystal Maiden replies asking 'how do u know? we have no wards'."
+    },
+    {
+     "t": 4,
+     "what": "Pudge responds 'i have a guy on the inside'."
+    },
+    {
+     "t": 6,
+     "what": "Screen shifts to show Roshan typing 'BRO HELP ME'."
+    },
+    {
+     "t": 8,
+     "what": "Roshan messages 'IT'S URSA HE'S SOLO'."
+    },
+    {
+     "t": 10,
+     "what": "Pudge asks 'how much hp?' and Roshan replies '47'."
+    },
+    {
+     "t": 13,
+     "what": "Meme clip of Jim Carrey typing fast plays, followed by Roshan clarifying 'THAT'S MY HP'."
+    },
+    {
+     "t": 15,
+     "what": "Roshan disconnect sound plays and status changes to 'went offline'."
+    },
+    {
+     "t": 17,
+     "what": "System messages show Ursa picking up Aegis and Roshan's phone."
+    },
+    {
+     "t": 21,
+     "what": "Ursa sends a selfie from Roshan's phone asking 'who was he texting?' as Pudge and CM leave the chat."
+    }
+   ],
+   "payoff_at_s": 21,
+   "ending": "Cut right after Pudge and Crystal Maiden leave the group chat.",
+   "loops": false,
+   "layout": "9:16 vertical layout styled as a dark-mode mobile messaging application.",
+   "editing": "Animated text overlays, custom avatar artwork, sound effect syncs, pop-ups, and a brief movie meme insert.",
+   "subtitles": "none",
+   "sound": "Discord audio effects (typing, alerts, disconnect), comic background music, and impact sound effects.",
+   "emotion": "laugh",
+   "context_needed": true,
+   "title_analysis": "Literal setup title introducing the custom animated premise to attract Dota fans interested in skits.",
+   "why": "The short flopped (0.16x median) because fake text chat animations have weak retention compared to real gameplay or authentic streamer clips. Spending 6 seconds just setting up text dialogue without gameplay action causes viewers to scroll away early.",
+   "copy_for_us": "Avoid text-heavy fake chat skits; start clips immediately with real streamer gameplay action and vocal reactions within 1-2 seconds.",
+   "replicable": 1,
+   "heroes": [
+    "Pudge",
+    "Crystal Maiden",
+    "Ursa"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "A_dlViMd-DI": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=A_dlViMd-DI",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg WTF Outplay #dota2 #дота2",
+   "published": "2026-12-26T21:00:13+00:00",
+   "views": 24732,
+   "ratio": 3.7,
+   "analysed_at": "2026-12-29T00:32:52+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 30,
+   "content_type": "outplay",
+   "first_2s_visual": "Muerta walking through the Radiant jungle towards a teamfight near the River.",
+   "first_2s_audio": "In-game Dota 2 audio and announcer announcing Radiant structures are fortified.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Muerta moves through the jungle towards the teamfight."
+    },
+    {
+     "t": 3,
+     "what": "Muerta enters the fight during a massive purple AOE spell and activates ultimate."
+    },
+    {
+     "t": 8,
+     "what": "Muerta heavily damages trapped enemy heroes inside the fight."
+    },
+    {
+     "t": 13,
+     "what": "Triple Kill banner and announcer sound play."
+    },
+    {
+     "t": 17,
+     "what": "Ultra Kill banner plays as the last surviving enemy runs away."
+    },
+    {
+     "t": 22,
+     "what": "Muerta teleports/chases up the lane after the escaping hero."
+    },
+    {
+     "t": 26,
+     "what": "Muerta catches the enemy hero and lands the final hits."
+    },
+    {
+     "t": 29,
+     "what": "Rampage announcer voice and banner trigger, wiping the entire enemy team."
+    }
+   ],
+   "payoff_at_s": 29,
+   "ending": "Cut right after the Rampage banner and announcer sound play.",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the action with black bars top and bottom.",
+   "editing": "Uncut replay clip with original game audio and watermark banner in the middle.",
+   "subtitles": "none",
+   "sound": "In-game combat sound effects, hero abilities, and standard Dota 2 multi-kill announcer.",
+   "emotion": "awe",
+   "context_needed": true,
+   "title_analysis": "Combines player name 'Bex & Bogg' with high-arousal phrase 'WTF Outplay' and Dota 2 hashtags.",
+   "why": "The clip captures immediate teamfight action within the first 3 seconds and sustains strong audience retention by building up from a Triple Kill to an Ultra Kill, culminating in a dramatic chase payoff Rampage at 29 seconds.",
+   "copy_for_us": "Focus on continuous Rampage teamfights where a hero chases down the final survivor, keeping the full sequence uncut so viewers wait for the Rampage announcer.",
+   "replicable": 5,
+   "heroes": [
+    "Muerta"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "7sWgl_u4epk": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=7sWgl_u4epk",
+   "channel": "Dendi (official)",
+   "title": "Absolute cinema",
+   "published": "2026-12-19T10:31:59+00:00",
+   "views": 68489,
+   "ratio": 3.44,
+   "analysed_at": "2026-12-29T00:33:43+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 13,
+   "content_type": "outplay",
+   "first_2s_visual": "Top half shows Dendi's facecam looking at his monitor, bottom half shows Dota 2 gameplay during a teamfight.",
+   "first_2s_audio": "Dendi communicating rapidly in Ukrainian/Russian over game sounds.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Dendi communicates with his team while watching the ongoing teamfight in the jungle."
+    },
+    {
+     "t": 3,
+     "what": "Dendi announces he is TPing into the battle on Magnus."
+    },
+    {
+     "t": 6,
+     "what": "Dendi blinks in and lands a multi-hero Reverse Polarity (RP) stun."
+    },
+    {
+     "t": 10,
+     "what": "Dendi screams 'CINEMA!' in high hype as the enemy team gets wiped out."
+    },
+    {
+     "t": 12,
+     "what": "Dendi laughs hysterically as the fight concludes successfully."
+    }
+   ],
+   "payoff_at_s": 10,
+   "ending": "Cuts right after Dendi laughs and holds out the scream 'CINEMA!'.",
+   "loops": false,
+   "layout": "Vertical split-screen with Dendi's zoomed facecam occupying the top half and gameplay on the bottom half.",
+   "editing": "Raw continuous clip cut from stream, vertical split layout, auto-caption subtitling.",
+   "subtitles": "English auto-subtitles centered at the bottom of the video.",
+   "sound": "In-game sounds mixed with Dendi's energetic voice chat comms and emotional shouting.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Uses the viral meme phrase 'Absolute cinema' to set expectations of an iconic, breathtaking gameplay play.",
+   "why": "The clip succeeds because of Dendi's legendary status paired with an immediate 5-second setup leading to a huge multi-man Magnus Reverse Polarity at second 6. Dendi's ecstatic reaction screaming 'CINEMA!' at second 10 provides maximum emotional dynamic range, driving high engagement and shareability.",
+   "copy_for_us": "Pair iconic big-ult gameplay plays (RP, Black Hole, Echo Slam) with prominent streamer facecams and highlight the streamer screaming meme catchphrases in bold captions.",
+   "replicable": 5,
+   "heroes": [
+    "Magnus"
+   ],
+   "language": "Ukrainian / English",
+   "who": "Dendi"
   }
  },
  "synth_at": "2026-12-28T07:03:00+00:00",
