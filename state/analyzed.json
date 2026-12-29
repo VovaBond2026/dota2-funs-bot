@@ -115188,5 +115188,615 @@
       "score": 28.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-20674.mp4"
     }
+  },
+  "vod2972083898-21733": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Денді захоплено реагує на успішну бійку своєї команди та щиро хвалить союзника.",
+    "reason": "Емоційна та позитивна реакція легендарного Денді на вдалий файт у пабліку добре тримає увагу.",
+    "best_start": 21.0,
+    "best_end": 42.0,
+    "peak_time": 34.5,
+    "hook": "Денді в шоці від гри тіммейтів",
+    "seo_line": "Dendi Bex & Bogg емоційна реакція на тіммейтів Dota 2",
+    "caption": "Денді щиро захоплюється грою свого союзника після вдалої бійки. А як часто ваші тіммейти тягнуть катку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я"
+      },
+      {
+        "i": 1,
+        "text": "Чекаємо, ще, ще, го-го-го, за ними, супер! Боже мій, ти такий крутий"
+      },
+      {
+        "i": 2,
+        "text": "у цій грі! Так!"
+      },
+      {
+        "i": 3,
+        "text": "W у чат!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.52,
+        "text": "I",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.52,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 9.11,
+        "end": 35.18,
+        "text": "Waiting one more more go go go go go go go go follow follow follow nice. Oh my god. You're so good",
+        "words": [
+          {
+            "start": 9.11,
+            "end": 9.67,
+            "word": "Waiting"
+          },
+          {
+            "start": 9.67,
+            "end": 10.23,
+            "word": "one"
+          },
+          {
+            "start": 10.23,
+            "end": 10.43,
+            "word": "more"
+          },
+          {
+            "start": 10.43,
+            "end": 10.57,
+            "word": "more"
+          },
+          {
+            "start": 10.57,
+            "end": 11.55,
+            "word": "go"
+          },
+          {
+            "start": 21.76,
+            "end": 22.02,
+            "word": "go"
+          },
+          {
+            "start": 22.02,
+            "end": 22.26,
+            "word": "go"
+          },
+          {
+            "start": 22.26,
+            "end": 22.36,
+            "word": "go"
+          },
+          {
+            "start": 22.36,
+            "end": 22.44,
+            "word": "go"
+          },
+          {
+            "start": 22.44,
+            "end": 22.64,
+            "word": "go"
+          },
+          {
+            "start": 22.64,
+            "end": 22.76,
+            "word": "go"
+          },
+          {
+            "start": 22.76,
+            "end": 22.8,
+            "word": "go"
+          },
+          {
+            "start": 22.8,
+            "end": 23.1,
+            "word": "follow"
+          },
+          {
+            "start": 23.1,
+            "end": 23.42,
+            "word": "follow"
+          },
+          {
+            "start": 23.42,
+            "end": 23.6,
+            "word": "follow"
+          },
+          {
+            "start": 27.34,
+            "end": 28.56,
+            "word": "nice."
+          },
+          {
+            "start": 32.64,
+            "end": 33.2,
+            "word": "Oh"
+          },
+          {
+            "start": 33.2,
+            "end": 33.4,
+            "word": "my"
+          },
+          {
+            "start": 33.4,
+            "end": 33.76,
+            "word": "god."
+          },
+          {
+            "start": 33.88,
+            "end": 34.38,
+            "word": "You're"
+          },
+          {
+            "start": 34.38,
+            "end": 34.84,
+            "word": "so"
+          },
+          {
+            "start": 34.84,
+            "end": 35.18,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 36.64,
+        "end": 39.44,
+        "text": "At this game. Yes",
+        "words": [
+          {
+            "start": 36.64,
+            "end": 37.2,
+            "word": "At"
+          },
+          {
+            "start": 37.2,
+            "end": 37.46,
+            "word": "this"
+          },
+          {
+            "start": 37.46,
+            "end": 38.06,
+            "word": "game."
+          },
+          {
+            "start": 38.88,
+            "end": 39.44,
+            "word": "Yes"
+          }
+        ]
+      },
+      {
+        "start": 40.86,
+        "end": 41.9,
+        "text": "W's in the chat",
+        "words": [
+          {
+            "start": 40.86,
+            "end": 41.42,
+            "word": "W's"
+          },
+          {
+            "start": 41.42,
+            "end": 41.54,
+            "word": "in"
+          },
+          {
+            "start": 41.54,
+            "end": 41.66,
+            "word": "the"
+          },
+          {
+            "start": 41.66,
+            "end": 41.9,
+            "word": "chat"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-21733",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=6h2m13s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-21733.mp4"
+    }
+  },
+  "vod2972083898-22324": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді робить несподіваний телепорт у ліс до тіммейтів та проводить успішну бійку.",
+    "reason": "Динамічний момент командного зіткнення з емоційною реакцією Денді та успішним результатом, що ідеально підходить для короткого формату.",
+    "best_start": 3.5,
+    "best_end": 24.5,
+    "peak_time": 14.5,
+    "hook": "Денді влаштував несподіваний ганк у лісі",
+    "seo_line": "Денді вдалий телепорт та виграшна бійка в Dota 2",
+    "caption": "Денді впевнено залітає в бійку та перевертає ситуацію. Чи часто ваші тіммейти так координуються в пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Подивимось на обидві сторони."
+      },
+      {
+        "i": 1,
+        "text": "Якщо хтось внизу, ми можемо телепортуватись і знищити."
+      },
+      {
+        "i": 2,
+        "text": "Подивіться на цього духа."
+      },
+      {
+        "i": 3,
+        "text": "Телепорт?"
+      },
+      {
+        "i": 4,
+        "text": "Блін."
+      },
+      {
+        "i": 5,
+        "text": "Окей."
+      },
+      {
+        "i": 6,
+        "text": "Ну, ну, ну, ну, хлопці."
+      },
+      {
+        "i": 7,
+        "text": "О, це був ворог на лайні."
+      },
+      {
+        "i": 8,
+        "text": "Чудово."
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 0.88,
+        "end": 5.76,
+        "text": "Let's see both sides. If someone is bot, we can maybe tp and destroy.",
+        "words": [
+          {
+            "start": 0.88,
+            "end": 1.58,
+            "word": "Let's"
+          },
+          {
+            "start": 1.58,
+            "end": 1.68,
+            "word": "see"
+          },
+          {
+            "start": 1.68,
+            "end": 1.84,
+            "word": "both"
+          },
+          {
+            "start": 1.84,
+            "end": 2.18,
+            "word": "sides."
+          },
+          {
+            "start": 2.46,
+            "end": 2.46,
+            "word": "If"
+          },
+          {
+            "start": 2.46,
+            "end": 2.76,
+            "word": "someone"
+          },
+          {
+            "start": 2.76,
+            "end": 3.02,
+            "word": "is"
+          },
+          {
+            "start": 3.02,
+            "end": 3.26,
+            "word": "bot,"
+          },
+          {
+            "start": 3.44,
+            "end": 3.62,
+            "word": "we"
+          },
+          {
+            "start": 3.62,
+            "end": 3.88,
+            "word": "can"
+          },
+          {
+            "start": 3.88,
+            "end": 4.38,
+            "word": "maybe"
+          },
+          {
+            "start": 4.38,
+            "end": 4.88,
+            "word": "tp"
+          },
+          {
+            "start": 4.88,
+            "end": 5.3,
+            "word": "and"
+          },
+          {
+            "start": 5.3,
+            "end": 5.76,
+            "word": "destroy."
+          }
+        ]
+      },
+      {
+        "start": 8.63,
+        "end": 10.45,
+        "text": "Look at the voice spirit.",
+        "words": [
+          {
+            "start": 8.63,
+            "end": 9.21,
+            "word": "Look"
+          },
+          {
+            "start": 9.21,
+            "end": 9.67,
+            "word": "at"
+          },
+          {
+            "start": 9.67,
+            "end": 10.01,
+            "word": "the"
+          },
+          {
+            "start": 10.01,
+            "end": 10.25,
+            "word": "voice"
+          },
+          {
+            "start": 10.25,
+            "end": 10.45,
+            "word": "spirit."
+          }
+        ]
+      },
+      {
+        "start": 11.45,
+        "end": 11.75,
+        "text": "Tp?",
+        "words": [
+          {
+            "start": 11.45,
+            "end": 11.75,
+            "word": "Tp?"
+          }
+        ]
+      },
+      {
+        "start": 14.52,
+        "end": 14.78,
+        "text": "Fuck.",
+        "words": [
+          {
+            "start": 14.52,
+            "end": 14.78,
+            "word": "Fuck."
+          }
+        ]
+      },
+      {
+        "start": 16.3,
+        "end": 16.94,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 16.3,
+            "end": 16.94,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 32.28,
+        "end": 34.1,
+        "text": "Well, well, well, well, guys.",
+        "words": [
+          {
+            "start": 32.28,
+            "end": 32.92,
+            "word": "Well,"
+          },
+          {
+            "start": 33.08,
+            "end": 33.3,
+            "word": "well,"
+          },
+          {
+            "start": 33.34,
+            "end": 33.68,
+            "word": "well,"
+          },
+          {
+            "start": 33.68,
+            "end": 33.92,
+            "word": "well,"
+          },
+          {
+            "start": 33.92,
+            "end": 34.1,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 34.42,
+        "end": 38.32,
+        "text": "Oh, that was an enemy of Lainer.",
+        "words": [
+          {
+            "start": 34.42,
+            "end": 34.56,
+            "word": "Oh,"
+          },
+          {
+            "start": 34.84,
+            "end": 35.0,
+            "word": "that"
+          },
+          {
+            "start": 35.0,
+            "end": 35.28,
+            "word": "was"
+          },
+          {
+            "start": 35.28,
+            "end": 35.58,
+            "word": "an"
+          },
+          {
+            "start": 35.58,
+            "end": 36.0,
+            "word": "enemy"
+          },
+          {
+            "start": 36.0,
+            "end": 37.76,
+            "word": "of"
+          },
+          {
+            "start": 37.76,
+            "end": 38.32,
+            "word": "Lainer."
+          }
+        ]
+      },
+      {
+        "start": 43.07,
+        "end": 43.63,
+        "text": "Wonderful.",
+        "words": [
+          {
+            "start": 43.07,
+            "end": 43.63,
+            "word": "Wonderful."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-22324",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=6h12m4s",
+      "login": "dendi",
+      "language": "en",
+      "score": 27.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-22324.mp4"
+    }
+  },
+  "GrossBombasticHummingbirdAMPEnergy-LeYKIjsx5vXCiCRx": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Visage",
+    "hero_source": "hud",
+    "what_happens": "Qojqva обирає Visage під час драфту та чекає на стадії стратегії перед початком гри.",
+    "reason": "У кліпі немає жодного геймплею, екшену чи реакцій стримера — лише екран вибору героїв та очікування.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 5.0,
+    "hook": "Коли береш Visage у пабліку",
+    "seo_line": "qojqva Visage пік героя на стадії драфту | Dota 2",
+    "caption": "Qojqva бере Visage на драфті. Чи актуальний цей герой у поточному патчі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#visage",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Залишилося 5 секунд"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.42,
+        "end": 3.0,
+        "text": "five seconds remaining",
+        "words": [
+          {
+            "start": 1.42,
+            "end": 2.04,
+            "word": "five"
+          },
+          {
+            "start": 2.04,
+            "end": 2.52,
+            "word": "seconds"
+          },
+          {
+            "start": 2.52,
+            "end": 3.0,
+            "word": "remaining"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GrossBombasticHummingbirdAMPEnergy-LeYKIjsx5vXCiCRx",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-29",
+      "title": "type 4 for good luck in 2027",
+      "views": 50,
+      "duration": 60,
+      "created_at": "2026-12-29T12:01:41Z",
+      "url": "https://www.twitch.tv/qojqva/clip/GrossBombasticHummingbirdAMPEnergy-LeYKIjsx5vXCiCRx",
+      "language": "en",
+      "score": 2.3
+    }
   }
 }
