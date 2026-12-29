@@ -32740,6 +32740,192 @@
    ],
    "language": "en",
    "who": "unknown"
+  },
+  "IUMPaMuHU0g": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=IUMPaMuHU0g",
+   "channel": "Dota Labyrinth",
+   "title": "This Morphling from Topson Never Expected To Die Fast in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-24T10:00:00+00:00",
+   "views": 108,
+   "ratio": 0.02,
+   "analysed_at": "2026-12-29T00:02:53+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 13,
+   "content_type": "pro fail",
+   "first_2s_visual": "Topson's webcam framed at the top with 'TOPSON' text, while Morphling moves near jungle on the bottom video frame.",
+   "first_2s_audio": "In-game Dota 2 ability sounds and spell casting audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson maneuvers Morphling around the Dire jungle area."
+    },
+    {
+     "t": 6,
+     "what": "A Russian promotional ad pop-up for TastyDrop blocks the gameplay with voiceover."
+    },
+    {
+     "t": 10,
+     "what": "The ad clears, showing Morphling locked down and losing health rapidly."
+    },
+    {
+     "t": 12,
+     "what": "Morphling gets eliminated instantly and triggers buyback immediately."
+    }
+   ],
+   "payoff_at_s": 12,
+   "ending": "Cuts right after the buyback sound effect plays.",
+   "loops": false,
+   "layout": "9:16 layout featuring streamer webcam in the upper quarter and gameplay focused below.",
+   "editing": "Simple camera split with a mid-video banner overlay ad cut into the center.",
+   "subtitles": "none",
+   "sound": "Game audio mixed with a loud Russian sponsor voiceover from 00:06 to 00:09.",
+   "emotion": "annoyance",
+   "context_needed": true,
+   "title_analysis": "Title states the exact punchline and uses standard gaming hashtags.",
+   "why": "The video flopped massively (108 views vs 4,500 median) because a mid-roll Russian gambling sponsor ad was inserted from 00:06 to 00:09, causing instant audience drop-off. In addition, there was no voice reaction from Topson and no initial hook text.",
+   "copy_for_us": "Never insert mid-roll ad overlays or sponsor audio breaks inside short-form videos as viewers will swipe away instantly.",
+   "replicable": 4,
+   "heroes": [
+    "Morphling",
+    "Bane"
+   ],
+   "language": "Russian",
+   "who": "Topson"
+  },
+  "xPHh_b41oJk": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=xPHh_b41oJk",
+   "channel": "Rampage Clip TV",
+   "title": "Sven INSANE Cleave Rampage #dota2 #дота2",
+   "published": "2026-12-27T11:00:09+00:00",
+   "views": 31680,
+   "ratio": 4.74,
+   "analysed_at": "2026-12-29T00:05:55+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 12.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Sven activates God's Strength and BKB in the trees and blinks directly into a 5-man enemy clump in the river",
+   "first_2s_audio": "Sven's God's Strength roar, BKB activation, Blink Dagger sound, and background electronic beat",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Sven pops God's Strength and BKB in the trees by the river"
+    },
+    {
+     "t": 1.0,
+     "what": "Sven blinks into the clustered enemy team and throws Storm Hammer"
+    },
+    {
+     "t": 2.0,
+     "what": "Massive red cleave crits explode across three heroes inside Macropyre"
+    },
+    {
+     "t": 5.0,
+     "what": "Sven lands two more swings, instantly killing multiple enemies"
+    },
+    {
+     "t": 7.0,
+     "what": "Ultra Kill banner appears as the 5th enemy flees north"
+    },
+    {
+     "t": 9.0,
+     "what": "Sven sprints in pursuit of the lone fleeing survivor"
+    },
+    {
+     "t": 11.0,
+     "what": "Final hit lands, Announcer screams Rampage"
+    }
+   ],
+   "payoff_at_s": 11.0,
+   "ending": "cut right after the Rampage banner and sound effect",
+   "loops": false,
+   "layout": "9:16 vertical crop with scoreboard HUD pinned at the top and Sven's ability/inventory panel pinned at the bottom",
+   "editing": "Single uninterrupted replay clip cropped to 9:16, game audio boosted with added background music, pinned custom HUD overlays",
+   "subtitles": "none",
+   "sound": "In-game sounds (God's Strength roar, cleave impacts, announcer killstreaks) mixed with hype electronic music",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Direct and descriptive click-driver: promises exactly what happens ('INSANE Cleave Rampage') targeting hero search traffic",
+   "why": "Starts at the absolute peak moment with zero setup (BKB pressed at 0.0s, blink at 1.0s). The visual satisfaction of full HP bars melting in 2 swings hooks the viewer immediately, and chasing the 5th hero secures a 95%+ completion rate to see the Rampage confirmed.",
+   "copy_for_us": "Trim streamer multi-kills to begin literally 0.5s before the initiation blink so the viewer sees the setup and instant payoff in the first 2 seconds, then let the chase for the final kill carry the retention.",
+   "replicable": 4,
+   "heroes": [
+    "Sven"
+   ],
+   "language": "ru",
+   "who": "unknown"
+  },
+  "Dlka2tgxO8g": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=Dlka2tgxO8g",
+   "channel": "Dendi (official)",
+   "title": "1000 IQ Fissure",
+   "published": "2026-12-22T10:04:21+00:00",
+   "views": 87090,
+   "ratio": 4.38,
+   "analysed_at": "2026-12-29T00:08:15+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 22.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top webcam of Dendi intensely focusing; bottom gameplay shows mid-lane Earthshaker trapping Leshrac with a Fissure.",
+   "first_2s_audio": "Game sound effects and Earthshaker voiceline: 'Earth and crack'.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Earthshaker casts a precise Fissure, locking enemy Leshrac against terrain near mid tower."
+    },
+    {
+     "t": 4,
+     "what": "Leshrac is completely blocked, taking tower aggro and right clicks."
+    },
+    {
+     "t": 7,
+     "what": "Leshrac falls; Dendi calmly reacts with 'Okay'."
+    },
+    {
+     "t": 10,
+     "what": "Dendi chuckles and says 'Ay-ay-ay, my friend, my friend'."
+    },
+    {
+     "t": 11,
+     "what": "Hard cut to 17 minutes into the match during a crowded river teamfight."
+    },
+    {
+     "t": 14,
+     "what": "Enemy team clusters together on the ramp."
+    },
+    {
+     "t": 16,
+     "what": "Dendi Blink Daggers in and drops a massive Echo Slam plus Fissure combo."
+    },
+    {
+     "t": 19,
+     "what": "Enemies instantly melt as announcer calls 'Double Kill!' and 'Triple Kill!'."
+    }
+   ],
+   "payoff_at_s": 16.0,
+   "ending": "Hard cut right as the triple kill lands and the teamfight is decided.",
+   "loops": false,
+   "layout": "Vertical split: top third is Dendi's facecam, bottom two-thirds is cropped gameplay tracking Earthshaker.",
+   "editing": "One clean cut at 0:11 stitching the early lane outplay directly to the late-game teamfight payoff.",
+   "subtitles": "none",
+   "sound": "Raw stream audio: game sound effects, Earthshaker voicelines, announcer callouts, and Dendi's live voice.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Classic gaming clickbait ('1000 IQ Fissure') priming viewers for a galaxy-brain skillshot.",
+   "why": "Instant action right at 0:00 with zero warmup or dead time, followed by a brief 2-second funny reaction, and then a rapid transition into the ultimate high-satisfaction payoff: a 4-man Blink Echo Slam wipe.",
+   "copy_for_us": "Pair an early 1v1 lane outplay with a late-game teamfight wipe from the same match in under 25 seconds—it creates a mini-narrative with two distinct dopamine peaks.",
+   "replicable": 5,
+   "heroes": [
+    "Earthshaker",
+    "Leshrac"
+   ],
+   "language": "en",
+   "who": "Dendi"
   }
  },
  "synth_at": "2026-12-28T07:03:00+00:00",
