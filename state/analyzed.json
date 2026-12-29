@@ -106544,5 +106544,334 @@
       "language": "en",
       "score": 0.99
     }
+  },
+  "SlickGleamingDragonflyKAPOW-FWLrdpBLR-_2-JG6": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Sniper",
+    "hero_source": "speech",
+    "what_happens": "Стример qojqva розмірковує про вибір Sniper на стадії драфту та переглядає його статистику.",
+    "reason": "У ролику немає геймплею чи яскравих емоцій, лише обговорення драфту в меню, що не викликає зацікавленості глядачів.",
+    "best_start": 11.0,
+    "best_end": 29.0,
+    "peak_time": 23.0,
+    "hook": "Чи варто пікати Снайпера",
+    "seo_line": "qojqva аналізує актуальність Sniper на драфті Dota 2",
+    "caption": "qojqva розмірковує, чи варто зараз брати Sniper у пабліках. А ви часто зустрічаєте Снайпера у своїх катка?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ось що я спробую зробити"
+      },
+      {
+        "i": 1,
+        "text": "Це капець як дратує"
+      },
+      {
+        "i": 2,
+        "text": "Пік Radiant капець як дратує"
+      },
+      {
+        "i": 3,
+        "text": "Пік Dire. Цікаво, чи Sniper тут хороший герой?"
+      },
+      {
+        "i": 4,
+        "text": "Не знаю, я не бачив жодного Sniper. Ого"
+      },
+      {
+        "i": 5,
+        "text": "Не думаю, що бачив Снайпера в цьому патчі"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.55,
+        "end": 2.63,
+        "text": "That's what I'm gonna try",
+        "words": [
+          {
+            "start": 1.55,
+            "end": 2.09,
+            "word": "That's"
+          },
+          {
+            "start": 2.09,
+            "end": 2.11,
+            "word": "what"
+          },
+          {
+            "start": 2.11,
+            "end": 2.19,
+            "word": "I'm"
+          },
+          {
+            "start": 2.19,
+            "end": 2.29,
+            "word": "gonna"
+          },
+          {
+            "start": 2.29,
+            "end": 2.63,
+            "word": "try"
+          }
+        ]
+      },
+      {
+        "start": 4.27,
+        "end": 5.51,
+        "text": "So is giga annoying",
+        "words": [
+          {
+            "start": 4.27,
+            "end": 4.79,
+            "word": "So"
+          },
+          {
+            "start": 4.79,
+            "end": 4.99,
+            "word": "is"
+          },
+          {
+            "start": 4.99,
+            "end": 5.29,
+            "word": "giga"
+          },
+          {
+            "start": 5.29,
+            "end": 5.51,
+            "word": "annoying"
+          }
+        ]
+      },
+      {
+        "start": 7.09,
+        "end": 9.63,
+        "text": "Radiant team pick giga annoying",
+        "words": [
+          {
+            "start": 7.09,
+            "end": 7.61,
+            "word": "Radiant"
+          },
+          {
+            "start": 7.61,
+            "end": 8.03,
+            "word": "team"
+          },
+          {
+            "start": 8.03,
+            "end": 8.47,
+            "word": "pick"
+          },
+          {
+            "start": 8.47,
+            "end": 9.33,
+            "word": "giga"
+          },
+          {
+            "start": 9.33,
+            "end": 9.63,
+            "word": "annoying"
+          }
+        ]
+      },
+      {
+        "start": 11.55,
+        "end": 16.67,
+        "text": "Diarr team I feel like it's sniper a good hero. I",
+        "words": [
+          {
+            "start": 11.55,
+            "end": 12.07,
+            "word": "Diarr"
+          },
+          {
+            "start": 12.07,
+            "end": 12.39,
+            "word": "team"
+          },
+          {
+            "start": 12.39,
+            "end": 12.79,
+            "word": "I"
+          },
+          {
+            "start": 12.79,
+            "end": 12.95,
+            "word": "feel"
+          },
+          {
+            "start": 12.95,
+            "end": 13.13,
+            "word": "like"
+          },
+          {
+            "start": 13.13,
+            "end": 13.39,
+            "word": "it's"
+          },
+          {
+            "start": 13.39,
+            "end": 13.73,
+            "word": "sniper"
+          },
+          {
+            "start": 13.73,
+            "end": 13.99,
+            "word": "a"
+          },
+          {
+            "start": 13.99,
+            "end": 14.09,
+            "word": "good"
+          },
+          {
+            "start": 14.09,
+            "end": 14.41,
+            "word": "hero."
+          },
+          {
+            "start": 16.15,
+            "end": 16.67,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 16.67,
+        "end": 23.52,
+        "text": "Don't know I have not seen a single sniper. Whoa",
+        "words": [
+          {
+            "start": 16.67,
+            "end": 16.81,
+            "word": "Don't"
+          },
+          {
+            "start": 16.81,
+            "end": 17.05,
+            "word": "know"
+          },
+          {
+            "start": 20.44,
+            "end": 21.32,
+            "word": "I"
+          },
+          {
+            "start": 21.32,
+            "end": 21.42,
+            "word": "have"
+          },
+          {
+            "start": 21.42,
+            "end": 21.54,
+            "word": "not"
+          },
+          {
+            "start": 21.54,
+            "end": 21.8,
+            "word": "seen"
+          },
+          {
+            "start": 21.8,
+            "end": 21.98,
+            "word": "a"
+          },
+          {
+            "start": 21.98,
+            "end": 22.4,
+            "word": "single"
+          },
+          {
+            "start": 22.4,
+            "end": 22.84,
+            "word": "sniper."
+          },
+          {
+            "start": 23.0,
+            "end": 23.52,
+            "word": "Whoa"
+          }
+        ]
+      },
+      {
+        "start": 25.22,
+        "end": 29.86,
+        "text": "I don't think I've seen a sniper in this path",
+        "words": [
+          {
+            "start": 25.22,
+            "end": 25.74,
+            "word": "I"
+          },
+          {
+            "start": 28.08,
+            "end": 28.6,
+            "word": "don't"
+          },
+          {
+            "start": 28.6,
+            "end": 28.68,
+            "word": "think"
+          },
+          {
+            "start": 28.68,
+            "end": 28.8,
+            "word": "I've"
+          },
+          {
+            "start": 28.8,
+            "end": 28.92,
+            "word": "seen"
+          },
+          {
+            "start": 28.92,
+            "end": 29.04,
+            "word": "a"
+          },
+          {
+            "start": 29.04,
+            "end": 29.26,
+            "word": "sniper"
+          },
+          {
+            "start": 29.26,
+            "end": 29.46,
+            "word": "in"
+          },
+          {
+            "start": 29.46,
+            "end": 29.62,
+            "word": "this"
+          },
+          {
+            "start": 29.62,
+            "end": 29.86,
+            "word": "path"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SlickGleamingDragonflyKAPOW-FWLrdpBLR-_2-JG6",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "type 4 for good luck in 2027",
+      "views": 57,
+      "duration": 30,
+      "created_at": "2026-12-28T17:13:11Z",
+      "url": "https://www.twitch.tv/qojqva/clip/SlickGleamingDragonflyKAPOW-FWLrdpBLR-_2-JG6",
+      "language": "en",
+      "score": 0.92
+    }
   }
 }
