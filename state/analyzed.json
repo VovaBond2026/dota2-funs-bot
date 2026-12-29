@@ -114270,5 +114270,923 @@
       "score": 33.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-14112.mp4"
     }
+  },
+  "vod2972083898-17611": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді розмірковує про те, що навіть професійні футболісти іноді не вміють правильно бити по м'ячу.",
+    "reason": "Це розмовний момент без яскравого ігрового моменту чи екшну, тому він навряд чи стане вірусним.",
+    "best_start": 18.0,
+    "best_end": 42.0,
+    "peak_time": 25.0,
+    "hook": "Денді порівнює гравців із футболістами",
+    "seo_line": "Денді розбирає помилки гравців у Dota 2",
+    "caption": "Згодні з порівнянням Денді чи це повна бредня? Пишіть у коментарях!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Дивіться, що буде, якщо грати агресивно."
+      },
+      {
+        "i": 1,
+        "text": "Окей, хлопці, окей."
+      },
+      {
+        "i": 2,
+        "text": "Уявіть, що футболіст не вміє бити по м'ячу. Так, він футболіст."
+      },
+      {
+        "i": 3,
+        "text": "Він грає у високому бразеті. Він футболіст."
+      },
+      {
+        "i": 4,
+        "text": "Але він не вміє бити по м'ячу, ти кажеш йому бити так, розумієш?"
+      },
+      {
+        "i": 5,
+        "text": "Він йде і б'є себе замість цього, і ти такий: бачиш, не треба було йому казати бити по м'ячу."
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 5.95,
+        "end": 7.49,
+        "text": "See what happens if you play aggressive",
+        "words": [
+          {
+            "start": 5.95,
+            "end": 6.43,
+            "word": "See"
+          },
+          {
+            "start": 6.43,
+            "end": 6.55,
+            "word": "what"
+          },
+          {
+            "start": 6.55,
+            "end": 6.79,
+            "word": "happens"
+          },
+          {
+            "start": 6.79,
+            "end": 6.95,
+            "word": "if"
+          },
+          {
+            "start": 6.95,
+            "end": 7.01,
+            "word": "you"
+          },
+          {
+            "start": 7.01,
+            "end": 7.17,
+            "word": "play"
+          },
+          {
+            "start": 7.17,
+            "end": 7.49,
+            "word": "aggressive"
+          }
+        ]
+      },
+      {
+        "start": 9.21,
+        "end": 10.69,
+        "text": "Okay guys, okay",
+        "words": [
+          {
+            "start": 9.21,
+            "end": 9.69,
+            "word": "Okay"
+          },
+          {
+            "start": 9.69,
+            "end": 10.09,
+            "word": "guys,"
+          },
+          {
+            "start": 10.27,
+            "end": 10.69,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 18.9,
+        "end": 26.02,
+        "text": "Imagine a football player doesn't know how to kick a ball. Yeah, he's football player",
+        "words": [
+          {
+            "start": 18.9,
+            "end": 19.38,
+            "word": "Imagine"
+          },
+          {
+            "start": 19.38,
+            "end": 19.6,
+            "word": "a"
+          },
+          {
+            "start": 19.6,
+            "end": 19.74,
+            "word": "football"
+          },
+          {
+            "start": 19.74,
+            "end": 20.18,
+            "word": "player"
+          },
+          {
+            "start": 20.18,
+            "end": 20.66,
+            "word": "doesn't"
+          },
+          {
+            "start": 20.66,
+            "end": 20.84,
+            "word": "know"
+          },
+          {
+            "start": 20.84,
+            "end": 20.98,
+            "word": "how"
+          },
+          {
+            "start": 20.98,
+            "end": 21.16,
+            "word": "to"
+          },
+          {
+            "start": 21.16,
+            "end": 21.4,
+            "word": "kick"
+          },
+          {
+            "start": 21.4,
+            "end": 21.82,
+            "word": "a"
+          },
+          {
+            "start": 21.82,
+            "end": 21.98,
+            "word": "ball."
+          },
+          {
+            "start": 22.38,
+            "end": 22.8,
+            "word": "Yeah,"
+          },
+          {
+            "start": 24.44,
+            "end": 25.38,
+            "word": "he's"
+          },
+          {
+            "start": 25.38,
+            "end": 25.58,
+            "word": "football"
+          },
+          {
+            "start": 25.58,
+            "end": 26.02,
+            "word": "player"
+          }
+        ]
+      },
+      {
+        "start": 26.98,
+        "end": 29.48,
+        "text": "He's playing a mortal bracket. He's football player",
+        "words": [
+          {
+            "start": 26.98,
+            "end": 27.46,
+            "word": "He's"
+          },
+          {
+            "start": 27.46,
+            "end": 27.68,
+            "word": "playing"
+          },
+          {
+            "start": 27.68,
+            "end": 27.84,
+            "word": "a"
+          },
+          {
+            "start": 27.84,
+            "end": 28.04,
+            "word": "mortal"
+          },
+          {
+            "start": 28.04,
+            "end": 28.38,
+            "word": "bracket."
+          },
+          {
+            "start": 28.66,
+            "end": 28.9,
+            "word": "He's"
+          },
+          {
+            "start": 28.9,
+            "end": 29.1,
+            "word": "football"
+          },
+          {
+            "start": 29.1,
+            "end": 29.48,
+            "word": "player"
+          }
+        ]
+      },
+      {
+        "start": 30.46,
+        "end": 35.9,
+        "text": "But he doesn't know how to kick ball you tell him kick ball this way, you know",
+        "words": [
+          {
+            "start": 30.46,
+            "end": 30.94,
+            "word": "But"
+          },
+          {
+            "start": 30.94,
+            "end": 31.04,
+            "word": "he"
+          },
+          {
+            "start": 31.04,
+            "end": 31.26,
+            "word": "doesn't"
+          },
+          {
+            "start": 31.26,
+            "end": 31.4,
+            "word": "know"
+          },
+          {
+            "start": 31.4,
+            "end": 31.5,
+            "word": "how"
+          },
+          {
+            "start": 31.5,
+            "end": 31.62,
+            "word": "to"
+          },
+          {
+            "start": 31.62,
+            "end": 31.78,
+            "word": "kick"
+          },
+          {
+            "start": 31.78,
+            "end": 32.04,
+            "word": "ball"
+          },
+          {
+            "start": 32.04,
+            "end": 32.92,
+            "word": "you"
+          },
+          {
+            "start": 32.92,
+            "end": 33.1,
+            "word": "tell"
+          },
+          {
+            "start": 33.1,
+            "end": 33.32,
+            "word": "him"
+          },
+          {
+            "start": 33.32,
+            "end": 33.56,
+            "word": "kick"
+          },
+          {
+            "start": 33.56,
+            "end": 33.9,
+            "word": "ball"
+          },
+          {
+            "start": 33.9,
+            "end": 34.86,
+            "word": "this"
+          },
+          {
+            "start": 34.86,
+            "end": 35.14,
+            "word": "way,"
+          },
+          {
+            "start": 35.44,
+            "end": 35.74,
+            "word": "you"
+          },
+          {
+            "start": 35.74,
+            "end": 35.9,
+            "word": "know"
+          }
+        ]
+      },
+      {
+        "start": 37.34,
+        "end": 42.3,
+        "text": "He goes and kick himself instead and you're like you see you should have not tell him to kick ball",
+        "words": [
+          {
+            "start": 37.34,
+            "end": 37.82,
+            "word": "He"
+          },
+          {
+            "start": 37.82,
+            "end": 38.06,
+            "word": "goes"
+          },
+          {
+            "start": 38.06,
+            "end": 38.26,
+            "word": "and"
+          },
+          {
+            "start": 38.26,
+            "end": 38.4,
+            "word": "kick"
+          },
+          {
+            "start": 38.4,
+            "end": 38.7,
+            "word": "himself"
+          },
+          {
+            "start": 38.7,
+            "end": 39.18,
+            "word": "instead"
+          },
+          {
+            "start": 39.18,
+            "end": 39.68,
+            "word": "and"
+          },
+          {
+            "start": 39.68,
+            "end": 39.88,
+            "word": "you're"
+          },
+          {
+            "start": 39.88,
+            "end": 40.0,
+            "word": "like"
+          },
+          {
+            "start": 40.0,
+            "end": 40.2,
+            "word": "you"
+          },
+          {
+            "start": 40.2,
+            "end": 40.54,
+            "word": "see"
+          },
+          {
+            "start": 40.54,
+            "end": 40.68,
+            "word": "you"
+          },
+          {
+            "start": 40.68,
+            "end": 40.82,
+            "word": "should"
+          },
+          {
+            "start": 40.82,
+            "end": 41.02,
+            "word": "have"
+          },
+          {
+            "start": 41.02,
+            "end": 41.26,
+            "word": "not"
+          },
+          {
+            "start": 41.26,
+            "end": 41.5,
+            "word": "tell"
+          },
+          {
+            "start": 41.5,
+            "end": 41.68,
+            "word": "him"
+          },
+          {
+            "start": 41.68,
+            "end": 41.82,
+            "word": "to"
+          },
+          {
+            "start": 41.82,
+            "end": 41.98,
+            "word": "kick"
+          },
+          {
+            "start": 41.98,
+            "end": 42.3,
+            "word": "ball"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-17611",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=4h53m31s",
+      "login": "dendi",
+      "language": "en",
+      "score": 29.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-17611.mp4"
+    }
+  },
+  "vod2972083898-20674": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді міркує про нікнейми в Dota 2 та згадує популяризацію аватарів у 2012-2014 роках.",
+    "reason": "Це звичайні розмови стримера під час гри без яскравих моментів екшну, вбивств чи факапів, тому для коротких відео це не підходить.",
+    "best_start": 28.3,
+    "best_end": 46.1,
+    "peak_time": 36.8,
+    "hook": "Денді про старі ніки в доті",
+    "seo_line": "Денді розказує про нікнейми та історію Dota 2",
+    "caption": "Пам'ятаєте моду на такі ніки у 2012 році? Ставте лайк, якщо застали ті часи!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Smell something is even dazzling team. We have nicks in team. It's also very strong"
+      },
+      {
+        "i": 1,
+        "text": "Did I oh?"
+      },
+      {
+        "i": 2,
+        "text": "Can you play one more? I was not here"
+      },
+      {
+        "i": 3,
+        "text": "But I think of people copying your name and daughter. I don't think there is such people exist anymore"
+      },
+      {
+        "i": 4,
+        "text": "in 2012"
+      },
+      {
+        "i": 5,
+        "text": "13 and 14 it was insane amount of people who were like putting avatars and"
+      },
+      {
+        "i": 6,
+        "text": "Making nicknames and stuff insane amount"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.11,
+        "end": 7.68,
+        "text": "Smell something is even dazzling team. We have nicks in team. It's also very strong",
+        "words": [
+          {
+            "start": 0.11,
+            "end": 0.69,
+            "word": "Smell"
+          },
+          {
+            "start": 0.69,
+            "end": 1.07,
+            "word": "something"
+          },
+          {
+            "start": 1.07,
+            "end": 1.65,
+            "word": "is"
+          },
+          {
+            "start": 1.65,
+            "end": 1.87,
+            "word": "even"
+          },
+          {
+            "start": 1.87,
+            "end": 2.25,
+            "word": "dazzling"
+          },
+          {
+            "start": 2.25,
+            "end": 2.55,
+            "word": "team."
+          },
+          {
+            "start": 4.76,
+            "end": 5.28,
+            "word": "We"
+          },
+          {
+            "start": 5.28,
+            "end": 5.42,
+            "word": "have"
+          },
+          {
+            "start": 5.42,
+            "end": 5.66,
+            "word": "nicks"
+          },
+          {
+            "start": 5.66,
+            "end": 5.82,
+            "word": "in"
+          },
+          {
+            "start": 5.82,
+            "end": 6.0,
+            "word": "team."
+          },
+          {
+            "start": 6.22,
+            "end": 6.74,
+            "word": "It's"
+          },
+          {
+            "start": 6.74,
+            "end": 7.0,
+            "word": "also"
+          },
+          {
+            "start": 7.0,
+            "end": 7.4,
+            "word": "very"
+          },
+          {
+            "start": 7.4,
+            "end": 7.68,
+            "word": "strong"
+          }
+        ]
+      },
+      {
+        "start": 20.43,
+        "end": 21.37,
+        "text": "Did I oh?",
+        "words": [
+          {
+            "start": 20.43,
+            "end": 20.95,
+            "word": "Did"
+          },
+          {
+            "start": 20.95,
+            "end": 21.11,
+            "word": "I"
+          },
+          {
+            "start": 21.11,
+            "end": 21.37,
+            "word": "oh?"
+          }
+        ]
+      },
+      {
+        "start": 23.58,
+        "end": 25.6,
+        "text": "Can you play one more? I was not here",
+        "words": [
+          {
+            "start": 23.58,
+            "end": 24.1,
+            "word": "Can"
+          },
+          {
+            "start": 24.1,
+            "end": 24.2,
+            "word": "you"
+          },
+          {
+            "start": 24.2,
+            "end": 24.42,
+            "word": "play"
+          },
+          {
+            "start": 24.42,
+            "end": 24.6,
+            "word": "one"
+          },
+          {
+            "start": 24.6,
+            "end": 24.82,
+            "word": "more?"
+          },
+          {
+            "start": 24.96,
+            "end": 24.96,
+            "word": "I"
+          },
+          {
+            "start": 24.96,
+            "end": 25.16,
+            "word": "was"
+          },
+          {
+            "start": 25.16,
+            "end": 25.3,
+            "word": "not"
+          },
+          {
+            "start": 25.3,
+            "end": 25.6,
+            "word": "here"
+          }
+        ]
+      },
+      {
+        "start": 28.28,
+        "end": 35.14,
+        "text": "But I think of people copying your name and daughter. I don't think there is such people exist anymore",
+        "words": [
+          {
+            "start": 28.28,
+            "end": 28.8,
+            "word": "But"
+          },
+          {
+            "start": 30.76,
+            "end": 31.28,
+            "word": "I"
+          },
+          {
+            "start": 31.28,
+            "end": 31.46,
+            "word": "think"
+          },
+          {
+            "start": 31.46,
+            "end": 31.58,
+            "word": "of"
+          },
+          {
+            "start": 31.58,
+            "end": 31.82,
+            "word": "people"
+          },
+          {
+            "start": 31.82,
+            "end": 32.14,
+            "word": "copying"
+          },
+          {
+            "start": 32.14,
+            "end": 32.32,
+            "word": "your"
+          },
+          {
+            "start": 32.32,
+            "end": 32.48,
+            "word": "name"
+          },
+          {
+            "start": 32.48,
+            "end": 32.64,
+            "word": "and"
+          },
+          {
+            "start": 32.64,
+            "end": 32.82,
+            "word": "daughter."
+          },
+          {
+            "start": 33.46,
+            "end": 33.48,
+            "word": "I"
+          },
+          {
+            "start": 33.48,
+            "end": 33.58,
+            "word": "don't"
+          },
+          {
+            "start": 33.58,
+            "end": 33.7,
+            "word": "think"
+          },
+          {
+            "start": 33.7,
+            "end": 33.86,
+            "word": "there"
+          },
+          {
+            "start": 33.86,
+            "end": 33.98,
+            "word": "is"
+          },
+          {
+            "start": 33.98,
+            "end": 34.16,
+            "word": "such"
+          },
+          {
+            "start": 34.16,
+            "end": 34.44,
+            "word": "people"
+          },
+          {
+            "start": 34.44,
+            "end": 34.7,
+            "word": "exist"
+          },
+          {
+            "start": 34.7,
+            "end": 35.14,
+            "word": "anymore"
+          }
+        ]
+      },
+      {
+        "start": 36.84,
+        "end": 37.88,
+        "text": "in 2012",
+        "words": [
+          {
+            "start": 36.84,
+            "end": 37.36,
+            "word": "in"
+          },
+          {
+            "start": 37.36,
+            "end": 37.88,
+            "word": "2012"
+          }
+        ]
+      },
+      {
+        "start": 38.86,
+        "end": 46.08,
+        "text": "13 and 14 it was insane amount of people who were like putting avatars and",
+        "words": [
+          {
+            "start": 38.86,
+            "end": 39.38,
+            "word": "13"
+          },
+          {
+            "start": 39.38,
+            "end": 39.82,
+            "word": "and"
+          },
+          {
+            "start": 39.82,
+            "end": 40.44,
+            "word": "14"
+          },
+          {
+            "start": 40.44,
+            "end": 41.3,
+            "word": "it"
+          },
+          {
+            "start": 41.3,
+            "end": 41.42,
+            "word": "was"
+          },
+          {
+            "start": 41.42,
+            "end": 42.22,
+            "word": "insane"
+          },
+          {
+            "start": 42.22,
+            "end": 42.6,
+            "word": "amount"
+          },
+          {
+            "start": 42.6,
+            "end": 42.86,
+            "word": "of"
+          },
+          {
+            "start": 42.86,
+            "end": 43.16,
+            "word": "people"
+          },
+          {
+            "start": 43.16,
+            "end": 43.54,
+            "word": "who"
+          },
+          {
+            "start": 43.54,
+            "end": 44.4,
+            "word": "were"
+          },
+          {
+            "start": 44.4,
+            "end": 44.62,
+            "word": "like"
+          },
+          {
+            "start": 44.62,
+            "end": 44.94,
+            "word": "putting"
+          },
+          {
+            "start": 44.94,
+            "end": 45.6,
+            "word": "avatars"
+          },
+          {
+            "start": 45.6,
+            "end": 46.08,
+            "word": "and"
+          }
+        ]
+      },
+      {
+        "start": 46.08,
+        "end": 49.58,
+        "text": "Making nicknames and stuff insane amount",
+        "words": [
+          {
+            "start": 46.08,
+            "end": 46.72,
+            "word": "Making"
+          },
+          {
+            "start": 46.72,
+            "end": 47.44,
+            "word": "nicknames"
+          },
+          {
+            "start": 47.44,
+            "end": 47.58,
+            "word": "and"
+          },
+          {
+            "start": 47.58,
+            "end": 47.84,
+            "word": "stuff"
+          },
+          {
+            "start": 47.84,
+            "end": 49.1,
+            "word": "insane"
+          },
+          {
+            "start": 49.1,
+            "end": 49.58,
+            "word": "amount"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-20674",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=5h44m34s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-20674.mp4"
+    }
   }
 }
