@@ -5188,5 +5188,52 @@
         "metrics_src_at": "2026-12-29T12:01:35.928704+00:00"
       }
     }
+  },
+  "vod2972083898-728": {
+    "meta": {
+      "clip_id": "vod2972083898-728",
+      "clip_url": "https://www.twitch.tv/videos/2972083898?t=0h12m8s",
+      "streamer": "Dendi",
+      "twitch": "https://twitch.tv/dendi",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2972083898-728.mp4",
+      "hook": "Денді втратив руну в останню секунду",
+      "caption": "Денді біг по руну баунті, але її забрали просто перед його носом. Емоції легенди безцінні! А у вас часто забирають руну в останній момент?",
+      "seo_line": "Dendi Queen of Pain втрачає руну баунті | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#dendi",
+        "#дота2українською"
+      ],
+      "hero": "Queen of Pain",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Денді біжить за руною баунті, але ворог забирає її просто з-під носа, викликаючи епічну реакцію стримера.",
+      "reason": "Емоційна та кумедна реакція Денді на втрачену в останню мілісекунду руну, ідеально підходить під короткий формат.",
+      "window": [
+        36.5,
+        49.5
+      ],
+      "length_s": 15.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.6-flash",
+      "created": "2026-12-29T12:34:36.120328+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b33a8de6e57161cc35521b9",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-29T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b33a8e079fbe0a662d6043d",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-29T15:00:00.000Z"
+      }
+    }
   }
 }

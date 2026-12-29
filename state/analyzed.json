@@ -106873,5 +106873,473 @@
       "language": "en",
       "score": 0.92
     }
+  },
+  "vod2972083898-728": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді біжить за руною баунті, але ворог забирає її просто з-під носа, викликаючи епічну реакцію стримера.",
+    "reason": "Емоційна та кумедна реакція Денді на втрачену в останню мілісекунду руну, ідеально підходить під короткий формат.",
+    "best_start": 37.0,
+    "best_end": 49.0,
+    "peak_time": 42.0,
+    "hook": "Денді втратив руну в останню секунду",
+    "seo_line": "Dendi Queen of Pain втрачає руну баунті | Dota 2",
+    "caption": "Денді біг по руну баунті, але її забрали просто перед його носом. Емоції легенди безцінні! А у вас часто забирають руну в останній момент?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я заденаяю усю пачку кріпів."
+      },
+      {
+        "i": 1,
+        "text": "Отримуй."
+      },
+      {
+        "i": 2,
+        "text": "О, він зі смока."
+      },
+      {
+        "i": 3,
+        "text": "Йо, пішли активнічати."
+      },
+      {
+        "i": 4,
+        "text": "НІІІІ! Ні, хлопці, ні, чорт забирай, ні!"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.28,
+        "text": "I'm going to deny an entire full wave.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.1,
+            "word": "I'm"
+          },
+          {
+            "start": 0.1,
+            "end": 0.18,
+            "word": "going"
+          },
+          {
+            "start": 0.18,
+            "end": 0.2,
+            "word": "to"
+          },
+          {
+            "start": 0.2,
+            "end": 0.36,
+            "word": "deny"
+          },
+          {
+            "start": 0.36,
+            "end": 0.46,
+            "word": "an"
+          },
+          {
+            "start": 0.46,
+            "end": 0.68,
+            "word": "entire"
+          },
+          {
+            "start": 0.68,
+            "end": 0.88,
+            "word": "full"
+          },
+          {
+            "start": 0.88,
+            "end": 1.28,
+            "word": "wave."
+          }
+        ]
+      },
+      {
+        "start": 2.66,
+        "end": 3.74,
+        "text": "Get erect.",
+        "words": [
+          {
+            "start": 2.66,
+            "end": 3.2,
+            "word": "Get"
+          },
+          {
+            "start": 3.2,
+            "end": 3.74,
+            "word": "erect."
+          }
+        ]
+      },
+      {
+        "start": 17.12,
+        "end": 18.56,
+        "text": "Oh, he's from smoke.",
+        "words": [
+          {
+            "start": 17.12,
+            "end": 17.66,
+            "word": "Oh,"
+          },
+          {
+            "start": 17.74,
+            "end": 18.04,
+            "word": "he's"
+          },
+          {
+            "start": 18.04,
+            "end": 18.18,
+            "word": "from"
+          },
+          {
+            "start": 18.18,
+            "end": 18.56,
+            "word": "smoke."
+          }
+        ]
+      },
+      {
+        "start": 19.08,
+        "end": 38.86,
+        "text": "Yo, let's go active.",
+        "words": [
+          {
+            "start": 19.08,
+            "end": 19.26,
+            "word": "Yo,"
+          },
+          {
+            "start": 38.28,
+            "end": 38.52,
+            "word": "let's"
+          },
+          {
+            "start": 38.52,
+            "end": 38.62,
+            "word": "go"
+          },
+          {
+            "start": 38.62,
+            "end": 38.86,
+            "word": "active."
+          }
+        ]
+      },
+      {
+        "start": 43.11,
+        "end": 49.15,
+        "text": "Oh, no guys, no, god damn, no, god damn, god damn, no.",
+        "words": [
+          {
+            "start": 43.11,
+            "end": 43.65,
+            "word": "Oh,"
+          },
+          {
+            "start": 44.13,
+            "end": 44.61,
+            "word": "no"
+          },
+          {
+            "start": 44.61,
+            "end": 45.07,
+            "word": "guys,"
+          },
+          {
+            "start": 45.35,
+            "end": 45.61,
+            "word": "no,"
+          },
+          {
+            "start": 45.89,
+            "end": 46.11,
+            "word": "god"
+          },
+          {
+            "start": 46.11,
+            "end": 46.55,
+            "word": "damn,"
+          },
+          {
+            "start": 46.73,
+            "end": 47.03,
+            "word": "no,"
+          },
+          {
+            "start": 47.29,
+            "end": 47.49,
+            "word": "god"
+          },
+          {
+            "start": 47.49,
+            "end": 47.97,
+            "word": "damn,"
+          },
+          {
+            "start": 48.15,
+            "end": 48.37,
+            "word": "god"
+          },
+          {
+            "start": 48.37,
+            "end": 48.81,
+            "word": "damn,"
+          },
+          {
+            "start": 48.91,
+            "end": 49.15,
+            "word": "no."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-728",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=0h12m8s",
+      "login": "dendi",
+      "language": "en",
+      "score": 35.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-728.mp4"
+    }
+  },
+  "vod2972083898-969": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Денді на Queen of Pain влітає в заміс, потрапляє під прив'язку та безглуздо вмирає в кущах через невдалий збіг обставин.",
+    "reason": "Кумедний фейл легендарного гравця та його емоційна реакція на некероване везіння суперників чудово заходять аудиторії.",
+    "best_start": 22.0,
+    "best_end": 46.0,
+    "peak_time": 43.0,
+    "hook": "Денді підставився у найгірший момент",
+    "seo_line": "Dendi Queen of Pain фейл та невдала бійка | Dota 2",
+    "caption": "Денді розраховував на легкий кіл, але фортуна вирішила інакше. Часто потрапляєте в такі невдалі моменти у своїх катах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Оу вау... Заходжу, заходжу!"
+      },
+      {
+        "i": 1,
+        "text": "Убий мою ілюзію! Ох, він втік. Що за чернь, чувак? Я можу бути ще більш невезучим?"
+      },
+      {
+        "i": 2,
+        "text": "ОУ! ВАУ! Це просто..."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 6.29,
+        "end": 24.89,
+        "text": "oh wow so deep coming coming coming what global",
+        "words": [
+          {
+            "start": 6.29,
+            "end": 6.93,
+            "word": "oh"
+          },
+          {
+            "start": 6.93,
+            "end": 7.15,
+            "word": "wow"
+          },
+          {
+            "start": 7.15,
+            "end": 7.57,
+            "word": "so"
+          },
+          {
+            "start": 7.57,
+            "end": 7.81,
+            "word": "deep"
+          },
+          {
+            "start": 9.51,
+            "end": 10.57,
+            "word": "coming"
+          },
+          {
+            "start": 10.57,
+            "end": 11.25,
+            "word": "coming"
+          },
+          {
+            "start": 11.25,
+            "end": 11.53,
+            "word": "coming"
+          },
+          {
+            "start": 21.35,
+            "end": 22.69,
+            "word": "what"
+          },
+          {
+            "start": 22.69,
+            "end": 24.89,
+            "word": "global"
+          }
+        ]
+      },
+      {
+        "start": 29.07,
+        "end": 39.99,
+        "text": "kill my illusion oh he left what the fuck dude can I be more unlike even that",
+        "words": [
+          {
+            "start": 29.07,
+            "end": 29.71,
+            "word": "kill"
+          },
+          {
+            "start": 29.71,
+            "end": 30.35,
+            "word": "my"
+          },
+          {
+            "start": 30.35,
+            "end": 30.67,
+            "word": "illusion"
+          },
+          {
+            "start": 30.67,
+            "end": 33.15,
+            "word": "oh"
+          },
+          {
+            "start": 33.15,
+            "end": 33.43,
+            "word": "he"
+          },
+          {
+            "start": 33.43,
+            "end": 33.79,
+            "word": "left"
+          },
+          {
+            "start": 33.79,
+            "end": 35.01,
+            "word": "what"
+          },
+          {
+            "start": 37.09,
+            "end": 37.33,
+            "word": "the"
+          },
+          {
+            "start": 37.33,
+            "end": 37.57,
+            "word": "fuck"
+          },
+          {
+            "start": 37.57,
+            "end": 37.81,
+            "word": "dude"
+          },
+          {
+            "start": 37.81,
+            "end": 38.47,
+            "word": "can"
+          },
+          {
+            "start": 38.47,
+            "end": 38.63,
+            "word": "I"
+          },
+          {
+            "start": 38.63,
+            "end": 38.79,
+            "word": "be"
+          },
+          {
+            "start": 38.79,
+            "end": 39.11,
+            "word": "more"
+          },
+          {
+            "start": 39.11,
+            "end": 39.39,
+            "word": "unlike"
+          },
+          {
+            "start": 39.39,
+            "end": 39.69,
+            "word": "even"
+          },
+          {
+            "start": 39.69,
+            "end": 39.99,
+            "word": "that"
+          }
+        ]
+      },
+      {
+        "start": 39.99,
+        "end": 48.22,
+        "text": "oh wow that's like",
+        "words": [
+          {
+            "start": 39.99,
+            "end": 40.87,
+            "word": "oh"
+          },
+          {
+            "start": 44.46,
+            "end": 45.92,
+            "word": "wow"
+          },
+          {
+            "start": 45.92,
+            "end": 48.08,
+            "word": "that's"
+          },
+          {
+            "start": 48.08,
+            "end": 48.22,
+            "word": "like"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2972083898-969",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Chilling DOTA. HookRoyale? etc",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-29T12:06:14Z",
+      "url": "https://www.twitch.tv/videos/2972083898?t=0h16m9s",
+      "login": "dendi",
+      "language": "en",
+      "score": 32.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2972083898-969.mp4"
+    }
   }
 }
