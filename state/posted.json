@@ -5609,17 +5609,21 @@
         "via": "zernio",
         "post_id": "6b351f7b5baf8d8d31415e6d",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-30T20:30:00.000Z",
-        "metrics_at": "2026-12-30T20:31:21.529806+00:00"
+        "metrics_at": "2026-12-30T22:01:32.441653+00:00",
+        "sent_at": "2026-12-30T20:31:35.426Z",
+        "link": "https://www.instagram.com/reel/DhlhAmLskHY/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b351f7de99453b5c3fd24b9",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-30T20:30:00.000Z",
-        "metrics_at": "2026-12-30T20:31:21.529806+00:00"
+        "metrics_at": "2026-12-30T22:01:32.441653+00:00",
+        "sent_at": "2026-12-30T20:35:26.325Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7725197280101354773"
       }
     }
   },
