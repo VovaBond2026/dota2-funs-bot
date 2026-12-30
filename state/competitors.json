@@ -35204,8 +35204,209 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "yNfxuhcV9AY": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=yNfxuhcV9AY",
+   "channel": "Dota Labyrinth",
+   "title": "#dota2",
+   "published": "2026-12-25T16:36:28+00:00",
+   "views": 375,
+   "ratio": 0.08,
+   "analysed_at": "2026-12-30T00:34:53+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 19,
+   "content_type": "streamer play",
+   "first_2s_visual": "Topson webcam at the top; Dota 2 gameplay showing Hoodwink roaming near Dire mid river ramp.",
+   "first_2s_audio": "Game sounds and Hoodwink hero voice line: 'You're not walking away from this...'",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Topson silently watches as Hoodwink walks down mid river."
+    },
+    {
+     "t": 3,
+     "what": "A teamfight initiates in the river near Dire secret shop; Hoodwink casts abilities."
+    },
+    {
+     "t": 6,
+     "what": "A huge sponsored gambling banner pop-up with Wraith King covers the screen, accompanied by loud Russian ad voiceover."
+    },
+    {
+     "t": 11,
+     "what": "Ad banner disappears; Black Hole is on screen and Topson begins channeling Sharpshooter."
+    },
+    {
+     "t": 14,
+     "what": "Topson says 'Is that black hole?' while continuing to channel."
+    },
+    {
+     "t": 16,
+     "what": "Sharpshooter fires, hitting enemies; Topson calmly remarks 'That's pretty good.'"
+    },
+    {
+     "t": 18,
+     "what": "Clip cuts abruptly mid-fight."
+    }
+   ],
+   "payoff_at_s": 16,
+   "ending": "Abrupt cut mid-fight right after Topson fires Sharpshooter and makes a mild comment.",
+   "loops": false,
+   "layout": "9:16 vertical crop with Topson's facecam at the top quarter and cropped Dota 2 gameplay below.",
+   "editing": "Raw Twitch clip crop overlaid with a 5-second animated sponsor banner and loud commercial voiceover mid-video; no zoom, no captions.",
+   "subtitles": "none",
+   "sound": "In-game audio and Topson's quiet voice interrupted by a loud external Russian advertisement voiceover from 0:06 to 0:11.",
+   "emotion": "annoyance",
+   "context_needed": true,
+   "title_analysis": "Zero effort hashtag title (#dota2) offering no intrigue, keywords, or narrative hook.",
+   "why": "It flopped completely (375 views vs 4.4k channel median) because of a jarring 5-second sponsor banner and loud Russian voiceover that hijacked the video right at second 6. In short-form video, intrusive mid-roll promo overlays cause immediate viewer drop-off. Compounding this, the hook was nonexistent (generic river walking for the first 3 seconds) and the title was just '#dota2'.",
+   "copy_for_us": "Never insert intrusive full-screen sponsor popups or third-party audio over short-form clips; retention collapses the second an explicit ad interrupts the content flow.",
+   "replicable": 4,
+   "heroes": [
+    "Hoodwink",
+    "Enigma"
+   ],
+   "language": "English, Russian",
+   "who": "Topson"
+  },
+  "SOTCbhPQ8aY": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=SOTCbhPQ8aY",
+   "channel": "Pirate (dota shorts)",
+   "title": "Welcome to the lane, Tinker 🫡 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-28T10:19:24+00:00",
+   "views": 39036,
+   "ratio": 5.2,
+   "analysed_at": "2026-12-30T00:36:50+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 11,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down vertical crop of Dota 2 bottom lane showing Snapfire and Rubick engaging an enemy hero near the lane trees.",
+   "first_2s_audio": "In-game combat sound effects and game announcer saying 'Bounty'.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Snapfire and ally Rubick catch Tinker in the lane."
+    },
+    {
+     "t": 3,
+     "what": "Tinker is stunned out of his channel by Rubick and Snapfire."
+    },
+    {
+     "t": 5,
+     "what": "Tinker desperately starts channeling a Town Portal Scroll to escape under fire."
+    },
+    {
+     "t": 6,
+     "what": "Snapfire unleashes Mortimer Kisses directly onto the channeling Tinker."
+    },
+    {
+     "t": 9,
+     "what": "Mortimer Kisses glob lands and incinerates Tinker just a split second before his TP finishes, killing him."
+    },
+    {
+     "t": 10,
+     "what": "Snapfire and Rubick walk away uncontested as the clip cuts."
+    }
+   ],
+   "payoff_at_s": 9,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the heroes, with hero HUD and inventory stacked at the bottom and score bar at the top.",
+   "editing": "Single continuous gameplay clip, vertical crop tracking hero movement, watermark '/DOTA_PIRATE' overlaid in center-bottom.",
+   "subtitles": "none",
+   "sound": "In-game sounds only: spell casts, announcer ('Bounty'), Mortimer Kisses bombardment, and death sound.",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "Irony: sarcastically welcoming Tinker to the lane right before he gets obliterated while attempting a panic TP.",
+   "why": "Everyone in the Dota community universally enjoys watching an annoying Tinker player get punished. The clip is compact (11s), has zero dead air, and features a classic tension build-up: will Tinker's panic TP finish in time, or will Mortimer Kisses land first? The payoff hits cleanly at second 9 right before the TP channel completes.",
+   "copy_for_us": "Select short 10-15s clips featuring universally hated heroes (Tinker, Techies, Arc Warden) getting caught and punished, with title irony highlighting the victim hero.",
+   "replicable": 5,
+   "heroes": [
+    "Snapfire",
+    "Rubick",
+    "Tinker"
+   ],
+   "language": "en",
+   "who": "unknown"
+  },
+  "yEszsBeZYKk": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=yEszsBeZYKk",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Я люблю Свою Жену! #dota2 #дота2",
+   "published": "2026-12-25T18:00:12+00:00",
+   "views": 274293,
+   "ratio": 3.95,
+   "analysed_at": "2026-12-30T00:39:26+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 13,
+   "content_type": "meme edit",
+   "first_2s_visual": "Travoman lying on a black leather sofa looking at his phone while wearing glasses, filmed from above by his wife.",
+   "first_2s_audio": "Wife's voice asking: 'Зай, давай куриц заведём?' (Babe, let's get chickens?)",
+   "hook_text": "Зай, давай куриц заведём?",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Travoman is relaxing on the couch looking at his phone; wife asks if they can get pet chickens"
+    },
+    {
+     "t": 2,
+     "what": "Travoman starts swearing in disbelief: 'А наху...' (Why the f...)"
+    },
+    {
+     "t": 3,
+     "what": "Hard cut to an upbeat meme song 'Я люблю свою жену' while Travoman stands in a winter hat inspecting chickens in cages"
+    },
+    {
+     "t": 4,
+     "what": "Cut to elevator packed with huge Wildberries cardboard boxes as Travoman stares resignedly"
+    },
+    {
+     "t": 5,
+     "what": "Cut to apartment floor covered in pieces as he starts assembling the chicken coop"
+    },
+    {
+     "t": 7,
+     "what": "Close-up of him screwing together the chicken coop roof"
+    },
+    {
+     "t": 9,
+     "what": "Coop takes shape, Travoman gives an ironic look to the camera"
+    },
+    {
+     "t": 10,
+     "what": "Travoman herds two black fluffy Silkie chickens into their new indoor coop"
+    },
+    {
+     "t": 11,
+     "what": "Travoman squats beside the coop watching the chickens inside his apartment"
+    },
+    {
+     "t": 12,
+     "what": "He looks at the camera with an ironic proud husband smile as the song hits its punchline"
+    }
+   ],
+   "payoff_at_s": 3,
+   "ending": "Cut right as Travoman smiles awkwardly next to the coop to the music beat",
+   "loops": false,
+   "layout": "Full vertical 9:16 smartphone camera video, real life lifestyle vlogging",
+   "editing": "Smash cut at 0:03 from his refusal straight into the montage; rapid cuts timed to the meme song beat",
+   "subtitles": "White text with black outline, highlighting the dialogue at the start",
+   "sound": "Dialogue followed by an energetic comedic pop song 'Я люблю свою жену' (I love my wife)",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "Direct reference to the viral sound and the core punchline ('Я люблю Свою Жену!') which immediately resonates with married/relationship humor",
+   "why": "It completely breaks out of standard Dota gameplay clipping into relatable real-life couple comedy. The instant 2-second setup ('Babe, let's buy chickens' -> 'Why the f...') followed by an abrupt cut at second 3 showing him actually buying chickens and assembling a coop inside the flat delivers an instant punchline with zero fluff, keeping 100% audience retention across all 13 seconds.",
+   "copy_for_us": "Avoid relying exclusively on in-game action if the streamer has funny real-life clips or IRL banter; lifestyle/relationship micro-stories cut under 15 seconds with punchy montage editing reach far beyond the hardcore gaming audience.",
+   "replicable": 1,
+   "heroes": [],
+   "language": "ru",
+   "who": "Travoman (Травоман)"
   }
  },
- "synth_at": "2026-12-29T03:31:56+00:00",
- "synth_count": 96
+ "synth_at": "2026-12-30T00:31:42+00:00",
+ "synth_count": 99
 }
