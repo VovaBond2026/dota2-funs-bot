@@ -34992,6 +34992,218 @@
    ],
    "language": "Ukrainian / English",
    "who": "Dendi"
+  },
+  "pHJkU6X8MxM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=pHJkU6X8MxM",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Pudge Charges 99 Gold for One Hook | Dota 2",
+   "published": "2026-12-25T15:30:35+00:00",
+   "views": 151,
+   "ratio": 0.02,
+   "analysed_at": "2026-12-30T00:03:53+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 85,
+   "content_type": "animated meme edit",
+   "first_2s_visual": "A vertical dark UI chat interface showing Crystal Maiden avatar typing messages asking Pudge for help, with a banner below of Ursa chasing Crystal Maiden.",
+   "first_2s_audio": "Upbeat playful pizzicato cartoon background music and chat notification sound effects.",
+   "hook_text": "PUDGE HOOK ME",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Crystal Maiden texts Pudge 'HOOK ME' in all-chat while being chased by Ursa."
+    },
+    {
+     "t": 3,
+     "what": "Pudge says 'sure', but a Hook+ paywall popup appears demanding 99 gold for a hook."
+    },
+    {
+     "t": 7,
+     "what": "CM complains she was never hooked, Pudge tells her to check history."
+    },
+    {
+     "t": 11,
+     "what": "Hook history shows Pudge missed hooks on a tree, river, and charged 99g for hitting a creep."
+    },
+    {
+     "t": 17,
+     "what": "Pudge reveals he charged the creep too, leading to a Creep Billing Dispute alert."
+    },
+    {
+     "t": 23,
+     "what": "CM has only 4 gold, so Pudge suggests watching a sponsored ad for a free hook."
+    },
+    {
+     "t": 28,
+     "what": "Ursa joins chat asking why CM stopped running; CM says she has to watch an ad."
+    },
+    {
+     "t": 36,
+     "what": "Ursa pauses the game so CM can watch her ad."
+    },
+    {
+     "t": 40,
+     "what": "A phone repair ad plays and completes, unlocking 1 free hook cast."
+    },
+    {
+     "t": 50,
+     "what": "Game resumes; Pudge tells CM and Ursa not to move while he aims."
+    },
+    {
+     "t": 55,
+     "what": "Pudge fires Meat Hook but accidentally hooks Ursa right into his own face."
+    },
+    {
+     "t": 103,
+     "what": "Pudge claims the rescue worked because Ursa is no longer chasing CM."
+    },
+    {
+     "t": 109,
+     "what": "Ursa greets Pudge; Pudge panics and asks CM to freeze Ursa."
+    },
+    {
+     "t": 115,
+     "what": "CM gets a Frostbite+ 2-ad paywall while Ursa refuses to pause for Pudge."
+    },
+    {
+     "t": 122,
+     "what": "An unskippable ad starts and Pudge disconnects from the game."
+    }
+   ],
+   "payoff_at_s": 57,
+   "ending": "Cut right after Pudge disconnects while an unskippable ad appears.",
+   "loops": false,
+   "layout": "9:16 vertical animated layout with simulated chat interface, custom popups, and animated hero illustrations.",
+   "editing": "Custom 2D motion graphics animation, UI popups, text typing effects, custom sound effects, and comedic timing cuts.",
+   "subtitles": "On-screen text messages displayed as animated chat bubbles in a Discord-style format.",
+   "sound": "Upbeat playful background music, UI clicks, typing clicks, error buzzers, cash register sounds, and game audio effects.",
+   "emotion": "laugh",
+   "context_needed": true,
+   "title_analysis": "Descriptive and ironic title framing the central premise ('Pudge Charges 99 Gold for One Hook').",
+   "why": "The video flopped massively (151 views vs 6,191 median) primarily because it is 85 seconds long—far too lengthy for a purely text-based scripted UI animation without human streamer commentary or real gameplay. YouTube Shorts viewers lose patience quickly with long fake-chat skits where reading slow text replaces fast-paced action. Additionally, the joke escalates too slowly across multiple ad pauses.",
+   "copy_for_us": "Avoid uploading long (80+ seconds) fake-chat or slide-based animation memes without real streamer gameplay or voiceover; short clips from live Twitch reactions with real human dialogue retain viewers much better.",
+   "replicable": 1,
+   "heroes": [
+    "Crystal Maiden",
+    "Pudge",
+    "Ursa"
+   ],
+   "language": "English",
+   "who": "none"
+  },
+  "TrhB7HsP0PU": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=TrhB7HsP0PU",
+   "channel": "Pirate (dota shorts)",
+   "title": "Canon God of War gank 🫪 #dota2 #дота2 #dota2wtf #dota2indonesia",
+   "published": "2026-12-28T22:12:39+00:00",
+   "views": 107134,
+   "ratio": 14.28,
+   "analysed_at": "2026-12-30T00:04:24+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 7.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Top-down view of a Dota 2 match with chat log on the left showing pause/unpause countdown and toxic messages like OD NOOB.",
+   "first_2s_audio": "Game sound effects and chat typing sounds, unpausing countdown notifications.",
+   "hook_text": "GAME IS UNPAUSING",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Game is unpausing message appears, chat shows toxic trash talk."
+    },
+    {
+     "t": 1.0,
+     "what": "Enemy hero charges in immediately after unpause."
+    },
+    {
+     "t": 3.0,
+     "what": "Massive Invoker Sunstrike and Chaos Meteor combo drops on the player."
+    },
+    {
+     "t": 4.0,
+     "what": "Black Hole is cast, trapping and frying the enemy team in fire."
+    },
+    {
+     "t": 6.0,
+     "what": "Enemy team wiped out, unstoppable announcer sound plays."
+    }
+   ],
+   "payoff_at_s": 4.0,
+   "ending": "cut right after the team wipe and multi-kill",
+   "loops": false,
+   "layout": "9:16 vertical crop focused on the top-down action with bottom HUD visible",
+   "editing": "fast cuts, chat history overlay, dramatic timing synced to the unpause action",
+   "subtitles": "none",
+   "sound": "standard Dota 2 in-game sounds, announcer voice, spell effects",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "curiosity and meme reference to God of War combined with dota tags",
+   "why": "The video takes off because it captures a universal gaming trope: arrogant enemies unpausing to gloat, followed instantly by absolute karma and destruction. The chat drama in the first 2 seconds creates high tension, and the massive Enigma Black Hole payoff hits right at second 4, satisfying the viewer instantly.",
+   "copy_for_us": "Always include chat toxic banter or pause messages in the first 2 seconds to set up a revenge narrative before the mechanical outplay.",
+   "replicable": 5,
+   "heroes": [
+    "Enigma",
+    "Invoker",
+    "Magnus"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "vx4R-8vxa4o": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=vx4R-8vxa4o",
+   "channel": "Rampage Clip TV",
+   "title": "Faceless Void INSANE Chrono #dota2 #дота2",
+   "published": "2026-12-28T16:00:36+00:00",
+   "views": 30825,
+   "ratio": 4.52,
+   "analysed_at": "2026-12-30T00:05:12+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 29.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Faceless Void casting Chronosphere catching multiple enemy heroes",
+   "first_2s_audio": "Epic casting sound effect of Chronosphere followed by game caster shouting",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Faceless Void casts Chronosphere on multiple enemies"
+    },
+    {
+     "t": 6.0,
+     "what": "Teamfight erupts with spells flying everywhere"
+    },
+    {
+     "t": 11.0,
+     "what": "Double kill announcement and intense spell damage"
+    },
+    {
+     "t": 18.0,
+     "what": "Ultra kill announcement with chaotic teamfight continuation"
+    },
+    {
+     "t": 28.0,
+     "what": "Rampage announced as enemies fall"
+    }
+   ],
+   "payoff_at_s": 28.0,
+   "ending": "cut right after the rampage announcement and final kill",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the top lane teamfight in Dota 2 with custom overlay",
+   "editing": "high energy teamfight highlight with game announcer voice lines and clean vertical gameplay framing",
+   "subtitles": "none",
+   "sound": "original Dota 2 announcer and spell audio combined with epic battle sound effects",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop and hyperbole using 'INSANE Chrono' to create immediate curiosity",
+   "why": "The video took off because it immediately throws the viewer into a massive, high-stakes teamfight climax right at second zero, maintaining relentless action and building up to a satisfying Rampage payoff without any dead air.",
+   "copy_for_us": "Always start clips right at the moment a major ultimate like Chronosphere or Black Hole lands to hook viewers instantly.",
+   "replicable": 5,
+   "heroes": [
+    "Faceless Void"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-29T03:31:56+00:00",
