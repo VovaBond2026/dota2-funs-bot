@@ -5444,17 +5444,21 @@
         "via": "zernio",
         "post_id": "6b341a7048c85fd88818c630",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-30T11:30:00.000Z",
-        "metrics_at": "2026-12-30T11:31:23.754577+00:00"
+        "metrics_at": "2026-12-30T12:31:24.354970+00:00",
+        "sent_at": "2026-12-30T11:32:29.994Z",
+        "link": "https://www.instagram.com/reel/DhkjRknnQf5/"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b341a71f9703b8dbecdf38d",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-30T11:30:00.000Z",
-        "metrics_at": "2026-12-30T11:31:23.754577+00:00"
+        "metrics_at": "2026-12-30T12:31:24.354970+00:00",
+        "sent_at": "2026-12-30T11:35:28.624Z",
+        "link": "https://www.tiktok.com/@dota2_funs/video/7725058278522178824"
       }
     }
   },
@@ -5502,6 +5506,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-30T15:00:00.000Z"
+      }
+    }
+  },
+  "vod2973048980-1039": {
+    "meta": {
+      "clip_id": "vod2973048980-1039",
+      "clip_url": "https://www.twitch.tv/videos/2973048980?t=0h17m19s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2973048980-1039.mp4",
+      "hook": "Топсон даремно довірився тіммейту",
+      "caption": "Топсон довірився ініціації союзника, але все закінчилося миттєвою смертю. А ви часто йдете у фарт за компанію?",
+      "seo_line": "Topson Monkey King фейл у бійці та смерть | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Monkey King",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Topson влітає у бійку на Monkey King, миттєво помирає та скаржиться на рішення тіммейта.",
+      "reason": "Момент із невдалим стрибком і швидкою смертю, після якого стрімер коментує помилку тіммейта.",
+      "window": [
+        32.5,
+        48.5
+      ],
+      "length_s": 18.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-30T12:36:47.393484+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b34fae25f83fc63d65c7b45",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-30T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b34fae4af9ff6a6f6dbedd5",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-30T18:00:00.000Z"
       }
     }
   }

@@ -117068,5 +117068,125 @@
       "language": "en",
       "score": 1.53
     }
+  },
+  "vod2973048980-1039": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Topson влітає у бійку на Monkey King, миттєво помирає та скаржиться на рішення тіммейта.",
+    "reason": "Момент із невдалим стрибком і швидкою смертю, після якого стрімер коментує помилку тіммейта.",
+    "best_start": 33.0,
+    "best_end": 48.0,
+    "peak_time": 39.0,
+    "hook": "Топсон даремно довірився тіммейту",
+    "seo_line": "Topson Monkey King фейл у бійці та смерть | Dota 2",
+    "caption": "Топсон довірився ініціації союзника, але все закінчилося миттєвою смертю. А ви часто йдете у фарт за компанію?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я насправді не хотів туди йти."
+      },
+      {
+        "i": 1,
+        "text": "Не розумію, навіщо він це форсить."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 15.8,
+        "end": 47.18,
+        "text": "I don't really want to go. I don't know why he's forcing it.",
+        "words": [
+          {
+            "start": 15.8,
+            "end": 16.12,
+            "word": "I"
+          },
+          {
+            "start": 43.48,
+            "end": 43.6,
+            "word": "don't"
+          },
+          {
+            "start": 43.6,
+            "end": 43.72,
+            "word": "really"
+          },
+          {
+            "start": 43.72,
+            "end": 43.88,
+            "word": "want"
+          },
+          {
+            "start": 43.88,
+            "end": 43.98,
+            "word": "to"
+          },
+          {
+            "start": 43.98,
+            "end": 44.12,
+            "word": "go."
+          },
+          {
+            "start": 44.56,
+            "end": 44.64,
+            "word": "I"
+          },
+          {
+            "start": 44.64,
+            "end": 44.8,
+            "word": "don't"
+          },
+          {
+            "start": 44.8,
+            "end": 44.82,
+            "word": "know"
+          },
+          {
+            "start": 44.82,
+            "end": 44.92,
+            "word": "why"
+          },
+          {
+            "start": 44.92,
+            "end": 46.68,
+            "word": "he's"
+          },
+          {
+            "start": 46.68,
+            "end": 46.9,
+            "word": "forcing"
+          },
+          {
+            "start": 46.9,
+            "end": 47.18,
+            "word": "it."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-1039",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=0h17m19s",
+      "login": "topson",
+      "language": "en",
+      "score": 17.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-1039.mp4"
+    }
   }
 }
