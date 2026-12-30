@@ -117188,5 +117188,784 @@
       "score": 17.6,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-1039.mp4"
     }
+  },
+  "vod2973048980-7650": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Earth Spirit",
+    "hero_source": "hud",
+    "what_happens": "Топсон бере участь у масштабній командній бійці, де союзний Enigma реалізує ідеальний Black Hole.",
+    "reason": "Епічна та хаотична командна бійка з яскравим ультимейтом Enigma, яка чудово тримає увагу та має високу динаміку.",
+    "best_start": 28.0,
+    "best_end": 47.0,
+    "peak_time": 38.0,
+    "hook": "ТОПСОН ТА ІДЕАЛЬНИЙ БЛЕК ХОЛ",
+    "seo_line": "Topson Earth Spirit епічний замес з Black Hole | Dota 2",
+    "caption": "Божевільний Black Hole у командній бійці на високих ПТС за участю Топсона. Часто бачите такі комбо у своїх ковзанках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ще не час."
+      },
+      {
+        "i": 1,
+        "text": "Думаю, я можу просто стакнути це прямо тут."
+      },
+      {
+        "i": 2,
+        "text": "Забираю перемогу."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 3.76,
+        "end": 4.68,
+        "text": "It's not time yet.",
+        "words": [
+          {
+            "start": 3.76,
+            "end": 3.84,
+            "word": "It's"
+          },
+          {
+            "start": 3.84,
+            "end": 4.02,
+            "word": "not"
+          },
+          {
+            "start": 4.02,
+            "end": 4.42,
+            "word": "time"
+          },
+          {
+            "start": 4.42,
+            "end": 4.68,
+            "word": "yet."
+          }
+        ]
+      },
+      {
+        "start": 22.17,
+        "end": 24.61,
+        "text": "I think I can just stack this up right there now.",
+        "words": [
+          {
+            "start": 22.17,
+            "end": 22.37,
+            "word": "I"
+          },
+          {
+            "start": 22.37,
+            "end": 22.53,
+            "word": "think"
+          },
+          {
+            "start": 22.53,
+            "end": 22.65,
+            "word": "I"
+          },
+          {
+            "start": 22.65,
+            "end": 22.75,
+            "word": "can"
+          },
+          {
+            "start": 22.75,
+            "end": 22.93,
+            "word": "just"
+          },
+          {
+            "start": 22.93,
+            "end": 23.09,
+            "word": "stack"
+          },
+          {
+            "start": 23.09,
+            "end": 23.33,
+            "word": "this"
+          },
+          {
+            "start": 23.33,
+            "end": 23.95,
+            "word": "up"
+          },
+          {
+            "start": 23.95,
+            "end": 24.19,
+            "word": "right"
+          },
+          {
+            "start": 24.19,
+            "end": 24.45,
+            "word": "there"
+          },
+          {
+            "start": 24.45,
+            "end": 24.61,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 44.04,
+        "end": 44.64,
+        "text": "I get the win.",
+        "words": [
+          {
+            "start": 44.04,
+            "end": 44.3,
+            "word": "I"
+          },
+          {
+            "start": 44.3,
+            "end": 44.4,
+            "word": "get"
+          },
+          {
+            "start": 44.4,
+            "end": 44.52,
+            "word": "the"
+          },
+          {
+            "start": 44.52,
+            "end": 44.64,
+            "word": "win."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-7650",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=2h7m30s",
+      "login": "topson",
+      "language": "en",
+      "score": 23.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-7650.mp4"
+    }
+  },
+  "SlickWildTardigradeLeeroyJenkins-D5Wf7BbklGQ5LubQ": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Topson на Clockwerk захищає хайгрунд і закриває ворожу команду в Когах під вежею.",
+    "reason": "Звичайний момент оборони бази без яскравого файту, гучних емоцій чи божевільного розгрому.",
+    "best_start": 17.0,
+    "best_end": 28.0,
+    "peak_time": 21.5,
+    "hook": "Topson закриває ворогів у когах",
+    "seo_line": "Topson Clockwerk якісний деф хайгрунда | Dota 2",
+    "caption": "Topson чітко ставить коги під підйомом на базу. Чи актуальний Clockwerk у нинішній меті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#clockwerk",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ще ні..."
+      },
+      {
+        "i": 1,
+        "text": "Наша середня вежа під атакою."
+      },
+      {
+        "i": 2,
+        "text": "Наша середня вежа під атакою!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.9,
+        "end": 2.6,
+        "text": "It's not",
+        "words": [
+          {
+            "start": 1.9,
+            "end": 2.38,
+            "word": "It's"
+          },
+          {
+            "start": 2.38,
+            "end": 2.6,
+            "word": "not"
+          }
+        ]
+      },
+      {
+        "start": 2.6,
+        "end": 9.76,
+        "text": "Your middle tower is under attack",
+        "words": [
+          {
+            "start": 2.6,
+            "end": 3.52,
+            "word": "Your"
+          },
+          {
+            "start": 6.82,
+            "end": 8.46,
+            "word": "middle"
+          },
+          {
+            "start": 8.46,
+            "end": 8.84,
+            "word": "tower"
+          },
+          {
+            "start": 8.84,
+            "end": 9.16,
+            "word": "is"
+          },
+          {
+            "start": 9.16,
+            "end": 9.36,
+            "word": "under"
+          },
+          {
+            "start": 9.36,
+            "end": 9.76,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 14.74,
+        "end": 17.66,
+        "text": "Your middle time is under attack your middle",
+        "words": [
+          {
+            "start": 14.74,
+            "end": 15.24,
+            "word": "Your"
+          },
+          {
+            "start": 15.24,
+            "end": 15.58,
+            "word": "middle"
+          },
+          {
+            "start": 15.58,
+            "end": 15.98,
+            "word": "time"
+          },
+          {
+            "start": 15.98,
+            "end": 16.28,
+            "word": "is"
+          },
+          {
+            "start": 16.28,
+            "end": 16.52,
+            "word": "under"
+          },
+          {
+            "start": 16.52,
+            "end": 17.02,
+            "word": "attack"
+          },
+          {
+            "start": 17.02,
+            "end": 17.34,
+            "word": "your"
+          },
+          {
+            "start": 17.34,
+            "end": 17.66,
+            "word": "middle"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SlickWildTardigradeLeeroyJenkins-D5Wf7BbklGQ5LubQ",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Hi",
+      "views": 6,
+      "duration": 30,
+      "created_at": "2026-12-30T13:33:42Z",
+      "url": "https://www.twitch.tv/topson/clip/SlickWildTardigradeLeeroyJenkins-D5Wf7BbklGQ5LubQ",
+      "language": "en",
+      "score": 1.25
+    }
+  },
+  "TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон помиляється на початку гри та робить факап на лінії.",
+    "reason": "Кліп містить звичайну гру та помилку стрімера без яскравого вибухового хайлайту чи епічного факапу, через що він менш привабливий для масового глядача.",
+    "best_start": 0,
+    "best_end": 14,
+    "peak_time": 5,
+    "hook": "Топсон зробив факап на старті",
+    "seo_line": "Topson Monkey King ранній факап у Dota 2",
+    "caption": "Топсон припустився прикрої помилки в перші ж хвилини. А як ви починаєте свої матчі в пабліку?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не знаю. Я накоїв дещицю. Я мертвий."
+      },
+      {
+        "i": 1,
+        "text": "Так, ми маємо двох..."
+      },
+      {
+        "i": 2,
+        "text": "Ми маємо двох Гоків, хлопці. Воно того варте."
+      },
+      {
+        "i": 3,
+        "text": "О, добре."
+      },
+      {
+        "i": 4,
+        "text": "Я візьму цей трейд."
+      },
+      {
+        "i": 5,
+        "text": "Спалах гранати за подвійного Гока."
+      },
+      {
+        "i": 6,
+        "text": "Думаю, мій герой непогано проти нього."
+      },
+      {
+        "i": 7,
+        "text": "Хтось знову."
+      },
+      {
+        "i": 8,
+        "text": "Я не можу з цим впоратися."
+      },
+      {
+        "i": 9,
+        "text": "Чи качати пасивку?"
+      },
+      {
+        "i": 10,
+        "text": "Гаразд."
+      },
+      {
+        "i": 11,
+        "text": "Чи качати пасивку? Мені потрібно..."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 4.75,
+        "end": 6.65,
+        "text": "I don't know. I fucked up. I'm dead.",
+        "words": [
+          {
+            "start": 4.75,
+            "end": 5.29,
+            "word": "I"
+          },
+          {
+            "start": 5.29,
+            "end": 5.35,
+            "word": "don't"
+          },
+          {
+            "start": 5.35,
+            "end": 5.49,
+            "word": "know."
+          },
+          {
+            "start": 5.59,
+            "end": 5.69,
+            "word": "I"
+          },
+          {
+            "start": 5.69,
+            "end": 5.81,
+            "word": "fucked"
+          },
+          {
+            "start": 5.81,
+            "end": 6.31,
+            "word": "up."
+          },
+          {
+            "start": 6.47,
+            "end": 6.51,
+            "word": "I'm"
+          },
+          {
+            "start": 6.51,
+            "end": 6.65,
+            "word": "dead."
+          }
+        ]
+      },
+      {
+        "start": 13.8,
+        "end": 15.38,
+        "text": "Okay, we got two...",
+        "words": [
+          {
+            "start": 13.8,
+            "end": 14.18,
+            "word": "Okay,"
+          },
+          {
+            "start": 14.28,
+            "end": 14.3,
+            "word": "we"
+          },
+          {
+            "start": 14.3,
+            "end": 14.98,
+            "word": "got"
+          },
+          {
+            "start": 14.98,
+            "end": 15.38,
+            "word": "two..."
+          }
+        ]
+      },
+      {
+        "start": 18.76,
+        "end": 20.56,
+        "text": "We got two Hawks, guys. It's worth it.",
+        "words": [
+          {
+            "start": 18.76,
+            "end": 19.14,
+            "word": "We"
+          },
+          {
+            "start": 19.14,
+            "end": 19.28,
+            "word": "got"
+          },
+          {
+            "start": 19.28,
+            "end": 19.44,
+            "word": "two"
+          },
+          {
+            "start": 19.44,
+            "end": 19.7,
+            "word": "Hawks,"
+          },
+          {
+            "start": 19.76,
+            "end": 19.86,
+            "word": "guys."
+          },
+          {
+            "start": 20.16,
+            "end": 20.18,
+            "word": "It's"
+          },
+          {
+            "start": 20.18,
+            "end": 20.32,
+            "word": "worth"
+          },
+          {
+            "start": 20.32,
+            "end": 20.56,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 25.38,
+        "end": 25.7,
+        "text": "Oh, good.",
+        "words": [
+          {
+            "start": 25.38,
+            "end": 25.54,
+            "word": "Oh,"
+          },
+          {
+            "start": 25.62,
+            "end": 25.7,
+            "word": "good."
+          }
+        ]
+      },
+      {
+        "start": 42.18,
+        "end": 43.08,
+        "text": "I'll take that trade.",
+        "words": [
+          {
+            "start": 42.18,
+            "end": 42.56,
+            "word": "I'll"
+          },
+          {
+            "start": 42.56,
+            "end": 42.68,
+            "word": "take"
+          },
+          {
+            "start": 42.68,
+            "end": 42.84,
+            "word": "that"
+          },
+          {
+            "start": 42.84,
+            "end": 43.08,
+            "word": "trade."
+          }
+        ]
+      },
+      {
+        "start": 43.88,
+        "end": 45.06,
+        "text": "Flash grenade for double Hawk.",
+        "words": [
+          {
+            "start": 43.88,
+            "end": 44.18,
+            "word": "Flash"
+          },
+          {
+            "start": 44.18,
+            "end": 44.36,
+            "word": "grenade"
+          },
+          {
+            "start": 44.36,
+            "end": 44.56,
+            "word": "for"
+          },
+          {
+            "start": 44.56,
+            "end": 44.76,
+            "word": "double"
+          },
+          {
+            "start": 44.76,
+            "end": 45.06,
+            "word": "Hawk."
+          }
+        ]
+      },
+      {
+        "start": 48.45,
+        "end": 49.69,
+        "text": "I think my hero is pretty good against him.",
+        "words": [
+          {
+            "start": 48.45,
+            "end": 48.53,
+            "word": "I"
+          },
+          {
+            "start": 48.53,
+            "end": 48.63,
+            "word": "think"
+          },
+          {
+            "start": 48.63,
+            "end": 48.73,
+            "word": "my"
+          },
+          {
+            "start": 48.73,
+            "end": 48.83,
+            "word": "hero"
+          },
+          {
+            "start": 48.83,
+            "end": 48.95,
+            "word": "is"
+          },
+          {
+            "start": 48.95,
+            "end": 49.09,
+            "word": "pretty"
+          },
+          {
+            "start": 49.09,
+            "end": 49.25,
+            "word": "good"
+          },
+          {
+            "start": 49.25,
+            "end": 49.49,
+            "word": "against"
+          },
+          {
+            "start": 49.49,
+            "end": 49.69,
+            "word": "him."
+          }
+        ]
+      },
+      {
+        "start": 51.41,
+        "end": 51.89,
+        "text": "Someone's again.",
+        "words": [
+          {
+            "start": 51.41,
+            "end": 51.79,
+            "word": "Someone's"
+          },
+          {
+            "start": 51.79,
+            "end": 51.89,
+            "word": "again."
+          }
+        ]
+      },
+      {
+        "start": 52.55,
+        "end": 53.51,
+        "text": "I cannot deal with this.",
+        "words": [
+          {
+            "start": 52.55,
+            "end": 52.67,
+            "word": "I"
+          },
+          {
+            "start": 52.67,
+            "end": 52.85,
+            "word": "cannot"
+          },
+          {
+            "start": 52.85,
+            "end": 53.09,
+            "word": "deal"
+          },
+          {
+            "start": 53.09,
+            "end": 53.27,
+            "word": "with"
+          },
+          {
+            "start": 53.27,
+            "end": 53.51,
+            "word": "this."
+          }
+        ]
+      },
+      {
+        "start": 55.43,
+        "end": 56.63,
+        "text": "Do I skill passive?",
+        "words": [
+          {
+            "start": 55.43,
+            "end": 55.81,
+            "word": "Do"
+          },
+          {
+            "start": 55.81,
+            "end": 56.19,
+            "word": "I"
+          },
+          {
+            "start": 56.19,
+            "end": 56.37,
+            "word": "skill"
+          },
+          {
+            "start": 56.37,
+            "end": 56.63,
+            "word": "passive?"
+          }
+        ]
+      },
+      {
+        "start": 57.59,
+        "end": 57.85,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 57.59,
+            "end": 57.85,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 58.59,
+        "end": 59.93,
+        "text": "Do I skill passive? I need...",
+        "words": [
+          {
+            "start": 58.59,
+            "end": 58.59,
+            "word": "Do"
+          },
+          {
+            "start": 58.59,
+            "end": 59.01,
+            "word": "I"
+          },
+          {
+            "start": 59.01,
+            "end": 59.21,
+            "word": "skill"
+          },
+          {
+            "start": 59.21,
+            "end": 59.67,
+            "word": "passive?"
+          },
+          {
+            "start": 59.81,
+            "end": 59.85,
+            "word": "I"
+          },
+          {
+            "start": 59.85,
+            "end": 59.93,
+            "word": "need..."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Hi",
+      "views": 5,
+      "duration": 60,
+      "created_at": "2026-12-30T12:26:46Z",
+      "url": "https://www.twitch.tv/topson/clip/TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd",
+      "language": "en",
+      "score": 0.75
+    }
   }
 }
