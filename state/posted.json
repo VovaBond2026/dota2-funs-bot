@@ -5390,14 +5390,16 @@
         "post_id": "6b33fe2037a23bd24276b482",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-30T08:00:00.000Z"
+        "due": "2026-12-30T08:00:00.000Z",
+        "metrics_at": "2026-12-30T08:01:35.768741+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b33fe225e403bd55045218d",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-30T08:00:00.000Z"
+        "due": "2026-12-30T08:00:00.000Z",
+        "metrics_at": "2026-12-30T08:01:35.768741+00:00"
       }
     }
   },
@@ -5445,6 +5447,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-30T11:30:00.000Z"
+      }
+    }
+  },
+  "SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv": {
+    "meta": {
+      "clip_id": "SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv",
+      "clip_url": "https://www.twitch.tv/gorgc/clip/SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv",
+      "streamer": "Gorgc",
+      "twitch": "https://twitch.tv/gorgc",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/SlipperyFastTrollDBstyle--C56u_PFWFlW-jnv.mp4",
+      "hook": "Gorgc зафейлив найпростіший ультимейт",
+      "caption": "Gorgc намагався дати косу ворогові, але потрапив по кріпу в найвідповідальніший момент. Часто у вас бувають такі міскліки?",
+      "seo_line": "Gorgc Necrophos промахнувся ультимейтом у замісі Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#gorgc"
+      ],
+      "hero": "Necrophos",
+      "hero_source": "hud",
+      "score": 6,
+      "what_happens": "Gorgc під час командної бійки намагається дати ультимейт Necrophos, але випадково цілиться в кріпа та втрачає момент.",
+      "reason": "Кумедний про-фейл із промахом ультимейта, проте реакція стримера стримана і моменту трохи бракує видовищності.",
+      "window": [
+        14.5,
+        29.0
+      ],
+      "length_s": 17.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-30T08:03:19.257861+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b34bacbc2668c8ef253a793",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-30T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b34bacdcefa06bc93cfce8c",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-30T15:00:00.000Z"
       }
     }
   }

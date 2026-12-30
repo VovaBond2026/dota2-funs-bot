@@ -116668,5 +116668,405 @@
       "language": "en",
       "score": 3.14
     }
+  },
+  "InquisitiveEnjoyableTurnipRedCoat-wscsAez1n4exUCLg": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Pudge",
+    "hero_source": "hud",
+    "what_happens": "Dendi програє у фіналі кастомного режиму Hook Royale і емоційно реагує на перемогу Disco Pandan.",
+    "reason": "Більша частина ролику складається з перебування в меню та розгляду результатів матчу, без насиченого бійками геймплею чи гострого конфлікту.",
+    "best_start": 3.0,
+    "best_end": 22.0,
+    "peak_time": 5.5,
+    "hook": "Денді програв у Hook Royale",
+    "seo_line": "Dendi програє фінал кастомки Hook Royale | Dota 2",
+    "caption": "Dendi майже вирвав перемогу в кастомному режимі Hook Royale, але фінальний раунд дістався супернику. Граєте в подібні кастомки в Доті?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#dendi",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ні-і-і!"
+      },
+      {
+        "i": 1,
+        "text": "Диско панда-а-ан!"
+      },
+      {
+        "i": 2,
+        "text": "О, Альфі какає, чувак."
+      },
+      {
+        "i": 3,
+        "text": "Погнали, погнали!"
+      },
+      {
+        "i": 4,
+        "text": "Було близько, дуже близько."
+      },
+      {
+        "i": 5,
+        "text": "Я пограю проти Disco Pandan, цей хлопець точно золотий."
+      },
+      {
+        "i": 6,
+        "text": "Оце справжній топчик."
+      },
+      {
+        "i": 7,
+        "text": "Рівень прокачується так повільно, чувак."
+      },
+      {
+        "i": 8,
+        "text": "Добре."
+      },
+      {
+        "i": 9,
+        "text": "Добре, хлопці."
+      },
+      {
+        "i": 10,
+        "text": "Я не знаю."
+      },
+      {
+        "i": 11,
+        "text": "Погнали."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 4.62,
+        "end": 5.2,
+        "text": "Noo!",
+        "words": [
+          {
+            "start": 4.62,
+            "end": 5.2,
+            "word": "Noo!"
+          }
+        ]
+      },
+      {
+        "start": 5.36,
+        "end": 5.94,
+        "text": "Disco pandaaaaaan!",
+        "words": [
+          {
+            "start": 5.36,
+            "end": 5.62,
+            "word": "Disco"
+          },
+          {
+            "start": 5.62,
+            "end": 5.94,
+            "word": "pandaaaaaan!"
+          }
+        ]
+      },
+      {
+        "start": 16.33,
+        "end": 18.67,
+        "text": "Oh, Alphys pooping, man.",
+        "words": [
+          {
+            "start": 16.33,
+            "end": 16.91,
+            "word": "Oh,"
+          },
+          {
+            "start": 17.29,
+            "end": 17.79,
+            "word": "Alphys"
+          },
+          {
+            "start": 17.79,
+            "end": 18.39,
+            "word": "pooping,"
+          },
+          {
+            "start": 18.43,
+            "end": 18.67,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 19.23,
+        "end": 20.41,
+        "text": "Let's go, let's go!",
+        "words": [
+          {
+            "start": 19.23,
+            "end": 19.55,
+            "word": "Let's"
+          },
+          {
+            "start": 19.55,
+            "end": 19.79,
+            "word": "go,"
+          },
+          {
+            "start": 19.91,
+            "end": 20.17,
+            "word": "let's"
+          },
+          {
+            "start": 20.17,
+            "end": 20.41,
+            "word": "go!"
+          }
+        ]
+      },
+      {
+        "start": 21.15,
+        "end": 23.73,
+        "text": "Let us close, let us close.",
+        "words": [
+          {
+            "start": 21.15,
+            "end": 21.41,
+            "word": "Let"
+          },
+          {
+            "start": 21.41,
+            "end": 22.67,
+            "word": "us"
+          },
+          {
+            "start": 22.67,
+            "end": 22.93,
+            "word": "close,"
+          },
+          {
+            "start": 23.11,
+            "end": 23.25,
+            "word": "let"
+          },
+          {
+            "start": 23.25,
+            "end": 23.37,
+            "word": "us"
+          },
+          {
+            "start": 23.37,
+            "end": 23.73,
+            "word": "close."
+          }
+        ]
+      },
+      {
+        "start": 24.53,
+        "end": 27.69,
+        "text": "I'll play disco pandan, this guy is gold for sure.",
+        "words": [
+          {
+            "start": 24.53,
+            "end": 24.79,
+            "word": "I'll"
+          },
+          {
+            "start": 24.79,
+            "end": 24.99,
+            "word": "play"
+          },
+          {
+            "start": 24.99,
+            "end": 25.31,
+            "word": "disco"
+          },
+          {
+            "start": 25.31,
+            "end": 25.77,
+            "word": "pandan,"
+          },
+          {
+            "start": 25.89,
+            "end": 26.03,
+            "word": "this"
+          },
+          {
+            "start": 26.03,
+            "end": 26.31,
+            "word": "guy"
+          },
+          {
+            "start": 26.31,
+            "end": 26.63,
+            "word": "is"
+          },
+          {
+            "start": 26.63,
+            "end": 27.09,
+            "word": "gold"
+          },
+          {
+            "start": 27.09,
+            "end": 27.35,
+            "word": "for"
+          },
+          {
+            "start": 27.35,
+            "end": 27.69,
+            "word": "sure."
+          }
+        ]
+      },
+      {
+        "start": 28.39,
+        "end": 30.15,
+        "text": "That's a gold right here.",
+        "words": [
+          {
+            "start": 28.39,
+            "end": 28.93,
+            "word": "That's"
+          },
+          {
+            "start": 28.93,
+            "end": 29.03,
+            "word": "a"
+          },
+          {
+            "start": 29.03,
+            "end": 29.29,
+            "word": "gold"
+          },
+          {
+            "start": 29.29,
+            "end": 29.81,
+            "word": "right"
+          },
+          {
+            "start": 29.81,
+            "end": 30.15,
+            "word": "here."
+          }
+        ]
+      },
+      {
+        "start": 31.79,
+        "end": 33.81,
+        "text": "We're getting along so slowly, man.",
+        "words": [
+          {
+            "start": 31.79,
+            "end": 32.37,
+            "word": "We're"
+          },
+          {
+            "start": 32.37,
+            "end": 32.51,
+            "word": "getting"
+          },
+          {
+            "start": 32.51,
+            "end": 32.77,
+            "word": "along"
+          },
+          {
+            "start": 32.77,
+            "end": 33.09,
+            "word": "so"
+          },
+          {
+            "start": 33.09,
+            "end": 33.51,
+            "word": "slowly,"
+          },
+          {
+            "start": 33.77,
+            "end": 33.81,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 39.77,
+        "end": 40.09,
+        "text": "Okay.",
+        "words": [
+          {
+            "start": 39.77,
+            "end": 40.09,
+            "word": "Okay."
+          }
+        ]
+      },
+      {
+        "start": 43.86,
+        "end": 44.32,
+        "text": "Okay, guys.",
+        "words": [
+          {
+            "start": 43.86,
+            "end": 44.06,
+            "word": "Okay,"
+          },
+          {
+            "start": 44.12,
+            "end": 44.32,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 44.62,
+        "end": 45.02,
+        "text": "I don't know.",
+        "words": [
+          {
+            "start": 44.62,
+            "end": 44.76,
+            "word": "I"
+          },
+          {
+            "start": 44.76,
+            "end": 44.88,
+            "word": "don't"
+          },
+          {
+            "start": 44.88,
+            "end": 45.02,
+            "word": "know."
+          }
+        ]
+      },
+      {
+        "start": 45.02,
+        "end": 45.04,
+        "text": "Let's go.",
+        "words": [
+          {
+            "start": 45.02,
+            "end": 45.02,
+            "word": "Let's"
+          },
+          {
+            "start": 45.02,
+            "end": 45.04,
+            "word": "go."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "InquisitiveEnjoyableTurnipRedCoat-wscsAez1n4exUCLg",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "Discopandan the Goat",
+      "views": 20,
+      "duration": 45.6,
+      "created_at": "2026-12-29T21:30:56Z",
+      "url": "https://www.twitch.tv/dendi/clip/InquisitiveEnjoyableTurnipRedCoat-wscsAez1n4exUCLg",
+      "language": "en",
+      "score": 1.53
+    }
   }
 }
