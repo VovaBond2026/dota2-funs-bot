@@ -5555,14 +5555,16 @@
         "post_id": "6b34fae25f83fc63d65c7b45",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-30T18:00:00.000Z"
+        "due": "2026-12-30T18:00:00.000Z",
+        "metrics_at": "2026-12-30T18:01:41.714621+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b34fae4af9ff6a6f6dbedd5",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-30T18:00:00.000Z"
+        "due": "2026-12-30T18:00:00.000Z",
+        "metrics_at": "2026-12-30T18:01:41.714621+00:00"
       }
     }
   },
@@ -5610,6 +5612,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-30T20:30:00.000Z"
+      }
+    }
+  },
+  "vod2973048980-15944": {
+    "meta": {
+      "clip_id": "vod2973048980-15944",
+      "clip_url": "https://www.twitch.tv/videos/2973048980?t=4h25m44s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2973048980-15944.mp4",
+      "hook": "Топсон забув про механіку нового героя",
+      "caption": "Топсон забув перевірити стаки божевілля від нового героя і віддав First Blood. А ви вже вивчили всі скіли Bex & Bogg?",
+      "seo_line": "Topson Puck безглуздо вмирає від Bex & Bogg Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Puck",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Топсон на Puck не звернув уваги на стаки божевілля від нового героя Bex & Bogg і віддав першу кров.",
+      "reason": "Кумедний фейл Топсона проти нового героя Bex & Bogg, де він помиляється через недогляд нової механіки.",
+      "window": [
+        24.5,
+        41.5
+      ],
+      "length_s": 19.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-30T18:18:18.138488+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b354aedc530189ab5162a07",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-31T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b354af05445146c20fdf2ab",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-31T08:00:00.000Z"
       }
     }
   }

@@ -117967,5 +117967,1909 @@
       "language": "en",
       "score": 0.75
     }
+  },
+  "vod2973048980-12644": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон вибирає героїв та розмірковує про стартовий зак за Clockwerk у лобі.",
+    "reason": "Кліп містить лише екран вибору героїв та роздуми про закуп на початку, немає активного геймплею, бійок чи емоційних факапів.",
+    "best_start": 0,
+    "best_end": 15,
+    "peak_time": 2,
+    "hook": "Топсон готується до гри за Clockwerk",
+    "seo_line": "Topson Clockwerk вибір героя та закуп у Dota 2",
+    "caption": "Топсон ретельно обмірковує стартовий закуп на лайну. Як зазвичай обираєте предмети у перші секунди ви?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#clockwerk",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Треба купити екстра реген."
+      },
+      {
+        "i": 1,
+        "text": "Це стягує яєчка."
+      },
+      {
+        "i": 2,
+        "text": "Рік у ньому."
+      },
+      {
+        "i": 3,
+        "text": "Ні, мені треба купити стати проти Ріка."
+      },
+      {
+        "i": 4,
+        "text": "Оце просто моє..."
+      },
+      {
+        "i": 5,
+        "text": "Може, мені все ж потрібен рейнбенд у цій грі."
+      },
+      {
+        "i": 6,
+        "text": "Але ця гра, якщо гра піде трохи далі..."
+      },
+      {
+        "i": 7,
+        "text": "Я думаю, мій герой стане дуже хорошим."
+      },
+      {
+        "i": 8,
+        "text": "Бо ти просто купуєш чейнмейли проти потрійного райткліку."
+      },
+      {
+        "i": 9,
+        "text": "Форс."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 2.13,
+        "end": 3.51,
+        "text": "I'll have to buy extra regen",
+        "words": [
+          {
+            "start": 2.13,
+            "end": 2.47,
+            "word": "I'll"
+          },
+          {
+            "start": 2.47,
+            "end": 2.55,
+            "word": "have"
+          },
+          {
+            "start": 2.55,
+            "end": 2.65,
+            "word": "to"
+          },
+          {
+            "start": 2.65,
+            "end": 2.81,
+            "word": "buy"
+          },
+          {
+            "start": 2.81,
+            "end": 3.07,
+            "word": "extra"
+          },
+          {
+            "start": 3.07,
+            "end": 3.51,
+            "word": "regen"
+          }
+        ]
+      },
+      {
+        "start": 4.95,
+        "end": 5.97,
+        "text": "This pulls eggs",
+        "words": [
+          {
+            "start": 4.95,
+            "end": 5.39,
+            "word": "This"
+          },
+          {
+            "start": 5.39,
+            "end": 5.57,
+            "word": "pulls"
+          },
+          {
+            "start": 5.57,
+            "end": 5.97,
+            "word": "eggs"
+          }
+        ]
+      },
+      {
+        "start": 11.93,
+        "end": 12.67,
+        "text": "Rik in it",
+        "words": [
+          {
+            "start": 11.93,
+            "end": 12.37,
+            "word": "Rik"
+          },
+          {
+            "start": 12.37,
+            "end": 12.51,
+            "word": "in"
+          },
+          {
+            "start": 12.51,
+            "end": 12.67,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 13.19,
+        "end": 14.97,
+        "text": "No, I need to buy stats against Rik",
+        "words": [
+          {
+            "start": 13.19,
+            "end": 13.63,
+            "word": "No,"
+          },
+          {
+            "start": 13.71,
+            "end": 13.77,
+            "word": "I"
+          },
+          {
+            "start": 13.77,
+            "end": 13.87,
+            "word": "need"
+          },
+          {
+            "start": 13.87,
+            "end": 13.97,
+            "word": "to"
+          },
+          {
+            "start": 13.97,
+            "end": 14.11,
+            "word": "buy"
+          },
+          {
+            "start": 14.11,
+            "end": 14.29,
+            "word": "stats"
+          },
+          {
+            "start": 14.29,
+            "end": 14.59,
+            "word": "against"
+          },
+          {
+            "start": 14.59,
+            "end": 14.97,
+            "word": "Rik"
+          }
+        ]
+      },
+      {
+        "start": 21.19,
+        "end": 23.23,
+        "text": "That's just my...",
+        "words": [
+          {
+            "start": 21.19,
+            "end": 21.63,
+            "word": "That's"
+          },
+          {
+            "start": 21.63,
+            "end": 21.75,
+            "word": "just"
+          },
+          {
+            "start": 21.75,
+            "end": 23.23,
+            "word": "my..."
+          }
+        ]
+      },
+      {
+        "start": 32.03,
+        "end": 33.97,
+        "text": "Maybe I still need a red band this game",
+        "words": [
+          {
+            "start": 32.03,
+            "end": 32.33,
+            "word": "Maybe"
+          },
+          {
+            "start": 32.33,
+            "end": 32.45,
+            "word": "I"
+          },
+          {
+            "start": 32.45,
+            "end": 32.59,
+            "word": "still"
+          },
+          {
+            "start": 32.59,
+            "end": 32.75,
+            "word": "need"
+          },
+          {
+            "start": 32.75,
+            "end": 32.89,
+            "word": "a"
+          },
+          {
+            "start": 32.89,
+            "end": 33.25,
+            "word": "red"
+          },
+          {
+            "start": 33.25,
+            "end": 33.47,
+            "word": "band"
+          },
+          {
+            "start": 33.47,
+            "end": 33.69,
+            "word": "this"
+          },
+          {
+            "start": 33.69,
+            "end": 33.97,
+            "word": "game"
+          }
+        ]
+      },
+      {
+        "start": 33.97,
+        "end": 38.22,
+        "text": "But this game, if the game goes a bit later",
+        "words": [
+          {
+            "start": 33.97,
+            "end": 34.67,
+            "word": "But"
+          },
+          {
+            "start": 36.2,
+            "end": 36.4,
+            "word": "this"
+          },
+          {
+            "start": 36.4,
+            "end": 36.64,
+            "word": "game,"
+          },
+          {
+            "start": 36.66,
+            "end": 36.82,
+            "word": "if"
+          },
+          {
+            "start": 36.82,
+            "end": 37.18,
+            "word": "the"
+          },
+          {
+            "start": 37.18,
+            "end": 37.36,
+            "word": "game"
+          },
+          {
+            "start": 37.36,
+            "end": 37.54,
+            "word": "goes"
+          },
+          {
+            "start": 37.54,
+            "end": 37.72,
+            "word": "a"
+          },
+          {
+            "start": 37.72,
+            "end": 37.84,
+            "word": "bit"
+          },
+          {
+            "start": 37.84,
+            "end": 38.22,
+            "word": "later"
+          }
+        ]
+      },
+      {
+        "start": 38.22,
+        "end": 40.7,
+        "text": "I think my hero becomes really good",
+        "words": [
+          {
+            "start": 38.22,
+            "end": 38.76,
+            "word": "I"
+          },
+          {
+            "start": 38.76,
+            "end": 39.66,
+            "word": "think"
+          },
+          {
+            "start": 39.66,
+            "end": 39.8,
+            "word": "my"
+          },
+          {
+            "start": 39.8,
+            "end": 39.92,
+            "word": "hero"
+          },
+          {
+            "start": 39.92,
+            "end": 40.16,
+            "word": "becomes"
+          },
+          {
+            "start": 40.16,
+            "end": 40.4,
+            "word": "really"
+          },
+          {
+            "start": 40.4,
+            "end": 40.7,
+            "word": "good"
+          }
+        ]
+      },
+      {
+        "start": 44.8,
+        "end": 48.12,
+        "text": "Because you just buy chain mails against triple right-click",
+        "words": [
+          {
+            "start": 44.8,
+            "end": 45.24,
+            "word": "Because"
+          },
+          {
+            "start": 45.24,
+            "end": 45.32,
+            "word": "you"
+          },
+          {
+            "start": 45.32,
+            "end": 45.48,
+            "word": "just"
+          },
+          {
+            "start": 45.48,
+            "end": 45.7,
+            "word": "buy"
+          },
+          {
+            "start": 45.7,
+            "end": 45.94,
+            "word": "chain"
+          },
+          {
+            "start": 45.94,
+            "end": 46.28,
+            "word": "mails"
+          },
+          {
+            "start": 46.28,
+            "end": 46.44,
+            "word": "against"
+          },
+          {
+            "start": 46.44,
+            "end": 46.86,
+            "word": "triple"
+          },
+          {
+            "start": 46.86,
+            "end": 47.86,
+            "word": "right"
+          },
+          {
+            "start": 47.86,
+            "end": 48.12,
+            "word": "-click"
+          }
+        ]
+      },
+      {
+        "start": 48.72,
+        "end": 49.16,
+        "text": "force",
+        "words": [
+          {
+            "start": 48.72,
+            "end": 49.16,
+            "word": "force"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-12644",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=3h30m44s",
+      "login": "topson",
+      "language": "en",
+      "score": 23.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-12644.mp4"
+    }
+  },
+  "vod2973048980-15944": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Puck",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Puck не звернув уваги на стаки божевілля від нового героя Bex & Bogg і віддав першу кров.",
+    "reason": "Кумедний фейл Топсона проти нового героя Bex & Bogg, де він помиляється через недогляд нової механіки.",
+    "best_start": 25.0,
+    "best_end": 41.0,
+    "peak_time": 32.0,
+    "hook": "Топсон забув про механіку нового героя",
+    "seo_line": "Topson Puck безглуздо вмирає від Bex & Bogg Dota 2",
+    "caption": "Топсон забув перевірити стаки божевілля від нового героя і віддав First Blood. А ви вже вивчили всі скіли Bex & Bogg?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Труп... Взагалі не звернув уваги на свої стаки божевілля."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 27.76,
+        "end": 39.48,
+        "text": "Dead like last thing I didn't get but I didn't pay attention at all to my madness sticks",
+        "words": [
+          {
+            "start": 27.76,
+            "end": 28.28,
+            "word": "Dead"
+          },
+          {
+            "start": 28.28,
+            "end": 29.32,
+            "word": "like"
+          },
+          {
+            "start": 34.38,
+            "end": 34.64,
+            "word": "last"
+          },
+          {
+            "start": 34.64,
+            "end": 34.86,
+            "word": "thing"
+          },
+          {
+            "start": 34.86,
+            "end": 36.66,
+            "word": "I"
+          },
+          {
+            "start": 36.66,
+            "end": 36.88,
+            "word": "didn't"
+          },
+          {
+            "start": 36.88,
+            "end": 36.96,
+            "word": "get"
+          },
+          {
+            "start": 36.96,
+            "end": 37.14,
+            "word": "but"
+          },
+          {
+            "start": 37.14,
+            "end": 37.52,
+            "word": "I"
+          },
+          {
+            "start": 37.52,
+            "end": 37.76,
+            "word": "didn't"
+          },
+          {
+            "start": 37.76,
+            "end": 37.88,
+            "word": "pay"
+          },
+          {
+            "start": 37.88,
+            "end": 38.16,
+            "word": "attention"
+          },
+          {
+            "start": 38.16,
+            "end": 38.38,
+            "word": "at"
+          },
+          {
+            "start": 38.38,
+            "end": 38.54,
+            "word": "all"
+          },
+          {
+            "start": 38.54,
+            "end": 38.64,
+            "word": "to"
+          },
+          {
+            "start": 38.64,
+            "end": 38.82,
+            "word": "my"
+          },
+          {
+            "start": 38.82,
+            "end": 39.14,
+            "word": "madness"
+          },
+          {
+            "start": 39.14,
+            "end": 39.48,
+            "word": "sticks"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-15944",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=4h25m44s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-15944.mp4"
+    }
+  },
+  "HeadstrongSaltyTrianglePanicBasket-juSbrN-98Jmt7Pr2": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Topson на стадії драфту скаржиться, що у його команді немає жодного саппорта.",
+    "reason": "У кліпі немає геймплею, яскравих моментів чи конфлікту — лише стадія вибору ролей та роздуми стрімера.",
+    "best_start": 0.0,
+    "best_end": 28.0,
+    "peak_time": 22.0,
+    "hook": "Топсон залишився без саппортів",
+    "seo_line": "Topson скаржиться на драфт без саппортів у Dota 2",
+    "caption": "Топсон потрапив у лобі, де ніхто з тіммейтів не захотів брати саппорта. Часто потрапляєте у такі пабліки?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "На жаль, одна проблема в тому, що ти не..."
+      },
+      {
+        "i": 1,
+        "text": "Можливо, мені варто зіграти на саппорті"
+      },
+      {
+        "i": 2,
+        "text": "У лобі взагалі немає саппортів. У них два саппорти, а у нас жодного."
+      },
+      {
+        "i": 3,
+        "text": "Трохи не пощастило"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.94,
+        "end": 5.44,
+        "text": "Sadly one problem I have is that you don't",
+        "words": [
+          {
+            "start": 0.94,
+            "end": 1.56,
+            "word": "Sadly"
+          },
+          {
+            "start": 1.56,
+            "end": 2.58,
+            "word": "one"
+          },
+          {
+            "start": 2.58,
+            "end": 2.84,
+            "word": "problem"
+          },
+          {
+            "start": 2.84,
+            "end": 3.04,
+            "word": "I"
+          },
+          {
+            "start": 3.04,
+            "end": 3.32,
+            "word": "have"
+          },
+          {
+            "start": 3.32,
+            "end": 3.46,
+            "word": "is"
+          },
+          {
+            "start": 3.46,
+            "end": 3.74,
+            "word": "that"
+          },
+          {
+            "start": 3.74,
+            "end": 4.86,
+            "word": "you"
+          },
+          {
+            "start": 4.86,
+            "end": 5.44,
+            "word": "don't"
+          }
+        ]
+      },
+      {
+        "start": 7.24,
+        "end": 8.56,
+        "text": "Maybe I'll play some support",
+        "words": [
+          {
+            "start": 7.24,
+            "end": 7.66,
+            "word": "Maybe"
+          },
+          {
+            "start": 7.66,
+            "end": 7.88,
+            "word": "I'll"
+          },
+          {
+            "start": 7.88,
+            "end": 8.06,
+            "word": "play"
+          },
+          {
+            "start": 8.06,
+            "end": 8.22,
+            "word": "some"
+          },
+          {
+            "start": 8.22,
+            "end": 8.56,
+            "word": "support"
+          }
+        ]
+      },
+      {
+        "start": 19.63,
+        "end": 24.01,
+        "text": "No support lobby at all. Yes, two supports on enemy team. We have no support",
+        "words": [
+          {
+            "start": 19.63,
+            "end": 20.05,
+            "word": "No"
+          },
+          {
+            "start": 20.05,
+            "end": 20.47,
+            "word": "support"
+          },
+          {
+            "start": 20.47,
+            "end": 20.83,
+            "word": "lobby"
+          },
+          {
+            "start": 20.83,
+            "end": 21.01,
+            "word": "at"
+          },
+          {
+            "start": 21.01,
+            "end": 21.19,
+            "word": "all."
+          },
+          {
+            "start": 21.87,
+            "end": 22.29,
+            "word": "Yes,"
+          },
+          {
+            "start": 22.43,
+            "end": 22.53,
+            "word": "two"
+          },
+          {
+            "start": 22.53,
+            "end": 22.79,
+            "word": "supports"
+          },
+          {
+            "start": 22.79,
+            "end": 22.93,
+            "word": "on"
+          },
+          {
+            "start": 22.93,
+            "end": 23.07,
+            "word": "enemy"
+          },
+          {
+            "start": 23.07,
+            "end": 23.33,
+            "word": "team."
+          },
+          {
+            "start": 23.43,
+            "end": 23.47,
+            "word": "We"
+          },
+          {
+            "start": 23.47,
+            "end": 23.57,
+            "word": "have"
+          },
+          {
+            "start": 23.57,
+            "end": 23.69,
+            "word": "no"
+          },
+          {
+            "start": 23.69,
+            "end": 24.01,
+            "word": "support"
+          }
+        ]
+      },
+      {
+        "start": 26.71,
+        "end": 27.75,
+        "text": "Send a little bit on lucky",
+        "words": [
+          {
+            "start": 26.71,
+            "end": 27.13,
+            "word": "Send"
+          },
+          {
+            "start": 27.13,
+            "end": 27.25,
+            "word": "a"
+          },
+          {
+            "start": 27.25,
+            "end": 27.33,
+            "word": "little"
+          },
+          {
+            "start": 27.33,
+            "end": 27.39,
+            "word": "bit"
+          },
+          {
+            "start": 27.39,
+            "end": 27.51,
+            "word": "on"
+          },
+          {
+            "start": 27.51,
+            "end": 27.75,
+            "word": "lucky"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "HeadstrongSaltyTrianglePanicBasket-juSbrN-98Jmt7Pr2",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Hi",
+      "views": 55,
+      "duration": 30,
+      "created_at": "2026-12-30T12:22:24Z",
+      "url": "https://www.twitch.tv/topson/clip/HeadstrongSaltyTrianglePanicBasket-juSbrN-98Jmt7Pr2",
+      "language": "en",
+      "score": 4.46
+    }
+  },
+  "FamousLongPangolinTwitchRaid-txUT1mtDLUqT0HnP": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Puck",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Puck віддає першу кров на лінії, бо взагалі не стежив за стаками безумства від нового героя.",
+    "reason": "Епічний факап Топсона проти нової механіки з кумедним і самокритичним коментарем після смерті.",
+    "best_start": 7.0,
+    "best_end": 22.0,
+    "peak_time": 15.0,
+    "hook": "Топсон забув про нові стаки",
+    "seo_line": "Topson Puck помирає через стаки безумства Dota 2",
+    "caption": "Топсон на власному досвіді перевірив дію нового героя та його стаків. А ви вже розібралися з механікою Bex & Bogg?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я взагалі не звертав уваги на свої стаки безумства."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.68,
+        "end": 21.34,
+        "text": "I didn't pay attention at all to my madness tics.",
+        "words": [
+          {
+            "start": 18.68,
+            "end": 19.16,
+            "word": "I"
+          },
+          {
+            "start": 19.16,
+            "end": 19.64,
+            "word": "didn't"
+          },
+          {
+            "start": 19.64,
+            "end": 19.7,
+            "word": "pay"
+          },
+          {
+            "start": 19.7,
+            "end": 20.02,
+            "word": "attention"
+          },
+          {
+            "start": 20.02,
+            "end": 20.22,
+            "word": "at"
+          },
+          {
+            "start": 20.22,
+            "end": 20.38,
+            "word": "all"
+          },
+          {
+            "start": 20.38,
+            "end": 20.5,
+            "word": "to"
+          },
+          {
+            "start": 20.5,
+            "end": 20.66,
+            "word": "my"
+          },
+          {
+            "start": 20.66,
+            "end": 21.0,
+            "word": "madness"
+          },
+          {
+            "start": 21.0,
+            "end": 21.34,
+            "word": "tics."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "FamousLongPangolinTwitchRaid-txUT1mtDLUqT0HnP",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "iha ok hero",
+      "views": 8,
+      "duration": 23.8,
+      "created_at": "2026-12-30T16:39:44Z",
+      "url": "https://www.twitch.tv/topson/clip/FamousLongPangolinTwitchRaid-txUT1mtDLUqT0HnP",
+      "language": "en",
+      "score": 1.71
+    }
+  },
+  "BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Puck",
+    "hero_source": "hud",
+    "what_happens": "Topson на Puck уривається в бійку з Аганімом та миттєво знищує ворожого героя.",
+    "reason": "Швидкий та видовищний момент від Топсона з використанням Aghanim Scepter, який зрозумілий будь-якому гравцю в Доту.",
+    "best_start": 35.0,
+    "best_end": 47.0,
+    "peak_time": 41.5,
+    "hook": "Топсон з Аганімом стирає ворогів",
+    "seo_line": "Topson Puck соло кіл з Аганімом у пабліку | Dota 2",
+    "caption": "Топсон демонструє божевільну шкоду Puck з Аганімом у ключовий момент файту. А ви купуєте Аганім на Пака?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#puck",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Отримаю 150"
+      },
+      {
+        "i": 1,
+        "text": "Здобудемо 150, до речі, можеш себе вбити?"
+      },
+      {
+        "i": 2,
+        "text": "Отримаю 100"
+      },
+      {
+        "i": 3,
+        "text": "Важко зрозуміти гравців без пінгу"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 27.15,
+        "end": 28.03,
+        "text": "I'll get a 150",
+        "words": [
+          {
+            "start": 27.15,
+            "end": 27.43,
+            "word": "I'll"
+          },
+          {
+            "start": 27.43,
+            "end": 27.51,
+            "word": "get"
+          },
+          {
+            "start": 27.51,
+            "end": 27.77,
+            "word": "a"
+          },
+          {
+            "start": 27.77,
+            "end": 28.03,
+            "word": "150"
+          }
+        ]
+      },
+      {
+        "start": 32.87,
+        "end": 34.83,
+        "text": "We'll get a 150, by the way, can you kill yourself?",
+        "words": [
+          {
+            "start": 32.87,
+            "end": 33.15,
+            "word": "We'll"
+          },
+          {
+            "start": 33.15,
+            "end": 33.27,
+            "word": "get"
+          },
+          {
+            "start": 33.27,
+            "end": 33.41,
+            "word": "a"
+          },
+          {
+            "start": 33.41,
+            "end": 33.49,
+            "word": "150,"
+          },
+          {
+            "start": 33.49,
+            "end": 33.55,
+            "word": "by"
+          },
+          {
+            "start": 33.55,
+            "end": 33.67,
+            "word": "the"
+          },
+          {
+            "start": 33.67,
+            "end": 33.69,
+            "word": "way,"
+          },
+          {
+            "start": 33.77,
+            "end": 33.89,
+            "word": "can"
+          },
+          {
+            "start": 33.89,
+            "end": 33.95,
+            "word": "you"
+          },
+          {
+            "start": 33.95,
+            "end": 34.61,
+            "word": "kill"
+          },
+          {
+            "start": 34.61,
+            "end": 34.83,
+            "word": "yourself?"
+          }
+        ]
+      },
+      {
+        "start": 36.25,
+        "end": 37.03,
+        "text": "I'll get a 100",
+        "words": [
+          {
+            "start": 36.25,
+            "end": 36.53,
+            "word": "I'll"
+          },
+          {
+            "start": 36.53,
+            "end": 36.67,
+            "word": "get"
+          },
+          {
+            "start": 36.67,
+            "end": 36.83,
+            "word": "a"
+          },
+          {
+            "start": 36.83,
+            "end": 37.03,
+            "word": "100"
+          }
+        ]
+      },
+      {
+        "start": 44.28,
+        "end": 46.18,
+        "text": "Hard to get the hang of the players without a ping",
+        "words": [
+          {
+            "start": 44.28,
+            "end": 44.56,
+            "word": "Hard"
+          },
+          {
+            "start": 44.56,
+            "end": 44.84,
+            "word": "to"
+          },
+          {
+            "start": 44.84,
+            "end": 44.9,
+            "word": "get"
+          },
+          {
+            "start": 44.9,
+            "end": 44.92,
+            "word": "the"
+          },
+          {
+            "start": 44.92,
+            "end": 45.12,
+            "word": "hang"
+          },
+          {
+            "start": 45.12,
+            "end": 45.16,
+            "word": "of"
+          },
+          {
+            "start": 45.16,
+            "end": 45.3,
+            "word": "the"
+          },
+          {
+            "start": 45.3,
+            "end": 45.52,
+            "word": "players"
+          },
+          {
+            "start": 45.52,
+            "end": 46.0,
+            "word": "without"
+          },
+          {
+            "start": 46.0,
+            "end": 46.08,
+            "word": "a"
+          },
+          {
+            "start": 46.08,
+            "end": 46.18,
+            "word": "ping"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "200 ping",
+      "views": 6,
+      "duration": 53.5,
+      "created_at": "2026-12-30T17:17:01Z",
+      "url": "https://www.twitch.tv/topson/clip/BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX",
+      "language": "en",
+      "score": 1.63
+    }
+  },
+  "ResoluteHeadstrongWatercressAMPTropPunch-mLCDi05_JqW9GEeU": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Clockwerk вривається у масовий заміс, закриває ворогів у когах та виграє бійку для своєї команди.",
+    "reason": "Динамічний і видовищний командний бій за участю Топсона із вдалим використання скілів Clockwerk та емоційним коментарем.",
+    "best_start": 8.5,
+    "best_end": 31.5,
+    "peak_time": 18.0,
+    "hook": "Топсон на Clockwerk ламає заміс",
+    "seo_line": "Topson Clockwerk виграє командний заміс Dota 2",
+    "caption": "Топсон демонструє ідеальний контроль у командній бійці на Clockwerk. А ви часто граєте на цьому герої?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#clockwerk"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це дуже погано, я міг би вбити цього Войда просто зараз."
+      },
+      {
+        "i": 1,
+        "text": "Чипт Вест — просто імба."
+      },
+      {
+        "i": 2,
+        "text": "О так, погнали!"
+      },
+      {
+        "i": 3,
+        "text": "Я тут у безпеці від Веста?"
+      },
+      {
+        "i": 4,
+        "text": "Давай глянемо, що я зробив."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.72,
+        "end": 7.84,
+        "text": "It's like very bad, I could kill this Void right now.",
+        "words": [
+          {
+            "start": 0.72,
+            "end": 1.34,
+            "word": "It's"
+          },
+          {
+            "start": 1.34,
+            "end": 1.64,
+            "word": "like"
+          },
+          {
+            "start": 1.64,
+            "end": 2.64,
+            "word": "very"
+          },
+          {
+            "start": 2.64,
+            "end": 2.94,
+            "word": "bad,"
+          },
+          {
+            "start": 3.1,
+            "end": 4.08,
+            "word": "I"
+          },
+          {
+            "start": 6.1,
+            "end": 6.24,
+            "word": "could"
+          },
+          {
+            "start": 6.24,
+            "end": 6.42,
+            "word": "kill"
+          },
+          {
+            "start": 6.42,
+            "end": 6.6,
+            "word": "this"
+          },
+          {
+            "start": 6.6,
+            "end": 6.84,
+            "word": "Void"
+          },
+          {
+            "start": 6.84,
+            "end": 6.98,
+            "word": "right"
+          },
+          {
+            "start": 6.98,
+            "end": 7.84,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 17.59,
+        "end": 19.03,
+        "text": "Chipped West, Imba.",
+        "words": [
+          {
+            "start": 17.59,
+            "end": 18.09,
+            "word": "Chipped"
+          },
+          {
+            "start": 18.09,
+            "end": 18.33,
+            "word": "West,"
+          },
+          {
+            "start": 18.71,
+            "end": 19.03,
+            "word": "Imba."
+          }
+        ]
+      },
+      {
+        "start": 28.59,
+        "end": 29.95,
+        "text": "Oh yeah, let's go.",
+        "words": [
+          {
+            "start": 28.59,
+            "end": 28.89,
+            "word": "Oh"
+          },
+          {
+            "start": 28.89,
+            "end": 29.19,
+            "word": "yeah,"
+          },
+          {
+            "start": 29.53,
+            "end": 29.77,
+            "word": "let's"
+          },
+          {
+            "start": 29.77,
+            "end": 29.95,
+            "word": "go."
+          }
+        ]
+      },
+      {
+        "start": 34.36,
+        "end": 35.68,
+        "text": "Am I safe there from West?",
+        "words": [
+          {
+            "start": 34.36,
+            "end": 34.6,
+            "word": "Am"
+          },
+          {
+            "start": 34.6,
+            "end": 34.66,
+            "word": "I"
+          },
+          {
+            "start": 34.66,
+            "end": 34.8,
+            "word": "safe"
+          },
+          {
+            "start": 34.8,
+            "end": 34.96,
+            "word": "there"
+          },
+          {
+            "start": 34.96,
+            "end": 35.22,
+            "word": "from"
+          },
+          {
+            "start": 35.22,
+            "end": 35.68,
+            "word": "West?"
+          }
+        ]
+      },
+      {
+        "start": 37.16,
+        "end": 37.84,
+        "text": "Let's tell what I did.",
+        "words": [
+          {
+            "start": 37.16,
+            "end": 37.34,
+            "word": "Let's"
+          },
+          {
+            "start": 37.34,
+            "end": 37.48,
+            "word": "tell"
+          },
+          {
+            "start": 37.48,
+            "end": 37.6,
+            "word": "what"
+          },
+          {
+            "start": 37.6,
+            "end": 37.7,
+            "word": "I"
+          },
+          {
+            "start": 37.7,
+            "end": 37.84,
+            "word": "did."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ResoluteHeadstrongWatercressAMPTropPunch-mLCDi05_JqW9GEeU",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "topson - Dota 2 🔥",
+      "views": 7,
+      "duration": 45,
+      "created_at": "2026-12-30T13:13:10Z",
+      "url": "https://www.twitch.tv/topson/clip/ResoluteHeadstrongWatercressAMPTropPunch-mLCDi05_JqW9GEeU",
+      "language": "en",
+      "score": 0.65
+    }
+  },
+  "BillowingRefinedPicklesOptimizePrime-4yqqGExAEHXPbo-A": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Earth Spirit",
+    "hero_source": "hud",
+    "what_happens": "Топсон вибирає Earth Spirit та початкові предмети під час стадії піків.",
+    "reason": "У відео немає ігрового процесу, бійок чи емоцій — лише стадія піків та меню гри.",
+    "best_start": 0.0,
+    "best_end": 12.0,
+    "peak_time": 5.0,
+    "hook": "Топсон обирає Earth Spirit",
+    "seo_line": "Topson Earth Spirit стадія піку Dota 2",
+    "caption": "Топсон готується до матчу на Earth Spirit. Який ваш улюблений герой для мідлейну в цьому патчі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#earthspirit"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "BillowingRefinedPicklesOptimizePrime-4yqqGExAEHXPbo-A",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Hi",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2026-12-30T13:46:21Z",
+      "url": "https://www.twitch.tv/topson/clip/BillowingRefinedPicklesOptimizePrime-4yqqGExAEHXPbo-A",
+      "language": "en",
+      "score": 0.62
+    }
+  },
+  "HelpfulHealthyGrouseNononoCat-uXotAR_euCR-V7uU": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Topson обговорює зміни та нюанси здібностей Clockwerk у меню гри перед початком матчу.",
+    "reason": "Відео складається лише з перегляду меню гри, аналізу патчу та екрану вибору героїв без жодного ігрового процесу чи емоцій.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 5.0,
+    "hook": "Topson аналізує зміни Clockwerk",
+    "seo_line": "Topson Clockwerk аналізує зміни героя в меню Dota 2",
+    "caption": "Топсон розбирає нюанси здібностей та таймінги Clockwerk перед матчем. А ви часто граєте на Clockwerk у цьому патчі?",
+    "hashtags": [
+      "#dota2 offertech",
+      "#dota2",
+      "#дота2",
+      "#clockwerk",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Аганім дає 2,4 секунди оглушення поспіль, тож він насправді не змінює оглушення, що трохи сумно."
+      },
+      {
+        "i": 1,
+        "text": "Якби він змінював оглушення, це було б дуже добре."
+      },
+      {
+        "i": 2,
+        "text": "Є 0,1 секунди, коли люди можуть натиснути BKB. Я зіграю на Клоку сьогодні, щоб ви..."
+      },
+      {
+        "i": 3,
+        "text": "хлопці побачили. Зараз затримка на каналі лише 2 секунди, але є 0,5 секунди..."
+      },
+      {
+        "i": 4,
+        "text": "на каст молота, тож це 2,5 секунди."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.04,
+        "end": 7.22,
+        "text": "aghanims is 2.4 seconds straight so it doesn't actually change stun which is a",
+        "words": [
+          {
+            "start": 1.04,
+            "end": 1.52,
+            "word": "aghanims"
+          },
+          {
+            "start": 1.52,
+            "end": 2.0,
+            "word": "is"
+          },
+          {
+            "start": 2.0,
+            "end": 2.48,
+            "word": "2"
+          },
+          {
+            "start": 2.48,
+            "end": 2.88,
+            "word": ".4"
+          },
+          {
+            "start": 2.88,
+            "end": 3.22,
+            "word": "seconds"
+          },
+          {
+            "start": 3.22,
+            "end": 3.78,
+            "word": "straight"
+          },
+          {
+            "start": 3.78,
+            "end": 5.16,
+            "word": "so"
+          },
+          {
+            "start": 5.16,
+            "end": 5.66,
+            "word": "it"
+          },
+          {
+            "start": 5.66,
+            "end": 6.06,
+            "word": "doesn't"
+          },
+          {
+            "start": 6.06,
+            "end": 6.36,
+            "word": "actually"
+          },
+          {
+            "start": 6.36,
+            "end": 6.62,
+            "word": "change"
+          },
+          {
+            "start": 6.62,
+            "end": 6.86,
+            "word": "stun"
+          },
+          {
+            "start": 6.86,
+            "end": 7.04,
+            "word": "which"
+          },
+          {
+            "start": 7.04,
+            "end": 7.14,
+            "word": "is"
+          },
+          {
+            "start": 7.14,
+            "end": 7.22,
+            "word": "a"
+          }
+        ]
+      },
+      {
+        "start": 7.22,
+        "end": 13.55,
+        "text": "bit sad if it actually it changed stunts it would probably be very good there's",
+        "words": [
+          {
+            "start": 7.22,
+            "end": 7.32,
+            "word": "bit"
+          },
+          {
+            "start": 7.32,
+            "end": 7.52,
+            "word": "sad"
+          },
+          {
+            "start": 7.52,
+            "end": 7.72,
+            "word": "if"
+          },
+          {
+            "start": 7.72,
+            "end": 7.8,
+            "word": "it"
+          },
+          {
+            "start": 7.8,
+            "end": 7.98,
+            "word": "actually"
+          },
+          {
+            "start": 7.98,
+            "end": 8.18,
+            "word": "it"
+          },
+          {
+            "start": 8.18,
+            "end": 8.38,
+            "word": "changed"
+          },
+          {
+            "start": 8.38,
+            "end": 9.08,
+            "word": "stunts"
+          },
+          {
+            "start": 9.08,
+            "end": 9.2,
+            "word": "it"
+          },
+          {
+            "start": 9.2,
+            "end": 9.3,
+            "word": "would"
+          },
+          {
+            "start": 9.3,
+            "end": 9.68,
+            "word": "probably"
+          },
+          {
+            "start": 9.68,
+            "end": 10.1,
+            "word": "be"
+          },
+          {
+            "start": 10.1,
+            "end": 10.44,
+            "word": "very"
+          },
+          {
+            "start": 10.44,
+            "end": 10.74,
+            "word": "good"
+          },
+          {
+            "start": 12.69,
+            "end": 13.55,
+            "word": "there's"
+          }
+        ]
+      },
+      {
+        "start": 13.55,
+        "end": 21.41,
+        "text": "0.1 second when people can use eKB I will play some clock today so you",
+        "words": [
+          {
+            "start": 13.55,
+            "end": 13.67,
+            "word": "0"
+          },
+          {
+            "start": 13.67,
+            "end": 13.97,
+            "word": ".1"
+          },
+          {
+            "start": 13.97,
+            "end": 14.17,
+            "word": "second"
+          },
+          {
+            "start": 14.17,
+            "end": 14.39,
+            "word": "when"
+          },
+          {
+            "start": 14.39,
+            "end": 14.61,
+            "word": "people"
+          },
+          {
+            "start": 14.61,
+            "end": 14.83,
+            "word": "can"
+          },
+          {
+            "start": 14.83,
+            "end": 15.13,
+            "word": "use"
+          },
+          {
+            "start": 15.13,
+            "end": 16.49,
+            "word": "eKB"
+          },
+          {
+            "start": 16.49,
+            "end": 17.41,
+            "word": "I"
+          },
+          {
+            "start": 19.49,
+            "end": 19.61,
+            "word": "will"
+          },
+          {
+            "start": 19.61,
+            "end": 19.75,
+            "word": "play"
+          },
+          {
+            "start": 19.75,
+            "end": 19.93,
+            "word": "some"
+          },
+          {
+            "start": 19.93,
+            "end": 20.15,
+            "word": "clock"
+          },
+          {
+            "start": 20.15,
+            "end": 20.89,
+            "word": "today"
+          },
+          {
+            "start": 20.89,
+            "end": 21.25,
+            "word": "so"
+          },
+          {
+            "start": 21.25,
+            "end": 21.41,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 21.41,
+        "end": 56.92,
+        "text": "guys can it's in channel only two second delay now yeah but the 0.5 second time",
+        "words": [
+          {
+            "start": 21.41,
+            "end": 21.57,
+            "word": "guys"
+          },
+          {
+            "start": 21.57,
+            "end": 21.75,
+            "word": "can"
+          },
+          {
+            "start": 21.75,
+            "end": 22.59,
+            "word": "it's"
+          },
+          {
+            "start": 52.9,
+            "end": 53.0,
+            "word": "in"
+          },
+          {
+            "start": 53.0,
+            "end": 53.1,
+            "word": "channel"
+          },
+          {
+            "start": 53.1,
+            "end": 53.32,
+            "word": "only"
+          },
+          {
+            "start": 53.32,
+            "end": 53.42,
+            "word": "two"
+          },
+          {
+            "start": 53.42,
+            "end": 53.58,
+            "word": "second"
+          },
+          {
+            "start": 53.58,
+            "end": 53.8,
+            "word": "delay"
+          },
+          {
+            "start": 53.8,
+            "end": 54.06,
+            "word": "now"
+          },
+          {
+            "start": 54.06,
+            "end": 54.46,
+            "word": "yeah"
+          },
+          {
+            "start": 54.46,
+            "end": 54.66,
+            "word": "but"
+          },
+          {
+            "start": 54.66,
+            "end": 54.9,
+            "word": "the"
+          },
+          {
+            "start": 54.9,
+            "end": 55.14,
+            "word": "0"
+          },
+          {
+            "start": 55.14,
+            "end": 55.46,
+            "word": ".5"
+          },
+          {
+            "start": 55.46,
+            "end": 55.76,
+            "word": "second"
+          },
+          {
+            "start": 55.76,
+            "end": 56.92,
+            "word": "time"
+          }
+        ]
+      },
+      {
+        "start": 56.92,
+        "end": 58.82,
+        "text": "to clock the hammer so it's 2.5",
+        "words": [
+          {
+            "start": 56.92,
+            "end": 57.14,
+            "word": "to"
+          },
+          {
+            "start": 57.14,
+            "end": 57.64,
+            "word": "clock"
+          },
+          {
+            "start": 57.64,
+            "end": 57.94,
+            "word": "the"
+          },
+          {
+            "start": 57.94,
+            "end": 58.08,
+            "word": "hammer"
+          },
+          {
+            "start": 58.08,
+            "end": 58.32,
+            "word": "so"
+          },
+          {
+            "start": 58.32,
+            "end": 58.42,
+            "word": "it's"
+          },
+          {
+            "start": 58.42,
+            "end": 58.54,
+            "word": "2"
+          },
+          {
+            "start": 58.54,
+            "end": 58.82,
+            "word": ".5"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "HelpfulHealthyGrouseNononoCat-uXotAR_euCR-V7uU",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "Hi",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2026-12-30T12:24:14Z",
+      "url": "https://www.twitch.tv/topson/clip/HelpfulHealthyGrouseNononoCat-uXotAR_euCR-V7uU",
+      "language": "en",
+      "score": 0.49
+    }
   }
 }

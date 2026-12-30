@@ -798,13 +798,21 @@
  },
  "2973048980": {
   "streamer": "Topson",
-  "scanned": 10086,
+  "scanned": 20902,
   "cut": [
    87,
    1074,
    7685,
-   2698
+   2698,
+   12679,
+   15979
   ],
   "title": "Hi"
+ },
+ "2972974492": {
+  "streamer": "SingSing",
+  "scanned": 22081,
+  "cut": [],
+  "title": "HARDCORE POE 2 - IDK WHAT MY BUILD IS"
  }
 }
