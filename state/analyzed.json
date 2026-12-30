@@ -119871,5 +119871,1587 @@
       "language": "en",
       "score": 0.49
     }
+  },
+  "vod2973119090-15165": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Mars",
+    "hero_source": "hud",
+    "what_happens": "Qojqva спочатку хвалиться скінами на Mars на стадії піку, а потім розглядає в меню, у яку дивну гру грає Quinn.",
+    "reason": "У кліпі взагалі немає геймплею Доти: спочатку стадія піку та огляд скінів, а потім перегляд головного меню та профілю стіму.",
+    "best_start": 34.5,
+    "best_end": 47.5,
+    "peak_time": 46.0,
+    "hook": "У що грає Quinn замість Доти",
+    "seo_line": "qojqva перевіряє у що грає Quinn замість Dota 2",
+    "caption": "Qojqva помітив, що Quinn грає в незрозумілу гру замість тренувань у Доті. А ви часто заглядаєте у статус друзів?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Подивіться на мої круті шмотки на Марса, чат. Сам їх вибив"
+      },
+      {
+        "i": 1,
+        "text": "African card перепідписався на 16 місяців. З Новим роком"
+      },
+      {
+        "i": 2,
+        "text": "Грає в іншу гру... Цікаво"
+      },
+      {
+        "i": 3,
+        "text": "У що ти там зараз граєш, чувак? Дай гляну. На якому імбовому герої Deadlock ти сидиш?"
+      },
+      {
+        "i": 4,
+        "text": "Oaken tower? Що це в біса взагалі таке?"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 7.38,
+        "end": 10.28,
+        "text": "Look at my cool Mars items chat. I got them all myself",
+        "words": [
+          {
+            "start": 7.38,
+            "end": 7.86,
+            "word": "Look"
+          },
+          {
+            "start": 7.86,
+            "end": 7.94,
+            "word": "at"
+          },
+          {
+            "start": 7.94,
+            "end": 8.04,
+            "word": "my"
+          },
+          {
+            "start": 8.04,
+            "end": 8.22,
+            "word": "cool"
+          },
+          {
+            "start": 8.22,
+            "end": 8.44,
+            "word": "Mars"
+          },
+          {
+            "start": 8.44,
+            "end": 8.8,
+            "word": "items"
+          },
+          {
+            "start": 8.8,
+            "end": 9.1,
+            "word": "chat."
+          },
+          {
+            "start": 9.32,
+            "end": 9.56,
+            "word": "I"
+          },
+          {
+            "start": 9.56,
+            "end": 9.68,
+            "word": "got"
+          },
+          {
+            "start": 9.68,
+            "end": 9.82,
+            "word": "them"
+          },
+          {
+            "start": 9.82,
+            "end": 9.94,
+            "word": "all"
+          },
+          {
+            "start": 9.94,
+            "end": 10.28,
+            "word": "myself"
+          }
+        ]
+      },
+      {
+        "start": 19.58,
+        "end": 23.76,
+        "text": "African card just re-subbed for 16 months. Happy New Year",
+        "words": [
+          {
+            "start": 19.58,
+            "end": 20.12,
+            "word": "African"
+          },
+          {
+            "start": 20.12,
+            "end": 20.5,
+            "word": "card"
+          },
+          {
+            "start": 20.5,
+            "end": 20.78,
+            "word": "just"
+          },
+          {
+            "start": 20.78,
+            "end": 21.0,
+            "word": "re"
+          },
+          {
+            "start": 21.0,
+            "end": 21.34,
+            "word": "-subbed"
+          },
+          {
+            "start": 21.34,
+            "end": 21.46,
+            "word": "for"
+          },
+          {
+            "start": 21.46,
+            "end": 21.84,
+            "word": "16"
+          },
+          {
+            "start": 21.84,
+            "end": 22.34,
+            "word": "months."
+          },
+          {
+            "start": 22.66,
+            "end": 23.18,
+            "word": "Happy"
+          },
+          {
+            "start": 23.18,
+            "end": 23.44,
+            "word": "New"
+          },
+          {
+            "start": 23.44,
+            "end": 23.76,
+            "word": "Year"
+          }
+        ]
+      },
+      {
+        "start": 34.53,
+        "end": 37.95,
+        "text": "Playing other game. I wonder",
+        "words": [
+          {
+            "start": 34.53,
+            "end": 35.07,
+            "word": "Playing"
+          },
+          {
+            "start": 35.07,
+            "end": 35.61,
+            "word": "other"
+          },
+          {
+            "start": 35.61,
+            "end": 36.25,
+            "word": "game."
+          },
+          {
+            "start": 36.95,
+            "end": 37.49,
+            "word": "I"
+          },
+          {
+            "start": 37.49,
+            "end": 37.95,
+            "word": "wonder"
+          }
+        ]
+      },
+      {
+        "start": 39.31,
+        "end": 43.95,
+        "text": "What are you playing right now, dude? Let me see. What fucking OP deadlock here are you playing?",
+        "words": [
+          {
+            "start": 39.31,
+            "end": 39.85,
+            "word": "What"
+          },
+          {
+            "start": 39.85,
+            "end": 39.95,
+            "word": "are"
+          },
+          {
+            "start": 39.95,
+            "end": 39.97,
+            "word": "you"
+          },
+          {
+            "start": 39.97,
+            "end": 40.17,
+            "word": "playing"
+          },
+          {
+            "start": 40.17,
+            "end": 40.39,
+            "word": "right"
+          },
+          {
+            "start": 40.39,
+            "end": 40.61,
+            "word": "now,"
+          },
+          {
+            "start": 40.61,
+            "end": 40.75,
+            "word": "dude?"
+          },
+          {
+            "start": 40.99,
+            "end": 40.99,
+            "word": "Let"
+          },
+          {
+            "start": 40.99,
+            "end": 41.13,
+            "word": "me"
+          },
+          {
+            "start": 41.13,
+            "end": 41.43,
+            "word": "see."
+          },
+          {
+            "start": 41.75,
+            "end": 42.27,
+            "word": "What"
+          },
+          {
+            "start": 42.27,
+            "end": 42.53,
+            "word": "fucking"
+          },
+          {
+            "start": 42.53,
+            "end": 42.77,
+            "word": "OP"
+          },
+          {
+            "start": 42.77,
+            "end": 43.25,
+            "word": "deadlock"
+          },
+          {
+            "start": 43.25,
+            "end": 43.45,
+            "word": "here"
+          },
+          {
+            "start": 43.45,
+            "end": 43.55,
+            "word": "are"
+          },
+          {
+            "start": 43.55,
+            "end": 43.63,
+            "word": "you"
+          },
+          {
+            "start": 43.63,
+            "end": 43.95,
+            "word": "playing?"
+          }
+        ]
+      },
+      {
+        "start": 45.03,
+        "end": 47.21,
+        "text": "Oaken tower? What the fuck is that?",
+        "words": [
+          {
+            "start": 45.03,
+            "end": 45.57,
+            "word": "Oaken"
+          },
+          {
+            "start": 45.57,
+            "end": 46.07,
+            "word": "tower?"
+          },
+          {
+            "start": 46.45,
+            "end": 46.59,
+            "word": "What"
+          },
+          {
+            "start": 46.59,
+            "end": 46.69,
+            "word": "the"
+          },
+          {
+            "start": 46.69,
+            "end": 46.83,
+            "word": "fuck"
+          },
+          {
+            "start": 46.83,
+            "end": 46.99,
+            "word": "is"
+          },
+          {
+            "start": 46.99,
+            "end": 47.21,
+            "word": "that?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973119090-15165",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "type 4 for good luck in 2027(shorter stream going dinner)",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T14:16:30Z",
+      "url": "https://www.twitch.tv/videos/2973119090?t=4h12m45s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 30.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973119090-15165.mp4"
+    }
+  },
+  "vod2973119090-9082": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Dark Seer",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva обирає Dark Seer, дякує за подаровані підписки та закуповується на фонтані.",
+    "reason": "Кліп містить лише екран вибору героїв, завантаження та звичайний закуп на фонтані без ігрового екшну чи яскравих моментів.",
+    "best_start": 30.0,
+    "best_end": 45.0,
+    "peak_time": 35.0,
+    "hook": "Початок гри від qojqva",
+    "seo_line": "qojqva Dark Seer початок матчу та закуп | Dota 2",
+    "caption": "qojqva обирає Dark Seer та готується до катки. А ви часто граєте на цьому герої?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#darkseer"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Війна — це не подарунок. IBD подарував підписку, це безумство."
+      },
+      {
+        "i": 1,
+        "text": "Дякую, бро, дякую."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 36.82,
+        "text": "War is not a present. An IBD gifted sub, that's crazy.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.12,
+            "word": "War"
+          },
+          {
+            "start": 0.12,
+            "end": 0.28,
+            "word": "is"
+          },
+          {
+            "start": 0.28,
+            "end": 0.42,
+            "word": "not"
+          },
+          {
+            "start": 0.42,
+            "end": 0.54,
+            "word": "a"
+          },
+          {
+            "start": 0.54,
+            "end": 0.82,
+            "word": "present."
+          },
+          {
+            "start": 34.5,
+            "end": 34.7,
+            "word": "An"
+          },
+          {
+            "start": 34.7,
+            "end": 35.54,
+            "word": "IBD"
+          },
+          {
+            "start": 35.54,
+            "end": 35.94,
+            "word": "gifted"
+          },
+          {
+            "start": 35.94,
+            "end": 36.32,
+            "word": "sub,"
+          },
+          {
+            "start": 36.44,
+            "end": 36.68,
+            "word": "that's"
+          },
+          {
+            "start": 36.68,
+            "end": 36.82,
+            "word": "crazy."
+          }
+        ]
+      },
+      {
+        "start": 37.86,
+        "end": 39.1,
+        "text": "Thank you, bro, thank you.",
+        "words": [
+          {
+            "start": 37.86,
+            "end": 38.26,
+            "word": "Thank"
+          },
+          {
+            "start": 38.26,
+            "end": 38.46,
+            "word": "you,"
+          },
+          {
+            "start": 38.58,
+            "end": 38.6,
+            "word": "bro,"
+          },
+          {
+            "start": 38.74,
+            "end": 38.82,
+            "word": "thank"
+          },
+          {
+            "start": 38.82,
+            "end": 39.1,
+            "word": "you."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973119090-9082",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "type 4 for good luck in 2027(shorter stream going dinner)",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T14:16:30Z",
+      "url": "https://www.twitch.tv/videos/2973119090?t=2h31m22s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 25.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973119090-9082.mp4"
+    }
+  },
+  "vod2973048980-21164": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон дивується двом сапортам п'ятої позиції у своїй команді, але спокійно робить First Blood на ворожому Earthshaker.",
+    "reason": "Звичайна ситуація на лінії та стандартне First Blood без гучних емоцій чи шаленого рейнджу, хоч і з типовим для пабліків коментарем про руїнний драфт.",
+    "best_start": 21.5,
+    "best_end": 44.5,
+    "peak_time": 42.0,
+    "hook": "Дві п'ятірки в команді Топсона",
+    "seo_line": "Topson Clockwerk робить First Blood на лінії | Dota 2",
+    "caption": "Топсону закинули одразу двох сапортів п'ятої позиції. Часто потрапляєте на такий геніальний драфт у соло-ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#clockwerk",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Опа, можна мені хоча б одного сапорта в топ?"
+      },
+      {
+        "i": 1,
+        "text": "Що взагалі відбувається?"
+      },
+      {
+        "i": 2,
+        "text": "У мене дві п'ятірки, таке рідко побачиш."
+      },
+      {
+        "i": 3,
+        "text": "Звісно, ніхто не свапається, ну ладно."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 3.41,
+        "end": 19.53,
+        "text": "Hopa, can I have one support top?",
+        "words": [
+          {
+            "start": 3.41,
+            "end": 4.41,
+            "word": "Hopa,"
+          },
+          {
+            "start": 17.13,
+            "end": 17.79,
+            "word": "can"
+          },
+          {
+            "start": 17.79,
+            "end": 17.89,
+            "word": "I"
+          },
+          {
+            "start": 17.89,
+            "end": 18.07,
+            "word": "have"
+          },
+          {
+            "start": 18.07,
+            "end": 18.63,
+            "word": "one"
+          },
+          {
+            "start": 18.63,
+            "end": 19.27,
+            "word": "support"
+          },
+          {
+            "start": 19.27,
+            "end": 19.53,
+            "word": "top?"
+          }
+        ]
+      },
+      {
+        "start": 21.25,
+        "end": 22.29,
+        "text": "What's going on?",
+        "words": [
+          {
+            "start": 21.25,
+            "end": 21.81,
+            "word": "What's"
+          },
+          {
+            "start": 21.81,
+            "end": 22.05,
+            "word": "going"
+          },
+          {
+            "start": 22.05,
+            "end": 22.29,
+            "word": "on?"
+          }
+        ]
+      },
+      {
+        "start": 23.91,
+        "end": 35.75,
+        "text": "I have two post-5s, you rarely see this.",
+        "words": [
+          {
+            "start": 23.91,
+            "end": 24.47,
+            "word": "I"
+          },
+          {
+            "start": 33.53,
+            "end": 34.09,
+            "word": "have"
+          },
+          {
+            "start": 34.09,
+            "end": 34.29,
+            "word": "two"
+          },
+          {
+            "start": 34.29,
+            "end": 34.49,
+            "word": "post"
+          },
+          {
+            "start": 34.49,
+            "end": 34.87,
+            "word": "-5s,"
+          },
+          {
+            "start": 34.87,
+            "end": 34.97,
+            "word": "you"
+          },
+          {
+            "start": 34.97,
+            "end": 35.17,
+            "word": "rarely"
+          },
+          {
+            "start": 35.17,
+            "end": 35.45,
+            "word": "see"
+          },
+          {
+            "start": 35.45,
+            "end": 35.75,
+            "word": "this."
+          }
+        ]
+      },
+      {
+        "start": 36.05,
+        "end": 45.24,
+        "text": "Of course not adjusting, I guess it's fine.",
+        "words": [
+          {
+            "start": 36.05,
+            "end": 36.23,
+            "word": "Of"
+          },
+          {
+            "start": 36.23,
+            "end": 36.41,
+            "word": "course"
+          },
+          {
+            "start": 36.41,
+            "end": 36.59,
+            "word": "not"
+          },
+          {
+            "start": 36.59,
+            "end": 37.03,
+            "word": "adjusting,"
+          },
+          {
+            "start": 44.42,
+            "end": 44.7,
+            "word": "I"
+          },
+          {
+            "start": 44.7,
+            "end": 44.82,
+            "word": "guess"
+          },
+          {
+            "start": 44.82,
+            "end": 45.04,
+            "word": "it's"
+          },
+          {
+            "start": 45.04,
+            "end": 45.24,
+            "word": "fine."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-21164",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=5h52m44s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-21164.mp4"
+    }
+  },
+  "vod2973048980-24427": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Omniknight",
+    "hero_source": "hud",
+    "what_happens": "Topson роздумує про те, як Viper контрить Omniknight на лінії та протягом усієї гри.",
+    "reason": "У кліпі відсутній екшн, вбивства чи яскраві емоції, це звичайні роздуми про контрпік під час очікування рун.",
+    "best_start": 27.0,
+    "best_end": 45.0,
+    "peak_time": 41.0,
+    "hook": "Чому Вайпер повністю контрить Омніка",
+    "seo_line": "Topson Omniknight пояснює чому Viper контрить його | Dota 2",
+    "caption": "Topson розповідає, чому гра проти Viper на Omniknight — це суцільний біль. А ви берете Вайпера проти Омніка?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#omniknight"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "30 секунд до початку битви"
+      },
+      {
+        "i": 1,
+        "text": "Чи контрить Вайпер Омніка? Так, він контрить кожне заклинання"
+      },
+      {
+        "i": 2,
+        "text": "Контрить лінію, твої скіли та твій ультимейт"
+      },
+      {
+        "i": 3,
+        "text": "Це не щасливі часи, це сумні часи"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 11.02,
+        "end": 12.76,
+        "text": "30 seconds to battle",
+        "words": [
+          {
+            "start": 11.02,
+            "end": 11.56,
+            "word": "30"
+          },
+          {
+            "start": 11.56,
+            "end": 12.1,
+            "word": "seconds"
+          },
+          {
+            "start": 12.1,
+            "end": 12.4,
+            "word": "to"
+          },
+          {
+            "start": 12.4,
+            "end": 12.76,
+            "word": "battle"
+          }
+        ]
+      },
+      {
+        "start": 14.0,
+        "end": 32.63,
+        "text": "Just why per counter omni. Yes. It does counters every spell",
+        "words": [
+          {
+            "start": 14.0,
+            "end": 14.84,
+            "word": "Just"
+          },
+          {
+            "start": 27.87,
+            "end": 28.57,
+            "word": "why"
+          },
+          {
+            "start": 28.57,
+            "end": 28.71,
+            "word": "per"
+          },
+          {
+            "start": 28.71,
+            "end": 28.95,
+            "word": "counter"
+          },
+          {
+            "start": 28.95,
+            "end": 29.31,
+            "word": "omni."
+          },
+          {
+            "start": 29.51,
+            "end": 30.07,
+            "word": "Yes."
+          },
+          {
+            "start": 30.63,
+            "end": 31.17,
+            "word": "It"
+          },
+          {
+            "start": 31.17,
+            "end": 31.39,
+            "word": "does"
+          },
+          {
+            "start": 31.39,
+            "end": 31.97,
+            "word": "counters"
+          },
+          {
+            "start": 31.97,
+            "end": 32.33,
+            "word": "every"
+          },
+          {
+            "start": 32.33,
+            "end": 32.63,
+            "word": "spell"
+          }
+        ]
+      },
+      {
+        "start": 33.73,
+        "end": 37.07,
+        "text": "counters the lane counters your bell counters your ulti",
+        "words": [
+          {
+            "start": 33.73,
+            "end": 34.17,
+            "word": "counters"
+          },
+          {
+            "start": 34.17,
+            "end": 34.37,
+            "word": "the"
+          },
+          {
+            "start": 34.37,
+            "end": 34.63,
+            "word": "lane"
+          },
+          {
+            "start": 34.63,
+            "end": 35.07,
+            "word": "counters"
+          },
+          {
+            "start": 35.07,
+            "end": 35.35,
+            "word": "your"
+          },
+          {
+            "start": 35.35,
+            "end": 36.05,
+            "word": "bell"
+          },
+          {
+            "start": 36.05,
+            "end": 36.49,
+            "word": "counters"
+          },
+          {
+            "start": 36.49,
+            "end": 36.69,
+            "word": "your"
+          },
+          {
+            "start": 36.69,
+            "end": 37.07,
+            "word": "ulti"
+          }
+        ]
+      },
+      {
+        "start": 38.89,
+        "end": 44.79,
+        "text": "It's not happy times sad times",
+        "words": [
+          {
+            "start": 38.89,
+            "end": 39.73,
+            "word": "It's"
+          },
+          {
+            "start": 39.73,
+            "end": 39.83,
+            "word": "not"
+          },
+          {
+            "start": 39.83,
+            "end": 40.23,
+            "word": "happy"
+          },
+          {
+            "start": 40.23,
+            "end": 40.71,
+            "word": "times"
+          },
+          {
+            "start": 43.11,
+            "end": 44.35,
+            "word": "sad"
+          },
+          {
+            "start": 44.35,
+            "end": 44.79,
+            "word": "times"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973048980-24427",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-30T12:13:01Z",
+      "url": "https://www.twitch.tv/videos/2973048980?t=6h47m7s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973048980-24427.mp4"
+    }
+  },
+  "MildMotionlessSquirrelPrimeMe-0dNnU3bWBBWvENCg": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон чекає на відродження в таверні та спостерігає, як ворожий Earthshaker забирає триплкіл, а союзники спамлять пінгами.",
+    "reason": "Низька динаміка: стрімер мертвий, спокійно коментує поразку та пасивні пінги союзників без яскравих емоцій чи власного хайлайту.",
+    "best_start": 0.0,
+    "best_end": 16.5,
+    "peak_time": 4.5,
+    "hook": "Топсон здається після фатального файту",
+    "seo_line": "Topson Clockwerk реагує на розгром команди Dota 2",
+    "caption": "Коли гра закінчилася за один тімфайт, а тіммейти вже шукають крайнього. Як часто стикаєтесь із подібним у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#clockwerk"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Гру закінчено... Чому цей Чен пінгує нашого Дона? Його ж просто кинули одного"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.1,
+        "end": 16.87,
+        "text": "Game's over, why is this champion being my dawn they literally left him alone",
+        "words": [
+          {
+            "start": 1.1,
+            "end": 1.74,
+            "word": "Game's"
+          },
+          {
+            "start": 1.74,
+            "end": 2.06,
+            "word": "over,"
+          },
+          {
+            "start": 12.95,
+            "end": 13.67,
+            "word": "why"
+          },
+          {
+            "start": 13.67,
+            "end": 13.81,
+            "word": "is"
+          },
+          {
+            "start": 13.81,
+            "end": 13.97,
+            "word": "this"
+          },
+          {
+            "start": 13.97,
+            "end": 14.25,
+            "word": "champion"
+          },
+          {
+            "start": 14.25,
+            "end": 14.63,
+            "word": "being"
+          },
+          {
+            "start": 14.63,
+            "end": 14.95,
+            "word": "my"
+          },
+          {
+            "start": 14.95,
+            "end": 15.47,
+            "word": "dawn"
+          },
+          {
+            "start": 15.47,
+            "end": 15.79,
+            "word": "they"
+          },
+          {
+            "start": 15.79,
+            "end": 16.15,
+            "word": "literally"
+          },
+          {
+            "start": 16.15,
+            "end": 16.41,
+            "word": "left"
+          },
+          {
+            "start": 16.41,
+            "end": 16.63,
+            "word": "him"
+          },
+          {
+            "start": 16.63,
+            "end": 16.87,
+            "word": "alone"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "MildMotionlessSquirrelPrimeMe-0dNnU3bWBBWvENCg",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "why is this chen pinging my dawn",
+      "views": 7,
+      "duration": 17,
+      "created_at": "2026-12-30T19:45:54Z",
+      "url": "https://www.twitch.tv/topson/clip/MildMotionlessSquirrelPrimeMe-0dNnU3bWBBWvENCg",
+      "language": "en",
+      "score": 1.27
+    }
+  },
+  "SpeedyViscousLyrebirdRedCoat-4qO8viH15obhm9Ye": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Earthshaker",
+    "hero_source": "hud",
+    "what_happens": "Топсон стоїть на паузі посеред файту в міді та переживає, що помре одразу після анпаузи.",
+    "reason": "Увесь кліп триває пауза, немає жодного екшену, файту чи розв'язки ситуації.",
+    "best_start": 0.0,
+    "best_end": 14.5,
+    "peak_time": 6.5,
+    "hook": "Коли пауза руйнує всю гру",
+    "seo_line": "Topson Earthshaker смерть через паузу Dota 2",
+    "caption": "Топсон очікує неминучої смерті через невчасну тактичну паузу суперника. Чи бісять вас такі паузи під час сутичок?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#earthshaker"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ой, ця пауза просто вб'є мене."
+      },
+      {
+        "i": 1,
+        "text": "Я труп. Класна пауза."
+      },
+      {
+        "i": 2,
+        "text": "Може й виживу. Треба просто спамити стіки."
+      },
+      {
+        "i": 3,
+        "text": "Тобі потрібен ТП у мід, Топсоне?"
+      },
+      {
+        "i": 4,
+        "text": "Не знаю, через цю паузу..."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.59,
+        "end": 2.83,
+        "text": "All this pause is going up, it's going to kill me.",
+        "words": [
+          {
+            "start": 0.59,
+            "end": 1.19,
+            "word": "All"
+          },
+          {
+            "start": 1.19,
+            "end": 1.41,
+            "word": "this"
+          },
+          {
+            "start": 1.41,
+            "end": 1.65,
+            "word": "pause"
+          },
+          {
+            "start": 1.65,
+            "end": 1.91,
+            "word": "is"
+          },
+          {
+            "start": 1.91,
+            "end": 2.05,
+            "word": "going"
+          },
+          {
+            "start": 2.05,
+            "end": 2.25,
+            "word": "up,"
+          },
+          {
+            "start": 2.31,
+            "end": 2.49,
+            "word": "it's"
+          },
+          {
+            "start": 2.49,
+            "end": 2.49,
+            "word": "going"
+          },
+          {
+            "start": 2.49,
+            "end": 2.51,
+            "word": "to"
+          },
+          {
+            "start": 2.51,
+            "end": 2.67,
+            "word": "kill"
+          },
+          {
+            "start": 2.67,
+            "end": 2.83,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 6.14,
+        "end": 7.54,
+        "text": "I'm dead. Nice pause.",
+        "words": [
+          {
+            "start": 6.14,
+            "end": 6.54,
+            "word": "I'm"
+          },
+          {
+            "start": 6.54,
+            "end": 6.7,
+            "word": "dead."
+          },
+          {
+            "start": 7.16,
+            "end": 7.34,
+            "word": "Nice"
+          },
+          {
+            "start": 7.34,
+            "end": 7.54,
+            "word": "pause."
+          }
+        ]
+      },
+      {
+        "start": 10.01,
+        "end": 12.79,
+        "text": "Maybe I survive. I just have to spam click my stick.",
+        "words": [
+          {
+            "start": 10.01,
+            "end": 10.31,
+            "word": "Maybe"
+          },
+          {
+            "start": 10.31,
+            "end": 10.45,
+            "word": "I"
+          },
+          {
+            "start": 10.45,
+            "end": 10.63,
+            "word": "survive."
+          },
+          {
+            "start": 11.25,
+            "end": 11.41,
+            "word": "I"
+          },
+          {
+            "start": 11.41,
+            "end": 11.51,
+            "word": "just"
+          },
+          {
+            "start": 11.51,
+            "end": 11.61,
+            "word": "have"
+          },
+          {
+            "start": 11.61,
+            "end": 11.69,
+            "word": "to"
+          },
+          {
+            "start": 11.69,
+            "end": 11.87,
+            "word": "spam"
+          },
+          {
+            "start": 11.87,
+            "end": 12.15,
+            "word": "click"
+          },
+          {
+            "start": 12.15,
+            "end": 12.41,
+            "word": "my"
+          },
+          {
+            "start": 12.41,
+            "end": 12.79,
+            "word": "stick."
+          }
+        ]
+      },
+      {
+        "start": 16.52,
+        "end": 17.94,
+        "text": "You need TP mid top, son?",
+        "words": [
+          {
+            "start": 16.52,
+            "end": 16.84,
+            "word": "You"
+          },
+          {
+            "start": 16.84,
+            "end": 17.02,
+            "word": "need"
+          },
+          {
+            "start": 17.02,
+            "end": 17.24,
+            "word": "TP"
+          },
+          {
+            "start": 17.24,
+            "end": 17.52,
+            "word": "mid"
+          },
+          {
+            "start": 17.52,
+            "end": 17.74,
+            "word": "top,"
+          },
+          {
+            "start": 17.84,
+            "end": 17.94,
+            "word": "son?"
+          }
+        ]
+      },
+      {
+        "start": 19.22,
+        "end": 20.3,
+        "text": "I don't know, this pause.",
+        "words": [
+          {
+            "start": 19.22,
+            "end": 19.62,
+            "word": "I"
+          },
+          {
+            "start": 19.62,
+            "end": 19.72,
+            "word": "don't"
+          },
+          {
+            "start": 19.72,
+            "end": 19.86,
+            "word": "know,"
+          },
+          {
+            "start": 19.9,
+            "end": 20.02,
+            "word": "this"
+          },
+          {
+            "start": 20.02,
+            "end": 20.3,
+            "word": "pause."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SpeedyViscousLyrebirdRedCoat-4qO8viH15obhm9Ye",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Oh, this boss is gonna kill me",
+      "views": 5,
+      "duration": 21.4,
+      "created_at": "2026-12-30T19:45:47Z",
+      "url": "https://www.twitch.tv/topson/clip/SpeedyViscousLyrebirdRedCoat-4qO8viH15obhm9Ye",
+      "language": "en",
+      "score": 0.9
+    }
+  },
+  "AffluentWittyVelociraptorSmoocherZ-vEnk_h9veJW59fGM": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Dark Seer",
+    "hero_source": "hud",
+    "what_happens": "Стрімер qojqva на Dark Seer просто біжить на лінію на нульовій хвилині, пише в чат і кашляє.",
+    "reason": "Повна відсутність екшену, кілів, курйозів чи конфліктів — звичайна рутинна ходьба на лінію на старті гри.",
+    "best_start": 6.0,
+    "best_end": 24.0,
+    "peak_time": 21.8,
+    "hook": "Коли гра ще навіть не почалася",
+    "seo_line": "qojqva Dark Seer початок катки | Dota 2",
+    "caption": "qojqva неспішно йде на лінію на Dark Seer та вітає опонентів у чаті. А ви щось пишете ворогам на початку матчу?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#darkseer"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Починається."
+      },
+      {
+        "i": 1,
+        "text": "Я бачив фінал."
+      },
+      {
+        "i": 2,
+        "text": "Чудово."
+      },
+      {
+        "i": 3,
+        "text": "Швидкість — це основа."
+      },
+      {
+        "i": 4,
+        "text": "Як забажаєш."
+      },
+      {
+        "i": 5,
+        "text": "Як забажаєш."
+      },
+      {
+        "i": 6,
+        "text": "Я йду..."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.62,
+        "text": "Now it begins.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.44,
+            "word": "Now"
+          },
+          {
+            "start": 0.44,
+            "end": 0.98,
+            "word": "it"
+          },
+          {
+            "start": 0.98,
+            "end": 1.62,
+            "word": "begins."
+          }
+        ]
+      },
+      {
+        "start": 2.38,
+        "end": 4.26,
+        "text": "I've seen the end.",
+        "words": [
+          {
+            "start": 2.38,
+            "end": 2.88,
+            "word": "I've"
+          },
+          {
+            "start": 2.88,
+            "end": 3.38,
+            "word": "seen"
+          },
+          {
+            "start": 3.38,
+            "end": 3.88,
+            "word": "the"
+          },
+          {
+            "start": 3.88,
+            "end": 4.26,
+            "word": "end."
+          }
+        ]
+      },
+      {
+        "start": 6.26,
+        "end": 6.94,
+        "text": "Very good.",
+        "words": [
+          {
+            "start": 6.26,
+            "end": 6.6,
+            "word": "Very"
+          },
+          {
+            "start": 6.6,
+            "end": 6.94,
+            "word": "good."
+          }
+        ]
+      },
+      {
+        "start": 12.0,
+        "end": 13.22,
+        "text": "Feed is the heart.",
+        "words": [
+          {
+            "start": 12.0,
+            "end": 12.34,
+            "word": "Feed"
+          },
+          {
+            "start": 12.34,
+            "end": 12.8,
+            "word": "is"
+          },
+          {
+            "start": 12.8,
+            "end": 12.96,
+            "word": "the"
+          },
+          {
+            "start": 12.96,
+            "end": 13.22,
+            "word": "heart."
+          }
+        ]
+      },
+      {
+        "start": 18.08,
+        "end": 18.82,
+        "text": "As you will.",
+        "words": [
+          {
+            "start": 18.08,
+            "end": 18.44,
+            "word": "As"
+          },
+          {
+            "start": 18.44,
+            "end": 18.6,
+            "word": "you"
+          },
+          {
+            "start": 18.6,
+            "end": 18.82,
+            "word": "will."
+          }
+        ]
+      },
+      {
+        "start": 23.54,
+        "end": 24.1,
+        "text": "As you will.",
+        "words": [
+          {
+            "start": 23.54,
+            "end": 23.62,
+            "word": "As"
+          },
+          {
+            "start": 23.62,
+            "end": 23.82,
+            "word": "you"
+          },
+          {
+            "start": 23.82,
+            "end": 24.1,
+            "word": "will."
+          }
+        ]
+      },
+      {
+        "start": 28.99,
+        "end": 29.95,
+        "text": "I am to-",
+        "words": [
+          {
+            "start": 28.99,
+            "end": 29.31,
+            "word": "I"
+          },
+          {
+            "start": 29.31,
+            "end": 29.75,
+            "word": "am"
+          },
+          {
+            "start": 29.75,
+            "end": 29.95,
+            "word": "to"
+          },
+          {
+            "start": 29.95,
+            "end": 29.95,
+            "word": "-"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "AffluentWittyVelociraptorSmoocherZ-vEnk_h9veJW59fGM",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "WE FW",
+      "views": 16,
+      "duration": 30,
+      "created_at": "2026-12-30T17:01:06Z",
+      "url": "https://www.twitch.tv/qojqva/clip/AffluentWittyVelociraptorSmoocherZ-vEnk_h9veJW59fGM",
+      "language": "en",
+      "score": 1.21
+    }
   }
 }

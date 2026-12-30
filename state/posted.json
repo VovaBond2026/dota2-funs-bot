@@ -5609,15 +5609,17 @@
         "via": "zernio",
         "post_id": "6b351f7b5baf8d8d31415e6d",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2026-12-30T20:30:00.000Z"
+        "status": "sending",
+        "due": "2026-12-30T20:30:00.000Z",
+        "metrics_at": "2026-12-30T20:31:21.529806+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b351f7de99453b5c3fd24b9",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2026-12-30T20:30:00.000Z"
+        "status": "sending",
+        "due": "2026-12-30T20:30:00.000Z",
+        "metrics_at": "2026-12-30T20:31:21.529806+00:00"
       }
     }
   },
@@ -5665,6 +5667,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-31T08:00:00.000Z"
+      }
+    }
+  },
+  "BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX": {
+    "meta": {
+      "clip_id": "BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX",
+      "clip_url": "https://www.twitch.tv/topson/clip/BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/BoredDeadMallardChefFrank-I3vX4BADkZbqFDZX.mp4",
+      "hook": "Топсон з Аганімом стирає ворогів",
+      "caption": "Топсон демонструє божевільну шкоду Puck з Аганімом у ключовий момент файту. А ви купуєте Аганім на Пака?",
+      "seo_line": "Topson Puck соло кіл з Аганімом у пабліку | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#puck",
+        "#topson"
+      ],
+      "hero": "Puck",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Topson на Puck уривається в бійку з Аганімом та миттєво знищує ворожого героя.",
+      "reason": "Швидкий та видовищний момент від Топсона з використанням Aghanim Scepter, який зрозумілий будь-якому гравцю в Доту.",
+      "window": [
+        34.5,
+        47.5
+      ],
+      "length_s": 15.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-30T20:56:17.100329+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b356ff334285f2e595ff458",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-31T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b356ff527c9baace24e05c4",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-31T11:30:00.000Z"
       }
     }
   }

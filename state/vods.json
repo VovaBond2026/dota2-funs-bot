@@ -798,14 +798,16 @@
  },
  "2973048980": {
   "streamer": "Topson",
-  "scanned": 20902,
+  "scanned": 26840,
   "cut": [
    87,
    1074,
    7685,
    2698,
    12679,
-   15979
+   15979,
+   21199,
+   24462
   ],
   "title": "Hi"
  },
@@ -814,5 +816,14 @@
   "scanned": 22081,
   "cut": [],
   "title": "HARDCORE POE 2 - IDK WHAT MY BUILD IS"
+ },
+ "2973119090": {
+  "streamer": "qojqva",
+  "scanned": 19110,
+  "cut": [
+   15200,
+   9117
+  ],
+  "title": "type 4 for good luck in 2027(shorter stream going dinner)"
  }
 }
