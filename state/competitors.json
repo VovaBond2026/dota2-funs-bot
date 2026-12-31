@@ -28839,7 +28839,7 @@
     ]
    ],
    "ratio": 4.32,
-   "fails": 1
+   "fails": 2
   },
   "BHJo0uDGgdA": {
    "channel": "Pirate (dota shorts)",
@@ -37377,6 +37377,136 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "kPEQjVCLd3U": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=kPEQjVCLd3U",
+   "channel": "Pirate (dota shorts)",
+   "title": "Can't catch this Storm Spirit ⚡😎⚡ #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-22T21:41:12+00:00",
+   "views": 1372,
+   "ratio": 0.18,
+   "analysed_at": "2026-12-31T00:31:51+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 24,
+   "content_type": "outplay",
+   "first_2s_visual": "Vertical Dota 2 gameplay clip centered on Storm Spirit (gpk~) in a chaotic teamfight.",
+   "first_2s_audio": "Dota 2 in-game combat sound effects and hero spell audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Storm Spirit (gpk~) zips into a chaotic teamfight."
+    },
+    {
+     "t": 3,
+     "what": "gpk~ zips back and forth, dodging enemy spells."
+    },
+    {
+     "t": 7,
+     "what": "Storm Spirit continues dancing through the fight with Ball Lightning."
+    },
+    {
+     "t": 13,
+     "what": "Announcer announces gpk~ is beyond GODLIKE as kills stack up."
+    },
+    {
+     "t": 18,
+     "what": "gpk~ zips around remaining enemy heroes while taking minimal damage."
+    },
+    {
+     "t": 23,
+     "what": "Storm Spirit zips away safely into the trees."
+    }
+   ],
+   "payoff_at_s": 16,
+   "ending": "Cuts abruptly as Storm Spirit zips away into safety.",
+   "loops": false,
+   "layout": "Vertical 9:16 screen crop centered on Storm Spirit with hero HUD visible at the bottom.",
+   "editing": "Raw replay clip with center crop, no dynamic cuts, slow-motion, or added visual effects.",
+   "subtitles": "none",
+   "sound": "Game sound effects and standard Dota 2 kill announcer callouts.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Descriptive title focusing on Storm Spirit's uncatchable mobility with hype emojis.",
+   "why": "The clip flopped because the first 2 seconds lack text or visual focus to anchor the viewer, presenting immediate visual chaos. The vertical crop makes a busy 5v5 teamfight extremely cluttered, making Storm Spirit's subtle spell dodges hard to appreciate on a mobile phone. At 24 seconds with no commentary, edits, or music, viewer retention drops before the play concludes.",
+   "copy_for_us": "When featuring highly mobile heroes like Storm Spirit, use zooms or brief slow-motion on key spell dodges so mobile viewers can clearly see the outplay.",
+   "replicable": 4,
+   "heroes": [
+    "Storm Spirit"
+   ],
+   "language": "en",
+   "who": "gpk~"
+  },
+  "FG_H9lXrz-A": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=FG_H9lXrz-A",
+   "channel": "Травоман DotA (RU, streamer clips)",
+   "title": "Нашел ИДЕАЛЬНОГО ТИММЕЙТА! #dota2 #дота2",
+   "published": "2026-12-26T14:59:25+00:00",
+   "views": 266439,
+   "ratio": 4.15,
+   "analysed_at": "2026-12-31T00:35:42+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 57.5,
+   "content_type": "streamer rage",
+   "first_2s_visual": "Travoman with glasses sits at his PC with hands clasped, looking stressed in front of a red brick background with gnome decorations. Below is the Dota 2 game lobby showing 'Rekrut I' and 'Иду к титану...'.",
+   "first_2s_audio": "Travoman says: 'Так, я полная поддержка.'",
+   "hook_text": "ИДУ К ТИТАНУ...",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Travoman talks about playing full support in a low-rank lobby."
+    },
+    {
+     "t": 6,
+     "what": "Gameplay of Faceless Void named BASS2rma; Travoman narrates how this player acts in previous matches."
+    },
+    {
+     "t": 17,
+     "what": "Travoman dramatically yells 'Я ему по барабану на этих крипов!' as Void ignores fights."
+    },
+    {
+     "t": 22,
+     "what": "Teamfight breaks out; Travoman complains about his support targets."
+    },
+    {
+     "t": 31,
+     "what": "Travoman laughs, finding a teammate on the lane named 'Я новенький'."
+    },
+    {
+     "t": 37,
+     "what": "Chronosphere is dropped in a chaotic teamfight, Travoman screaming in despair and funny high-pitched voice."
+    },
+    {
+     "t": 48,
+     "what": "Travoman analyzes Void jumping away after hitting once."
+    },
+    {
+     "t": 53,
+     "what": "Closing remarks about the impossible challenge of ranking up with this teammate."
+    }
+   ],
+   "payoff_at_s": 38.5,
+   "ending": "cut right after the streamer makes a funny gesture and expression, leaning back in disbelief",
+   "loops": false,
+   "layout": "9:16 crop, top half is the streamer facecam with green screen/brick wall background and sponsored logo, bottom half is Dota 2 gameplay footage",
+   "editing": "split screen, periodic facecam reactions, gameplay zooming in on specific actions, Russian subtitles, dynamic sound effects and meme inserts",
+   "subtitles": "Russian captions highlighting key words in bright colors",
+   "sound": "high energy streamer voice, commentary, game sounds, dramatic shouting and laughter",
+   "emotion": "laugh and cringe",
+   "context_needed": false,
+   "title_analysis": "curiosity and excitement: 'Found the IDEAL teammate!'",
+   "why": "The video performs well because of Travoman's highly expressive and emotional commentary paired with absurd low-MMR gameplay. The pacing holds attention through continuous comedic narration of a bad teammate, culminating in the chaotic Chronosphere teamfight around 38 seconds.",
+   "copy_for_us": "Pair expressive streamer facecam reactions at the top with chaotic gameplay moments below, and ensure prominent hook text is placed right at the beginning.",
+   "replicable": 4,
+   "heroes": [
+    "Faceless Void",
+    "Ogre Magi",
+    "Winter Wyvern"
+   ],
+   "language": "Russian",
+   "who": "Travoman"
   }
  },
  "synth_at": "2026-12-30T21:06:02+00:00",
