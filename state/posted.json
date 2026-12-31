@@ -5665,14 +5665,16 @@
         "post_id": "6b354aedc530189ab5162a07",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-31T08:00:00.000Z"
+        "due": "2026-12-31T08:00:00.000Z",
+        "metrics_at": "2026-12-31T08:01:37.440521+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b354af05445146c20fdf2ab",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-31T08:00:00.000Z"
+        "due": "2026-12-31T08:00:00.000Z",
+        "metrics_at": "2026-12-31T08:01:37.440521+00:00"
       }
     }
   },
@@ -5720,6 +5722,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2026-12-31T11:30:00.000Z"
+      }
+    }
+  },
+  "TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd": {
+    "meta": {
+      "clip_id": "TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd",
+      "clip_url": "https://www.twitch.tv/topson/clip/TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/TrappedConfidentRuffOhMyDog-ALx-uSE0q81pIMhd.mp4",
+      "hook": "Топсон зробив факап на старті",
+      "caption": "Топсон припустився прикрої помилки в перші ж хвилини. А як ви починаєте свої матчі в пабліку?",
+      "seo_line": "Topson Monkey King ранній факап у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Monkey King",
+      "hero_source": "hud",
+      "score": 6,
+      "what_happens": "Топсон помиляється на початку гри та робить факап на лінії.",
+      "reason": "Кліп містить звичайну гру та помилку стрімера без яскравого вибухового хайлайту чи епічного факапу, через що він менш привабливий для масового глядача.",
+      "window": [
+        0.0,
+        14.5
+      ],
+      "length_s": 17.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-31T08:09:24.759500+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b360db7a63ff2f390f6b9d7",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-31T15:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b360db8c2070bcb422acae8",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-31T15:00:00.000Z"
       }
     }
   }

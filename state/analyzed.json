@@ -121453,5 +121453,491 @@
       "language": "en",
       "score": 1.21
     }
+  },
+  "ObservantJazzyLarkHotPokket-6T-dFrXvUylcC_30": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Стример Topson сидить на стадії драфту та вибору героїв у меню гри.",
+    "reason": "На відео лише стадія вибору героїв (драфт) без ігрового процесу чи цікавих реакцій.",
+    "best_start": 0.0,
+    "best_end": 12.0,
+    "peak_time": 5.0,
+    "hook": "Топсон на стадії драфту",
+    "seo_line": "Topson стадія драфту та вибору героїв Dota 2",
+    "caption": "Topson спостерігає за стадією вибору героїв у матчі. Чи часто ви аналізуєте драфти суперників?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Черга суперників обирати і ваша черга обирати"
+      },
+      {
+        "i": 1,
+        "text": "Ваші вороги обирають і ваша черга обирати"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.29,
+        "end": 20.98,
+        "text": "Enemies turn to pick and your turn to pick",
+        "words": [
+          {
+            "start": 2.29,
+            "end": 3.11,
+            "word": "Enemies"
+          },
+          {
+            "start": 3.11,
+            "end": 3.41,
+            "word": "turn"
+          },
+          {
+            "start": 3.41,
+            "end": 3.73,
+            "word": "to"
+          },
+          {
+            "start": 3.73,
+            "end": 4.05,
+            "word": "pick"
+          },
+          {
+            "start": 4.05,
+            "end": 4.89,
+            "word": "and"
+          },
+          {
+            "start": 19.7,
+            "end": 19.94,
+            "word": "your"
+          },
+          {
+            "start": 19.94,
+            "end": 20.34,
+            "word": "turn"
+          },
+          {
+            "start": 20.34,
+            "end": 20.68,
+            "word": "to"
+          },
+          {
+            "start": 20.68,
+            "end": 20.98,
+            "word": "pick"
+          }
+        ]
+      },
+      {
+        "start": 22.08,
+        "end": 26.06,
+        "text": "Your enemies to pick and your turn to pick",
+        "words": [
+          {
+            "start": 22.08,
+            "end": 22.76,
+            "word": "Your"
+          },
+          {
+            "start": 22.76,
+            "end": 23.22,
+            "word": "enemies"
+          },
+          {
+            "start": 23.22,
+            "end": 23.58,
+            "word": "to"
+          },
+          {
+            "start": 23.58,
+            "end": 23.8,
+            "word": "pick"
+          },
+          {
+            "start": 23.8,
+            "end": 24.78,
+            "word": "and"
+          },
+          {
+            "start": 24.78,
+            "end": 25.02,
+            "word": "your"
+          },
+          {
+            "start": 25.02,
+            "end": 25.44,
+            "word": "turn"
+          },
+          {
+            "start": 25.44,
+            "end": 25.78,
+            "word": "to"
+          },
+          {
+            "start": 25.78,
+            "end": 26.06,
+            "word": "pick"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "ObservantJazzyLarkHotPokket-6T-dFrXvUylcC_30",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Hi",
+      "views": 49,
+      "duration": 30,
+      "created_at": "2026-12-30T12:57:23Z",
+      "url": "https://www.twitch.tv/topson/clip/ObservantJazzyLarkHotPokket-6T-dFrXvUylcC_30",
+      "language": "en",
+      "score": 0.81
+    }
+  },
+  "EnthusiasticSoftHippoM4xHeh-UyQfh6G_embieDYu": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон чекає на початок матчу на екрані вибору та завантаження героїв.",
+    "reason": "У кліпі відсутній геймплей, екшен чи цікаві моменти, це просто екран вибору героя та завантаження.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 5.0,
+    "hook": "Топсон чекає на початок гри",
+    "seo_line": "Topson Clockwerk вибір героя чекає матч Dota 2",
+    "caption": "Топсон чекає на старт чергового матчу. А скільки часу у вас іде на пошук та пік?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Мм-хм"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 20.5,
+        "end": 21.2,
+        "text": "Mm-hmm",
+        "words": [
+          {
+            "start": 20.5,
+            "end": 21.02,
+            "word": "Mm"
+          },
+          {
+            "start": 21.02,
+            "end": 21.2,
+            "word": "-hmm"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "EnthusiasticSoftHippoM4xHeh-UyQfh6G_embieDYu",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Hi",
+      "views": 37,
+      "duration": 60,
+      "created_at": "2026-12-30T12:59:20Z",
+      "url": "https://www.twitch.tv/topson/clip/EnthusiasticSoftHippoM4xHeh-UyQfh6G_embieDYu",
+      "language": "en",
+      "score": 0.61
+    }
+  },
+  "CuteSourDinosaurTwitchRPG-UxAOtmufpN1TIW-n": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Topson на Clockwerk розмінюється здоров'ям із Tiny на лайні на початку гри.",
+    "reason": "Рутинний розмін ресурсами на лайні без епічного вбивства, гучного фейлу чи видовищного моменту.",
+    "best_start": 43.0,
+    "best_end": 59.0,
+    "peak_time": 54.0,
+    "hook": "Topson показує розмін на Clockwerk",
+    "seo_line": "Topson Clockwerk розмін на лайні | Dota 2",
+    "caption": "Topson активно розмінюється здоров'ям проти Tiny у ранній грі. Як вам Clockwerk на лайні від Топсона?",
+    "hashtags": [
+      "#dota2 contrast_color_pop=false",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Багато роботи"
+      },
+      {
+        "i": 1,
+        "text": "О мій Бог"
+      },
+      {
+        "i": 2,
+        "text": "Перша кров"
+      },
+      {
+        "i": 3,
+        "text": "Скріплюю свою обіцянку"
+      },
+      {
+        "i": 4,
+        "text": "Так, ха-ха-ха"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.81,
+        "end": 3.51,
+        "text": "much to do",
+        "words": [
+          {
+            "start": 1.81,
+            "end": 2.37,
+            "word": "much"
+          },
+          {
+            "start": 2.37,
+            "end": 2.63,
+            "word": "to"
+          },
+          {
+            "start": 2.63,
+            "end": 3.51,
+            "word": "do"
+          }
+        ]
+      },
+      {
+        "start": 4.88,
+        "end": 6.38,
+        "text": "oh my god",
+        "words": [
+          {
+            "start": 4.88,
+            "end": 5.4,
+            "word": "oh"
+          },
+          {
+            "start": 5.4,
+            "end": 5.64,
+            "word": "my"
+          },
+          {
+            "start": 5.64,
+            "end": 6.38,
+            "word": "god"
+          }
+        ]
+      },
+      {
+        "start": 7.11,
+        "end": 8.44,
+        "text": "first blood",
+        "words": [
+          {
+            "start": 7.11,
+            "end": 7.68,
+            "word": "first"
+          },
+          {
+            "start": 7.68,
+            "end": 8.44,
+            "word": "blood"
+          }
+        ]
+      },
+      {
+        "start": 8.44,
+        "end": 12.94,
+        "text": "seal my promise of the million",
+        "words": [
+          {
+            "start": 8.44,
+            "end": 9.18,
+            "word": "seal"
+          },
+          {
+            "start": 11.42,
+            "end": 11.74,
+            "word": "my"
+          },
+          {
+            "start": 11.74,
+            "end": 12.32,
+            "word": "promise"
+          },
+          {
+            "start": 12.32,
+            "end": 12.54,
+            "word": "of"
+          },
+          {
+            "start": 12.54,
+            "end": 12.66,
+            "word": "the"
+          },
+          {
+            "start": 12.66,
+            "end": 12.94,
+            "word": "million"
+          }
+        ]
+      },
+      {
+        "start": 12.94,
+        "end": 29.85,
+        "text": "yeah hahaha",
+        "words": [
+          {
+            "start": 12.94,
+            "end": 14.3,
+            "word": "yeah"
+          },
+          {
+            "start": 29.09,
+            "end": 29.85,
+            "word": "hahaha"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CuteSourDinosaurTwitchRPG-UxAOtmufpN1TIW-n",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Hi",
+      "views": 32,
+      "duration": 60,
+      "created_at": "2026-12-30T13:01:52Z",
+      "url": "https://www.twitch.tv/topson/clip/CuteSourDinosaurTwitchRPG-UxAOtmufpN1TIW-n",
+      "language": "en",
+      "score": 0.53
+    }
+  },
+  "PolishedTentativeCoyoteFrankerZ-v0mdqY2wEk9vLSOV": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Topson сидить на стадії драфту героїв перед початком матчу.",
+    "reason": "У відео немає ігрового процесу або цікавих моментів, лише екран вибору героїв.",
+    "best_start": 0.0,
+    "best_end": 12.0,
+    "peak_time": 0.0,
+    "hook": "Topson на стадії драфту",
+    "seo_line": "Topson стадія вибору героїв у Dota 2",
+    "caption": "Topson чекає на свій пік у рейтинговому матчі. Якого героя ви найчастіше пікаєте в цій стадії?",
+    "hashtags": [
+      "#dota2 offertech",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Черга вашої команди обирати"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 19.28,
+        "end": 27.48,
+        "text": "Turn to pick your turn to pick your turn to pick",
+        "words": [
+          {
+            "start": 19.28,
+            "end": 19.82,
+            "word": "Turn"
+          },
+          {
+            "start": 19.82,
+            "end": 20.14,
+            "word": "to"
+          },
+          {
+            "start": 20.14,
+            "end": 20.44,
+            "word": "pick"
+          },
+          {
+            "start": 22.3,
+            "end": 23.36,
+            "word": "your"
+          },
+          {
+            "start": 23.36,
+            "end": 23.8,
+            "word": "turn"
+          },
+          {
+            "start": 23.8,
+            "end": 24.06,
+            "word": "to"
+          },
+          {
+            "start": 24.06,
+            "end": 24.38,
+            "word": "pick"
+          },
+          {
+            "start": 24.38,
+            "end": 25.76,
+            "word": "your"
+          },
+          {
+            "start": 25.76,
+            "end": 26.16,
+            "word": "turn"
+          },
+          {
+            "start": 26.16,
+            "end": 26.58,
+            "word": "to"
+          },
+          {
+            "start": 26.58,
+            "end": 27.48,
+            "word": "pick"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PolishedTentativeCoyoteFrankerZ-v0mdqY2wEk9vLSOV",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Hi",
+      "views": 27,
+      "duration": 30,
+      "created_at": "2026-12-30T13:43:52Z",
+      "url": "https://www.twitch.tv/topson/clip/PolishedTentativeCoyoteFrankerZ-v0mdqY2wEk9vLSOV",
+      "language": "en",
+      "score": 0.47
+    }
   }
 }
