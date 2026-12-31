@@ -5987,5 +5987,52 @@
         "due": "2026-12-31T20:30:00.000Z"
       }
     }
+  },
+  "vod2973978353-28714": {
+    "meta": {
+      "clip_id": "vod2973978353-28714",
+      "clip_url": "https://www.twitch.tv/videos/2973978353?t=7h58m34s",
+      "streamer": "SingSing",
+      "twitch": "https://twitch.tv/singsing",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2973978353-28714.mp4",
+      "hook": "SingSing проти боса у Crownfall",
+      "caption": "SingSing разом із командою здолали боса Puppet King у події Crownfall. А ви вже пройшли цей режим?",
+      "seo_line": "SingSing битва проти боса Puppet King у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#singsing"
+      ],
+      "hero": "unknown",
+      "hero_source": "unknown",
+      "score": 5,
+      "what_happens": "SingSing разом із командою долає івентового боса Cogliacci в подіях Crownfall.",
+      "reason": "Звичайна перемога над босом у міні-грі Crownfall без яскравого фейлу чи епічного моменту.",
+      "window": [
+        19.5,
+        44.5
+      ],
+      "length_s": 27.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-31T19:37:48.818172+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b36af0f3d2e5d15e132da8a",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-01T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b36af120717fb0443e145c1",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-01T08:00:00.000Z"
+      }
+    }
   }
 }

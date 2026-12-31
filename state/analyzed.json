@@ -126093,5 +126093,1396 @@
       "language": "en",
       "score": 2.35
     }
+  },
+  "vod2973978353-28714": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "SingSing разом із командою долає івентового боса Cogliacci в подіях Crownfall.",
+    "reason": "Звичайна перемога над босом у міні-грі Crownfall без яскравого фейлу чи епічного моменту.",
+    "best_start": 20.0,
+    "best_end": 44.0,
+    "peak_time": 41.0,
+    "hook": "SingSing проти боса у Crownfall",
+    "seo_line": "SingSing битва проти боса Puppet King у Dota 2",
+    "caption": "SingSing разом із командою здолали боса Puppet King у події Crownfall. А ви вже пройшли цей режим?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#singsing"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ну, це перерва, тож це бічний бос."
+      },
+      {
+        "i": 1,
+        "text": "У сенсі, це краще за мій бар'єр від фізичної шкоди."
+      },
+      {
+        "i": 2,
+        "text": "Я можу атакувати його, коли він пускає ці бомби по екрану?"
+      },
+      {
+        "i": 3,
+        "text": "Чи він невразливий?"
+      },
+      {
+        "i": 4,
+        "text": "Ті штуки, що летять через екран і вибухають."
+      },
+      {
+        "i": 5,
+        "text": "Ти можеш бити його просто зараз."
+      },
+      {
+        "i": 6,
+        "text": "Вперед, вперед, вперед."
+      },
+      {
+        "i": 7,
+        "text": "Будь сміливим."
+      },
+      {
+        "i": 8,
+        "text": "Будьте сміливим, сер."
+      },
+      {
+        "i": 9,
+        "text": "Давай."
+      },
+      {
+        "i": 10,
+        "text": "Оу."
+      },
+      {
+        "i": 11,
+        "text": "Нічого собі."
+      },
+      {
+        "i": 12,
+        "text": "Так!"
+      },
+      {
+        "i": 13,
+        "text": "Граємо у відеогру."
+      },
+      {
+        "i": 14,
+        "text": "Ні, це відчувається як PoE."
+      },
+      {
+        "i": 15,
+        "text": "Якось дивно."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.9,
+        "end": 6.66,
+        "text": "I mean, it's a break, so it's a side governor.",
+        "words": [
+          {
+            "start": 2.9,
+            "end": 3.34,
+            "word": "I"
+          },
+          {
+            "start": 4.78,
+            "end": 5.22,
+            "word": "mean,"
+          },
+          {
+            "start": 5.4,
+            "end": 5.58,
+            "word": "it's"
+          },
+          {
+            "start": 5.58,
+            "end": 5.6,
+            "word": "a"
+          },
+          {
+            "start": 5.6,
+            "end": 5.78,
+            "word": "break,"
+          },
+          {
+            "start": 5.86,
+            "end": 5.98,
+            "word": "so"
+          },
+          {
+            "start": 5.98,
+            "end": 6.1,
+            "word": "it's"
+          },
+          {
+            "start": 6.1,
+            "end": 6.16,
+            "word": "a"
+          },
+          {
+            "start": 6.16,
+            "end": 6.36,
+            "word": "side"
+          },
+          {
+            "start": 6.36,
+            "end": 6.66,
+            "word": "governor."
+          }
+        ]
+      },
+      {
+        "start": 12.0,
+        "end": 18.91,
+        "text": "I mean, it's anything's better than my 10, physical damage barrier.",
+        "words": [
+          {
+            "start": 12.0,
+            "end": 12.44,
+            "word": "I"
+          },
+          {
+            "start": 15.67,
+            "end": 16.11,
+            "word": "mean,"
+          },
+          {
+            "start": 16.25,
+            "end": 16.39,
+            "word": "it's"
+          },
+          {
+            "start": 16.39,
+            "end": 16.91,
+            "word": "anything's"
+          },
+          {
+            "start": 16.91,
+            "end": 17.05,
+            "word": "better"
+          },
+          {
+            "start": 17.05,
+            "end": 17.19,
+            "word": "than"
+          },
+          {
+            "start": 17.19,
+            "end": 17.35,
+            "word": "my"
+          },
+          {
+            "start": 17.35,
+            "end": 17.57,
+            "word": "10,"
+          },
+          {
+            "start": 17.89,
+            "end": 18.23,
+            "word": "physical"
+          },
+          {
+            "start": 18.23,
+            "end": 18.57,
+            "word": "damage"
+          },
+          {
+            "start": 18.57,
+            "end": 18.91,
+            "word": "barrier."
+          }
+        ]
+      },
+      {
+        "start": 19.65,
+        "end": 22.25,
+        "text": "Can I attack him when he does the bomb skill that goes across the screen?",
+        "words": [
+          {
+            "start": 19.65,
+            "end": 19.85,
+            "word": "Can"
+          },
+          {
+            "start": 19.85,
+            "end": 19.99,
+            "word": "I"
+          },
+          {
+            "start": 19.99,
+            "end": 20.29,
+            "word": "attack"
+          },
+          {
+            "start": 20.29,
+            "end": 20.41,
+            "word": "him"
+          },
+          {
+            "start": 20.41,
+            "end": 20.47,
+            "word": "when"
+          },
+          {
+            "start": 20.47,
+            "end": 20.55,
+            "word": "he"
+          },
+          {
+            "start": 20.55,
+            "end": 20.71,
+            "word": "does"
+          },
+          {
+            "start": 20.71,
+            "end": 20.91,
+            "word": "the"
+          },
+          {
+            "start": 20.91,
+            "end": 21.21,
+            "word": "bomb"
+          },
+          {
+            "start": 21.21,
+            "end": 21.47,
+            "word": "skill"
+          },
+          {
+            "start": 21.47,
+            "end": 21.63,
+            "word": "that"
+          },
+          {
+            "start": 21.63,
+            "end": 21.75,
+            "word": "goes"
+          },
+          {
+            "start": 21.75,
+            "end": 21.97,
+            "word": "across"
+          },
+          {
+            "start": 21.97,
+            "end": 22.09,
+            "word": "the"
+          },
+          {
+            "start": 22.09,
+            "end": 22.25,
+            "word": "screen?"
+          }
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 24.98,
+        "text": "Or is he vulnerable?",
+        "words": [
+          {
+            "start": 24.38,
+            "end": 24.62,
+            "word": "Or"
+          },
+          {
+            "start": 24.62,
+            "end": 24.7,
+            "word": "is"
+          },
+          {
+            "start": 24.7,
+            "end": 24.76,
+            "word": "he"
+          },
+          {
+            "start": 24.76,
+            "end": 24.98,
+            "word": "vulnerable?"
+          }
+        ]
+      },
+      {
+        "start": 27.14,
+        "end": 29.7,
+        "text": "The things that go across the screen and explode.",
+        "words": [
+          {
+            "start": 27.14,
+            "end": 27.58,
+            "word": "The"
+          },
+          {
+            "start": 27.58,
+            "end": 28.02,
+            "word": "things"
+          },
+          {
+            "start": 28.02,
+            "end": 28.28,
+            "word": "that"
+          },
+          {
+            "start": 28.28,
+            "end": 28.54,
+            "word": "go"
+          },
+          {
+            "start": 28.54,
+            "end": 28.8,
+            "word": "across"
+          },
+          {
+            "start": 28.8,
+            "end": 28.94,
+            "word": "the"
+          },
+          {
+            "start": 28.94,
+            "end": 29.18,
+            "word": "screen"
+          },
+          {
+            "start": 29.18,
+            "end": 29.42,
+            "word": "and"
+          },
+          {
+            "start": 29.42,
+            "end": 29.7,
+            "word": "explode."
+          }
+        ]
+      },
+      {
+        "start": 30.1,
+        "end": 31.56,
+        "text": "You can hit him right now.",
+        "words": [
+          {
+            "start": 30.1,
+            "end": 30.38,
+            "word": "You"
+          },
+          {
+            "start": 30.38,
+            "end": 30.88,
+            "word": "can"
+          },
+          {
+            "start": 30.88,
+            "end": 31.06,
+            "word": "hit"
+          },
+          {
+            "start": 31.06,
+            "end": 31.18,
+            "word": "him"
+          },
+          {
+            "start": 31.18,
+            "end": 31.3,
+            "word": "right"
+          },
+          {
+            "start": 31.3,
+            "end": 31.56,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 32.36,
+        "end": 33.54,
+        "text": "Go, go, go, go.",
+        "words": [
+          {
+            "start": 32.36,
+            "end": 33.0,
+            "word": "Go,"
+          },
+          {
+            "start": 33.08,
+            "end": 33.24,
+            "word": "go,"
+          },
+          {
+            "start": 33.28,
+            "end": 33.48,
+            "word": "go,"
+          },
+          {
+            "start": 33.54,
+            "end": 33.54,
+            "word": "go."
+          }
+        ]
+      },
+      {
+        "start": 33.56,
+        "end": 33.96,
+        "text": "Be brave.",
+        "words": [
+          {
+            "start": 33.56,
+            "end": 33.92,
+            "word": "Be"
+          },
+          {
+            "start": 33.92,
+            "end": 33.96,
+            "word": "brave."
+          }
+        ]
+      },
+      {
+        "start": 36.06,
+        "end": 37.1,
+        "text": "Be brave, sir.",
+        "words": [
+          {
+            "start": 36.06,
+            "end": 36.42,
+            "word": "Be"
+          },
+          {
+            "start": 36.42,
+            "end": 36.7,
+            "word": "brave,"
+          },
+          {
+            "start": 36.96,
+            "end": 37.1,
+            "word": "sir."
+          }
+        ]
+      },
+      {
+        "start": 37.36,
+        "end": 38.08,
+        "text": "I give you.",
+        "words": [
+          {
+            "start": 37.36,
+            "end": 37.36,
+            "word": "I"
+          },
+          {
+            "start": 37.36,
+            "end": 37.44,
+            "word": "give"
+          },
+          {
+            "start": 37.44,
+            "end": 38.08,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 38.32,
+        "end": 38.68,
+        "text": "Oh.",
+        "words": [
+          {
+            "start": 38.32,
+            "end": 38.68,
+            "word": "Oh."
+          }
+        ]
+      },
+      {
+        "start": 38.76,
+        "end": 39.38,
+        "text": "Holy.",
+        "words": [
+          {
+            "start": 38.76,
+            "end": 39.38,
+            "word": "Holy."
+          }
+        ]
+      },
+      {
+        "start": 40.14,
+        "end": 40.78,
+        "text": "Yes.",
+        "words": [
+          {
+            "start": 40.14,
+            "end": 40.78,
+            "word": "Yes."
+          }
+        ]
+      },
+      {
+        "start": 41.76,
+        "end": 43.44,
+        "text": "Playing the video game.",
+        "words": [
+          {
+            "start": 41.76,
+            "end": 42.4,
+            "word": "Playing"
+          },
+          {
+            "start": 42.4,
+            "end": 42.64,
+            "word": "the"
+          },
+          {
+            "start": 42.64,
+            "end": 43.02,
+            "word": "video"
+          },
+          {
+            "start": 43.02,
+            "end": 43.44,
+            "word": "game."
+          }
+        ]
+      },
+      {
+        "start": 44.2,
+        "end": 45.4,
+        "text": "No, it feels like Pewee.",
+        "words": [
+          {
+            "start": 44.2,
+            "end": 44.4,
+            "word": "No,"
+          },
+          {
+            "start": 44.5,
+            "end": 44.5,
+            "word": "it"
+          },
+          {
+            "start": 44.5,
+            "end": 44.68,
+            "word": "feels"
+          },
+          {
+            "start": 44.68,
+            "end": 44.9,
+            "word": "like"
+          },
+          {
+            "start": 44.9,
+            "end": 45.4,
+            "word": "Pewee."
+          }
+        ]
+      },
+      {
+        "start": 47.52,
+        "end": 49.12,
+        "text": "It feels off.",
+        "words": [
+          {
+            "start": 47.52,
+            "end": 48.16,
+            "word": "It"
+          },
+          {
+            "start": 48.16,
+            "end": 48.8,
+            "word": "feels"
+          },
+          {
+            "start": 48.8,
+            "end": 49.12,
+            "word": "off."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973978353-28714",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "HCGF - LAST RUN, TRYING DOTA PVE MODE AFTER !RIP1",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T11:04:50Z",
+      "url": "https://www.twitch.tv/videos/2973978353?t=7h58m34s",
+      "login": "singsing",
+      "language": "en",
+      "score": 12.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973978353-28714.mp4"
+    }
+  },
+  "vod2973978353-28560": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Legion Commander",
+    "hero_source": "hud",
+    "what_happens": "SingSing розглядає предмети в магазині кастомного режиму та разом із тіммейтами глузує з марності BKB.",
+    "reason": "Більша частина кліпу проходить у меню вибору предметів без реального файту чи екшену, що не утримає випадкового глядача.",
+    "best_start": 8.0,
+    "best_end": 23.5,
+    "peak_time": 18.7,
+    "hook": "Що робить BKB у кастомці",
+    "seo_line": "SingSing Legion Commander тестує BKB у кастомці Dota 2",
+    "caption": "SingSing намагається з'ясувати користь BKB у кастомному режимі. А ви часто берете BKB у таких модах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#singsing",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я зараз зливаюся, чи як?"
+      },
+      {
+        "i": 1,
+        "text": "Можу взяти Wind Waker просто зараз, якщо сцикувати."
+      },
+      {
+        "i": 2,
+        "text": "У мене є Wind Waker для тебе, Свен."
+      },
+      {
+        "i": 3,
+        "text": "Окей, тоді без боягузтва."
+      },
+      {
+        "i": 4,
+        "text": "А що тут узагалі робить BKB?"
+      },
+      {
+        "i": 5,
+        "text": "Ні ху..."
+      },
+      {
+        "i": 6,
+        "text": "Нічого? Чудово."
+      },
+      {
+        "i": 7,
+        "text": "Радий, що тут є такий вибір."
+      },
+      {
+        "i": 8,
+        "text": "У сенсі, взагалі нічого."
+      },
+      {
+        "i": 9,
+        "text": "Тут написано: дає імунітет до чистої шкоди."
+      },
+      {
+        "i": 10,
+        "text": "Це ж брехня."
+      },
+      {
+        "i": 11,
+        "text": "Абсолютно повний нуль."
+      },
+      {
+        "i": 12,
+        "text": "Це жесть, чувак."
+      },
+      {
+        "i": 13,
+        "text": "Ні, я можу дати тобі Wind Waker."
+      },
+      {
+        "i": 14,
+        "text": "Добре."
+      },
+      {
+        "i": 15,
+        "text": "О, я отримав Watcher's Gaze."
+      },
+      {
+        "i": 16,
+        "text": "Я навіть не знаю, що воно робить, але погляд у нас є."
+      },
+      {
+        "i": 17,
+        "text": "Погляд?"
+      },
+      {
+        "i": 18,
+        "text": "Так-так, тепер витріщаємося."
+      },
+      {
+        "i": 19,
+        "text": "О, дідько."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.86,
+        "text": "Am I pussying out here?",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.08,
+            "word": "Am"
+          },
+          {
+            "start": 0.08,
+            "end": 0.18,
+            "word": "I"
+          },
+          {
+            "start": 0.18,
+            "end": 0.5,
+            "word": "pussying"
+          },
+          {
+            "start": 0.5,
+            "end": 0.68,
+            "word": "out"
+          },
+          {
+            "start": 0.68,
+            "end": 0.86,
+            "word": "here?"
+          }
+        ]
+      },
+      {
+        "start": 1.92,
+        "end": 4.7,
+        "text": "I can go Wind Waker right now, if pussie.",
+        "words": [
+          {
+            "start": 1.92,
+            "end": 2.36,
+            "word": "I"
+          },
+          {
+            "start": 2.36,
+            "end": 2.5,
+            "word": "can"
+          },
+          {
+            "start": 2.5,
+            "end": 2.64,
+            "word": "go"
+          },
+          {
+            "start": 2.64,
+            "end": 2.8,
+            "word": "Wind"
+          },
+          {
+            "start": 2.8,
+            "end": 2.96,
+            "word": "Waker"
+          },
+          {
+            "start": 2.96,
+            "end": 3.2,
+            "word": "right"
+          },
+          {
+            "start": 3.2,
+            "end": 3.46,
+            "word": "now,"
+          },
+          {
+            "start": 3.64,
+            "end": 4.28,
+            "word": "if"
+          },
+          {
+            "start": 4.28,
+            "end": 4.7,
+            "word": "pussie."
+          }
+        ]
+      },
+      {
+        "start": 4.7,
+        "end": 6.22,
+        "text": "I have Wind Waker for you, Sven.",
+        "words": [
+          {
+            "start": 4.7,
+            "end": 4.92,
+            "word": "I"
+          },
+          {
+            "start": 4.92,
+            "end": 5.42,
+            "word": "have"
+          },
+          {
+            "start": 5.42,
+            "end": 5.6,
+            "word": "Wind"
+          },
+          {
+            "start": 5.6,
+            "end": 5.76,
+            "word": "Waker"
+          },
+          {
+            "start": 5.76,
+            "end": 5.96,
+            "word": "for"
+          },
+          {
+            "start": 5.96,
+            "end": 6.08,
+            "word": "you,"
+          },
+          {
+            "start": 6.16,
+            "end": 6.22,
+            "word": "Sven."
+          }
+        ]
+      },
+      {
+        "start": 7.1,
+        "end": 8.12,
+        "text": "Okay, then no pussie.",
+        "words": [
+          {
+            "start": 7.1,
+            "end": 7.46,
+            "word": "Okay,"
+          },
+          {
+            "start": 7.52,
+            "end": 7.6,
+            "word": "then"
+          },
+          {
+            "start": 7.6,
+            "end": 7.76,
+            "word": "no"
+          },
+          {
+            "start": 7.76,
+            "end": 8.12,
+            "word": "pussie."
+          }
+        ]
+      },
+      {
+        "start": 8.38,
+        "end": 9.24,
+        "text": "What does BKB do in this?",
+        "words": [
+          {
+            "start": 8.38,
+            "end": 8.48,
+            "word": "What"
+          },
+          {
+            "start": 8.48,
+            "end": 8.62,
+            "word": "does"
+          },
+          {
+            "start": 8.62,
+            "end": 8.9,
+            "word": "BKB"
+          },
+          {
+            "start": 8.9,
+            "end": 9.0,
+            "word": "do"
+          },
+          {
+            "start": 9.0,
+            "end": 9.08,
+            "word": "in"
+          },
+          {
+            "start": 9.08,
+            "end": 9.24,
+            "word": "this?"
+          }
+        ]
+      },
+      {
+        "start": 10.44,
+        "end": 11.08,
+        "text": "Fuck all.",
+        "words": [
+          {
+            "start": 10.44,
+            "end": 10.88,
+            "word": "Fuck"
+          },
+          {
+            "start": 10.88,
+            "end": 11.08,
+            "word": "all."
+          }
+        ]
+      },
+      {
+        "start": 11.46,
+        "end": 12.54,
+        "text": "Fuck all? Nice.",
+        "words": [
+          {
+            "start": 11.46,
+            "end": 11.74,
+            "word": "Fuck"
+          },
+          {
+            "start": 11.74,
+            "end": 12.0,
+            "word": "all?"
+          },
+          {
+            "start": 12.36,
+            "end": 12.54,
+            "word": "Nice."
+          }
+        ]
+      },
+      {
+        "start": 12.84,
+        "end": 14.16,
+        "text": "I'm glad it's an option in this.",
+        "words": [
+          {
+            "start": 12.84,
+            "end": 13.04,
+            "word": "I'm"
+          },
+          {
+            "start": 13.04,
+            "end": 13.26,
+            "word": "glad"
+          },
+          {
+            "start": 13.26,
+            "end": 13.52,
+            "word": "it's"
+          },
+          {
+            "start": 13.52,
+            "end": 13.6,
+            "word": "an"
+          },
+          {
+            "start": 13.6,
+            "end": 13.82,
+            "word": "option"
+          },
+          {
+            "start": 13.82,
+            "end": 14.0,
+            "word": "in"
+          },
+          {
+            "start": 14.0,
+            "end": 14.16,
+            "word": "this."
+          }
+        ]
+      },
+      {
+        "start": 14.3,
+        "end": 14.9,
+        "text": "I mean, that's fuck all.",
+        "words": [
+          {
+            "start": 14.3,
+            "end": 14.3,
+            "word": "I"
+          },
+          {
+            "start": 14.3,
+            "end": 14.36,
+            "word": "mean,"
+          },
+          {
+            "start": 14.42,
+            "end": 14.52,
+            "word": "that's"
+          },
+          {
+            "start": 14.52,
+            "end": 14.66,
+            "word": "fuck"
+          },
+          {
+            "start": 14.66,
+            "end": 14.9,
+            "word": "all."
+          }
+        ]
+      },
+      {
+        "start": 15.84,
+        "end": 18.44,
+        "text": "It says become immune to pure damage.",
+        "words": [
+          {
+            "start": 15.84,
+            "end": 16.28,
+            "word": "It"
+          },
+          {
+            "start": 16.28,
+            "end": 16.46,
+            "word": "says"
+          },
+          {
+            "start": 16.46,
+            "end": 17.42,
+            "word": "become"
+          },
+          {
+            "start": 17.42,
+            "end": 17.72,
+            "word": "immune"
+          },
+          {
+            "start": 17.72,
+            "end": 17.94,
+            "word": "to"
+          },
+          {
+            "start": 17.94,
+            "end": 18.1,
+            "word": "pure"
+          },
+          {
+            "start": 18.1,
+            "end": 18.44,
+            "word": "damage."
+          }
+        ]
+      },
+      {
+        "start": 18.72,
+        "end": 19.5,
+        "text": "That is a lie.",
+        "words": [
+          {
+            "start": 18.72,
+            "end": 18.82,
+            "word": "That"
+          },
+          {
+            "start": 18.82,
+            "end": 18.98,
+            "word": "is"
+          },
+          {
+            "start": 18.98,
+            "end": 19.1,
+            "word": "a"
+          },
+          {
+            "start": 19.1,
+            "end": 19.5,
+            "word": "lie."
+          }
+        ]
+      },
+      {
+        "start": 20.62,
+        "end": 22.08,
+        "text": "Absolutely fucking fuck all.",
+        "words": [
+          {
+            "start": 20.62,
+            "end": 21.06,
+            "word": "Absolutely"
+          },
+          {
+            "start": 21.06,
+            "end": 21.5,
+            "word": "fucking"
+          },
+          {
+            "start": 21.5,
+            "end": 21.8,
+            "word": "fuck"
+          },
+          {
+            "start": 21.8,
+            "end": 22.08,
+            "word": "all."
+          }
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 25.36,
+        "text": "That's messed up, man.",
+        "words": [
+          {
+            "start": 24.38,
+            "end": 24.74,
+            "word": "That's"
+          },
+          {
+            "start": 24.74,
+            "end": 24.88,
+            "word": "messed"
+          },
+          {
+            "start": 24.88,
+            "end": 25.14,
+            "word": "up,"
+          },
+          {
+            "start": 25.2,
+            "end": 25.36,
+            "word": "man."
+          }
+        ]
+      },
+      {
+        "start": 26.12,
+        "end": 27.56,
+        "text": "No, I can Wind Waker you.",
+        "words": [
+          {
+            "start": 26.12,
+            "end": 26.44,
+            "word": "No,"
+          },
+          {
+            "start": 26.48,
+            "end": 26.56,
+            "word": "I"
+          },
+          {
+            "start": 26.56,
+            "end": 26.78,
+            "word": "can"
+          },
+          {
+            "start": 26.78,
+            "end": 27.08,
+            "word": "Wind"
+          },
+          {
+            "start": 27.08,
+            "end": 27.3,
+            "word": "Waker"
+          },
+          {
+            "start": 27.3,
+            "end": 27.56,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 28.34,
+        "end": 28.66,
+        "text": "All right.",
+        "words": [
+          {
+            "start": 28.34,
+            "end": 28.5,
+            "word": "All"
+          },
+          {
+            "start": 28.5,
+            "end": 28.66,
+            "word": "right."
+          }
+        ]
+      },
+      {
+        "start": 34.17,
+        "end": 36.11,
+        "text": "Oh, I got the watcher's gaze.",
+        "words": [
+          {
+            "start": 34.17,
+            "end": 34.69,
+            "word": "Oh,"
+          },
+          {
+            "start": 34.75,
+            "end": 34.89,
+            "word": "I"
+          },
+          {
+            "start": 34.89,
+            "end": 35.03,
+            "word": "got"
+          },
+          {
+            "start": 35.03,
+            "end": 35.19,
+            "word": "the"
+          },
+          {
+            "start": 35.19,
+            "end": 35.71,
+            "word": "watcher's"
+          },
+          {
+            "start": 35.71,
+            "end": 36.11,
+            "word": "gaze."
+          }
+        ]
+      },
+      {
+        "start": 38.7,
+        "end": 41.42,
+        "text": "I don't even know what it does, but now we have gaze.",
+        "words": [
+          {
+            "start": 38.7,
+            "end": 39.22,
+            "word": "I"
+          },
+          {
+            "start": 39.22,
+            "end": 39.3,
+            "word": "don't"
+          },
+          {
+            "start": 39.3,
+            "end": 39.4,
+            "word": "even"
+          },
+          {
+            "start": 39.4,
+            "end": 39.5,
+            "word": "know"
+          },
+          {
+            "start": 39.5,
+            "end": 39.56,
+            "word": "what"
+          },
+          {
+            "start": 39.56,
+            "end": 39.66,
+            "word": "it"
+          },
+          {
+            "start": 39.66,
+            "end": 39.94,
+            "word": "does,"
+          },
+          {
+            "start": 40.18,
+            "end": 40.46,
+            "word": "but"
+          },
+          {
+            "start": 40.46,
+            "end": 40.72,
+            "word": "now"
+          },
+          {
+            "start": 40.72,
+            "end": 40.92,
+            "word": "we"
+          },
+          {
+            "start": 40.92,
+            "end": 41.08,
+            "word": "have"
+          },
+          {
+            "start": 41.08,
+            "end": 41.42,
+            "word": "gaze."
+          }
+        ]
+      },
+      {
+        "start": 43.32,
+        "end": 43.84,
+        "text": "Gaze?",
+        "words": [
+          {
+            "start": 43.32,
+            "end": 43.84,
+            "word": "Gaze?"
+          }
+        ]
+      },
+      {
+        "start": 44.86,
+        "end": 46.66,
+        "text": "Yeah, yeah, we gaze now.",
+        "words": [
+          {
+            "start": 44.86,
+            "end": 45.38,
+            "word": "Yeah,"
+          },
+          {
+            "start": 45.62,
+            "end": 45.62,
+            "word": "yeah,"
+          },
+          {
+            "start": 45.78,
+            "end": 45.86,
+            "word": "we"
+          },
+          {
+            "start": 45.86,
+            "end": 46.22,
+            "word": "gaze"
+          },
+          {
+            "start": 46.22,
+            "end": 46.66,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 48.63,
+        "end": 49.13,
+        "text": "Oh, shit.",
+        "words": [
+          {
+            "start": 48.63,
+            "end": 48.93,
+            "word": "Oh,"
+          },
+          {
+            "start": 49.03,
+            "end": 49.13,
+            "word": "shit."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973978353-28560",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "HCGF - LAST RUN, TRYING DOTA PVE MODE AFTER !RIP1",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T11:04:50Z",
+      "url": "https://www.twitch.tv/videos/2973978353?t=7h56m0s",
+      "login": "singsing",
+      "language": "en",
+      "score": 5.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973978353-28560.mp4"
+    }
   }
 }

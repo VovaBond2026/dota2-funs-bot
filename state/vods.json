@@ -852,8 +852,11 @@
  },
  "2973978353": {
   "streamer": "SingSing",
-  "scanned": 28575,
-  "cut": [],
+  "scanned": 28750,
+  "cut": [
+   28749,
+   28595
+  ],
   "title": "HCGF - LAST RUN, TRYING DOTA PVE MODE AFTER !RIP1"
  }
 }
