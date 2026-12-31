@@ -125362,5 +125362,422 @@
       "language": "en",
       "score": 0.92
     }
+  },
+  "vod2973956649-21973": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Топсон грає на Магнусі та намагається координувати команду в лісі.",
+    "reason": "Кліп складається звичайного фарма та очікування в лісі без яскравих файтів чи яскравого гумору, що робить його занадто нудним для TikTok.",
+    "best_start": 1,
+    "best_end": 15,
+    "peak_time": 2,
+    "hook": "Топсон розминається в лісі",
+    "seo_line": "Topson Magnusфармить ліс у Dota 2",
+    "caption": "Звичайна гра Топсона без епічних моментів. А скільки ви фармите у перші хвилини?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Give me lotus"
+      },
+      {
+        "i": 1,
+        "text": "Give me lotus"
+      },
+      {
+        "i": 2,
+        "text": "I'm trying to come to you"
+      },
+      {
+        "i": 3,
+        "text": "Let's kill this guy"
+      },
+      {
+        "i": 4,
+        "text": "I'm playing with hookshot"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.14,
+        "end": 2.08,
+        "text": "Give me lotus",
+        "words": [
+          {
+            "start": 1.14,
+            "end": 1.62,
+            "word": "Give"
+          },
+          {
+            "start": 1.62,
+            "end": 1.74,
+            "word": "me"
+          },
+          {
+            "start": 1.74,
+            "end": 2.08,
+            "word": "lotus"
+          }
+        ]
+      },
+      {
+        "start": 2.5,
+        "end": 3.34,
+        "text": "Give me lotus",
+        "words": [
+          {
+            "start": 2.5,
+            "end": 2.88,
+            "word": "Give"
+          },
+          {
+            "start": 2.88,
+            "end": 2.96,
+            "word": "me"
+          },
+          {
+            "start": 2.96,
+            "end": 3.34,
+            "word": "lotus"
+          }
+        ]
+      },
+      {
+        "start": 3.34,
+        "end": 4.26,
+        "text": "I'm trying to come to you",
+        "words": [
+          {
+            "start": 3.34,
+            "end": 3.58,
+            "word": "I'm"
+          },
+          {
+            "start": 3.58,
+            "end": 3.68,
+            "word": "trying"
+          },
+          {
+            "start": 3.68,
+            "end": 3.8,
+            "word": "to"
+          },
+          {
+            "start": 3.8,
+            "end": 3.98,
+            "word": "come"
+          },
+          {
+            "start": 3.98,
+            "end": 4.14,
+            "word": "to"
+          },
+          {
+            "start": 4.14,
+            "end": 4.26,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 11.9,
+        "end": 12.8,
+        "text": "Let's kill this guy",
+        "words": [
+          {
+            "start": 11.9,
+            "end": 12.28,
+            "word": "Let's"
+          },
+          {
+            "start": 12.28,
+            "end": 12.44,
+            "word": "kill"
+          },
+          {
+            "start": 12.44,
+            "end": 12.64,
+            "word": "this"
+          },
+          {
+            "start": 12.64,
+            "end": 12.8,
+            "word": "guy"
+          }
+        ]
+      },
+      {
+        "start": 19.12,
+        "end": 35.06,
+        "text": "I'm playing with hookshot",
+        "words": [
+          {
+            "start": 19.12,
+            "end": 19.5,
+            "word": "I'm"
+          },
+          {
+            "start": 34.1,
+            "end": 34.48,
+            "word": "playing"
+          },
+          {
+            "start": 34.48,
+            "end": 34.66,
+            "word": "with"
+          },
+          {
+            "start": 34.66,
+            "end": 35.06,
+            "word": "hookshot"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-21973",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=6h6m13s",
+      "login": "topson",
+      "language": "en",
+      "score": 18.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-21973.mp4"
+    }
+  },
+  "vod2973956649-21469": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Topson завантажується в катку на Magnus і оголошує, що це його остання гра за день.",
+    "reason": "У відео відсутній ігровий екшен, файти чи яскраві моменти — це просто початок гри та розмова стрімера.",
+    "best_start": 23.0,
+    "best_end": 40.0,
+    "peak_time": 34.5,
+    "hook": "Остання катка Топсона на сьогодні",
+    "seo_line": "Topson Magnus остання гра на стримі | Dota 2",
+    "caption": "Топсон оголосив, що проводить останню катку перед відпочинком. А скільки ігор поспіль зазвичай граєте ви?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Добре, з Новим роком!"
+      },
+      {
+        "i": 1,
+        "text": "Це моя остання гра, хлопці, цього разу справді, далі йду відпочивати."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 5.17,
+        "end": 31.96,
+        "text": "keep your eye on my home prepare for battle okay umu tota is out happy new years okay",
+        "words": [
+          {
+            "start": 5.17,
+            "end": 5.71,
+            "word": "keep"
+          },
+          {
+            "start": 5.71,
+            "end": 5.97,
+            "word": "your"
+          },
+          {
+            "start": 5.97,
+            "end": 6.45,
+            "word": "eye"
+          },
+          {
+            "start": 6.45,
+            "end": 6.79,
+            "word": "on"
+          },
+          {
+            "start": 6.79,
+            "end": 7.11,
+            "word": "my"
+          },
+          {
+            "start": 7.11,
+            "end": 7.51,
+            "word": "home"
+          },
+          {
+            "start": 13.68,
+            "end": 14.7,
+            "word": "prepare"
+          },
+          {
+            "start": 14.7,
+            "end": 15.3,
+            "word": "for"
+          },
+          {
+            "start": 15.3,
+            "end": 15.64,
+            "word": "battle"
+          },
+          {
+            "start": 22.91,
+            "end": 24.47,
+            "word": "okay"
+          },
+          {
+            "start": 24.47,
+            "end": 26.93,
+            "word": "umu"
+          },
+          {
+            "start": 26.93,
+            "end": 27.13,
+            "word": "tota"
+          },
+          {
+            "start": 27.13,
+            "end": 27.33,
+            "word": "is"
+          },
+          {
+            "start": 27.33,
+            "end": 27.63,
+            "word": "out"
+          },
+          {
+            "start": 27.63,
+            "end": 28.81,
+            "word": "happy"
+          },
+          {
+            "start": 30.38,
+            "end": 30.56,
+            "word": "new"
+          },
+          {
+            "start": 30.56,
+            "end": 30.82,
+            "word": "years"
+          },
+          {
+            "start": 30.82,
+            "end": 31.96,
+            "word": "okay"
+          }
+        ]
+      },
+      {
+        "start": 34.29,
+        "end": 39.13,
+        "text": "this is my last game guys for real this time i'm gonna go chill",
+        "words": [
+          {
+            "start": 34.29,
+            "end": 34.43,
+            "word": "this"
+          },
+          {
+            "start": 34.43,
+            "end": 34.53,
+            "word": "is"
+          },
+          {
+            "start": 34.53,
+            "end": 34.61,
+            "word": "my"
+          },
+          {
+            "start": 34.61,
+            "end": 34.75,
+            "word": "last"
+          },
+          {
+            "start": 34.75,
+            "end": 34.93,
+            "word": "game"
+          },
+          {
+            "start": 34.93,
+            "end": 35.19,
+            "word": "guys"
+          },
+          {
+            "start": 35.19,
+            "end": 35.93,
+            "word": "for"
+          },
+          {
+            "start": 35.93,
+            "end": 36.13,
+            "word": "real"
+          },
+          {
+            "start": 36.13,
+            "end": 36.29,
+            "word": "this"
+          },
+          {
+            "start": 36.29,
+            "end": 36.55,
+            "word": "time"
+          },
+          {
+            "start": 36.55,
+            "end": 38.61,
+            "word": "i'm"
+          },
+          {
+            "start": 38.61,
+            "end": 38.77,
+            "word": "gonna"
+          },
+          {
+            "start": 38.77,
+            "end": 38.91,
+            "word": "go"
+          },
+          {
+            "start": 38.91,
+            "end": 39.13,
+            "word": "chill"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-21469",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=5h57m49s",
+      "login": "topson",
+      "language": "en",
+      "score": 17.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-21469.mp4"
+    }
   }
 }

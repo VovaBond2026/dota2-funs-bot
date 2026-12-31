@@ -833,7 +833,7 @@
  },
  "2973956649": {
   "streamer": "Topson",
-  "scanned": 21008,
+  "scanned": 23210,
   "cut": [
    3866,
    1216,
@@ -844,13 +844,15 @@
    17770,
    18176,
    19807,
-   19603
+   19603,
+   22008,
+   21504
   ],
   "title": "Hi"
  },
  "2973978353": {
   "streamer": "SingSing",
-  "scanned": 17770,
+  "scanned": 24970,
   "cut": [],
   "title": "HCGF - LAST RUN, TRYING DOTA PVE MODE AFTER !RIP1"
  }
