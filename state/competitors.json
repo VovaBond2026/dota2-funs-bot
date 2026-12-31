@@ -84,7 +84,7 @@
      78378
     ]
    ],
-   "ratio": 1.21
+   "ratio": 1.19
   },
   "jLix8FY7OkU": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -142,7 +142,7 @@
      49236
     ]
    ],
-   "ratio": 0.76
+   "ratio": 0.75
   },
   "mXF1yYplHC4": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -200,7 +200,7 @@
      47186
     ]
    ],
-   "ratio": 0.73
+   "ratio": 0.72
   },
   "NZ5jItzEY5E": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -258,7 +258,7 @@
      51588
     ]
    ],
-   "ratio": 0.79
+   "ratio": 0.78
   },
   "qZjOEcYXIQQ": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -316,7 +316,7 @@
      127645
     ]
    ],
-   "ratio": 1.97
+   "ratio": 1.94
   },
   "6MZF7VVjgxs": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -374,7 +374,7 @@
      61277
     ]
    ],
-   "ratio": 0.94
+   "ratio": 0.93
   },
   "f24bpXZ2xMk": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -432,7 +432,7 @@
      621675
     ]
    ],
-   "ratio": 9.58
+   "ratio": 9.43
   },
   "7o421nZIWXA": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -490,7 +490,7 @@
      154000
     ]
    ],
-   "ratio": 2.37
+   "ratio": 2.34
   },
   "xpW6OfEnOjA": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -544,7 +544,7 @@
      171568
     ]
    ],
-   "ratio": 2.64
+   "ratio": 2.6
   },
   "amuXvYGG8j0": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -594,7 +594,7 @@
      185697
     ]
    ],
-   "ratio": 2.86
+   "ratio": 2.82
   },
   "lAbyW2hPECs": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -644,7 +644,7 @@
      69507
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.05
   },
   "bbkshL2FTgE": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -682,7 +682,7 @@
      328025
     ]
    ],
-   "ratio": 5.05
+   "ratio": 4.98
   },
   "HMB8WO43b_E": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -704,7 +704,7 @@
      456642
     ]
    ],
-   "ratio": 7.04
+   "ratio": 6.93
   },
   "f0nEShec8h0": {
    "channel": "Dota Watafak (WTF moments)",
@@ -820,7 +820,7 @@
      62626
     ]
    ],
-   "ratio": 1.44
+   "ratio": 1.45
   },
   "ouXp3q3L1wQ": {
    "channel": "Dota Watafak (WTF moments)",
@@ -994,7 +994,7 @@
      326460
     ]
    ],
-   "ratio": 7.53
+   "ratio": 7.54
   },
   "LGCJQ-n6tz4": {
    "channel": "Dota Watafak (WTF moments)",
@@ -1380,7 +1380,7 @@
      59593
     ]
    ],
-   "ratio": 1.37
+   "ratio": 1.38
   },
   "bhyDXcxmuqE": {
    "channel": "Dota Watafak (WTF moments)",
@@ -1422,7 +1422,7 @@
      258702
     ]
    ],
-   "ratio": 5.97
+   "ratio": 5.98
   },
   "iUlDHP4rg64": {
    "channel": "Dota Watafak (WTF moments)",
@@ -1449,24 +1449,6 @@
     ]
    ],
    "ratio": 0.64
-  },
-  "n96g6C3adfA": {
-   "channel": "Dota Watafak (WTF moments)",
-   "channel_id": "UC18NaGQLruOEw65eQE3bNbg",
-   "title": "When Riki is cooking something in the shadows #dota2 #dotawtf #dota",
-   "published": "2026-12-01T17:00:06+00:00",
-   "short": true,
-   "views": [
-    [
-     "2026-12-14T10:05:39+00:00",
-     73398
-    ],
-    [
-     "2026-12-14T16:31:17+00:00",
-     73423
-    ]
-   ],
-   "ratio": 1.69
   },
   "-iLYHeHAahg": {
    "channel": "Gorgc (official)",
@@ -2881,10 +2863,6 @@
    "short": true,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     4671
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      4688
     ],
@@ -2927,6 +2905,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      4779
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     4786
     ]
    ],
    "ratio": 0.26
@@ -2938,10 +2920,6 @@
    "published": "2026-12-13T19:49:16+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     49509
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      49745
@@ -2985,6 +2963,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      52058
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     52153
     ]
    ],
    "ratio": 2.79
@@ -2996,10 +2978,6 @@
    "published": "2026-12-10T22:35:49+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     6384
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      6384
@@ -3043,6 +3021,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6404
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6404
     ]
    ],
    "ratio": 0.34
@@ -3054,10 +3036,6 @@
    "published": "2026-12-09T18:09:27+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     8846
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      8846
@@ -3101,6 +3079,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      8856
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8856
     ]
    ],
    "ratio": 0.47
@@ -3112,10 +3094,6 @@
    "published": "2026-12-08T10:38:23+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     3310
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      3310
@@ -3159,6 +3137,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      3312
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3312
     ]
    ],
    "ratio": 0.18
@@ -3170,10 +3152,6 @@
    "published": "2026-12-07T21:05:50+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     69817
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      69848
@@ -3217,6 +3195,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      70071
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     70082
     ]
    ],
    "ratio": 3.75
@@ -3228,10 +3210,6 @@
    "published": "2026-12-07T14:27:59+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     1276
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1276
@@ -3275,6 +3253,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      1277
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1277
     ]
    ],
    "ratio": 0.07
@@ -3286,10 +3268,6 @@
    "published": "2026-12-06T16:08:56+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     27861
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      27878
@@ -3333,6 +3311,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      28043
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     28055
     ]
    ],
    "ratio": 1.5
@@ -4605,7 +4587,7 @@
      8686
     ]
    ],
-   "ratio": 1.15
+   "ratio": 1.14
   },
   "F5EHpz3vG_k": {
    "channel": "Pirate (dota shorts)",
@@ -4627,7 +4609,7 @@
      22613
     ]
    ],
-   "ratio": 2.99
+   "ratio": 2.97
   },
   "PwZv9bGPvdQ": {
    "channel": "Pirate (dota shorts)",
@@ -4649,7 +4631,7 @@
      11982
     ]
    ],
-   "ratio": 1.59
+   "ratio": 1.57
   },
   "zRTY-_rjlgI": {
    "channel": "Pirate (dota shorts)",
@@ -4667,7 +4649,7 @@
      15811
     ]
    ],
-   "ratio": 2.09
+   "ratio": 2.08
   },
   "A1YDElrWoKw": {
    "channel": "Pirate (dota shorts)",
@@ -4703,7 +4685,7 @@
      14113
     ]
    ],
-   "ratio": 1.87
+   "ratio": 1.85
   },
   "UzoRmHmBxvg": {
    "channel": "Pirate (dota shorts)",
@@ -4721,7 +4703,7 @@
      7091
     ]
    ],
-   "ratio": 0.94
+   "ratio": 0.93
   },
   "HUh-LZkboGc": {
    "channel": "Pirate (dota shorts)",
@@ -4763,7 +4745,7 @@
      26995
     ]
    ],
-   "ratio": 3.57
+   "ratio": 3.54
   },
   "BYrFLXcqsf8": {
    "channel": "Pirate (dota shorts)",
@@ -4777,7 +4759,7 @@
      179950
     ]
    ],
-   "ratio": 23.82
+   "ratio": 23.62
   },
   "thEIf7zHwbk": {
    "channel": "Pirate (dota shorts)",
@@ -4791,7 +4773,7 @@
      31019
     ]
    ],
-   "ratio": 4.11
+   "ratio": 4.07
   },
   "LZoJqOrpHFQ": {
    "channel": "Pirate (dota shorts)",
@@ -5251,7 +5233,7 @@
      2714
     ]
    ],
-   "ratio": 0.39
+   "ratio": 0.37
   },
   "8b1Pq5gS4CI": {
    "channel": "Rampage Clip TV",
@@ -5281,7 +5263,7 @@
      30540
     ]
    ],
-   "ratio": 4.41
+   "ratio": 4.15
   },
   "ts8JAAsdb_0": {
    "channel": "Rampage Clip TV",
@@ -5311,7 +5293,7 @@
      2209
     ]
    ],
-   "ratio": 0.32
+   "ratio": 0.3
   },
   "Bjd7Xc7O1NE": {
    "channel": "Rampage Clip TV",
@@ -5337,7 +5319,7 @@
      9385
     ]
    ],
-   "ratio": 1.36
+   "ratio": 1.28
   },
   "q1c0EwwTmZo": {
    "channel": "Rampage Clip TV",
@@ -5363,7 +5345,7 @@
      4680
     ]
    ],
-   "ratio": 0.68
+   "ratio": 0.64
   },
   "DMuCw7RDOCY": {
    "channel": "Rampage Clip TV",
@@ -5385,7 +5367,7 @@
      18151
     ]
    ],
-   "ratio": 2.62
+   "ratio": 2.47
   },
   "_LkQgqsmyNw": {
    "channel": "Rampage Clip TV",
@@ -5407,7 +5389,7 @@
      125494
     ]
    ],
-   "ratio": 18.12
+   "ratio": 17.06
   },
   "Qb6TCiLsuHo": {
    "channel": "Rampage Clip TV",
@@ -5429,7 +5411,7 @@
      6530
     ]
    ],
-   "ratio": 0.94
+   "ratio": 0.89
   },
   "w_I6xj3z4fk": {
    "channel": "Rampage Clip TV",
@@ -5447,7 +5429,7 @@
      2874
     ]
    ],
-   "ratio": 0.42
+   "ratio": 0.39
   },
   "c5iuMFCDWco": {
    "channel": "Rampage Clip TV",
@@ -5465,7 +5447,7 @@
      5350
     ]
    ],
-   "ratio": 0.77
+   "ratio": 0.73
   },
   "iHOr-DahzRA": {
    "channel": "Rampage Clip TV",
@@ -5507,7 +5489,7 @@
      5749
     ]
    ],
-   "ratio": 0.83
+   "ratio": 0.78
   },
   "IfIQlwy9FIU": {
    "channel": "Rampage Clip TV",
@@ -5521,7 +5503,7 @@
      4844
     ]
    ],
-   "ratio": 0.7
+   "ratio": 0.66
   },
   "19xkoY3pVYw": {
    "channel": "Mr. ABC Dota 2",
@@ -5559,7 +5541,7 @@
      19505
     ]
    ],
-   "ratio": 3.17
+   "ratio": 3.23
   },
   "KnuDacWMdTQ": {
    "channel": "Mr. ABC Dota 2",
@@ -5597,7 +5579,7 @@
      23435
     ]
    ],
-   "ratio": 3.81
+   "ratio": 3.88
   },
   "26v23lado4I": {
    "channel": "Mr. ABC Dota 2",
@@ -5635,7 +5617,7 @@
      9018
     ]
    ],
-   "ratio": 1.47
+   "ratio": 1.49
   },
   "MPQNdQZxMu8": {
    "channel": "Mr. ABC Dota 2",
@@ -5669,7 +5651,7 @@
      36178
     ]
    ],
-   "ratio": 5.88
+   "ratio": 5.98
   },
   "kbXA7Xkrkdg": {
    "channel": "Mr. ABC Dota 2",
@@ -5699,7 +5681,7 @@
      13495
     ]
    ],
-   "ratio": 2.2
+   "ratio": 2.23
   },
   "B4Re3FzwKOI": {
    "channel": "Mr. ABC Dota 2",
@@ -5777,7 +5759,7 @@
      15115
     ]
    ],
-   "ratio": 2.46
+   "ratio": 2.5
   },
   "e4FXRs4HMfw": {
    "channel": "Mr. ABC Dota 2",
@@ -5799,7 +5781,7 @@
      34823
     ]
    ],
-   "ratio": 5.66
+   "ratio": 5.76
   },
   "5uOn_FDUzlc": {
    "channel": "Mr. ABC Dota 2",
@@ -5821,7 +5803,7 @@
      7581
     ]
    ],
-   "ratio": 1.23
+   "ratio": 1.25
   },
   "QD2P2vXvsGo": {
    "channel": "Mr. ABC Dota 2",
@@ -5843,7 +5825,7 @@
      1998
     ]
    ],
-   "ratio": 0.32
+   "ratio": 0.33
   },
   "hHJW7v5t7mE": {
    "channel": "Mr. ABC Dota 2",
@@ -5893,7 +5875,7 @@
      54164
     ]
    ],
-   "ratio": 8.81
+   "ratio": 8.96
   },
   "8uvHSd0PjyU": {
    "channel": "Mr. ABC Dota 2",
@@ -5907,7 +5889,7 @@
      6148
     ]
    ],
-   "ratio": 1.0
+   "ratio": 1.02
   },
   "5079CMqd4wo": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -5965,7 +5947,7 @@
      49140
     ]
    ],
-   "ratio": 0.76
+   "ratio": 0.75
   },
   "TEIp1O80fSw": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -6023,7 +6005,7 @@
      100234
     ]
    ],
-   "ratio": 1.54
+   "ratio": 1.52
   },
   "mZZC1e0PdX0": {
    "channel": "Gorgc (official)",
@@ -6181,7 +6163,7 @@
      5041
     ]
    ],
-   "ratio": 0.67
+   "ratio": 0.66
   },
   "MEBuIAP989Y": {
    "channel": "Pirate (dota shorts)",
@@ -6207,7 +6189,7 @@
      11118
     ]
    ],
-   "ratio": 1.47
+   "ratio": 1.46
   },
   "zwnMXOut5eU": {
    "channel": "Pirate (dota shorts)",
@@ -6255,7 +6237,7 @@
      12063
     ]
    ],
-   "ratio": 1.6
+   "ratio": 1.58
   },
   "cpgaTdrSy3Q": {
    "channel": "Dota Labyrinth",
@@ -6524,7 +6506,7 @@
      408786
     ]
    ],
-   "ratio": 59.04
+   "ratio": 55.56
   },
   "pOOcMQxVyLY": {
    "channel": "Rampage Clip TV",
@@ -6562,7 +6544,7 @@
      5654
     ]
    ],
-   "ratio": 0.82
+   "ratio": 0.77
   },
   "BMksu6woc30": {
    "channel": "Rampage Clip TV",
@@ -6596,7 +6578,7 @@
      43643
     ]
    ],
-   "ratio": 6.3
+   "ratio": 5.93
   },
   "fgXBcP3h6OM": {
    "channel": "Rampage Clip TV",
@@ -6630,7 +6612,7 @@
      1390
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.19
   },
   "Qx63jUvjoJg": {
    "channel": "Mr. ABC Dota 2",
@@ -6768,7 +6750,7 @@
      167462
     ]
    ],
-   "ratio": 3.86
+   "ratio": 3.87
   },
   "G8vV3TLjGWQ": {
    "channel": "Gorgc (official)",
@@ -6777,10 +6759,6 @@
    "published": "2026-12-14T20:43:19+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     78635
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      78755
@@ -6824,6 +6802,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      80116
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     80184
     ]
    ],
    "ratio": 1.77
@@ -6835,10 +6817,6 @@
    "published": "2026-12-14T17:54:08+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     73524
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      73670
@@ -6882,6 +6860,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      74574
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     74599
     ]
    ],
    "ratio": 1.65
@@ -6952,7 +6934,7 @@
      7321
     ]
    ],
-   "ratio": 0.97
+   "ratio": 0.96
   },
   "OFNIzc3NJVk": {
    "channel": "Pirate (dota shorts)",
@@ -6982,7 +6964,7 @@
      10098
     ]
    ],
-   "ratio": 1.34
+   "ratio": 1.33
   },
   "hg0G7gCU92Y": {
    "channel": "Pirate (dota shorts)",
@@ -7012,7 +6994,7 @@
      3832
     ]
    ],
-   "ratio": 0.51
+   "ratio": 0.5
   },
   "SKqvVwmXYE8": {
    "channel": "Rampage Clip TV",
@@ -7050,7 +7032,7 @@
      3135
     ]
    ],
-   "ratio": 0.45
+   "ratio": 0.43
   },
   "iwDPbt--iLI": {
    "channel": "Rampage Clip TV",
@@ -7084,7 +7066,7 @@
      2381
     ]
    ],
-   "ratio": 0.34
+   "ratio": 0.32
   },
   "BFQj1H57j2U": {
    "channel": "Mr. ABC Dota 2",
@@ -7126,7 +7108,7 @@
      31951
     ]
    ],
-   "ratio": 5.2
+   "ratio": 5.28
   },
   "VGOKRnJas9U": {
    "channel": "Mr. ABC Dota 2",
@@ -7164,7 +7146,7 @@
      7156
     ]
    ],
-   "ratio": 1.16
+   "ratio": 1.18
   },
   "9cJ-ibV4JJs": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -7334,7 +7316,7 @@
      6272
     ]
    ],
-   "ratio": 0.83
+   "ratio": 0.82
   },
   "XerbtChjIhU": {
    "channel": "Dota Labyrinth",
@@ -7642,7 +7624,7 @@
      3633
     ]
    ],
-   "ratio": 0.52
+   "ratio": 0.49
   },
   "wGtvH1O-kns": {
    "channel": "Rampage Clip TV",
@@ -7680,7 +7662,7 @@
      9033
     ]
    ],
-   "ratio": 1.3
+   "ratio": 1.23
   },
   "1qa9vsnjiyo": {
    "channel": "Rampage Clip TV",
@@ -7794,7 +7776,7 @@
      8596
     ]
    ],
-   "ratio": 1.4
+   "ratio": 1.42
   },
   "B-3C4Qo7T4I": {
    "channel": "Mr. ABC Dota 2",
@@ -7832,7 +7814,7 @@
      19741
     ]
    ],
-   "ratio": 3.21
+   "ratio": 3.26
   },
   "vwrZjMMxnus": {
    "channel": "Mr. ABC Dota 2",
@@ -7870,7 +7852,7 @@
      2346
     ]
    ],
-   "ratio": 0.38
+   "ratio": 0.39
   },
   "HjTReqp2zYA": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -7928,7 +7910,7 @@
      202067
     ]
    ],
-   "ratio": 3.11
+   "ratio": 3.07
   },
   "X2sMWkJxokk": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -8136,7 +8118,7 @@
      15566
     ]
    ],
-   "ratio": 2.06
+   "ratio": 2.04
   },
   "zzp6HjecHSY": {
    "channel": "Pirate (dota shorts)",
@@ -8204,7 +8186,7 @@
      7832
     ]
    ],
-   "ratio": 1.13
+   "ratio": 1.06
   },
   "gCCDebrHrvo": {
    "channel": "Rampage Clip TV",
@@ -8242,7 +8224,7 @@
      2288
     ]
    ],
-   "ratio": 0.33
+   "ratio": 0.31
   },
   "KuHvnNOdcRQ": {
    "channel": "Mr. ABC Dota 2",
@@ -8284,7 +8266,7 @@
      1915
     ]
    ],
-   "ratio": 0.31,
+   "ratio": 0.32,
    "fails": 1
   },
   "THx3Jry2GwI": {
@@ -8294,10 +8276,6 @@
    "published": "2026-12-15T18:52:37+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     48373
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      48388
@@ -8341,6 +8319,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      48552
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     48557
     ]
    ],
    "ratio": 1.07
@@ -8352,10 +8334,6 @@
    "published": "2026-12-15T18:09:56+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     1253
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1254
@@ -8399,6 +8377,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      1265
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1266
     ]
    ],
    "ratio": 0.07
@@ -8435,7 +8417,7 @@
      4527
     ]
    ],
-   "ratio": 0.6
+   "ratio": 0.59
   },
   "d15NZnK1A6Q": {
    "channel": "Pirate (dota shorts)",
@@ -8469,7 +8451,7 @@
      5422
     ]
    ],
-   "ratio": 0.72
+   "ratio": 0.71
   },
   "GAcNO57zIvA": {
    "channel": "Pirate (dota shorts)",
@@ -8529,7 +8511,7 @@
      7727
     ]
    ],
-   "ratio": 1.02
+   "ratio": 1.01
   },
   "vJOczpeqoSo": {
    "channel": "Rampage Clip TV",
@@ -8567,7 +8549,7 @@
      28469
     ]
    ],
-   "ratio": 4.11
+   "ratio": 3.87
   },
   "aLtC4vI5HCc": {
    "channel": "Rampage Clip TV",
@@ -8605,7 +8587,7 @@
      4837
     ]
    ],
-   "ratio": 0.7
+   "ratio": 0.66
   },
   "c0ublY1RO3U": {
    "channel": "Mr. ABC Dota 2",
@@ -8647,7 +8629,7 @@
      13638
     ]
    ],
-   "ratio": 2.22
+   "ratio": 2.26
   },
   "jYwNcTy5GxY": {
    "channel": "Mr. ABC Dota 2",
@@ -8689,7 +8671,7 @@
      13578
     ]
    ],
-   "ratio": 2.21
+   "ratio": 2.25
   },
   "0F_oV6PqAv4": {
    "channel": "Mr. ABC Dota 2",
@@ -8731,7 +8713,7 @@
      7577
     ]
    ],
-   "ratio": 1.23
+   "ratio": 1.25
   },
   "26DhI3I-v-0": {
    "channel": "Dendi (official)",
@@ -8877,7 +8859,7 @@
      92475
     ]
    ],
-   "ratio": 12.24
+   "ratio": 12.14
   },
   "KEJMa9Ec_TA": {
    "channel": "Pirate (dota shorts)",
@@ -8907,7 +8889,7 @@
      7260
     ]
    ],
-   "ratio": 0.96
+   "ratio": 0.95
   },
   "oDbq0cB0cyE": {
    "channel": "Pirate (dota shorts)",
@@ -8933,7 +8915,7 @@
      245129
     ]
    ],
-   "ratio": 32.45
+   "ratio": 32.18
   },
   "EhglxtC3sTs": {
    "channel": "Dota Labyrinth",
@@ -9265,7 +9247,7 @@
      9099
     ]
    ],
-   "ratio": 1.31
+   "ratio": 1.24
   },
   "xfosWJ2Y2Zo": {
    "channel": "Rampage Clip TV",
@@ -9307,7 +9289,7 @@
      2229
     ]
    ],
-   "ratio": 0.32
+   "ratio": 0.3
   },
   "_mtn6EOLDv0": {
    "channel": "Rampage Clip TV",
@@ -9345,7 +9327,7 @@
      17880
     ]
    ],
-   "ratio": 2.58
+   "ratio": 2.43
   },
   "L6_-hBuV9LU": {
    "channel": "Rampage Clip TV",
@@ -9383,7 +9365,7 @@
      3207
     ]
    ],
-   "ratio": 0.46
+   "ratio": 0.44
   },
   "gXk1_7Ubqso": {
    "channel": "Mr. ABC Dota 2",
@@ -9479,7 +9461,7 @@
      11060
     ]
    ],
-   "ratio": 1.8
+   "ratio": 1.83
   },
   "Q2CAjbKRH6I": {
    "channel": "Mr. ABC Dota 2",
@@ -9521,7 +9503,7 @@
      5731
     ]
    ],
-   "ratio": 0.93
+   "ratio": 0.95
   },
   "Ys8tMEO84L4": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -9637,7 +9619,7 @@
      355983
     ]
    ],
-   "ratio": 8.21
+   "ratio": 8.22
   },
   "zXczMbU1Lbo": {
    "channel": "Dota Watafak (WTF moments)",
@@ -9975,7 +9957,7 @@
      10749
     ]
    ],
-   "ratio": 1.42
+   "ratio": 1.41
   },
   "RfpOQmh93W4": {
    "channel": "Pirate (dota shorts)",
@@ -10001,7 +9983,7 @@
      4648
     ]
    ],
-   "ratio": 0.62
+   "ratio": 0.61
   },
   "5BWmsi-tarU": {
    "channel": "Pirate (dota shorts)",
@@ -10027,7 +10009,7 @@
      7617
     ]
    ],
-   "ratio": 1.01
+   "ratio": 1.0
   },
   "qcLWuRVBctA": {
    "channel": "Rampage Clip TV",
@@ -10077,7 +10059,7 @@
      2378
     ]
    ],
-   "ratio": 0.34
+   "ratio": 0.32
   },
   "64iHJYJQEQQ": {
    "channel": "Rampage Clip TV",
@@ -10119,7 +10101,7 @@
      2428
     ]
    ],
-   "ratio": 0.35
+   "ratio": 0.33
   },
   "TMpuJF0GUjo": {
    "channel": "Rampage Clip TV",
@@ -10161,7 +10143,7 @@
      9697
     ]
    ],
-   "ratio": 1.4
+   "ratio": 1.32
   },
   "_2x5SYxutnE": {
    "channel": "Mr. ABC Dota 2",
@@ -10221,10 +10203,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     182886
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      183287
     ],
@@ -10267,6 +10245,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      187001
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     187183
     ]
    ],
    "ratio": 4.14
@@ -10303,7 +10285,7 @@
      19818
     ]
    ],
-   "ratio": 2.62
+   "ratio": 2.6
   },
   "sLS2TaXtLdY": {
    "channel": "Pirate (dota shorts)",
@@ -10367,7 +10349,7 @@
      31239
     ]
    ],
-   "ratio": 4.14
+   "ratio": 4.1
   },
   "yjV4In72Bz0": {
    "channel": "Pirate (dota shorts)",
@@ -10397,7 +10379,7 @@
      5216
     ]
    ],
-   "ratio": 0.69
+   "ratio": 0.68
   },
   "EiXPKmTBw1Y": {
    "channel": "Rampage Clip TV",
@@ -10447,7 +10429,7 @@
      8263
     ]
    ],
-   "ratio": 1.19
+   "ratio": 1.12
   },
   "AXEIMzUP11s": {
    "channel": "Rampage Clip TV",
@@ -10493,7 +10475,7 @@
      2393
     ]
    ],
-   "ratio": 0.35
+   "ratio": 0.33
   },
   "FmskEotlb44": {
    "channel": "Mr. ABC Dota 2",
@@ -10547,7 +10529,7 @@
      5946
     ]
    ],
-   "ratio": 0.97
+   "ratio": 0.98
   },
   "4QgBq3AgH0w": {
    "channel": "Mr. ABC Dota 2",
@@ -10597,7 +10579,7 @@
      2409
     ]
    ],
-   "ratio": 0.39
+   "ratio": 0.4
   },
   "-nBJeUFsnj4": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -10611,7 +10593,7 @@
      17860
     ]
    ],
-   "ratio": 0.28
+   "ratio": 0.27
   },
   "iILcS5zyYkM": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -10679,10 +10661,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     101254
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      101599
     ],
@@ -10725,9 +10703,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      105696
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     106064
     ]
    ],
-   "ratio": 2.34
+   "ratio": 2.35
   },
   "57aCQb2OthI": {
    "channel": "Dendi (official)",
@@ -10993,7 +10975,7 @@
      6329
     ]
    ],
-   "ratio": 0.84
+   "ratio": 0.83
   },
   "0nSJhd5fQ0s": {
    "channel": "Pirate (dota shorts)",
@@ -11027,7 +11009,7 @@
      5285
     ]
    ],
-   "ratio": 0.7
+   "ratio": 0.69
   },
   "LB0Q_5PpLgA": {
    "channel": "Pirate (dota shorts)",
@@ -11057,7 +11039,7 @@
      56763
     ]
    ],
-   "ratio": 7.51
+   "ratio": 7.45
   },
   "JqblSDhP6tg": {
    "channel": "Dota Labyrinth",
@@ -11393,7 +11375,7 @@
      4132
     ]
    ],
-   "ratio": 0.6
+   "ratio": 0.56
   },
   "y-zNShxZ8Sg": {
    "channel": "Rampage Clip TV",
@@ -11439,7 +11421,7 @@
      7812
     ]
    ],
-   "ratio": 1.13
+   "ratio": 1.06
   },
   "zwAjXWxe9qI": {
    "channel": "Mr. ABC Dota 2",
@@ -11551,7 +11533,7 @@
      2955
     ]
    ],
-   "ratio": 0.48
+   "ratio": 0.49
   },
   "P9Bs9QT7l5k": {
    "channel": "Mr. ABC Dota 2",
@@ -11605,7 +11587,7 @@
      10636
     ]
    ],
-   "ratio": 1.73
+   "ratio": 1.76
   },
   "tPiG0TKexvs": {
    "channel": "Mr. ABC Dota 2",
@@ -11655,7 +11637,7 @@
      2149
     ]
    ],
-   "ratio": 0.35
+   "ratio": 0.36
   },
   "RFLm4WZdNQI": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -11713,7 +11695,7 @@
      51219
     ]
    ],
-   "ratio": 0.79
+   "ratio": 0.78
   },
   "o83WM2mXYuA": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -11771,7 +11753,7 @@
      198536
     ]
    ],
-   "ratio": 3.06
+   "ratio": 3.01
   },
   "8Prn3gJ3yxU": {
    "channel": "Dota Watafak (WTF moments)",
@@ -11863,7 +11845,7 @@
      3540
     ]
    ],
-   "ratio": 0.47
+   "ratio": 0.46
   },
   "Wqk_fwoKMMw": {
    "channel": "Pirate (dota shorts)",
@@ -11893,7 +11875,7 @@
      9573
     ]
    ],
-   "ratio": 1.27
+   "ratio": 1.26
   },
   "HoXRvD0GS44": {
    "channel": "Pirate (dota shorts)",
@@ -11923,7 +11905,7 @@
      6479
     ]
    ],
-   "ratio": 0.86
+   "ratio": 0.85
   },
   "-I25OPrGqwI": {
    "channel": "Rampage Clip TV",
@@ -11973,7 +11955,7 @@
      2797
     ]
    ],
-   "ratio": 0.4
+   "ratio": 0.38
   },
   "g7OCCw6Afb8": {
    "channel": "Rampage Clip TV",
@@ -12015,7 +11997,7 @@
      2337
     ]
    ],
-   "ratio": 0.34
+   "ratio": 0.32
   },
   "QJA0IoUJRAo": {
    "channel": "Mr. ABC Dota 2",
@@ -12083,10 +12065,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     68581
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      68769
     ],
@@ -12129,6 +12107,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      70246
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     70318
     ]
    ],
    "ratio": null
@@ -12140,10 +12122,6 @@
    "published": "2026-12-17T21:39:26+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     12777
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      12785
@@ -12187,6 +12165,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      12865
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     12867
     ]
    ],
    "ratio": 0.28
@@ -12198,10 +12180,6 @@
    "published": "2026-12-17T22:13:17+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     7421
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      7426
@@ -12245,6 +12223,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      7490
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7488
     ]
    ],
    "ratio": 0.4
@@ -12281,7 +12263,7 @@
      2470
     ]
    ],
-   "ratio": 0.33
+   "ratio": 0.32
   },
   "hOTOysKjbRg": {
    "channel": "Pirate (dota shorts)",
@@ -12315,7 +12297,7 @@
      14990
     ]
    ],
-   "ratio": 1.98
+   "ratio": 1.97
   },
   "LMVA9f9D2UI": {
    "channel": "Pirate (dota shorts)",
@@ -12345,7 +12327,7 @@
      4369
     ]
    ],
-   "ratio": 0.58
+   "ratio": 0.57
   },
   "_YaqUfQ1JOg": {
    "channel": "Pirate (dota shorts)",
@@ -12375,7 +12357,7 @@
      20007
     ]
    ],
-   "ratio": 2.65
+   "ratio": 2.63
   },
   "3cz4CRXfL3Y": {
    "channel": "Rampage Clip TV",
@@ -12425,7 +12407,7 @@
      2273
     ]
    ],
-   "ratio": 0.33
+   "ratio": 0.31
   },
   "ok3DpO09__o": {
    "channel": "Rampage Clip TV",
@@ -12471,7 +12453,7 @@
      3768
     ]
    ],
-   "ratio": 0.54
+   "ratio": 0.51
   },
   "nnNP4j764Gk": {
    "channel": "Mr. ABC Dota 2",
@@ -12529,7 +12511,7 @@
      3719
     ]
    ],
-   "ratio": 0.6
+   "ratio": 0.62
   },
   "tEfSvXKZkvU": {
    "channel": "Dota ClipStorm",
@@ -12645,7 +12627,7 @@
      22777
     ]
    ],
-   "ratio": 3.7
+   "ratio": 3.77
   },
   "qRDhgsU3CFs": {
    "channel": "Mr. ABC Dota 2",
@@ -12703,7 +12685,7 @@
      3218
     ]
    ],
-   "ratio": 0.52
+   "ratio": 0.53
   },
   "Visb9FrL8rs": {
    "channel": "Pirate (dota shorts)",
@@ -12737,7 +12719,7 @@
      9383
     ]
    ],
-   "ratio": 1.24
+   "ratio": 1.23
   },
   "ng_dyT1wcOY": {
    "channel": "Pirate (dota shorts)",
@@ -12771,7 +12753,7 @@
      27605
     ]
    ],
-   "ratio": 3.65,
+   "ratio": 3.62,
    "fails": 1
   },
   "Ooa8Otfp5a4": {
@@ -12798,7 +12780,7 @@
      38304
     ]
    ],
-   "ratio": 5.07
+   "ratio": 5.03
   },
   "ME6GHNY0_mk": {
    "channel": "Dota Labyrinth",
@@ -13134,7 +13116,7 @@
      1947
     ]
    ],
-   "ratio": 0.28
+   "ratio": 0.26
   },
   "Qpx3tp_A53M": {
    "channel": "Rampage Clip TV",
@@ -13176,7 +13158,7 @@
      4744
     ]
    ],
-   "ratio": 0.69
+   "ratio": 0.64
   },
   "JnE1GMTxc9Q": {
    "channel": "Mr. ABC Dota 2",
@@ -13256,7 +13238,7 @@
      54273
     ]
    ],
-   "ratio": 0.84
+   "ratio": 0.82
   },
   "-wFVwUKeELM": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -13314,7 +13296,7 @@
      32961
     ]
    ],
-   "ratio": 0.51
+   "ratio": 0.5
   },
   "j4ebeYP33XE": {
    "channel": "Gorgc (official)",
@@ -13323,10 +13305,6 @@
    "published": "2026-12-18T19:55:18+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     46533
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      46691
@@ -13370,6 +13348,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      47607
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     47673
     ]
    ],
    "ratio": 1.05
@@ -13436,7 +13418,7 @@
      6316
     ]
    ],
-   "ratio": 0.84
+   "ratio": 0.83
   },
   "ef5UX4rGNEA": {
    "channel": "Pirate (dota shorts)",
@@ -13466,7 +13448,7 @@
      8781
     ]
    ],
-   "ratio": 1.16
+   "ratio": 1.15
   },
   "FhewbM3Xb8M": {
    "channel": "Rampage Clip TV",
@@ -13516,7 +13498,7 @@
      2072
     ]
    ],
-   "ratio": 0.3
+   "ratio": 0.28
   },
   "dXhBL2thrI4": {
    "channel": "Rampage Clip TV",
@@ -13558,7 +13540,7 @@
      4041
     ]
    ],
-   "ratio": 0.58
+   "ratio": 0.55
   },
   "Dys-m-fGwUQ": {
    "channel": "Mr. ABC Dota 2",
@@ -13626,10 +13608,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     83560
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      83817
     ],
@@ -13672,6 +13650,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      85541
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     85591
     ]
    ],
    "ratio": 1.89
@@ -13852,7 +13834,7 @@
      23152
     ]
    ],
-   "ratio": 3.34
+   "ratio": 3.15
   },
   "V_UNzoYsD64": {
    "channel": "Rampage Clip TV",
@@ -13952,7 +13934,7 @@
      3311
     ]
    ],
-   "ratio": 0.54
+   "ratio": 0.55
   },
   "lH3jcZcvqtc": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -14010,7 +13992,7 @@
      84654
     ]
    ],
-   "ratio": 1.3
+   "ratio": 1.28
   },
   "liSac3LY2Pk": {
    "channel": "Dota Watafak (WTF moments)",
@@ -14019,10 +14001,6 @@
    "published": "2026-12-19T05:34:26+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     43068
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      43098
@@ -14066,6 +14044,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      43342
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     43353
     ]
    ],
    "ratio": 1.0
@@ -14160,7 +14142,7 @@
      11266
     ]
    ],
-   "ratio": 1.49
+   "ratio": 1.48
   },
   "-lueVPwbcmU": {
    "channel": "Pirate (dota shorts)",
@@ -14278,7 +14260,7 @@
      3287
     ]
    ],
-   "ratio": 0.53
+   "ratio": 0.54
   },
   "KiZcgyXIWf4": {
    "channel": "Mr. ABC Dota 2",
@@ -14332,7 +14314,7 @@
      3252
     ]
    ],
-   "ratio": 0.53
+   "ratio": 0.54
   },
   "WyEeh5YJtxU": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -14390,7 +14372,7 @@
      64258
     ]
    ],
-   "ratio": 0.99
+   "ratio": 0.98
   },
   "4eKGcOH2dSs": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -14448,7 +14430,7 @@
      200804
     ]
    ],
-   "ratio": 3.09
+   "ratio": 3.05
   },
   "QPmIK4Wpd9U": {
    "channel": "Dendi (official)",
@@ -14602,7 +14584,7 @@
      3313
     ]
    ],
-   "ratio": 0.44
+   "ratio": 0.43
   },
   "IfBzBpu0Tq4": {
    "channel": "Pirate (dota shorts)",
@@ -14708,7 +14690,7 @@
      7370
     ]
    ],
-   "ratio": 1.06
+   "ratio": 1.0
   },
   "OteWCoUt-yg": {
    "channel": "Rampage Clip TV",
@@ -14750,7 +14732,7 @@
      56310
     ]
    ],
-   "ratio": 8.13
+   "ratio": 7.65
   },
   "FkbupMfGcEA": {
    "channel": "Mr. ABC Dota 2",
@@ -14810,10 +14792,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     71603
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      71860
     ],
@@ -14856,6 +14834,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      73976
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     74043
     ]
    ],
    "ratio": null
@@ -14867,10 +14849,6 @@
    "published": "2026-12-19T16:35:16+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     1643
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1648
@@ -14913,6 +14891,10 @@
     ],
     [
      "2026-12-31T16:31:24+00:00",
+     1668
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
      1668
     ]
    ],
@@ -15197,7 +15179,7 @@
      5536
     ]
    ],
-   "ratio": 0.8
+   "ratio": 0.75
   },
   "gfHWjt2ElSs": {
    "channel": "Rampage Clip TV",
@@ -15243,7 +15225,7 @@
      6653
     ]
    ],
-   "ratio": 0.96
+   "ratio": 0.9
   },
   "yfJApxkrMRQ": {
    "channel": "Rampage Clip TV",
@@ -15289,7 +15271,7 @@
      14346
     ]
    ],
-   "ratio": 2.07
+   "ratio": 1.95
   },
   "kb-DCY-SvkU": {
    "channel": "Rampage Clip TV",
@@ -15331,7 +15313,7 @@
      9386
     ]
    ],
-   "ratio": 1.36
+   "ratio": 1.28
   },
   "jCU4YyZds5k": {
    "channel": "Mr. ABC Dota 2",
@@ -15381,7 +15363,7 @@
      36884
     ]
    ],
-   "ratio": 6.0
+   "ratio": 6.1
   },
   "ql35WByd-FI": {
    "channel": "Pirate (dota shorts)",
@@ -15449,7 +15431,7 @@
      2998
     ]
    ],
-   "ratio": 0.4
+   "ratio": 0.39
   },
   "kXxnqNF3lN4": {
    "channel": "Pirate (dota shorts)",
@@ -15479,7 +15461,7 @@
      6647
     ]
    ],
-   "ratio": 0.88
+   "ratio": 0.87
   },
   "eSTmT_R2gA0": {
    "channel": "Pirate (dota shorts)",
@@ -15563,7 +15545,7 @@
      6797
     ]
    ],
-   "ratio": 1.11
+   "ratio": 1.12
   },
   "tLharwWL6_8": {
    "channel": "Mr. ABC Dota 2",
@@ -15613,7 +15595,7 @@
      24348
     ]
    ],
-   "ratio": 3.96
+   "ratio": 4.03
   },
   "SLVzxuuKwok": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -15636,10 +15618,6 @@
    "published": "2026-12-20T07:29:05+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     11554
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      11574
@@ -15683,6 +15661,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      11838
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     11859
     ]
    ],
    "ratio": 0.27
@@ -15841,7 +15823,7 @@
      10045
     ]
    ],
-   "ratio": 1.33
+   "ratio": 1.32
   },
   "t7S5aiuHw7o": {
    "channel": "Rampage Clip TV",
@@ -15887,7 +15869,7 @@
      39963
     ]
    ],
-   "ratio": 5.77,
+   "ratio": 5.43,
    "fails": 1
   },
   "s_DDTuuYXkY": {
@@ -15930,7 +15912,7 @@
      5509
     ]
    ],
-   "ratio": 0.8
+   "ratio": 0.75
   },
   "X2CqAPfut3Q": {
    "channel": "Mr. ABC Dota 2",
@@ -16030,7 +16012,7 @@
      6562
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.09
   },
   "KamD3-M52K8": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -16088,7 +16070,7 @@
      304120
     ]
    ],
-   "ratio": 4.69
+   "ratio": 4.61
   },
   "Uw9LAarG7oc": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -16146,7 +16128,7 @@
      96225
     ]
    ],
-   "ratio": 1.48
+   "ratio": 1.46
   },
   "Z3tZqgTwGjQ": {
    "channel": "Gorgc (official)",
@@ -16155,10 +16137,6 @@
    "published": "2026-12-20T17:02:22+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     78920
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      79145
@@ -16202,6 +16180,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      80839
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     80906
     ]
    ],
    "ratio": 1.79
@@ -16300,7 +16282,7 @@
      6047
     ]
    ],
-   "ratio": 0.8
+   "ratio": 0.79
   },
   "2d_VJGqxYf0": {
    "channel": "Pirate (dota shorts)",
@@ -16330,7 +16312,7 @@
      6764
     ]
    ],
-   "ratio": 0.9
+   "ratio": 0.89
   },
   "BcGZFcCLGEY": {
    "channel": "Pirate (dota shorts)",
@@ -16360,7 +16342,7 @@
      9346
     ]
    ],
-   "ratio": 1.24
+   "ratio": 1.23
   },
   "zi6rpaTtDZU": {
    "channel": "Rampage Clip TV",
@@ -16406,7 +16388,7 @@
      6820
     ]
    ],
-   "ratio": 0.98
+   "ratio": 0.93
   },
   "LY4zhMoQEnI": {
    "channel": "Rampage Clip TV",
@@ -16448,7 +16430,7 @@
      3810
     ]
    ],
-   "ratio": 0.55
+   "ratio": 0.52
   },
   "ibnza435ONY": {
    "channel": "Pirate (dota shorts)",
@@ -16524,7 +16506,7 @@
      2984
     ]
    ],
-   "ratio": 0.4
+   "ratio": 0.39
   },
   "thja7D-HjVk": {
    "channel": "Pirate (dota shorts)",
@@ -16558,7 +16540,7 @@
      2998
     ]
    ],
-   "ratio": 0.4
+   "ratio": 0.39
   },
   "O5x7DDKmnbg": {
    "channel": "Pirate (dota shorts)",
@@ -16592,7 +16574,7 @@
      7780
     ]
    ],
-   "ratio": 1.03
+   "ratio": 1.02
   },
   "FRr4CXM1kRo": {
    "channel": "Dota Labyrinth",
@@ -16928,7 +16910,7 @@
      29956
     ]
    ],
-   "ratio": 4.33
+   "ratio": 4.07
   },
   "upbzpR0eegg": {
    "channel": "Rampage Clip TV",
@@ -16970,7 +16952,7 @@
      4789
     ]
    ],
-   "ratio": 0.69
+   "ratio": 0.65
   },
   "mvEbuyIzy-g": {
    "channel": "Mr. ABC Dota 2",
@@ -17058,7 +17040,7 @@
      29927
     ]
    ],
-   "ratio": 4.87,
+   "ratio": 4.95,
    "fails": 2
   },
   "FchFXu2sWX0": {
@@ -17068,10 +17050,6 @@
    "published": "2026-12-21T00:14:40+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     25049
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      25065
@@ -17115,6 +17093,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      25443
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     25452
     ]
    ],
    "ratio": 1.36
@@ -17163,7 +17145,7 @@
      2717
     ]
    ],
-   "ratio": 0.44
+   "ratio": 0.45
   },
   "EuSsmik4D1c": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -17221,7 +17203,7 @@
      58275
     ]
    ],
-   "ratio": 0.9
+   "ratio": 0.88
   },
   "3woM__Y7GiY": {
    "channel": "Dendi (official)",
@@ -17230,10 +17212,6 @@
    "published": "2026-12-21T11:31:25+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     38388
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      38393
@@ -17277,6 +17255,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      38437
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     38437
     ]
    ],
    "ratio": 2.67
@@ -17288,10 +17270,6 @@
    "published": "2026-12-21T08:00:39+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     77869
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      78309
@@ -17335,9 +17313,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      81372
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     81645
     ]
    ],
-   "ratio": 5.65
+   "ratio": 5.67
   },
   "xOnAwZLk1hM": {
    "channel": "Dota ClipStorm",
@@ -17545,7 +17527,7 @@
      9791
     ]
    ],
-   "ratio": 1.3
+   "ratio": 1.29
   },
   "vKGv3NEztJ8": {
    "channel": "Pirate (dota shorts)",
@@ -17579,7 +17561,7 @@
      27211
     ]
    ],
-   "ratio": 3.6
+   "ratio": 3.57
   },
   "ZsIS_efu47I": {
    "channel": "Pirate (dota shorts)",
@@ -17651,7 +17633,7 @@
      7844
     ]
    ],
-   "ratio": 1.13
+   "ratio": 1.07
   },
   "7VcoCMb6KyM": {
    "channel": "Rampage Clip TV",
@@ -17689,7 +17671,7 @@
      189393
     ]
    ],
-   "ratio": 27.35,
+   "ratio": 25.74,
    "fails": 2
   },
   "BLebNG_gxqQ": {
@@ -17832,7 +17814,7 @@
      137028
     ]
    ],
-   "ratio": 2.11
+   "ratio": 2.08
   },
   "wQ-SfyyJQ04": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -17890,7 +17872,7 @@
      150266
     ]
    ],
-   "ratio": 2.32
+   "ratio": 2.28
   },
   "uGZFWAP3ciA": {
    "channel": "Dota Watafak (WTF moments)",
@@ -17899,10 +17881,6 @@
    "published": "2026-12-21T16:05:24+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     48408
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      48583
@@ -17946,6 +17924,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      51470
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     51568
     ]
    ],
    "ratio": 1.19
@@ -17982,7 +17964,7 @@
      6573
     ]
    ],
-   "ratio": 0.87
+   "ratio": 0.86
   },
   "YscgMfN2Sf8": {
    "channel": "Pirate (dota shorts)",
@@ -18012,7 +17994,7 @@
      9647
     ]
    ],
-   "ratio": 1.28
+   "ratio": 1.27
   },
   "mW30WcUObXc": {
    "channel": "Pirate (dota shorts)",
@@ -18042,7 +18024,7 @@
      5282
     ]
    ],
-   "ratio": 0.7
+   "ratio": 0.69
   },
   "o0Xv1j1mGxY": {
    "channel": "Dota Labyrinth",
@@ -18378,7 +18360,7 @@
      20075
     ]
    ],
-   "ratio": 2.9
+   "ratio": 2.73
   },
   "2Mq021VK25U": {
    "channel": "Rampage Clip TV",
@@ -18416,7 +18398,7 @@
      13085
     ]
    ],
-   "ratio": 1.89
+   "ratio": 1.78
   },
   "-YWxJ4LPcUI": {
    "channel": "Gorgc (official)",
@@ -18425,10 +18407,6 @@
    "published": "2026-12-21T20:07:34+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     42074
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      41701
@@ -18472,6 +18450,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      42738
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     42815
     ]
    ],
    "ratio": 0.95
@@ -18542,7 +18524,7 @@
      11544
     ]
    ],
-   "ratio": 1.53
+   "ratio": 1.52
   },
   "NFXOS2VXn5o": {
    "channel": "Pirate (dota shorts)",
@@ -18572,7 +18554,7 @@
      20633
     ]
    ],
-   "ratio": 2.73
+   "ratio": 2.71
   },
   "5SuU36mjnYk": {
    "channel": "Pirate (dota shorts)",
@@ -18602,7 +18584,7 @@
      6252
     ]
    ],
-   "ratio": 0.83
+   "ratio": 0.82
   },
   "IbOzuCiAFL0": {
    "channel": "Rampage Clip TV",
@@ -18648,7 +18630,7 @@
      29672
     ]
    ],
-   "ratio": 4.29
+   "ratio": 4.03
   },
   "mvH4pdmdhj8": {
    "channel": "Rampage Clip TV",
@@ -18690,7 +18672,7 @@
      11635
     ]
    ],
-   "ratio": 1.68
+   "ratio": 1.58
   },
   "T6c9D551Fks": {
    "channel": "Mr. ABC Dota 2",
@@ -18732,7 +18714,7 @@
      6234
     ]
    ],
-   "ratio": 1.01
+   "ratio": 1.03
   },
   "E6l6n6XsMlA": {
    "channel": "Mr. ABC Dota 2",
@@ -18770,7 +18752,7 @@
      1370
     ]
    ],
-   "ratio": 0.22
+   "ratio": 0.23
   },
   "FtBKLj0kFzY": {
    "channel": "Dendi (official)",
@@ -18779,10 +18761,6 @@
    "published": "2026-12-22T12:00:22+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     52384
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      52390
@@ -18826,6 +18804,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      52475
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     52481
     ]
    ],
    "ratio": 3.65
@@ -18837,10 +18819,6 @@
    "published": "2026-12-22T10:04:21+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     84709
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      87090
@@ -18884,9 +18862,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      95002
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     95391
     ]
    ],
-   "ratio": 6.6
+   "ratio": 6.63
   },
   "IXxXQuYMVfc": {
    "channel": "Dota ClipStorm",
@@ -18974,7 +18956,7 @@
      9853
     ]
    ],
-   "ratio": 1.3
+   "ratio": 1.29
   },
   "P9bNWQo-h9g": {
    "channel": "Pirate (dota shorts)",
@@ -19004,7 +18986,7 @@
      19265
     ]
    ],
-   "ratio": 2.55
+   "ratio": 2.53
   },
   "99vEFLqfKes": {
    "channel": "Pirate (dota shorts)",
@@ -19362,7 +19344,7 @@
      5508
     ]
    ],
-   "ratio": 0.8
+   "ratio": 0.75
   },
   "TLS7_EoC7Dg": {
    "channel": "Rampage Clip TV",
@@ -19404,7 +19386,7 @@
      10881
     ]
    ],
-   "ratio": 1.57
+   "ratio": 1.48
   },
   "ptNUYGTFRDY": {
    "channel": "Mr. ABC Dota 2",
@@ -19488,7 +19470,7 @@
      14042
     ]
    ],
-   "ratio": 2.28
+   "ratio": 2.32
   },
   "DadokdPfNzk": {
    "channel": "Mr. ABC Dota 2",
@@ -19526,7 +19508,7 @@
      3288
     ]
    ],
-   "ratio": 0.53
+   "ratio": 0.54
   },
   "KeonrMT3h6E": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -19584,7 +19566,7 @@
      79447
     ]
    ],
-   "ratio": 1.22
+   "ratio": 1.21
   },
   "r01kmbTimrg": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -19642,7 +19624,7 @@
      29245
     ]
    ],
-   "ratio": 0.45
+   "ratio": 0.44
   },
   "SRwD3DC3P5g": {
    "channel": "Dota ClipStorm",
@@ -19730,7 +19712,7 @@
      58667
     ]
    ],
-   "ratio": 7.77
+   "ratio": 7.7
   },
   "aOXRKKQIY68": {
    "channel": "Pirate (dota shorts)",
@@ -19756,7 +19738,7 @@
      7848
     ]
    ],
-   "ratio": 1.04
+   "ratio": 1.03
   },
   "sUbL_ARImZA": {
    "channel": "Pirate (dota shorts)",
@@ -19782,7 +19764,7 @@
      8923
     ]
    ],
-   "ratio": 1.18
+   "ratio": 1.17
   },
   "bjF4krhHfYM": {
    "channel": "Rampage Clip TV",
@@ -19828,7 +19810,7 @@
      34628
     ]
    ],
-   "ratio": 5.0
+   "ratio": 4.71
   },
   "uOS6oxeZTOA": {
    "channel": "Rampage Clip TV",
@@ -19866,7 +19848,7 @@
      17098
     ]
    ],
-   "ratio": 2.47
+   "ratio": 2.32
   },
   "ixaUUnysQ7Q": {
    "channel": "Mr. ABC Dota 2",
@@ -19904,7 +19886,7 @@
      31355
     ]
    ],
-   "ratio": 5.1
+   "ratio": 5.19
   },
   "GWPNeGWjCYM": {
    "channel": "Pirate (dota shorts)",
@@ -19956,7 +19938,7 @@
      15977
     ]
    ],
-   "ratio": 2.12
+   "ratio": 2.1
   },
   "pEcZw0hLQaY": {
    "channel": "Pirate (dota shorts)",
@@ -19982,7 +19964,7 @@
      31929
     ]
    ],
-   "ratio": 4.23,
+   "ratio": 4.19,
    "fails": 1
   },
   "kPEQjVCLd3U": {
@@ -20055,7 +20037,7 @@
      9018
     ]
    ],
-   "ratio": 1.3
+   "ratio": 1.23
   },
   "Yln4zGIZfik": {
    "channel": "Rampage Clip TV",
@@ -20097,7 +20079,7 @@
      6680
     ]
    ],
-   "ratio": 0.96
+   "ratio": 0.91
   },
   "-Bnq6SW75Uc": {
    "channel": "Mr. ABC Dota 2",
@@ -20207,7 +20189,7 @@
      32335
     ]
    ],
-   "ratio": 0.5
+   "ratio": 0.49
   },
   "q24VAwyvw38": {
    "channel": "Dota ClipStorm",
@@ -20295,7 +20277,7 @@
      7302
     ]
    ],
-   "ratio": 0.97
+   "ratio": 0.96
   },
   "Y7gpoT_Z3B0": {
    "channel": "Pirate (dota shorts)",
@@ -20325,7 +20307,7 @@
      82860
     ]
    ],
-   "ratio": 10.97
+   "ratio": 10.88
   },
   "yypDp3A0FzY": {
    "channel": "Pirate (dota shorts)",
@@ -20347,7 +20329,7 @@
      23828
     ]
    ],
-   "ratio": 3.15
+   "ratio": 3.13
   },
   "EU67wYXKbbw": {
    "channel": "Rampage Clip TV",
@@ -20389,7 +20371,7 @@
      6525
     ]
    ],
-   "ratio": 0.94
+   "ratio": 0.89
   },
   "qaQggoi02P8": {
    "channel": "Rampage Clip TV",
@@ -20431,7 +20413,7 @@
      9378
     ]
    ],
-   "ratio": 1.35
+   "ratio": 1.27
   },
   "bKg-4NZMfLs": {
    "channel": "Mr. ABC Dota 2",
@@ -20573,7 +20555,7 @@
      4060
     ]
    ],
-   "ratio": 0.66
+   "ratio": 0.67
   },
   "BI7A3kgOVOk": {
    "channel": "Mr. ABC Dota 2",
@@ -20611,7 +20593,7 @@
      6249
     ]
    ],
-   "ratio": 1.02
+   "ratio": 1.03
   },
   "K9rVY_gf_gw": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -20683,7 +20665,7 @@
      72986
     ]
    ],
-   "ratio": 1.12
+   "ratio": 1.11
   },
   "1VURKx_l6zc": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -20741,7 +20723,7 @@
      21243
     ]
    ],
-   "ratio": 0.33
+   "ratio": 0.32
   },
   "dMGYN05AnF0": {
    "channel": "Dota Watafak (WTF moments)",
@@ -20750,10 +20732,6 @@
    "published": "2026-12-23T13:12:18+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     5408
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      5461
@@ -20797,9 +20775,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      5817
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     5855
     ]
    ],
-   "ratio": 0.13,
+   "ratio": 0.14,
    "fails": 1
   },
   "ljaM1v74TWU": {
@@ -20809,10 +20791,6 @@
    "published": "2026-12-23T16:28:16+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     7678
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      7699
@@ -20856,6 +20834,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      7767
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7769
     ]
    ],
    "ratio": 0.54
@@ -20867,10 +20849,6 @@
    "published": "2026-12-23T16:27:31+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     22301
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      22321
@@ -20914,6 +20892,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      22463
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     22467
     ]
    ],
    "ratio": 1.56
@@ -20925,10 +20907,6 @@
    "published": "2026-12-23T19:14:22+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     17287
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      17662
@@ -20972,9 +20950,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      20024
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     20269
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.09
   },
   "x5_fJqeuOxU": {
    "channel": "Dota ClipStorm",
@@ -20983,10 +20965,6 @@
    "published": "2026-12-23T13:06:38+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     8634
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      8658
@@ -21030,6 +21008,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      8918
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8930
     ]
    ],
    "ratio": 0.65
@@ -21088,7 +21070,7 @@
      5040
     ]
    ],
-   "ratio": 0.67
+   "ratio": 0.66
   },
   "pRWMRjELsjM": {
    "channel": "Pirate (dota shorts)",
@@ -21114,7 +21096,7 @@
      14447
     ]
    ],
-   "ratio": 1.91
+   "ratio": 1.9
   },
   "-jtyCODeSSY": {
    "channel": "Rampage Clip TV",
@@ -21160,7 +21142,7 @@
      12413
     ]
    ],
-   "ratio": 1.79
+   "ratio": 1.69
   },
   "_o6MTEQymYE": {
    "channel": "Rampage Clip TV",
@@ -21198,7 +21180,7 @@
      2305
     ]
    ],
-   "ratio": 0.33
+   "ratio": 0.31
   },
   "3hcAxAA8-Hc": {
    "channel": "Mr. ABC Dota 2",
@@ -21246,10 +21228,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     35615
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      36177
     ],
@@ -21292,6 +21270,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      40328
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     40600
     ]
    ],
    "ratio": null
@@ -21303,10 +21285,6 @@
    "published": "2026-12-23T13:10:36+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     54283
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      54823
@@ -21350,6 +21328,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      58948
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     59244
     ]
    ],
    "ratio": null
@@ -21361,10 +21343,6 @@
    "published": "2026-12-23T20:33:11+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     43615
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      44761
@@ -21408,9 +21386,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      48452
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     48745
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.08
   },
   "TlUs4U3zYr0": {
    "channel": "Gorgc (official)",
@@ -21419,10 +21401,6 @@
    "published": "2026-12-23T19:30:42+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     58148
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      58975
@@ -21466,9 +21444,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      64402
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     64584
     ]
    ],
-   "ratio": 1.42
+   "ratio": 1.43
   },
   "1rMKSfHVdJg": {
    "channel": "Rampage Clip TV",
@@ -21510,7 +21492,7 @@
      6924
     ]
    ],
-   "ratio": 1.0
+   "ratio": 0.94
   },
   "KMbQEil7kOA": {
    "channel": "Rampage Clip TV",
@@ -21552,7 +21534,7 @@
      8120
     ]
    ],
-   "ratio": 1.17
+   "ratio": 1.1
   },
   "a0phHHcjQew": {
    "channel": "Dendi (official)",
@@ -21561,10 +21543,6 @@
    "published": "2026-12-23T20:32:47+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     4140
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      4178
@@ -21608,6 +21586,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      4437
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     4453
     ]
    ],
    "ratio": 0.31
@@ -21619,10 +21601,6 @@
    "published": "2026-12-24T07:15:21+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     44325
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      44652
@@ -21666,9 +21644,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      49280
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     49395
     ]
    ],
-   "ratio": 3.6
+   "ratio": 3.61
   },
   "TLMbRmdgIZg": {
    "channel": "Pirate (dota shorts)",
@@ -21720,7 +21702,7 @@
      20273
     ]
    ],
-   "ratio": 2.68
+   "ratio": 2.66
   },
   "JR5bWOo78Ps": {
    "channel": "Pirate (dota shorts)",
@@ -21746,7 +21728,7 @@
      14115
     ]
    ],
-   "ratio": 1.87
+   "ratio": 1.85
   },
   "uGB1PFid5mI": {
    "channel": "Pirate (dota shorts)",
@@ -21772,7 +21754,7 @@
      4352
     ]
    ],
-   "ratio": 0.58
+   "ratio": 0.57
   },
   "E2jYrnPV72g": {
    "channel": "Mr. ABC Dota 2",
@@ -21856,7 +21838,7 @@
      8122
     ]
    ],
-   "ratio": 1.32
+   "ratio": 1.34
   },
   "Y_UkuYqHa4Y": {
    "channel": "Mr. ABC Dota 2",
@@ -21894,7 +21876,7 @@
      21223
     ]
    ],
-   "ratio": 3.45
+   "ratio": 3.51
   },
   "KJfqQHbmQBY": {
    "channel": "Dendi (official)",
@@ -21903,10 +21885,6 @@
    "published": "2026-12-24T11:25:25+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     40813
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      40827
@@ -21950,6 +21928,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      40950
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     40953
     ]
    ],
    "ratio": 2.85
@@ -21982,7 +21964,7 @@
      12106
     ]
    ],
-   "ratio": 1.6
+   "ratio": 1.59
   },
   "wQQ3EI5UG5A": {
    "channel": "Pirate (dota shorts)",
@@ -22008,7 +21990,7 @@
      12677
     ]
    ],
-   "ratio": 1.68
+   "ratio": 1.66
   },
   "aD42Q6YVZv0": {
    "channel": "Pirate (dota shorts)",
@@ -22034,7 +22016,7 @@
      10391
     ]
    ],
-   "ratio": 1.38
+   "ratio": 1.36
   },
   "c0nDwXwVBdc": {
    "channel": "Pirate (dota shorts)",
@@ -22060,7 +22042,7 @@
      8130
     ]
    ],
-   "ratio": 1.08
+   "ratio": 1.07
   },
   "OObwutFnHvs": {
    "channel": "Pirate (dota shorts)",
@@ -22086,7 +22068,7 @@
      7554
     ]
    ],
-   "ratio": 1.0
+   "ratio": 0.99
   },
   "DR9uJj2C46w": {
    "channel": "Pirate (dota shorts)",
@@ -22416,7 +22398,7 @@
      2190
     ]
    ],
-   "ratio": 0.32
+   "ratio": 0.3
   },
   "tX0oe-3j19g": {
    "channel": "Rampage Clip TV",
@@ -22450,7 +22432,7 @@
      24537
     ]
    ],
-   "ratio": 3.54
+   "ratio": 3.34
   },
   "aS9pDwnpJxQ": {
    "channel": "Mr. ABC Dota 2",
@@ -22564,7 +22546,7 @@
      47264
     ]
    ],
-   "ratio": 0.73
+   "ratio": 0.72
   },
   "WyWmqXpfvYw": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -22622,7 +22604,7 @@
      40408
     ]
    ],
-   "ratio": 0.62
+   "ratio": 0.61
   },
   "ELQ1CnGhJ58": {
    "channel": "Dota Watafak (WTF moments)",
@@ -22631,10 +22613,6 @@
    "published": "2026-12-24T16:05:31+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     175634
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      178664
@@ -22678,9 +22656,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      205936
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     207728
     ]
    ],
-   "ratio": 4.75
+   "ratio": 4.8
   },
   "aqMiWJ2mG0I": {
    "channel": "Dota Watafak (WTF moments)",
@@ -22689,10 +22671,6 @@
    "published": "2026-12-24T15:43:25+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     38761
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      39461
@@ -22736,9 +22714,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      43477
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     44015
     ]
    ],
-   "ratio": 1.0
+   "ratio": 1.02
   },
   "l6X-nfC8ZRM": {
    "channel": "Rampage Clip TV",
@@ -22776,7 +22758,7 @@
      15605
     ]
    ],
-   "ratio": 2.25
+   "ratio": 2.12
   },
   "dRNwA6VKe4o": {
    "channel": "Rampage Clip TV",
@@ -22814,7 +22796,7 @@
      4224
     ]
    ],
-   "ratio": 0.61
+   "ratio": 0.57
   },
   "WiHPcdizhfE": {
    "channel": "Rampage Clip TV",
@@ -22852,7 +22834,7 @@
      9708
     ]
    ],
-   "ratio": 1.4
+   "ratio": 1.32
   },
   "B3hYDehDqNA": {
    "channel": "Rampage Clip TV",
@@ -22886,7 +22868,7 @@
      2375
     ]
    ],
-   "ratio": 0.34
+   "ratio": 0.32
   },
   "qnkoSwmS73U": {
    "channel": "Mr. ABC Dota 2",
@@ -22928,7 +22910,7 @@
      33528
     ]
    ],
-   "ratio": 5.45
+   "ratio": 5.54
   },
   "2xo7D3_Xa-U": {
    "channel": "Mr. ABC Dota 2",
@@ -22976,10 +22958,6 @@
    "short": true,
    "views": [
     [
-     "2026-12-28T20:01:33+00:00",
-     3134
-    ],
-    [
      "2026-12-29T02:01:35+00:00",
      3171
     ],
@@ -23022,6 +23000,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      3248
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3249
     ]
    ],
    "ratio": 0.24
@@ -23076,7 +23058,7 @@
      18257
     ]
    ],
-   "ratio": 2.42
+   "ratio": 2.4
   },
   "nsltrBDHnRk": {
    "channel": "Pirate (dota shorts)",
@@ -23098,7 +23080,7 @@
      14740
     ]
    ],
-   "ratio": 1.95
+   "ratio": 1.94
   },
   "WfdvNVCUweA": {
    "channel": "Pirate (dota shorts)",
@@ -23166,7 +23148,7 @@
      4322
     ]
    ],
-   "ratio": 0.7
+   "ratio": 0.71
   },
   "NkVmf1zxySI": {
    "channel": "Mr. ABC Dota 2",
@@ -23208,7 +23190,7 @@
      5595
     ]
    ],
-   "ratio": 0.91
+   "ratio": 0.93
   },
   "YxMRvG1kzx4": {
    "channel": "Mr. ABC Dota 2",
@@ -23250,7 +23232,7 @@
      10540
     ]
    ],
-   "ratio": 1.71
+   "ratio": 1.74
   },
   "xZwfQqMkCKY": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -23308,7 +23290,7 @@
      61467
     ]
    ],
-   "ratio": 0.95
+   "ratio": 0.93
   },
   "LmdmHmkBklU": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -23366,7 +23348,7 @@
      64150
     ]
    ],
-   "ratio": 0.99
+   "ratio": 0.97
   },
   "CuqtQ6mcVbI": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -23434,10 +23416,6 @@
    "short": true,
    "views": [
     [
-     "2026-12-28T20:01:33+00:00",
-     7883
-    ],
-    [
      "2026-12-29T02:01:35+00:00",
      8012
     ],
@@ -23480,9 +23458,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      8867
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8895
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.21
   },
   "d4eIAaDA2Jc": {
    "channel": "Pirate (dota shorts)",
@@ -23512,7 +23494,7 @@
      12989
     ]
    ],
-   "ratio": 1.72
+   "ratio": 1.71
   },
   "TBVjp6eKSm4": {
    "channel": "Pirate (dota shorts)",
@@ -23564,7 +23546,7 @@
      7313
     ]
    ],
-   "ratio": 0.97
+   "ratio": 0.96
   },
   "3SxqkAZj1rg": {
    "channel": "Pirate (dota shorts)",
@@ -23590,7 +23572,7 @@
      9491
     ]
    ],
-   "ratio": 1.26
+   "ratio": 1.25
   },
   "e9QoNqsRPqY": {
    "channel": "Pirate (dota shorts)",
@@ -23616,7 +23598,7 @@
      4140
     ]
    ],
-   "ratio": 0.55
+   "ratio": 0.54
   },
   "ED96uwYzERg": {
    "channel": "Pirate (dota shorts)",
@@ -23638,7 +23620,7 @@
      8761
     ]
    ],
-   "ratio": 1.16
+   "ratio": 1.15
   },
   "zSdMyOzX3CU": {
    "channel": "Rampage Clip TV",
@@ -23672,7 +23654,7 @@
      10922
     ]
    ],
-   "ratio": 1.58
+   "ratio": 1.48
   },
   "1bK_qAYvf4s": {
    "channel": "Rampage Clip TV",
@@ -23706,7 +23688,7 @@
      4900
     ]
    ],
-   "ratio": 0.71
+   "ratio": 0.67
   },
   "pHJkU6X8MxM": {
    "channel": "Mr. ABC Dota 2",
@@ -23806,7 +23788,7 @@
      280194
     ]
    ],
-   "ratio": 4.32
+   "ratio": 4.25
   },
   "pvxSpiuwzwU": {
    "channel": "Dota ClipStorm",
@@ -23815,10 +23797,6 @@
    "published": "2026-12-25T15:53:10+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     9400
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      9420
@@ -23862,9 +23840,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      9512
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     9514
     ]
    ],
-   "ratio": 0.69
+   "ratio": 0.7
   },
   "y08rgE2VUQw": {
    "channel": "Pirate (dota shorts)",
@@ -23894,7 +23876,7 @@
      8356
     ]
    ],
-   "ratio": 1.11
+   "ratio": 1.1
   },
   "HfJXEMk3wwY": {
    "channel": "Pirate (dota shorts)",
@@ -23924,7 +23906,7 @@
      321574
     ]
    ],
-   "ratio": 42.57
+   "ratio": 42.22
   },
   "ZUZMygeeXkE": {
    "channel": "Pirate (dota shorts)",
@@ -23950,7 +23932,7 @@
      14922
     ]
    ],
-   "ratio": 1.98
+   "ratio": 1.96
   },
   "aKtBzV4xcc8": {
    "channel": "Pirate (dota shorts)",
@@ -23976,7 +23958,7 @@
      8177
     ]
    ],
-   "ratio": 1.08
+   "ratio": 1.07
   },
   "1sQk9R-7uvU": {
    "channel": "Dota Labyrinth",
@@ -24220,7 +24202,7 @@
      7592
     ]
    ],
-   "ratio": 1.1
+   "ratio": 1.03
   },
   "NAEhdDvtDwY": {
    "channel": "Rampage Clip TV",
@@ -24254,7 +24236,7 @@
      51400
     ]
    ],
-   "ratio": 7.42
+   "ratio": 6.99
   },
   "0GI6yWNUzqk": {
    "channel": "Rampage Clip TV",
@@ -24288,7 +24270,7 @@
      19586
     ]
    ],
-   "ratio": 2.83
+   "ratio": 2.66
   },
   "S0RZ3O4L8Fc": {
    "channel": "Rampage Clip TV",
@@ -24318,7 +24300,7 @@
      107538
     ]
    ],
-   "ratio": 15.53
+   "ratio": 14.62
   },
   "6tGjU06cgH8": {
    "channel": "Mr. ABC Dota 2",
@@ -24360,7 +24342,7 @@
      3284
     ]
    ],
-   "ratio": 0.53
+   "ratio": 0.54
   },
   "6KZbeb4gdXw": {
    "channel": "Dendi (official)",
@@ -24369,10 +24351,6 @@
    "published": "2026-12-26T10:17:06+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     33174
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      33292
@@ -24416,6 +24394,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      33574
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     33591
     ]
    ],
    "ratio": 2.33
@@ -24448,7 +24430,7 @@
      9526
     ]
    ],
-   "ratio": 1.26
+   "ratio": 1.25
   },
   "U2YzdyOI7U0": {
    "channel": "Pirate (dota shorts)",
@@ -24478,7 +24460,7 @@
      9779
     ]
    ],
-   "ratio": 1.29
+   "ratio": 1.28
   },
   "_LhDiP-zuDk": {
    "channel": "Pirate (dota shorts)",
@@ -24504,7 +24486,7 @@
      6204
     ]
    ],
-   "ratio": 0.82
+   "ratio": 0.81
   },
   "6O5mISBuL7M": {
    "channel": "Mr. ABC Dota 2",
@@ -24550,7 +24532,7 @@
      3155
     ]
    ],
-   "ratio": 0.51
+   "ratio": 0.52
   },
   "UgaO0ptugcI": {
    "channel": "Mr. ABC Dota 2",
@@ -24592,7 +24574,7 @@
      8076
     ]
    ],
-   "ratio": 1.31
+   "ratio": 1.34
   },
   "0TYeSW_mPNk": {
    "channel": "Mr. ABC Dota 2",
@@ -24702,7 +24684,7 @@
      91273
     ]
    ],
-   "ratio": 1.41
+   "ratio": 1.38
   },
   "FG_H9lXrz-A": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -24760,7 +24742,7 @@
      270229
     ]
    ],
-   "ratio": 4.16
+   "ratio": 4.1
   },
   "rzppP7axam0": {
    "channel": "Dota Watafak (WTF moments)",
@@ -24769,10 +24751,6 @@
    "published": "2026-12-26T13:00:08+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     114941
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      115608
@@ -24816,9 +24794,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      128017
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     128773
     ]
    ],
-   "ratio": 2.95
+   "ratio": 2.97
   },
   "Db87f5CLwHk": {
    "channel": "Dendi (official)",
@@ -24827,10 +24809,6 @@
    "published": "2026-12-26T10:33:25+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     5464
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      5709
@@ -24874,6 +24852,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6702
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6726
     ]
    ],
    "ratio": 0.47
@@ -24885,10 +24867,6 @@
    "published": "2026-12-26T13:33:43+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     6181
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      6241
@@ -24932,6 +24910,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6607
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6608
     ]
    ],
    "ratio": 0.48
@@ -24964,7 +24946,7 @@
      4978
     ]
    ],
-   "ratio": 0.66
+   "ratio": 0.65
   },
   "8v99DKLxkDo": {
    "channel": "Pirate (dota shorts)",
@@ -24990,7 +24972,7 @@
      10680
     ]
    ],
-   "ratio": 1.41
+   "ratio": 1.4
   },
   "820_jv_kJl8": {
    "channel": "Pirate (dota shorts)",
@@ -25016,7 +24998,7 @@
      12398
     ]
    ],
-   "ratio": 1.64
+   "ratio": 1.63
   },
   "P8iQFf4ZvCc": {
    "channel": "Rampage Clip TV",
@@ -25050,7 +25032,7 @@
      11321
     ]
    ],
-   "ratio": 1.64
+   "ratio": 1.54
   },
   "2vcLvBQbECQ": {
    "channel": "Rampage Clip TV",
@@ -25080,7 +25062,7 @@
      6616
     ]
    ],
-   "ratio": 0.96
+   "ratio": 0.9
   },
   "taQ7uY-1qRg": {
    "channel": "Rampage Clip TV",
@@ -25110,7 +25092,7 @@
      5967
     ]
    ],
-   "ratio": 0.86
+   "ratio": 0.81
   },
   "c80VZe0gBVg": {
    "channel": "Rampage Clip TV",
@@ -25136,7 +25118,7 @@
      7357
     ]
    ],
-   "ratio": 1.06
+   "ratio": 1.0
   },
   "eVhyQhw_wEI": {
    "channel": "Mr. ABC Dota 2",
@@ -25188,10 +25170,6 @@
    "short": true,
    "views": [
     [
-     "2026-12-28T00:31:27+00:00",
-     23391
-    ],
-    [
      "2026-12-28T13:31:23+00:00",
      26491
     ],
@@ -25234,9 +25212,13 @@
     [
      "2026-12-31T10:01:44+00:00",
      35245
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     37060
     ]
    ],
-   "ratio": 0.54
+   "ratio": 0.56
   },
   "YnqRNYmckyw": {
    "channel": "Gorgc (official)",
@@ -25245,10 +25227,6 @@
    "published": "2026-12-26T19:18:31+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     31328
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      32678
@@ -25292,9 +25270,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      38741
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     39160
     ]
    ],
-   "ratio": 0.86
+   "ratio": 0.87
   },
   "1J5gd58nCGo": {
    "channel": "Gorgc Clips",
@@ -25303,10 +25285,6 @@
    "published": "2026-12-26T18:13:46+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     19368
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      20247
@@ -25350,9 +25328,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      25677
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     26000
     ]
    ],
-   "ratio": 1.38
+   "ratio": 1.39
   },
   "8vakyYfmxak": {
    "channel": "Pirate (dota shorts)",
@@ -25382,7 +25364,7 @@
      15319
     ]
    ],
-   "ratio": 2.03
+   "ratio": 2.01
   },
   "Ugw6FkzwNEo": {
    "channel": "Pirate (dota shorts)",
@@ -25412,7 +25394,7 @@
      33783
     ]
    ],
-   "ratio": 4.47
+   "ratio": 4.44
   },
   "8c9dIpKwRbk": {
    "channel": "Pirate (dota shorts)",
@@ -25438,7 +25420,7 @@
      17644
     ]
    ],
-   "ratio": 2.34
+   "ratio": 2.32
   },
   "FNYh3LXNQPY": {
    "channel": "Pirate (dota shorts)",
@@ -25464,7 +25446,7 @@
      29559
     ]
    ],
-   "ratio": 3.91
+   "ratio": 3.88
   },
   "SOz-DMrIMfE": {
    "channel": "Dota Labyrinth",
@@ -25728,7 +25710,7 @@
      24732
     ]
    ],
-   "ratio": 3.57
+   "ratio": 3.36
   },
   "zkpuN7oLCKg": {
    "channel": "Rampage Clip TV",
@@ -25758,7 +25740,7 @@
      1738
     ]
    ],
-   "ratio": 0.25
+   "ratio": 0.24
   },
   "ykvX9MR8zO8": {
    "channel": "Mr. ABC Dota 2",
@@ -25804,7 +25786,7 @@
      22752
     ]
    ],
-   "ratio": 3.7
+   "ratio": 3.76
   },
   "J9lu9OMA9Kg": {
    "channel": "Mr. ABC Dota 2",
@@ -25860,10 +25842,6 @@
    "short": true,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     7915
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      8474
     ],
@@ -25906,9 +25884,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      10414
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     10494
     ]
    ],
-   "ratio": 0.72
+   "ratio": 0.73
   },
   "pFYKFOJt13k": {
    "channel": "Dota ClipStorm",
@@ -25917,10 +25899,6 @@
    "published": "2026-12-27T07:44:13+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     3798
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      3960
@@ -25964,6 +25942,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      5146
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     5151
     ]
    ],
    "ratio": 0.38
@@ -25975,10 +25957,6 @@
    "published": "2026-12-27T03:00:33+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     8639
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      8893
@@ -26022,9 +26000,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      9748
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     9795
     ]
    ],
-   "ratio": 0.71
+   "ratio": 0.72
   },
   "NTJ0DijZxrM": {
    "channel": "Pirate (dota shorts)",
@@ -26148,7 +26130,7 @@
      19736
     ]
    ],
-   "ratio": 2.85
+   "ratio": 2.68
   },
   "xPHh_b41oJk": {
    "channel": "Rampage Clip TV",
@@ -26186,7 +26168,7 @@
      32911
     ]
    ],
-   "ratio": 4.75
+   "ratio": 4.47
   },
   "FlHORR5ba6c": {
    "channel": "Rampage Clip TV",
@@ -26216,7 +26198,7 @@
      1285
     ]
    ],
-   "ratio": 0.19
+   "ratio": 0.17
   },
   "uuAPvHaa3Ds": {
    "channel": "Mr. ABC Dota 2",
@@ -26266,7 +26248,7 @@
      25078
     ]
    ],
-   "ratio": 4.08
+   "ratio": 4.15
   },
   "n-EGYIEBJTM": {
    "channel": "Mr. ABC Dota 2",
@@ -26312,7 +26294,7 @@
      4705
     ]
    ],
-   "ratio": 0.77
+   "ratio": 0.78
   },
   "0xrJbZD6tlo": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -26321,10 +26303,6 @@
    "published": "2026-12-27T15:00:38+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     49795
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      54321
@@ -26368,9 +26346,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      62967
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     63335
     ]
    ],
-   "ratio": 0.97
+   "ratio": 0.96
   },
   "jYC8cBFbQXk": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -26379,10 +26361,6 @@
    "published": "2026-12-27T14:59:25+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     74247
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      89160
@@ -26426,6 +26404,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      124389
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     126621
     ]
    ],
    "ratio": 1.92
@@ -26462,7 +26444,7 @@
      26716
     ]
    ],
-   "ratio": 3.54
+   "ratio": 3.51
   },
   "ZZ_A8daf_cY": {
    "channel": "Pirate (dota shorts)",
@@ -26488,7 +26470,7 @@
      8591
     ]
    ],
-   "ratio": 1.14
+   "ratio": 1.13
   },
   "VKQ9ysiXs3A": {
    "channel": "Pirate (dota shorts)",
@@ -26514,7 +26496,7 @@
      12022
     ]
    ],
-   "ratio": 1.59
+   "ratio": 1.58
   },
   "5jjOvH8kEF4": {
    "channel": "Rampage Clip TV",
@@ -26556,7 +26538,7 @@
      16941
     ]
    ],
-   "ratio": 2.45
+   "ratio": 2.3
   },
   "s-myIQSCtd8": {
    "channel": "Rampage Clip TV",
@@ -26594,7 +26576,7 @@
      2928
     ]
    ],
-   "ratio": 0.42
+   "ratio": 0.4
   },
   "rm5ZD8aj3cg": {
    "channel": "Rampage Clip TV",
@@ -26632,7 +26614,7 @@
      2591
     ]
    ],
-   "ratio": 0.37
+   "ratio": 0.35
   },
   "IahKGriRJPw": {
    "channel": "Mr. ABC Dota 2",
@@ -26688,10 +26670,6 @@
    "short": false,
    "views": [
     [
-     "2026-12-28T13:31:23+00:00",
-     21000
-    ],
-    [
      "2026-12-28T20:01:33+00:00",
      26231
     ],
@@ -26734,6 +26712,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      41552
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     42040
     ]
    ],
    "ratio": null
@@ -26770,7 +26752,7 @@
      4667
     ]
    ],
-   "ratio": 0.62
+   "ratio": 0.61
   },
   "JF0dbh3U0eU": {
    "channel": "Pirate (dota shorts)",
@@ -26804,7 +26786,7 @@
      25311
     ]
    ],
-   "ratio": 3.35
+   "ratio": 3.32
   },
   "XIdUpNDYSzA": {
    "channel": "Pirate (dota shorts)",
@@ -26834,7 +26816,7 @@
      13105
     ]
    ],
-   "ratio": 1.73
+   "ratio": 1.72
   },
   "XcQXgdw1Ox8": {
    "channel": "Pirate (dota shorts)",
@@ -26864,7 +26846,7 @@
      28082
     ]
    ],
-   "ratio": 3.72
+   "ratio": 3.69
   },
   "Qdk_jsuetBw": {
    "channel": "Dota Labyrinth",
@@ -27144,7 +27126,7 @@
      2201
     ]
    ],
-   "ratio": 0.32
+   "ratio": 0.3
   },
   "31LNwYkCgsE": {
    "channel": "Rampage Clip TV",
@@ -27190,7 +27172,7 @@
      2507
     ]
    ],
-   "ratio": 0.36
+   "ratio": 0.34
   },
   "kaKyDz2v81c": {
    "channel": "Rampage Clip TV",
@@ -27236,7 +27218,7 @@
      8123
     ]
    ],
-   "ratio": 1.17
+   "ratio": 1.1
   },
   "wmDjkOEnKkE": {
    "channel": "Rampage Clip TV",
@@ -27274,7 +27256,7 @@
      8214
     ]
    ],
-   "ratio": 1.19
+   "ratio": 1.12
   },
   "4XzYgmAhTAs": {
    "channel": "Mr. ABC Dota 2",
@@ -27324,7 +27306,7 @@
      16538
     ]
    ],
-   "ratio": 2.69
+   "ratio": 2.73
   },
   "J31AiFy6gt8": {
    "channel": "Mr. ABC Dota 2",
@@ -27374,7 +27356,7 @@
      16793
     ]
    ],
-   "ratio": 2.73
+   "ratio": 2.78
   },
   "cefuLhu__gM": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -27383,10 +27365,6 @@
    "published": "2026-12-28T07:55:32+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     2484
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      3491
@@ -27430,6 +27408,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      7991
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8131
     ]
    ],
    "ratio": 0.12
@@ -27441,10 +27423,6 @@
    "published": "2026-12-28T12:05:05+00:00",
    "short": false,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     1914
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      42475
@@ -27488,6 +27466,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      44454
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     44477
     ]
    ],
    "ratio": 3.09
@@ -27499,10 +27481,6 @@
    "published": "2026-12-28T09:26:04+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     3260
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      5956
@@ -27546,9 +27524,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      14581
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     15199
     ]
    ],
-   "ratio": 1.07
+   "ratio": 1.11
   },
   "TXXqUrBV1j0": {
    "channel": "Pirate (dota shorts)",
@@ -27646,7 +27628,7 @@
      39036
     ]
    ],
-   "ratio": 5.17
+   "ratio": 5.12
   },
   "rLiKLCI6D4U": {
    "channel": "Dota Labyrinth",
@@ -27655,10 +27637,6 @@
    "published": "2026-12-28T12:16:07+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     56
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      2092
@@ -27702,9 +27680,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      6831
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6906
     ]
    ],
-   "ratio": 1.98
+   "ratio": 2.0
   },
   "zyvijx5IVhs": {
    "channel": "Dota Labyrinth",
@@ -27713,10 +27695,6 @@
    "published": "2026-12-28T12:15:55+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     75
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1706
@@ -27760,6 +27738,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6274
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6288
     ]
    ],
    "ratio": 1.82
@@ -27771,10 +27753,6 @@
    "published": "2026-12-28T12:15:32+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     16
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      730
@@ -27818,6 +27796,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      1150
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1153
     ]
    ],
    "ratio": 0.33
@@ -27829,10 +27811,6 @@
    "published": "2026-12-28T12:15:15+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     302
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1779
@@ -27876,9 +27854,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      3062
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3086
     ]
    ],
-   "ratio": 0.89
+   "ratio": 0.9
   },
   "QJYvUHxLuNw": {
    "channel": "Dota Labyrinth",
@@ -27887,10 +27869,6 @@
    "published": "2026-12-28T12:15:07+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T13:31:23+00:00",
-     37
-    ],
     [
      "2026-12-28T20:01:33+00:00",
      1301
@@ -27934,6 +27912,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      4578
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     4590
     ]
    ],
    "ratio": 1.33
@@ -27982,7 +27964,7 @@
      8902
     ]
    ],
-   "ratio": 1.29
+   "ratio": 1.21
   },
   "rcEgSJrlR6s": {
    "channel": "Rampage Clip TV",
@@ -28028,7 +28010,7 @@
      6650
     ]
    ],
-   "ratio": 0.96
+   "ratio": 0.9
   },
   "EKoOqPQvcR4": {
    "channel": "Mr. ABC Dota 2",
@@ -28178,7 +28160,7 @@
      13152
     ]
    ],
-   "ratio": 2.14
+   "ratio": 2.17
   },
   "83oUY3eIPPA": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -28244,6 +28226,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      50835
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     51350
     ]
    ],
    "ratio": 0.78
@@ -28298,9 +28284,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      78393
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     79189
     ]
    ],
-   "ratio": 1.21
+   "ratio": 1.2
   },
   "FubquaUKH-w": {
    "channel": "Dota Watafak (WTF moments)",
@@ -28309,10 +28299,6 @@
    "published": "2026-12-28T17:00:35+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     4849
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      19551
@@ -28356,9 +28342,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      128584
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     131216
     ]
    ],
-   "ratio": 2.97
+   "ratio": 3.03
   },
   "W9LQX9mVSmk": {
    "channel": "Dota Watafak (WTF moments)",
@@ -28367,10 +28357,6 @@
    "published": "2026-12-28T15:14:02+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     1343
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      2378
@@ -28414,6 +28400,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      7687
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7875
     ]
    ],
    "ratio": 0.18
@@ -28468,9 +28458,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      40832
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     42159
     ]
    ],
-   "ratio": 0.9
+   "ratio": 0.93
   },
   "z3bbqioCEvU": {
    "channel": "Gorgc Clips",
@@ -28522,6 +28516,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      11873
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     12027
     ]
    ],
    "ratio": 0.64
@@ -28533,10 +28531,6 @@
    "published": "2026-12-28T14:30:15+00:00",
    "short": true,
    "views": [
-    [
-     "2026-12-28T20:01:33+00:00",
-     1346
-    ],
     [
      "2026-12-29T02:01:35+00:00",
      2443
@@ -28580,6 +28574,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6556
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6575
     ]
    ],
    "ratio": 0.48
@@ -28620,7 +28618,7 @@
      9434
     ]
    ],
-   "ratio": 1.25
+   "ratio": 1.24
   },
   "X2Cl_kwP94A": {
    "channel": "Pirate (dota shorts)",
@@ -28650,7 +28648,7 @@
      4303
     ]
    ],
-   "ratio": 0.57
+   "ratio": 0.56
   },
   "CoBQj81fvfE": {
    "channel": "Pirate (dota shorts)",
@@ -28680,7 +28678,7 @@
      4358
     ]
    ],
-   "ratio": 0.58
+   "ratio": 0.57
   },
   "nznOVGKjQSI": {
    "channel": "Rampage Clip TV",
@@ -28730,7 +28728,7 @@
      26831
     ]
    ],
-   "ratio": 3.88
+   "ratio": 3.65
   },
   "vx4R-8vxa4o": {
    "channel": "Rampage Clip TV",
@@ -28772,7 +28770,7 @@
      34281
     ]
    ],
-   "ratio": 4.95
+   "ratio": 4.66
   },
   "iu9vGWTR2t0": {
    "channel": "Mr. ABC Dota 2",
@@ -28822,7 +28820,7 @@
      18746
     ]
    ],
-   "ratio": 3.05
+   "ratio": 3.1
   },
   "8kQV__xZRfs": {
    "channel": "Mr. ABC Dota 2",
@@ -28948,7 +28946,7 @@
      146394
     ]
    ],
-   "ratio": 19.38
+   "ratio": 19.22
   },
   "cWD7NaiGLBQ": {
    "channel": "Pirate (dota shorts)",
@@ -28982,7 +28980,7 @@
      32623
     ]
    ],
-   "ratio": 4.32,
+   "ratio": 4.28,
    "fails": 2
   },
   "BHJo0uDGgdA": {
@@ -29017,7 +29015,7 @@
      25309
     ]
    ],
-   "ratio": 3.35
+   "ratio": 3.32
   },
   "13uUDFPXoVg": {
    "channel": "Rampage Clip TV",
@@ -29063,7 +29061,7 @@
      3654
     ]
    ],
-   "ratio": 0.53
+   "ratio": 0.5
   },
   "jFuOmTksf0s": {
    "channel": "Rampage Clip TV",
@@ -29109,7 +29107,7 @@
      5697
     ]
    ],
-   "ratio": 0.82
+   "ratio": 0.77
   },
   "gaQLz7MUnas": {
    "channel": "Mr. ABC Dota 2",
@@ -29159,7 +29157,7 @@
      2760
     ]
    ],
-   "ratio": 0.45
+   "ratio": 0.46
   },
   "phFgPKl9deE": {
    "channel": "Mr. ABC Dota 2",
@@ -29203,9 +29201,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      7587
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8011
     ]
    ],
-   "ratio": 1.23
+   "ratio": 1.32
   },
   "DY6pvSoEgw0": {
    "channel": "Mr. ABC Dota 2",
@@ -29291,9 +29293,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      65652
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     67101
     ]
    ],
-   "ratio": 1.01
+   "ratio": 1.02
   },
   "NXTygzSnfyI": {
    "channel": "Dendi (official)",
@@ -29333,9 +29339,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      42313
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     42397
     ]
    ],
-   "ratio": 2.94
+   "ratio": 2.95
   },
   "OOj3FaB2eDc": {
    "channel": "Dendi (official)",
@@ -29375,6 +29385,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      6264
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6327
     ]
    ],
    "ratio": 0.44
@@ -29421,9 +29435,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2078
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2147
     ]
    ],
-   "ratio": 0.15
+   "ratio": 0.16
   },
   "6-u8q4_PYaM": {
    "channel": "Pirate (dota shorts)",
@@ -29457,7 +29475,7 @@
      10850
     ]
    ],
-   "ratio": 1.44
+   "ratio": 1.42
   },
   "7ZAnGQpS9VI": {
    "channel": "Pirate (dota shorts)",
@@ -29491,7 +29509,7 @@
      8165
     ]
    ],
-   "ratio": 1.08
+   "ratio": 1.07
   },
   "u_US_k0CRXY": {
    "channel": "Pirate (dota shorts)",
@@ -29521,7 +29539,7 @@
      8253
     ]
    ],
-   "ratio": 1.09
+   "ratio": 1.08
   },
   "91VooscyFuI": {
    "channel": "Dota Labyrinth",
@@ -29561,6 +29579,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      872
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     873
     ]
    ],
    "ratio": 0.25
@@ -29603,9 +29625,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1869
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1891
     ]
    ],
-   "ratio": 0.54
+   "ratio": 0.55
   },
   "g1myoKa9lwU": {
    "channel": "Dota Labyrinth",
@@ -29645,9 +29671,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1395
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1405
     ]
    ],
-   "ratio": 0.4
+   "ratio": 0.41
   },
   "ax4bge4GoAI": {
    "channel": "Dota Labyrinth",
@@ -29687,9 +29717,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2123
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2156
     ]
    ],
-   "ratio": 0.62
+   "ratio": 0.63
   },
   "nx8qzt0uPus": {
    "channel": "Dota Labyrinth",
@@ -29729,9 +29763,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1223
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1231
     ]
    ],
-   "ratio": 0.35
+   "ratio": 0.36
   },
   "gZ18-UhhKLU": {
    "channel": "Rampage Clip TV",
@@ -29773,7 +29811,7 @@
      22786
     ]
    ],
-   "ratio": 3.29
+   "ratio": 3.1
   },
   "wgwdT69vTRA": {
    "channel": "Rampage Clip TV",
@@ -29811,7 +29849,7 @@
      10445
     ]
    ],
-   "ratio": 1.51
+   "ratio": 1.42
   },
   "JISGqMeUXwU": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -29847,6 +29885,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      7568
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8080
     ]
    ],
    "ratio": 0.12
@@ -29885,6 +29927,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      40164
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     40960
     ]
    ],
    "ratio": 0.62
@@ -29923,6 +29969,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      12262
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     12396
     ]
    ],
    "ratio": 0.19
@@ -29961,6 +30011,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      62286
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     63569
     ]
    ],
    "ratio": 0.96
@@ -30003,9 +30057,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      23748
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     24604
     ]
    ],
-   "ratio": 0.55
+   "ratio": 0.57
   },
   "XENT85YZ4jA": {
    "channel": "Dota Watafak (WTF moments)",
@@ -30045,9 +30103,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      10269
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     10735
     ]
    ],
-   "ratio": 0.24
+   "ratio": 0.25
   },
   "D6iANz-GGXA": {
    "channel": "Gorgc (official)",
@@ -30083,9 +30145,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      29891
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     31985
     ]
    ],
-   "ratio": 0.66
+   "ratio": 0.71
   },
   "lzo4sfxhNi0": {
    "channel": "Dota ClipStorm",
@@ -30125,9 +30191,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      12219
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     12571
     ]
    ],
-   "ratio": 0.89
+   "ratio": 0.92
   },
   "GRwlibo_XIo": {
    "channel": "Pirate (dota shorts)",
@@ -30161,7 +30231,7 @@
      7773
     ]
    ],
-   "ratio": 1.03
+   "ratio": 1.02
   },
   "efvQcDLu5gE": {
    "channel": "Pirate (dota shorts)",
@@ -30191,7 +30261,7 @@
      5577
     ]
    ],
-   "ratio": 0.74
+   "ratio": 0.73
   },
   "JsS4qKaMc2s": {
    "channel": "Pirate (dota shorts)",
@@ -30221,7 +30291,7 @@
      22715
     ]
    ],
-   "ratio": 3.01
+   "ratio": 2.98
   },
   "cA-eGaCEzFw": {
    "channel": "Rampage Clip TV",
@@ -30257,9 +30327,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      7005
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7589
     ]
    ],
-   "ratio": 1.01
+   "ratio": 1.03
   },
   "GVWpW7SGBjU": {
    "channel": "Rampage Clip TV",
@@ -30297,7 +30371,7 @@
      817
     ]
    ],
-   "ratio": 0.12
+   "ratio": 0.11
   },
   "6u3rbuYnPr0": {
    "channel": "Mr. ABC Dota 2",
@@ -30333,9 +30407,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      6307
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7572
     ]
    ],
-   "ratio": 1.03
+   "ratio": 1.25
   },
   "-27Zl0usxOY": {
    "channel": "Mr. ABC Dota 2",
@@ -30371,9 +30449,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      4076
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     4275
     ]
    ],
-   "ratio": 0.66
+   "ratio": 0.71
   },
   "nNZZCz-0rTw": {
    "channel": "Pirate (dota shorts)",
@@ -30407,7 +30489,7 @@
      6858
     ]
    ],
-   "ratio": 0.91
+   "ratio": 0.9
   },
   "QC5vFxsdquM": {
    "channel": "Pirate (dota shorts)",
@@ -30441,7 +30523,7 @@
      6541
     ]
    ],
-   "ratio": 0.87
+   "ratio": 0.86
   },
   "zz6PCV85m8A": {
    "channel": "Pirate (dota shorts)",
@@ -30471,7 +30553,7 @@
      18616
     ]
    ],
-   "ratio": 2.46
+   "ratio": 2.44
   },
   "ytb2o1hP1ek": {
    "channel": "Pirate (dota shorts)",
@@ -30501,7 +30583,7 @@
      32790
     ]
    ],
-   "ratio": 4.34
+   "ratio": 4.3
   },
   "4hw8LtlP8LQ": {
    "channel": "Rampage Clip TV",
@@ -30533,9 +30615,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      33129
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     35416
     ]
    ],
-   "ratio": 4.78
+   "ratio": 4.81
   },
   "_PUe5yuAiLs": {
    "channel": "Rampage Clip TV",
@@ -30567,9 +30653,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      6350
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     6494
     ]
    ],
-   "ratio": 0.92
+   "ratio": 0.88
   },
   "SB0T7T2S5Tg": {
    "channel": "Mr. ABC Dota 2",
@@ -30601,9 +30691,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      7181
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8150
     ]
    ],
-   "ratio": 1.17
+   "ratio": 1.35
   },
   "2HFXh3W9CAY": {
    "channel": "Dota ClipStorm",
@@ -30635,9 +30729,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2581
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2756
     ]
    ],
-   "ratio": 0.19
+   "ratio": 0.2
   },
   "uCg2bbXws_w": {
    "channel": "Mr. ABC Dota 2",
@@ -30665,9 +30763,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      6952
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     7952
     ]
    ],
-   "ratio": 1.13
+   "ratio": 1.32
   },
   "vRNwCAilUfQ": {
    "channel": "Mr. ABC Dota 2",
@@ -30695,9 +30797,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1200
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1290
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.21
   },
   "Jto4lIJUEjI": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -30739,9 +30845,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      139121
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     163021
     ]
    ],
-   "ratio": 3.21
+   "ratio": 3.77
   },
   "r9FXVKcYizI": {
    "channel": "Pirate (dota shorts)",
@@ -30819,7 +30929,7 @@
      7455
     ]
    ],
-   "ratio": 0.99
+   "ratio": 0.98
   },
   "a17GPGWYaSw": {
    "channel": "Dota Labyrinth",
@@ -30843,9 +30953,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1011
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1073
     ]
    ],
-   "ratio": 0.29
+   "ratio": 0.31
   },
   "YskhfCfrhY4": {
    "channel": "Dota Labyrinth",
@@ -30869,9 +30983,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      9493
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     11062
     ]
    ],
-   "ratio": 2.75
+   "ratio": 3.21
   },
   "75W4bjGCqjs": {
    "channel": "Dota Labyrinth",
@@ -30895,9 +31013,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1747
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2005
     ]
    ],
-   "ratio": 0.51
+   "ratio": 0.58
   },
   "ZfUcxvN8rF8": {
    "channel": "Dota Labyrinth",
@@ -30921,9 +31043,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2941
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3431
     ]
    ],
-   "ratio": 0.85
+   "ratio": 1.0
   },
   "f7NzCidohBc": {
    "channel": "Dota Labyrinth",
@@ -30947,9 +31073,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1420
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1477
     ]
    ],
-   "ratio": 0.41
+   "ratio": 0.43
   },
   "JEFO9asO6-A": {
    "channel": "Rampage Clip TV",
@@ -30973,9 +31103,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      3325
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3775
     ]
    ],
-   "ratio": 0.48
+   "ratio": 0.51
   },
   "KyX1dIy7iog": {
    "channel": "Rampage Clip TV",
@@ -30999,9 +31133,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      10585
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     10989
     ]
    ],
-   "ratio": 1.53
+   "ratio": 1.49
   },
   "UFJ4AiwzmlE": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -31021,9 +31159,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      48669
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     53822
     ]
    ],
-   "ratio": 0.75
+   "ratio": 0.82
   },
   "JBwxGnmThII": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -31043,9 +31185,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      59340
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     64710
     ]
    ],
-   "ratio": 0.91
+   "ratio": 0.98
   },
   "2YkJM46eqmI": {
    "channel": "Pirate (dota shorts)",
@@ -31065,9 +31211,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1530
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1633
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.21
   },
   "JrnIUa5aNQg": {
    "channel": "Pirate (dota shorts)",
@@ -31111,7 +31261,7 @@
      10506
     ]
    ],
-   "ratio": 1.39
+   "ratio": 1.38
   },
   "qALud54IRdk": {
    "channel": "Rampage Clip TV",
@@ -31131,9 +31281,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      12964
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     19489
     ]
    ],
-   "ratio": 1.87
+   "ratio": 2.65
   },
   "S8NO_nIcAL4": {
    "channel": "Rampage Clip TV",
@@ -31153,9 +31307,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      6131
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     8353
     ]
    ],
-   "ratio": 0.89
+   "ratio": 1.14
   },
   "RJYFOBv-ReI": {
    "channel": "Rampage Clip TV",
@@ -31175,9 +31333,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      9559
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     11814
     ]
    ],
-   "ratio": 1.38
+   "ratio": 1.61
   },
   "_bNtBnbuJWE": {
    "channel": "Rampage Clip TV",
@@ -31197,9 +31359,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      4530
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     5634
     ]
    ],
-   "ratio": 0.65
+   "ratio": 0.77
   },
   "fs11HFJ1kfA": {
    "channel": "Mr. ABC Dota 2",
@@ -31219,9 +31385,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1475
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2324
     ]
    ],
-   "ratio": 0.24
+   "ratio": 0.38
   },
   "UDWcKF4UVDk": {
    "channel": "Mr. ABC Dota 2",
@@ -31241,9 +31411,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1245
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1398
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.23
   },
   "ThsPtAMHdBA": {
    "channel": "VOODOOSH HIGHLIGHTS (RU)",
@@ -31263,6 +31437,10 @@
     [
      "2026-12-31T16:31:24+00:00",
      54276
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     66399
     ]
    ],
    "ratio": null
@@ -31281,9 +31459,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      8147
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     40962
     ]
    ],
-   "ratio": 0.6
+   "ratio": 2.99
   },
   "27VXX5ti6hE": {
    "channel": "Dota ClipStorm",
@@ -31299,9 +31481,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2732
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     3732
     ]
    ],
-   "ratio": 0.2
+   "ratio": 0.27
   },
   "6fU0BOic9A4": {
    "channel": "Pirate (dota shorts)",
@@ -31317,9 +31503,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      61281
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     74145
     ]
    ],
-   "ratio": 8.11
+   "ratio": 9.73
   },
   "Zu60k2SYXvk": {
    "channel": "Pirate (dota shorts)",
@@ -31335,9 +31525,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      13398
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     16041
     ]
    ],
-   "ratio": 1.77
+   "ratio": 2.11
   },
   "GXnUGXdrxPU": {
    "channel": "Pirate (dota shorts)",
@@ -31353,9 +31547,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      14017
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     18010
     ]
    ],
-   "ratio": 1.86
+   "ratio": 2.36
   },
   "C_4w389WPEA": {
    "channel": "Pirate (dota shorts)",
@@ -31371,9 +31569,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      34111
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     41012
     ]
    ],
-   "ratio": 4.52
+   "ratio": 5.38
   },
   "ZxGcMoOJKp0": {
    "channel": "Mr. ABC Dota 2",
@@ -31389,9 +31591,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      784
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1531
     ]
    ],
-   "ratio": 0.13
+   "ratio": 0.25
   },
   "9l0wF9G-6os": {
    "channel": "Mr. ABC Dota 2",
@@ -31407,9 +31613,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      390
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     533
     ]
    ],
-   "ratio": 0.06
+   "ratio": 0.09
   },
   "mbHAHATm_cA": {
    "channel": "Mr. ABC Dota 2",
@@ -31425,9 +31635,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1467
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1901
     ]
    ],
-   "ratio": 0.24
+   "ratio": 0.31
   },
   "f_BSZxrqE0w": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -31439,9 +31653,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      3328
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     26197
     ]
    ],
-   "ratio": 0.05
+   "ratio": 0.4
   },
   "5UiJ7u6iCck": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -31453,9 +31671,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      980
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     5028
     ]
    ],
-   "ratio": 0.02
+   "ratio": 0.08
   },
   "iaw1IRhLrVg": {
    "channel": "Травоман DotA (RU, streamer clips)",
@@ -31481,9 +31703,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      7035
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     56860
     ]
    ],
-   "ratio": 0.16
+   "ratio": 1.31
   },
   "ALkIEwA0G2I": {
    "channel": "Dota Watafak (WTF moments)",
@@ -31495,9 +31721,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      13058
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     34823
     ]
    ],
-   "ratio": 0.3
+   "ratio": 0.8
   },
   "rs2V087GCTM": {
    "channel": "Dendi (official)",
@@ -31509,9 +31739,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1740
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     4710
     ]
    ],
-   "ratio": 0.12
+   "ratio": 0.33
   },
   "1Avmvnrxh2k": {
    "channel": "Dota ClipStorm",
@@ -31523,9 +31757,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      16
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     993
     ]
    ],
-   "ratio": 0.0
+   "ratio": 0.07
   },
   "SuAESVBwxiU": {
    "channel": "Pirate (dota shorts)",
@@ -31537,9 +31775,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      5506
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     16818
     ]
    ],
-   "ratio": 0.73
+   "ratio": 2.21
   },
   "qeyK8U7V6uo": {
    "channel": "Pirate (dota shorts)",
@@ -31551,9 +31793,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      657
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1369
     ]
    ],
-   "ratio": 0.09
+   "ratio": 0.18
   },
   "b-96f4XPEbQ": {
    "channel": "Pirate (dota shorts)",
@@ -31565,9 +31811,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      1872
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     5586
     ]
    ],
-   "ratio": 0.25
+   "ratio": 0.73
   },
   "oYq_vuhWNfo": {
    "channel": "Rampage Clip TV",
@@ -31579,9 +31829,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      30
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1885
     ]
    ],
-   "ratio": 0.0
+   "ratio": 0.26
   },
   "Ibl1aIlHh8w": {
    "channel": "Rampage Clip TV",
@@ -31593,9 +31847,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      20
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     1289
     ]
    ],
-   "ratio": 0.0
+   "ratio": 0.18
   },
   "h2JeFqcai8s": {
    "channel": "Rampage Clip TV",
@@ -31607,9 +31865,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      929
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     2442
     ]
    ],
-   "ratio": 0.13
+   "ratio": 0.33
   },
   "AMBfE3Ajra8": {
    "channel": "Rampage Clip TV",
@@ -31621,9 +31883,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      4345
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     15084
     ]
    ],
-   "ratio": 0.63
+   "ratio": 2.05
   },
   "pllI1oxqk78": {
    "channel": "Mr. ABC Dota 2",
@@ -31635,9 +31901,13 @@
     [
      "2026-12-31T16:31:24+00:00",
      2
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     387
     ]
    ],
-   "ratio": 0.0
+   "ratio": 0.06
   },
   "abH69FoHiAw": {
    "channel": "Mr. ABC Dota 2",
@@ -31649,23 +31919,181 @@
     [
      "2026-12-31T16:31:24+00:00",
      6
+    ],
+    [
+     "2026-12-31T22:32:56+00:00",
+     9
     ]
    ],
    "ratio": 0.0
+  },
+  "ZrDYGyvxyxg": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "Troll is too angry to lose 👺 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T22:18:55+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     30
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "jf_tBsqNgMQ": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "Nah Regen Rune is too OP on Storm Spirit 🙄 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T22:18:45+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     32
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "HXtbVZ_FFD8": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "Bex Radiance + Ulti 🫪 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T22:18:42+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     16
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "RUfI0UoAR6o": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "We are not done talking kinda stuff 😎 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T22:17:17+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     15
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "EeKxnGdoPM0": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "And they don't stop coming 🫪 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T16:56:50+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     796
+    ]
+   ],
+   "ratio": 0.1
+  },
+  "6u2Rxx7V12w": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "Good one, Bex 🥴 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T16:56:44+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     5679
+    ]
+   ],
+   "ratio": 0.75
+  },
+  "C2lzkszsNg8": {
+   "channel": "Pirate (dota shorts)",
+   "channel_id": "UCQS-nzFFoSZYlIEQnw9OORA",
+   "title": "Liquid needs to invest in gank skills 🫪 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-31T16:56:40+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     4272
+    ]
+   ],
+   "ratio": 0.56
+  },
+  "im2Hufj2zhw": {
+   "channel": "Rampage Clip TV",
+   "channel_id": "UCtvE9M0mFxG8LDVW2Z9ye0g",
+   "title": "Worth the Buyback for Rampage #dota2 #дота2",
+   "published": "2026-12-31T21:00:26+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     21
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "wy1nDAJjcG0": {
+   "channel": "Rampage Clip TV",
+   "channel_id": "UCtvE9M0mFxG8LDVW2Z9ye0g",
+   "title": "Lion Insane Damage #dota2 #дота2",
+   "published": "2026-12-31T21:00:07+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     175
+    ]
+   ],
+   "ratio": 0.02
+  },
+  "uFNvE1X4Jkk": {
+   "channel": "Mr. ABC Dota 2",
+   "channel_id": "UC7ABycwsDkO9elhI5rWcbbA",
+   "title": "Why This 39-Kill Bex & Bogg Delayed Blink",
+   "published": "2026-12-31T22:30:19+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     0
+    ]
+   ],
+   "ratio": 0.0
+  },
+  "GNtlWej1ZFs": {
+   "channel": "Mr. ABC Dota 2",
+   "channel_id": "UC7ABycwsDkO9elhI5rWcbbA",
+   "title": "The Real Reason They Called Him Miracle 🐐 #Miracle #Dota2",
+   "published": "2026-12-31T19:00:05+00:00",
+   "short": true,
+   "views": [
+    [
+     "2026-12-31T22:32:56+00:00",
+     69
+    ]
+   ],
+   "ratio": 0.01
   }
  },
- "fetched_at": "2026-12-31T16:31:24+00:00",
+ "fetched_at": "2026-12-31T22:32:56+00:00",
  "medians": {
-  "UCt9kDudA1tTXS7TR-g2X_-A": 64901,
-  "UC18NaGQLruOEw65eQE3bNbg": 43342,
+  "UCt9kDudA1tTXS7TR-g2X_-A": 65905,
+  "UC18NaGQLruOEw65eQE3bNbg": 43291,
   "UCPkaARl89RCckNE_D7tj-aA": 45202,
   "UCp-DAd_HRMKPIjFWkVDYQ5g": 14390,
-  "UClWrcKaHLUsVODYitXyKxFg": 18670,
+  "UClWrcKaHLUsVODYitXyKxFg": 18674,
   "UCA7wthrPh8Mpad7fxXFJ75g": 13688,
-  "UCQS-nzFFoSZYlIEQnw9OORA": 7554,
+  "UCQS-nzFFoSZYlIEQnw9OORA": 7617,
   "UCOXm6GHAAL3zpUrsE97vcCA": 3448,
-  "UCtvE9M0mFxG8LDVW2Z9ye0g": 6924,
-  "UC7ABycwsDkO9elhI5rWcbbA": 6148
+  "UCtvE9M0mFxG8LDVW2Z9ye0g": 7357,
+  "UC7ABycwsDkO9elhI5rWcbbA": 6047
  },
  "analyses": {
   "BYrFLXcqsf8": {
