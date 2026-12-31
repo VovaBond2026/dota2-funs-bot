@@ -122936,5 +122936,1064 @@
       "language": "en",
       "score": 1.57
     }
+  },
+  "vod2973956649-7779": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон біжить на руну та роздумує, що не перемагав на турнірах уже понад сім років.",
+    "reason": "Нульовий екшен, гра тільки починається, звичайна балаканина без смішного панчлайну чи яскравих емоцій.",
+    "best_start": 13.0,
+    "best_end": 28.0,
+    "peak_time": 24.5,
+    "hook": "Топсон не перемагав сім років",
+    "seo_line": "Topson Clockwerk розмірковує про перемоги на турнірах Dota 2",
+    "caption": "Дворазовий чемпіон згадав, скільки років не підіймав кубок над головою. Чи повернеться Топсон на топ-рівень?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#clockwerk"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вже вісім років. 30 секунд до битви."
+      },
+      {
+        "i": 1,
+        "text": "А, ні, сім із половиною."
+      },
+      {
+        "i": 2,
+        "text": "Я не вигравав турніри в Доті десь сім із половиною років."
+      },
+      {
+        "i": 3,
+        "text": "Час це виправити."
+      },
+      {
+        "i": 4,
+        "text": "Як саме виграти турнір?"
+      },
+      {
+        "i": 5,
+        "text": "Перемагаючи інші команди."
+      },
+      {
+        "i": 6,
+        "text": "Не думаю, що є інший спосіб."
+      },
+      {
+        "i": 7,
+        "text": "Не знаю навіть, на що ти натякаєш."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.9,
+        "text": "eight years now 30 seconds to battle",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "eight"
+          },
+          {
+            "start": 0.14,
+            "end": 0.34,
+            "word": "years"
+          },
+          {
+            "start": 0.34,
+            "end": 0.6,
+            "word": "now"
+          },
+          {
+            "start": 0.6,
+            "end": 1.7,
+            "word": "30"
+          },
+          {
+            "start": 1.7,
+            "end": 2.3,
+            "word": "seconds"
+          },
+          {
+            "start": 2.3,
+            "end": 2.58,
+            "word": "to"
+          },
+          {
+            "start": 2.58,
+            "end": 2.9,
+            "word": "battle"
+          }
+        ]
+      },
+      {
+        "start": 3.72,
+        "end": 5.64,
+        "text": "or no seven and a half",
+        "words": [
+          {
+            "start": 3.72,
+            "end": 4.12,
+            "word": "or"
+          },
+          {
+            "start": 4.12,
+            "end": 4.3,
+            "word": "no"
+          },
+          {
+            "start": 4.3,
+            "end": 5.18,
+            "word": "seven"
+          },
+          {
+            "start": 5.18,
+            "end": 5.32,
+            "word": "and"
+          },
+          {
+            "start": 5.32,
+            "end": 5.4,
+            "word": "a"
+          },
+          {
+            "start": 5.4,
+            "end": 5.64,
+            "word": "half"
+          }
+        ]
+      },
+      {
+        "start": 9.0,
+        "end": 17.91,
+        "text": "I haven't won an auto tournament in like seven and a half years",
+        "words": [
+          {
+            "start": 9.0,
+            "end": 9.4,
+            "word": "I"
+          },
+          {
+            "start": 14.97,
+            "end": 15.37,
+            "word": "haven't"
+          },
+          {
+            "start": 15.37,
+            "end": 15.49,
+            "word": "won"
+          },
+          {
+            "start": 15.49,
+            "end": 15.59,
+            "word": "an"
+          },
+          {
+            "start": 15.59,
+            "end": 15.77,
+            "word": "auto"
+          },
+          {
+            "start": 15.77,
+            "end": 16.13,
+            "word": "tournament"
+          },
+          {
+            "start": 16.13,
+            "end": 16.59,
+            "word": "in"
+          },
+          {
+            "start": 16.59,
+            "end": 16.83,
+            "word": "like"
+          },
+          {
+            "start": 16.83,
+            "end": 17.25,
+            "word": "seven"
+          },
+          {
+            "start": 17.25,
+            "end": 17.43,
+            "word": "and"
+          },
+          {
+            "start": 17.43,
+            "end": 17.55,
+            "word": "a"
+          },
+          {
+            "start": 17.55,
+            "end": 17.73,
+            "word": "half"
+          },
+          {
+            "start": 17.73,
+            "end": 17.91,
+            "word": "years"
+          }
+        ]
+      },
+      {
+        "start": 18.39,
+        "end": 25.53,
+        "text": "it's time to win",
+        "words": [
+          {
+            "start": 18.39,
+            "end": 18.79,
+            "word": "it's"
+          },
+          {
+            "start": 25.03,
+            "end": 25.15,
+            "word": "time"
+          },
+          {
+            "start": 25.15,
+            "end": 25.33,
+            "word": "to"
+          },
+          {
+            "start": 25.33,
+            "end": 25.53,
+            "word": "win"
+          }
+        ]
+      },
+      {
+        "start": 36.84,
+        "end": 38.36,
+        "text": "how do I wanna mean a 30",
+        "words": [
+          {
+            "start": 36.84,
+            "end": 37.24,
+            "word": "how"
+          },
+          {
+            "start": 37.24,
+            "end": 37.64,
+            "word": "do"
+          },
+          {
+            "start": 37.64,
+            "end": 37.76,
+            "word": "I"
+          },
+          {
+            "start": 37.76,
+            "end": 37.94,
+            "word": "wanna"
+          },
+          {
+            "start": 37.94,
+            "end": 38.08,
+            "word": "mean"
+          },
+          {
+            "start": 38.08,
+            "end": 38.22,
+            "word": "a"
+          },
+          {
+            "start": 38.22,
+            "end": 38.36,
+            "word": "30"
+          }
+        ]
+      },
+      {
+        "start": 39.52,
+        "end": 41.12,
+        "text": "by beating the other teams",
+        "words": [
+          {
+            "start": 39.52,
+            "end": 39.92,
+            "word": "by"
+          },
+          {
+            "start": 39.92,
+            "end": 40.24,
+            "word": "beating"
+          },
+          {
+            "start": 40.24,
+            "end": 40.44,
+            "word": "the"
+          },
+          {
+            "start": 40.44,
+            "end": 40.64,
+            "word": "other"
+          },
+          {
+            "start": 40.64,
+            "end": 41.12,
+            "word": "teams"
+          }
+        ]
+      },
+      {
+        "start": 41.68,
+        "end": 43.2,
+        "text": "I don't think there's any other way",
+        "words": [
+          {
+            "start": 41.68,
+            "end": 42.08,
+            "word": "I"
+          },
+          {
+            "start": 42.08,
+            "end": 42.2,
+            "word": "don't"
+          },
+          {
+            "start": 42.2,
+            "end": 42.3,
+            "word": "think"
+          },
+          {
+            "start": 42.3,
+            "end": 42.56,
+            "word": "there's"
+          },
+          {
+            "start": 42.56,
+            "end": 42.68,
+            "word": "any"
+          },
+          {
+            "start": 42.68,
+            "end": 42.92,
+            "word": "other"
+          },
+          {
+            "start": 42.92,
+            "end": 43.2,
+            "word": "way"
+          }
+        ]
+      },
+      {
+        "start": 43.76,
+        "end": 45.3,
+        "text": "I don't know what you are suggesting",
+        "words": [
+          {
+            "start": 43.76,
+            "end": 44.16,
+            "word": "I"
+          },
+          {
+            "start": 44.16,
+            "end": 44.26,
+            "word": "don't"
+          },
+          {
+            "start": 44.26,
+            "end": 44.36,
+            "word": "know"
+          },
+          {
+            "start": 44.36,
+            "end": 44.5,
+            "word": "what"
+          },
+          {
+            "start": 44.5,
+            "end": 44.86,
+            "word": "you"
+          },
+          {
+            "start": 44.86,
+            "end": 44.94,
+            "word": "are"
+          },
+          {
+            "start": 44.94,
+            "end": 45.3,
+            "word": "suggesting"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-7779",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=2h9m39s",
+      "login": "topson",
+      "language": "en",
+      "score": 28.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-7779.mp4"
+    }
+  },
+  "vod2973956649-14339": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Topson перевіряє профіль гравця в меню перед матчем та пояснює свої слова в чаті.",
+    "reason": "Майже весь кліп — це меню, екран стратегії та завантаження без екшену чи яскравих емоцій.",
+    "best_start": 37.0,
+    "best_end": 49.5,
+    "peak_time": 44.5,
+    "hook": "Топсон пояснив за ранги",
+    "seo_line": "Topson про низькі ранги в Dota 2",
+    "caption": "Topson розбирається з рангами перед початком гри. Чи згодні ви з його логікою?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Що ти маєш на увазі?"
+      },
+      {
+        "i": 1,
+        "text": "Як це я біфлюся з Корком?"
+      },
+      {
+        "i": 2,
+        "text": "Біфлюся з Корком, бо назвав його лоу-рангом?"
+      },
+      {
+        "i": 3,
+        "text": "А хіба ні? Здається, в нього взагалі рангу немає."
+      },
+      {
+        "i": 4,
+        "text": "Майже певен, що в нього нема рангу."
+      },
+      {
+        "i": 5,
+        "text": "Який у нього нік? C."
+      },
+      {
+        "i": 6,
+        "text": "О, є ранг."
+      },
+      {
+        "i": 7,
+        "text": "C має 850-й ранг."
+      },
+      {
+        "i": 8,
+        "text": "Це лоу-ранг."
+      },
+      {
+        "i": 9,
+        "text": "Ніякого конфлікту немає."
+      },
+      {
+        "i": 10,
+        "text": "Якщо я називаю гравця з Divine — Divine,"
+      },
+      {
+        "i": 11,
+        "text": "це що, означає якийсь біф?"
+      },
+      {
+        "i": 12,
+        "text": "Якщо я називаю лоу-ранг Immortal"
+      },
+      {
+        "i": 13,
+        "text": "лоу-рангом Immortal?"
+      },
+      {
+        "i": 14,
+        "text": "Знаєш, Богг, у мене таке відчуття,"
+      },
+      {
+        "i": 15,
+        "text": "що вони зараз подуріють."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.68,
+        "text": "What do you mean?",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.4,
+            "word": "What"
+          },
+          {
+            "start": 0.4,
+            "end": 0.5,
+            "word": "do"
+          },
+          {
+            "start": 0.5,
+            "end": 0.5,
+            "word": "you"
+          },
+          {
+            "start": 0.5,
+            "end": 0.68,
+            "word": "mean?"
+          }
+        ]
+      },
+      {
+        "start": 3.36,
+        "end": 4.4,
+        "text": "How am I beefing with Kork?",
+        "words": [
+          {
+            "start": 3.36,
+            "end": 3.52,
+            "word": "How"
+          },
+          {
+            "start": 3.52,
+            "end": 3.62,
+            "word": "am"
+          },
+          {
+            "start": 3.62,
+            "end": 3.72,
+            "word": "I"
+          },
+          {
+            "start": 3.72,
+            "end": 4.02,
+            "word": "beefing"
+          },
+          {
+            "start": 4.02,
+            "end": 4.18,
+            "word": "with"
+          },
+          {
+            "start": 4.18,
+            "end": 4.4,
+            "word": "Kork?"
+          }
+        ]
+      },
+      {
+        "start": 10.53,
+        "end": 12.21,
+        "text": "Beefing with Kork, calling him low rank?",
+        "words": [
+          {
+            "start": 10.53,
+            "end": 10.89,
+            "word": "Beefing"
+          },
+          {
+            "start": 10.89,
+            "end": 11.11,
+            "word": "with"
+          },
+          {
+            "start": 11.11,
+            "end": 11.19,
+            "word": "Kork,"
+          },
+          {
+            "start": 11.27,
+            "end": 11.57,
+            "word": "calling"
+          },
+          {
+            "start": 11.57,
+            "end": 11.77,
+            "word": "him"
+          },
+          {
+            "start": 11.77,
+            "end": 11.95,
+            "word": "low"
+          },
+          {
+            "start": 11.95,
+            "end": 12.21,
+            "word": "rank?"
+          }
+        ]
+      },
+      {
+        "start": 13.35,
+        "end": 14.95,
+        "text": "Isn't he? I don't think he even has a rank.",
+        "words": [
+          {
+            "start": 13.35,
+            "end": 13.75,
+            "word": "Isn't"
+          },
+          {
+            "start": 13.75,
+            "end": 13.93,
+            "word": "he?"
+          },
+          {
+            "start": 13.97,
+            "end": 14.03,
+            "word": "I"
+          },
+          {
+            "start": 14.03,
+            "end": 14.13,
+            "word": "don't"
+          },
+          {
+            "start": 14.13,
+            "end": 14.25,
+            "word": "think"
+          },
+          {
+            "start": 14.25,
+            "end": 14.35,
+            "word": "he"
+          },
+          {
+            "start": 14.35,
+            "end": 14.47,
+            "word": "even"
+          },
+          {
+            "start": 14.47,
+            "end": 14.61,
+            "word": "has"
+          },
+          {
+            "start": 14.61,
+            "end": 14.77,
+            "word": "a"
+          },
+          {
+            "start": 14.77,
+            "end": 14.95,
+            "word": "rank."
+          }
+        ]
+      },
+      {
+        "start": 15.79,
+        "end": 17.07,
+        "text": "Pretty sure he doesn't have a rank.",
+        "words": [
+          {
+            "start": 15.79,
+            "end": 16.05,
+            "word": "Pretty"
+          },
+          {
+            "start": 16.05,
+            "end": 16.27,
+            "word": "sure"
+          },
+          {
+            "start": 16.27,
+            "end": 16.41,
+            "word": "he"
+          },
+          {
+            "start": 16.41,
+            "end": 16.61,
+            "word": "doesn't"
+          },
+          {
+            "start": 16.61,
+            "end": 16.79,
+            "word": "have"
+          },
+          {
+            "start": 16.79,
+            "end": 16.93,
+            "word": "a"
+          },
+          {
+            "start": 16.93,
+            "end": 17.07,
+            "word": "rank."
+          }
+        ]
+      },
+      {
+        "start": 21.0,
+        "end": 22.54,
+        "text": "What's his nickname? C.",
+        "words": [
+          {
+            "start": 21.0,
+            "end": 21.3,
+            "word": "What's"
+          },
+          {
+            "start": 21.3,
+            "end": 21.38,
+            "word": "his"
+          },
+          {
+            "start": 21.38,
+            "end": 21.58,
+            "word": "nickname?"
+          },
+          {
+            "start": 22.32,
+            "end": 22.54,
+            "word": "C."
+          }
+        ]
+      },
+      {
+        "start": 23.26,
+        "end": 23.62,
+        "text": "Oh, he does.",
+        "words": [
+          {
+            "start": 23.26,
+            "end": 23.38,
+            "word": "Oh,"
+          },
+          {
+            "start": 23.42,
+            "end": 23.46,
+            "word": "he"
+          },
+          {
+            "start": 23.46,
+            "end": 23.62,
+            "word": "does."
+          }
+        ]
+      },
+      {
+        "start": 24.24,
+        "end": 25.76,
+        "text": "C is 850.",
+        "words": [
+          {
+            "start": 24.24,
+            "end": 24.42,
+            "word": "C"
+          },
+          {
+            "start": 24.42,
+            "end": 24.66,
+            "word": "is"
+          },
+          {
+            "start": 24.66,
+            "end": 25.76,
+            "word": "850."
+          }
+        ]
+      },
+      {
+        "start": 26.38,
+        "end": 27.0,
+        "text": "He has low rank.",
+        "words": [
+          {
+            "start": 26.38,
+            "end": 26.54,
+            "word": "He"
+          },
+          {
+            "start": 26.54,
+            "end": 26.66,
+            "word": "has"
+          },
+          {
+            "start": 26.66,
+            "end": 26.82,
+            "word": "low"
+          },
+          {
+            "start": 26.82,
+            "end": 27.0,
+            "word": "rank."
+          }
+        ]
+      },
+      {
+        "start": 31.07,
+        "end": 31.91,
+        "text": "There's no beefing.",
+        "words": [
+          {
+            "start": 31.07,
+            "end": 31.31,
+            "word": "There's"
+          },
+          {
+            "start": 31.31,
+            "end": 31.45,
+            "word": "no"
+          },
+          {
+            "start": 31.45,
+            "end": 31.91,
+            "word": "beefing."
+          }
+        ]
+      },
+      {
+        "start": 37.92,
+        "end": 40.44,
+        "text": "If I call a divine player, divine player,",
+        "words": [
+          {
+            "start": 37.92,
+            "end": 38.28,
+            "word": "If"
+          },
+          {
+            "start": 38.28,
+            "end": 38.38,
+            "word": "I"
+          },
+          {
+            "start": 38.38,
+            "end": 38.7,
+            "word": "call"
+          },
+          {
+            "start": 38.7,
+            "end": 39.2,
+            "word": "a"
+          },
+          {
+            "start": 39.2,
+            "end": 39.46,
+            "word": "divine"
+          },
+          {
+            "start": 39.46,
+            "end": 39.78,
+            "word": "player,"
+          },
+          {
+            "start": 39.86,
+            "end": 40.04,
+            "word": "divine"
+          },
+          {
+            "start": 40.04,
+            "end": 40.44,
+            "word": "player,"
+          }
+        ]
+      },
+      {
+        "start": 40.48,
+        "end": 41.7,
+        "text": "doesn't that mean that I have beefing?",
+        "words": [
+          {
+            "start": 40.48,
+            "end": 40.66,
+            "word": "doesn't"
+          },
+          {
+            "start": 40.66,
+            "end": 40.84,
+            "word": "that"
+          },
+          {
+            "start": 40.84,
+            "end": 40.94,
+            "word": "mean"
+          },
+          {
+            "start": 40.94,
+            "end": 41.12,
+            "word": "that"
+          },
+          {
+            "start": 41.12,
+            "end": 41.2,
+            "word": "I"
+          },
+          {
+            "start": 41.2,
+            "end": 41.32,
+            "word": "have"
+          },
+          {
+            "start": 41.32,
+            "end": 41.7,
+            "word": "beefing?"
+          }
+        ]
+      },
+      {
+        "start": 42.18,
+        "end": 44.88,
+        "text": "If I call low rank immortal,",
+        "words": [
+          {
+            "start": 42.18,
+            "end": 42.46,
+            "word": "If"
+          },
+          {
+            "start": 42.46,
+            "end": 42.6,
+            "word": "I"
+          },
+          {
+            "start": 42.6,
+            "end": 42.88,
+            "word": "call"
+          },
+          {
+            "start": 42.88,
+            "end": 44.22,
+            "word": "low"
+          },
+          {
+            "start": 44.22,
+            "end": 44.42,
+            "word": "rank"
+          },
+          {
+            "start": 44.42,
+            "end": 44.88,
+            "word": "immortal,"
+          }
+        ]
+      },
+      {
+        "start": 45.32,
+        "end": 46.64,
+        "text": "low rank immortal?",
+        "words": [
+          {
+            "start": 45.32,
+            "end": 45.52,
+            "word": "low"
+          },
+          {
+            "start": 45.52,
+            "end": 45.88,
+            "word": "rank"
+          },
+          {
+            "start": 45.88,
+            "end": 46.64,
+            "word": "immortal?"
+          }
+        ]
+      },
+      {
+        "start": 46.64,
+        "end": 48.58,
+        "text": "You know, Bob, I have the feeling",
+        "words": [
+          {
+            "start": 46.64,
+            "end": 46.92,
+            "word": "You"
+          },
+          {
+            "start": 46.92,
+            "end": 47.08,
+            "word": "know,"
+          },
+          {
+            "start": 47.14,
+            "end": 47.32,
+            "word": "Bob,"
+          },
+          {
+            "start": 47.68,
+            "end": 47.8,
+            "word": "I"
+          },
+          {
+            "start": 47.8,
+            "end": 48.06,
+            "word": "have"
+          },
+          {
+            "start": 48.06,
+            "end": 48.22,
+            "word": "the"
+          },
+          {
+            "start": 48.22,
+            "end": 48.58,
+            "word": "feeling"
+          }
+        ]
+      },
+      {
+        "start": 48.58,
+        "end": 49.68,
+        "text": "they're going to go crazy.",
+        "words": [
+          {
+            "start": 48.58,
+            "end": 48.86,
+            "word": "they're"
+          },
+          {
+            "start": 48.86,
+            "end": 49.02,
+            "word": "going"
+          },
+          {
+            "start": 49.02,
+            "end": 49.18,
+            "word": "to"
+          },
+          {
+            "start": 49.18,
+            "end": 49.3,
+            "word": "go"
+          },
+          {
+            "start": 49.3,
+            "end": 49.68,
+            "word": "crazy."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-14339",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=3h58m59s",
+      "login": "topson",
+      "language": "en",
+      "score": 23.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-14339.mp4"
+    }
   }
 }
