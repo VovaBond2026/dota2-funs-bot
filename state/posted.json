@@ -6065,5 +6065,52 @@
         "due": "2027-01-01T08:00:00.000Z"
       }
     }
+  },
+  "GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i": {
+    "meta": {
+      "clip_id": "GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i",
+      "clip_url": "https://www.twitch.tv/topson/clip/GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i.mp4",
+      "hook": "Топсон знайшов нову імбу",
+      "caption": "Топсон продемонстрував силу раннього Aghanim's Scepter на Клокверку. Чи дійсно це зараз імба?",
+      "seo_line": "Topson Clockwerk показує міць раннього аганіма | Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#clockwerk",
+        "#topson"
+      ],
+      "hero": "Clockwerk",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Топсон на Clockwerk вривається у бійку, закриває ворогів когами й каже, що ранній аганім надто імбовий.",
+      "reason": "Базовий файт без шаленого соло-муву чи гучного рейжу, але є непогана ініціація та коментар про імбовість предмета.",
+      "window": [
+        2.5,
+        24.3
+      ],
+      "length_s": 24.3,
+      "cover_ms": 1500,
+      "model": "gemini-flash-latest",
+      "created": "2026-12-31T23:02:28.487779+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b36df079806941141cdc675",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-01T11:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b36df09537b3c30bbd0c0d1",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-01T11:30:00.000Z"
+      }
+    }
   }
 }
