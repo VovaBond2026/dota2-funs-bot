@@ -28838,7 +28838,8 @@
      32623
     ]
    ],
-   "ratio": 4.32
+   "ratio": 4.32,
+   "fails": 1
   },
   "BHJo0uDGgdA": {
    "channel": "Pirate (dota shorts)",
@@ -37217,6 +37218,165 @@
    "heroes": [],
    "language": "ru",
    "who": "Travoman (Травоман)"
+  },
+  "eVhyQhw_wEI": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=eVhyQhw_wEI",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Zeus Blamed His Cat for Stealing a Rampage | Dota 2",
+   "published": "2026-12-26T15:30:04+00:00",
+   "views": 243,
+   "ratio": 0.04,
+   "analysed_at": "2026-12-31T00:02:03+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 90,
+   "content_type": "meme edit",
+   "first_2s_visual": "A fake 2D animated party chat showing Axe and Slark battling with on-screen text 'ZEUS DON'T PRESS R'.",
+   "first_2s_audio": "Playful background cartoon music accompanied by pop sound effects and Axe character vocal sounds.",
+   "hook_text": "ZEUS DON'T PRESS R",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Axe tells Zeus in party chat not to press R as Slark has 1 HP left for an Ultra Kill."
+    },
+    {
+     "t": 2,
+     "what": "Zeus presses R, stealing the kill with Thundergod's Wrath and denying Axe's Rampage."
+    },
+    {
+     "t": 4,
+     "what": "Axe rages in chat 'THAT WAS MY RAMPAGE', Zeus claims it wasn't him."
+    },
+    {
+     "t": 10,
+     "what": "Zeus blames his cat Mochi and connects his keyboard camera showing Mochi sitting by the keyboard."
+    },
+    {
+     "t": 22,
+     "what": "Mochi scratches the camera lens, causing the keyboard cam to disconnect."
+    },
+    {
+     "t": 28,
+     "what": "Zeus explains he trained Mochi: 1 kill equals 1 can of tuna."
+    },
+    {
+     "t": 41,
+     "what": "Time skip to 12 minutes later; Crystal Maiden calls out that all five enemies are low."
+    },
+    {
+     "t": 46,
+     "what": "Zeus says he can't ult because Mochi is sleeping on his hand."
+    },
+    {
+     "t": 56,
+     "what": "The team tries to wake Mochi up; Crystal Maiden plays a 'tuna.mp3' sound clip on max volume."
+    },
+    {
+     "t": 67,
+     "what": "Mochi hears the tuna sound, wakes up, and slams the R key on the keyboard."
+    },
+    {
+     "t": 70,
+     "what": "Zeus gets a 5-man Rampage instantly, crowning Mochi as the Rampage king."
+    },
+    {
+     "t": 76,
+     "what": "Zeus is kicked from the party and replaced by Mochi, who asks to invite Zeus back because 'he opens the cans'."
+    }
+   ],
+   "payoff_at_s": 70,
+   "ending": "Cut right after Mochi's punchline text 'he opens the cans.'",
+   "loops": false,
+   "layout": "9:16 vertical animated layout simulating Discord chat and customized battle cards.",
+   "editing": "Full 2D animated cartoon format with custom graphic overlays, camera disconnect glitches, and popup sound effects.",
+   "subtitles": "Integrated stylized chat text bubbles and pop-up text overlays.",
+   "sound": "Upbeat cartoon background track, cat meow audio samples, gaming sound effects, and typing SFX.",
+   "emotion": "laugh",
+   "context_needed": false,
+   "title_analysis": "Uses character name dropping and a cute/funny premise ('Blamed His Cat') to trigger viewer curiosity.",
+   "why": "At 90 seconds, this scripted animated fake chat video drags out its narrative way too long for a Short. Because it relies entirely on slow text reading without real gameplay footage or authentic streamer reactions, average retention drops sharply within the first 10 seconds.",
+   "copy_for_us": "Avoid creating long scripted text-chat animations; focus instead on real, high-energy Twitch streamer clips with real game action within the first 3 seconds.",
+   "replicable": 1,
+   "heroes": [
+    "Axe",
+    "Zeus",
+    "Slark",
+    "Crystal Maiden",
+    "Lina",
+    "Pudge",
+    "Invoker",
+    "Bristleback"
+   ],
+   "language": "English",
+   "who": "none"
+  },
+  "uuAPvHaa3Ds": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=uuAPvHaa3Ds",
+   "channel": "Mr. ABC Dota 2",
+   "title": "They Forgot What Epicenter Does #dota2 #shorts",
+   "published": "2026-12-27T06:00:11+00:00",
+   "views": 25078,
+   "ratio": 4.38,
+   "analysed_at": "2026-12-31T00:02:35+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 23.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Sand King standing near lane creeps, preparing to initiate on a clustered enemy team.",
+   "first_2s_audio": "Game sound effects of hero abilities and background music.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Sand King starts channeling Epicenter near the lane."
+    },
+    {
+     "t": 2,
+     "what": "Sand King blinks into four clustered enemies and casts Burrowstrike."
+    },
+    {
+     "t": 4,
+     "what": "Epicenter pulses deliver massive AoE damage to all caught enemies."
+    },
+    {
+     "t": 8,
+     "what": "Sand King continues chasing and burning low-health targets inside Sand Storm."
+    },
+    {
+     "t": 12,
+     "what": "Godlike streak notification pops up on screen."
+    },
+    {
+     "t": 16,
+     "what": "Sand King secures a Double Kill on fleeing enemies."
+    },
+    {
+     "t": 21,
+     "what": "Sand King achieves a Triple Kill as the remaining enemies perish."
+    },
+    {
+     "t": 23,
+     "what": "Video ends right after the multi-kill sequence resolves."
+    }
+   ],
+   "payoff_at_s": 3,
+   "ending": "Cut right after the teamfight and triple kill sequence ends.",
+   "loops": false,
+   "layout": "Vertical 9:16 frame with top channel banner and bottom subscription CTA framing the centered gameplay.",
+   "editing": "Single continuous gameplay clip with background music overlay.",
+   "subtitles": "none",
+   "sound": "In-game Dota 2 ability sounds, announcer voice lines, and continuous background music.",
+   "emotion": "satisfaction",
+   "context_needed": false,
+   "title_analysis": "Framed with an ironic statement ('They Forgot What Epicenter Does') that promises a satisfying mass-kill ultimate play.",
+   "why": "The video delivers an immediate visual payoff at second 3 when Sand King blinks into 4 enemies with Epicenter active. Visual clarity and the visceral satisfaction of a multi-hero wipe hold viewer attention throughout the short duration.",
+   "copy_for_us": "Prioritize teamfight clips where a major ultimate lands within the first 3 seconds, as instant visual impact generates high retention.",
+   "replicable": 5,
+   "heroes": [
+    "Sand King"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-30T21:06:02+00:00",
