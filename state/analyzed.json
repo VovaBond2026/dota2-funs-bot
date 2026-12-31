@@ -122436,5 +122436,505 @@
       "score": 23.3,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-1181.mp4"
     }
+  },
+  "vod2973956649-6580": {
+    "highlight_score": 8,
+    "is_dota_gameplay": true,
+    "hero": "Tiny",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Tiny раптово вривається у бій та влаштовує заміс із ворогами.",
+    "reason": "Чудовий момент зі стриму Топсона з яскравим файтом та реакцією, що ідеально підходить для короткого ролика.",
+    "best_start": 28.0,
+    "best_end": 45.0,
+    "peak_time": 38.5,
+    "hook": "Топсон знищує ворогів за кілька секунд",
+    "seo_line": "Topson Tiny файт у лісі Dota 2",
+    "caption": "Топсон показує майстер-клас на Tiny у мід-геймі. А як ви граєте на цьому герої?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "You smoke guys."
+      },
+      {
+        "i": 1,
+        "text": "They look very good."
+      },
+      {
+        "i": 2,
+        "text": "Where's this dude?"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 21.97,
+        "end": 22.93,
+        "text": "You smoke guys.",
+        "words": [
+          {
+            "start": 21.97,
+            "end": 22.45,
+            "word": "You"
+          },
+          {
+            "start": 22.45,
+            "end": 22.63,
+            "word": "smoke"
+          },
+          {
+            "start": 22.63,
+            "end": 22.93,
+            "word": "guys."
+          }
+        ]
+      },
+      {
+        "start": 33.7,
+        "end": 34.48,
+        "text": "They look very good.",
+        "words": [
+          {
+            "start": 33.7,
+            "end": 33.88,
+            "word": "They"
+          },
+          {
+            "start": 33.88,
+            "end": 33.94,
+            "word": "look"
+          },
+          {
+            "start": 33.94,
+            "end": 34.18,
+            "word": "very"
+          },
+          {
+            "start": 34.18,
+            "end": 34.48,
+            "word": "good."
+          }
+        ]
+      },
+      {
+        "start": 44.81,
+        "end": 45.75,
+        "text": "Where's this dude?",
+        "words": [
+          {
+            "start": 44.81,
+            "end": 45.41,
+            "word": "Where's"
+          },
+          {
+            "start": 45.41,
+            "end": 45.51,
+            "word": "this"
+          },
+          {
+            "start": 45.51,
+            "end": 45.75,
+            "word": "dude?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-6580",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=1h49m40s",
+      "login": "topson",
+      "language": "en",
+      "score": 25.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-6580.mp4"
+    }
+  },
+  "vod2973956649-6455": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Tiny",
+    "hero_source": "hud",
+    "what_happens": "Топсон бігає по мапі та розмірковує про фарм та скейл на герої у затяжній грі Dota 2.",
+    "reason": "Це звичайний геймплей без яскравих файтів, кілів чи емоцій, тому кліп не зацікавить широку аудиторію.",
+    "best_start": 5,
+    "best_end": 20,
+    "peak_time": 10,
+    "hook": "Топсон розраховує свій фарм",
+    "seo_line": "Topson Tiny фармить та розганяє героя у Dota 2",
+    "caption": "Як ви вважаєте, чи зможе Топсон витягнути цю гру? Пишіть у коментарях!",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я не знаю, якщо використати Golem, Stiney і Ursa jump, я думаю ми зможемо затягнути цей TP зі мною, можливо."
+      },
+      {
+        "i": 1,
+        "text": "Окей, у мене все ще багато простору для скейлу. Sabaton та Daedalus. Гра виграшна."
+      },
+      {
+        "i": 2,
+        "text": "Мабуть."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 5.39,
+        "end": 10.75,
+        "text": "I don't know, if you use the Golem, Stiney and Ursa jump, I think we can persist this TP with me, maybe.",
+        "words": [
+          {
+            "start": 5.39,
+            "end": 5.83,
+            "word": "I"
+          },
+          {
+            "start": 5.83,
+            "end": 5.89,
+            "word": "don't"
+          },
+          {
+            "start": 5.89,
+            "end": 5.95,
+            "word": "know,"
+          },
+          {
+            "start": 6.05,
+            "end": 6.13,
+            "word": "if"
+          },
+          {
+            "start": 6.13,
+            "end": 6.25,
+            "word": "you"
+          },
+          {
+            "start": 6.25,
+            "end": 6.43,
+            "word": "use"
+          },
+          {
+            "start": 6.43,
+            "end": 6.57,
+            "word": "the"
+          },
+          {
+            "start": 6.57,
+            "end": 6.81,
+            "word": "Golem,"
+          },
+          {
+            "start": 6.89,
+            "end": 7.33,
+            "word": "Stiney"
+          },
+          {
+            "start": 7.33,
+            "end": 7.41,
+            "word": "and"
+          },
+          {
+            "start": 7.41,
+            "end": 7.65,
+            "word": "Ursa"
+          },
+          {
+            "start": 7.65,
+            "end": 7.87,
+            "word": "jump,"
+          },
+          {
+            "start": 7.93,
+            "end": 7.99,
+            "word": "I"
+          },
+          {
+            "start": 7.99,
+            "end": 8.11,
+            "word": "think"
+          },
+          {
+            "start": 8.11,
+            "end": 8.21,
+            "word": "we"
+          },
+          {
+            "start": 8.21,
+            "end": 8.31,
+            "word": "can"
+          },
+          {
+            "start": 8.31,
+            "end": 8.51,
+            "word": "persist"
+          },
+          {
+            "start": 8.51,
+            "end": 8.67,
+            "word": "this"
+          },
+          {
+            "start": 8.67,
+            "end": 8.81,
+            "word": "TP"
+          },
+          {
+            "start": 8.81,
+            "end": 9.25,
+            "word": "with"
+          },
+          {
+            "start": 9.25,
+            "end": 9.49,
+            "word": "me,"
+          },
+          {
+            "start": 9.55,
+            "end": 10.75,
+            "word": "maybe."
+          }
+        ]
+      },
+      {
+        "start": 11.23,
+        "end": 41.94,
+        "text": "Okay, I still have a lot of room to scale. Sabaton and Daedalus. Game is winnable.",
+        "words": [
+          {
+            "start": 11.23,
+            "end": 11.63,
+            "word": "Okay,"
+          },
+          {
+            "start": 32.9,
+            "end": 33.2,
+            "word": "I"
+          },
+          {
+            "start": 33.2,
+            "end": 33.34,
+            "word": "still"
+          },
+          {
+            "start": 33.34,
+            "end": 33.58,
+            "word": "have"
+          },
+          {
+            "start": 33.58,
+            "end": 33.74,
+            "word": "a"
+          },
+          {
+            "start": 33.74,
+            "end": 33.82,
+            "word": "lot"
+          },
+          {
+            "start": 33.82,
+            "end": 33.94,
+            "word": "of"
+          },
+          {
+            "start": 33.94,
+            "end": 34.1,
+            "word": "room"
+          },
+          {
+            "start": 34.1,
+            "end": 34.26,
+            "word": "to"
+          },
+          {
+            "start": 34.26,
+            "end": 34.56,
+            "word": "scale."
+          },
+          {
+            "start": 35.02,
+            "end": 35.32,
+            "word": "Sabaton"
+          },
+          {
+            "start": 35.32,
+            "end": 35.74,
+            "word": "and"
+          },
+          {
+            "start": 35.74,
+            "end": 36.38,
+            "word": "Daedalus."
+          },
+          {
+            "start": 41.26,
+            "end": 41.46,
+            "word": "Game"
+          },
+          {
+            "start": 41.46,
+            "end": 41.62,
+            "word": "is"
+          },
+          {
+            "start": 41.62,
+            "end": 41.94,
+            "word": "winnable."
+          }
+        ]
+      },
+      {
+        "start": 46.05,
+        "end": 46.61,
+        "text": "I guess.",
+        "words": [
+          {
+            "start": 46.05,
+            "end": 46.39,
+            "word": "I"
+          },
+          {
+            "start": 46.39,
+            "end": 46.61,
+            "word": "guess."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-6455",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=1h47m35s",
+      "login": "topson",
+      "language": "en",
+      "score": 16.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-6455.mp4"
+    }
+  },
+  "BoldFlaccidSlothMingLee-lBCMrG0EBUC9s5l-": {
+    "highlight_score": 1,
+    "is_dota_gameplay": true,
+    "hero": "Sand King",
+    "hero_source": "hud",
+    "what_happens": "Стример обирає героя Sand King під час стадії драфту на початку гри.",
+    "reason": "Кліп містить лише вибір героя в меню піків, немає жодної активної гри чи екшену.",
+    "best_start": 0.0,
+    "best_end": 5.0,
+    "peak_time": 0.5,
+    "hook": "Вибір героя Sand King",
+    "seo_line": "qojqva Sand King вибір героя Dota 2",
+    "caption": "Початок гри та вибір героя. Як вам цей пік?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Your turn to pick ten seconds remaining five seconds remaining for"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.4,
+        "end": 23.4,
+        "text": "Your turn to pick ten seconds remaining five seconds remaining for",
+        "words": [
+          {
+            "start": 0.4,
+            "end": 1.0,
+            "word": "Your"
+          },
+          {
+            "start": 1.0,
+            "end": 1.44,
+            "word": "turn"
+          },
+          {
+            "start": 1.44,
+            "end": 1.68,
+            "word": "to"
+          },
+          {
+            "start": 1.68,
+            "end": 1.98,
+            "word": "pick"
+          },
+          {
+            "start": 1.98,
+            "end": 3.08,
+            "word": "ten"
+          },
+          {
+            "start": 15.98,
+            "end": 16.58,
+            "word": "seconds"
+          },
+          {
+            "start": 16.58,
+            "end": 17.1,
+            "word": "remaining"
+          },
+          {
+            "start": 17.1,
+            "end": 18.3,
+            "word": "five"
+          },
+          {
+            "start": 21.08,
+            "end": 21.66,
+            "word": "seconds"
+          },
+          {
+            "start": 21.66,
+            "end": 22.18,
+            "word": "remaining"
+          },
+          {
+            "start": 22.18,
+            "end": 23.4,
+            "word": "for"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "BoldFlaccidSlothMingLee-lBCMrG0EBUC9s5l-",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2026-12-30",
+      "title": "Rank 185! type 4 for good luck in 2027",
+      "views": 117,
+      "duration": 60,
+      "created_at": "2026-12-30T14:18:33Z",
+      "url": "https://www.twitch.tv/qojqva/clip/BoldFlaccidSlothMingLee-lBCMrG0EBUC9s5l-",
+      "language": "en",
+      "score": 1.57
+    }
   }
 }

@@ -5779,5 +5779,52 @@
         "due": "2026-12-31T15:00:00.000Z"
       }
     }
+  },
+  "vod2973956649-6580": {
+    "meta": {
+      "clip_id": "vod2973956649-6580",
+      "clip_url": "https://www.twitch.tv/videos/2973956649?t=1h49m40s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2973956649-6580.mp4",
+      "hook": "Топсон знищує ворогів за кілька секунд",
+      "caption": "Топсон показує майстер-клас на Tiny у мід-геймі. А як ви граєте на цьому герої?",
+      "seo_line": "Topson Tiny файт у лісі Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Tiny",
+      "hero_source": "hud",
+      "score": 8,
+      "what_happens": "Топсон на Tiny раптово вривається у бій та влаштовує заміс із ворогами.",
+      "reason": "Чудовий момент зі стриму Топсона з яскравим файтом та реакцією, що ідеально підходить для короткого ролика.",
+      "window": [
+        27.5,
+        45.5
+      ],
+      "length_s": 20.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash-lite",
+      "created": "2026-12-31T12:06:33.130533+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b36454cd27ab7ab8082f517",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-31T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b36454e9a73026ebe5564c6",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-31T18:00:00.000Z"
+      }
+    }
   }
 }
