@@ -5720,14 +5720,16 @@
         "post_id": "6b356ff334285f2e595ff458",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2026-12-31T11:30:00.000Z"
+        "due": "2026-12-31T11:30:00.000Z",
+        "metrics_at": "2026-12-31T11:31:30.513136+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b356ff527c9baace24e05c4",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2026-12-31T11:30:00.000Z"
+        "due": "2026-12-31T11:30:00.000Z",
+        "metrics_at": "2026-12-31T11:31:30.513136+00:00"
       }
     }
   },
