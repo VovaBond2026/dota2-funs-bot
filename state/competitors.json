@@ -37507,6 +37507,141 @@
    ],
    "language": "Russian",
    "who": "Travoman"
+  },
+  "ytb2o1hP1ek": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=ytb2o1hP1ek",
+   "channel": "Pirate (dota shorts)",
+   "title": "One shot, one opportunity - Eminem probably 🫪 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-29T21:58:45+00:00",
+   "views": 30547,
+   "ratio": 4.04,
+   "analysed_at": "2026-12-31T01:02:39+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 19,
+   "content_type": "outplay",
+   "first_2s_visual": "Invoker dodging and juking enemy heroes in mid lane at very low health.",
+   "first_2s_audio": "In-game combat sound effects and spell audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Invoker fights near mid creeps at low HP, dodging enemy hero spells and physical attacks."
+    },
+    {
+     "t": 5,
+     "what": "Invoker jukes into trees on the left side of mid lane while enemy heroes attempt to catch him."
+    },
+    {
+     "t": 12,
+     "what": "First Blood notification appears as Invoker safely retreats into trees."
+    },
+    {
+     "t": 16,
+     "what": "Camera cuts across the map to a low-health Dawnbreaker in the river."
+    },
+    {
+     "t": 18,
+     "what": "Invoker's Sunstrike lands directly on Dawnbreaker, killing her instantly."
+    }
+   ],
+   "payoff_at_s": 18,
+   "ending": "Cuts immediately after the Sunstrike lands and kills Dawnbreaker.",
+   "loops": false,
+   "layout": "Vertical 9:16 crop with channel watermark in the middle lower section.",
+   "editing": "Single main gameplay clip followed by a quick jump cut at 16s to the Sunstrike target location.",
+   "subtitles": "none",
+   "sound": "In-game Dota 2 combat audio, hero responses, and announcer kill sounds.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "References famous Eminem lyrics ('One shot, one opportunity') to foreshadow Invoker's precise Sunstrike snipe.",
+   "why": "The clip maintains strong viewer retention through a high-stakes survival sequence in the first 15 seconds where Invoker continuously jukes on minimal health, followed by a satisfying global Sunstrike kill payoff at 18 seconds.",
+   "copy_for_us": "Pair intense survival jukes on low health with a sudden camera cut to a global snipe payoff to keep engagement high throughout the entire video.",
+   "replicable": 4,
+   "heroes": [
+    "Invoker",
+    "Dawnbreaker"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "ykvX9MR8zO8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=ykvX9MR8zO8",
+   "channel": "Mr. ABC Dota 2",
+   "title": "What 12K Players See in the First 10 Minutes",
+   "published": "2026-12-26T22:30:37+00:00",
+   "views": 22752,
+   "ratio": 3.97,
+   "analysed_at": "2026-12-31T01:03:11+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 142,
+   "content_type": "tutorial",
+   "first_2s_visual": "Darkened gameplay background with bold white text reading 'MOST RANKED PLAYERS THINK IT ENDS AT 40:00' over a glowing timer graphics.",
+   "first_2s_audio": "Voiceover: 'Most Dota players think a ranked game is decided...'",
+   "hook_text": "MOST RANKED PLAYERS THINK IT ENDS AT 40:00",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Hook: Voiceover and on-screen text challenge common belief about minute 40."
+    },
+    {
+     "t": 4,
+     "what": "Contrast setup: 2K MMR vs 12K MMR graphic showing 'ALREADY BEATEN BY MINUTE 10'."
+    },
+    {
+     "t": 10,
+     "what": "Chapter timeline graphic presented: 02:00, 03:00, 05:00, 07:00, 10:00 clocks."
+    },
+    {
+     "t": 13,
+     "what": "Chapter 1 (02:00): 2K creep aggro mistake vs 12K 500-range creep aggro diagram."
+    },
+    {
+     "t": 43,
+     "what": "Chapter 2 (03:00): Lotus Pool trap vs 12K Lotus wave shove blueprint."
+    },
+    {
+     "t": 68,
+     "what": "Chapter 3 (05:00): First night vision collapse and 6:00 power rune rotation."
+    },
+    {
+     "t": 92,
+     "what": "Chapter 4 (07:00): Wisdom Shrine timing, dual-hero Level 6 ultimate swing."
+    },
+    {
+     "t": 118,
+     "what": "Chapter 5 (10:00): Farm gap, 10:00 siege creep push, Tier 1 tower destruction."
+    },
+    {
+     "t": 133,
+     "what": "Conclusion payoff: 'SAME HEROES. SAME 10 MINUTES. COMPLETELY DIFFERENT GAME.'"
+    },
+    {
+     "t": 137,
+     "what": "Outro CTA screen asking 'WHICH TIMER DO YOU STILL FORGET?'."
+    }
+   ],
+   "payoff_at_s": 133,
+   "ending": "Outro screen with a comment call-to-action asking viewers which timer they forget.",
+   "loops": false,
+   "layout": "Vertical 9:16 layout featuring custom timeline progress bar at top, motion graphics, map overlays, and highlighted stat callouts.",
+   "editing": "Extremely polished video editing with animated map diagrams, graphic overlays, text highlights, side-by-side MMR comparisons, and smooth chapter cuts.",
+   "subtitles": "Full sentence captions centered at the bottom of the screen with key graphic callouts in the upper third.",
+   "sound": "Clear, professional voiceover narrative accompanied by subtle game sounds and dramatic background music.",
+   "emotion": "Enlightening, educational, self-reflective.",
+   "context_needed": false,
+   "title_analysis": "Uses curiosity and high rank authority ('What 12K Players See') to promise essential high-MMR secrets to low-rank players.",
+   "why": "The video succeeded due to exceptional visual motion graphics that break down abstract game knowledge into 5 clear, actionable time checkpoints (2:00, 3:00, 5:00, 7:00, 10:00). The strong visual hook at 0:01 immediately dispels a common ranked misconception, keeping viewers locked in through high-density educational value.",
+   "copy_for_us": "Structure educational shorts into clear, time-based chapters (e.g. 2:00, 5:00, 7:00) with custom graphic overlays on top of streamer replays to explain high-level macro plays.",
+   "replicable": 4,
+   "heroes": [
+    "Lina",
+    "Mars",
+    "Lion"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-30T21:06:02+00:00",
