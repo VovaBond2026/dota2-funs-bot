@@ -124872,5 +124872,495 @@
       "score": 22.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-18141.mp4"
     }
+  },
+  "vod2973956649-19772": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Ogre Magi",
+    "hero_source": "hud",
+    "what_happens": "Topson на Ogre Magi потрапляє під раптовий напад ворогів і помирає, коментуючи надто високий темп гри.",
+    "reason": "Звичайна смерть стримера без видовищного файту, кумедного моменту чи яскравої емоційної реакції.",
+    "best_start": 20.0,
+    "best_end": 37.0,
+    "peak_time": 28.5,
+    "hook": "Топсон не встигає за темпом",
+    "seo_line": "Topson Ogre Magi швидко помирає у файті Dota 2",
+    "caption": "Topson скаржиться на надто швидкий темп сучасної гри. А ви встигаєте за хаосом у файтах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я ні, але вашу верхню вежу атакують"
+      },
+      {
+        "i": 1,
+        "text": "Ця гра просто надто швидка, здається, потрібен Блінк, усі просто бігають навколо"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 15.5,
+        "end": 20.51,
+        "text": "I didn't but your top tower is under attack",
+        "words": [
+          {
+            "start": 15.5,
+            "end": 15.88,
+            "word": "I"
+          },
+          {
+            "start": 15.88,
+            "end": 16.22,
+            "word": "didn't"
+          },
+          {
+            "start": 16.22,
+            "end": 16.32,
+            "word": "but"
+          },
+          {
+            "start": 16.32,
+            "end": 17.18,
+            "word": "your"
+          },
+          {
+            "start": 18.91,
+            "end": 19.23,
+            "word": "top"
+          },
+          {
+            "start": 19.23,
+            "end": 19.67,
+            "word": "tower"
+          },
+          {
+            "start": 19.67,
+            "end": 19.91,
+            "word": "is"
+          },
+          {
+            "start": 19.91,
+            "end": 20.11,
+            "word": "under"
+          },
+          {
+            "start": 20.11,
+            "end": 20.51,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 20.51,
+        "end": 39.34,
+        "text": "This game is just too fast like I feel like link might be needed everybody's just running around",
+        "words": [
+          {
+            "start": 20.51,
+            "end": 21.47,
+            "word": "This"
+          },
+          {
+            "start": 34.46,
+            "end": 34.64,
+            "word": "game"
+          },
+          {
+            "start": 34.64,
+            "end": 34.8,
+            "word": "is"
+          },
+          {
+            "start": 34.8,
+            "end": 34.94,
+            "word": "just"
+          },
+          {
+            "start": 34.94,
+            "end": 35.16,
+            "word": "too"
+          },
+          {
+            "start": 35.16,
+            "end": 35.52,
+            "word": "fast"
+          },
+          {
+            "start": 35.52,
+            "end": 35.88,
+            "word": "like"
+          },
+          {
+            "start": 35.88,
+            "end": 35.88,
+            "word": "I"
+          },
+          {
+            "start": 35.88,
+            "end": 36.12,
+            "word": "feel"
+          },
+          {
+            "start": 36.12,
+            "end": 36.46,
+            "word": "like"
+          },
+          {
+            "start": 36.46,
+            "end": 36.86,
+            "word": "link"
+          },
+          {
+            "start": 36.86,
+            "end": 37.12,
+            "word": "might"
+          },
+          {
+            "start": 37.12,
+            "end": 37.34,
+            "word": "be"
+          },
+          {
+            "start": 37.34,
+            "end": 37.64,
+            "word": "needed"
+          },
+          {
+            "start": 37.64,
+            "end": 38.52,
+            "word": "everybody's"
+          },
+          {
+            "start": 38.52,
+            "end": 38.66,
+            "word": "just"
+          },
+          {
+            "start": 38.66,
+            "end": 38.92,
+            "word": "running"
+          },
+          {
+            "start": 38.92,
+            "end": 39.34,
+            "word": "around"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-19772",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=5h29m32s",
+      "login": "topson",
+      "language": "en",
+      "score": 19.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-19772.mp4"
+    }
+  },
+  "vod2973956649-19568": {
+    "highlight_score": 6,
+    "is_dota_gameplay": true,
+    "hero": "Ogre Magi",
+    "hero_source": "hud",
+    "what_happens": "Топсон бере участь у хаотичному командному файті на Ogre Magi та заявляє, що ця гра просто божевільна.",
+    "reason": "Динамічна командна битва та реакція Топсона, але бракує одного яскравого сольного соковитого моменту.",
+    "best_start": 25.0,
+    "best_end": 44.0,
+    "peak_time": 41.5,
+    "hook": "Топсон в шоці від цієї катки",
+    "seo_line": "Topson Ogre Magi хаотичний файт у Dota 2",
+    "caption": "Топсон у повному захваті від цього хаосу на Ogre Magi. А ваші файти так само виглядають?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ця гра просто божевільна! Зараз буде Heart, і я зможу робити те ж саме."
+      },
+      {
+        "i": 1,
+        "text": "Трохи пофармлю карту."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 41.03,
+        "end": 47.95,
+        "text": "This game is insane I have heart coming now I can do the same never go back",
+        "words": [
+          {
+            "start": 41.03,
+            "end": 41.47,
+            "word": "This"
+          },
+          {
+            "start": 41.47,
+            "end": 41.91,
+            "word": "game"
+          },
+          {
+            "start": 41.91,
+            "end": 42.07,
+            "word": "is"
+          },
+          {
+            "start": 42.07,
+            "end": 42.53,
+            "word": "insane"
+          },
+          {
+            "start": 42.53,
+            "end": 43.79,
+            "word": "I"
+          },
+          {
+            "start": 43.79,
+            "end": 43.99,
+            "word": "have"
+          },
+          {
+            "start": 43.99,
+            "end": 44.17,
+            "word": "heart"
+          },
+          {
+            "start": 44.17,
+            "end": 44.43,
+            "word": "coming"
+          },
+          {
+            "start": 44.43,
+            "end": 44.71,
+            "word": "now"
+          },
+          {
+            "start": 44.71,
+            "end": 44.85,
+            "word": "I"
+          },
+          {
+            "start": 44.85,
+            "end": 45.03,
+            "word": "can"
+          },
+          {
+            "start": 45.03,
+            "end": 45.35,
+            "word": "do"
+          },
+          {
+            "start": 45.35,
+            "end": 45.47,
+            "word": "the"
+          },
+          {
+            "start": 45.47,
+            "end": 45.75,
+            "word": "same"
+          },
+          {
+            "start": 45.75,
+            "end": 47.49,
+            "word": "never"
+          },
+          {
+            "start": 47.49,
+            "end": 47.69,
+            "word": "go"
+          },
+          {
+            "start": 47.69,
+            "end": 47.95,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 47.95,
+        "end": 49.73,
+        "text": "just farm the map a little bit",
+        "words": [
+          {
+            "start": 47.95,
+            "end": 48.67,
+            "word": "just"
+          },
+          {
+            "start": 48.67,
+            "end": 48.89,
+            "word": "farm"
+          },
+          {
+            "start": 48.89,
+            "end": 49.05,
+            "word": "the"
+          },
+          {
+            "start": 49.05,
+            "end": 49.25,
+            "word": "map"
+          },
+          {
+            "start": 49.25,
+            "end": 49.39,
+            "word": "a"
+          },
+          {
+            "start": 49.39,
+            "end": 49.51,
+            "word": "little"
+          },
+          {
+            "start": 49.51,
+            "end": 49.73,
+            "word": "bit"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2973956649-19568",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2026-12-31T10:10:54Z",
+      "url": "https://www.twitch.tv/videos/2973956649?t=5h26m8s",
+      "login": "topson",
+      "language": "en",
+      "score": 15.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2973956649-19568.mp4"
+    }
+  },
+  "GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Clockwerk вривається у бійку, закриває ворогів когами й каже, що ранній аганім надто імбовий.",
+    "reason": "Базовий файт без шаленого соло-муву чи гучного рейжу, але є непогана ініціація та коментар про імбовість предмета.",
+    "best_start": 3.0,
+    "best_end": 24.0,
+    "peak_time": 14.0,
+    "hook": "Топсон знайшов нову імбу",
+    "seo_line": "Topson Clockwerk показує міць раннього аганіма | Dota 2",
+    "caption": "Топсон продемонстрував силу раннього Aghanim's Scepter на Клокверку. Чи дійсно це зараз імба?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#clockwerk",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "допоможіть їм, хлопці"
+      },
+      {
+        "i": 1,
+        "text": "ранній аганім..."
+      },
+      {
+        "i": 2,
+        "text": "надто імба"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 2.93,
+        "end": 4.35,
+        "text": "help them guys",
+        "words": [
+          {
+            "start": 2.93,
+            "end": 3.91,
+            "word": "help"
+          },
+          {
+            "start": 3.91,
+            "end": 4.13,
+            "word": "them"
+          },
+          {
+            "start": 4.13,
+            "end": 4.35,
+            "word": "guys"
+          }
+        ]
+      },
+      {
+        "start": 14.93,
+        "end": 22.27,
+        "text": "early aga names",
+        "words": [
+          {
+            "start": 14.93,
+            "end": 16.27,
+            "word": "early"
+          },
+          {
+            "start": 20.65,
+            "end": 21.99,
+            "word": "aga"
+          },
+          {
+            "start": 21.99,
+            "end": 22.27,
+            "word": "names"
+          }
+        ]
+      },
+      {
+        "start": 23.06,
+        "end": 24.09,
+        "text": "2 imba",
+        "words": [
+          {
+            "start": 23.06,
+            "end": 23.73,
+            "word": "2"
+          },
+          {
+            "start": 23.73,
+            "end": 24.09,
+            "word": "imba"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "topson 1v4, CK help guard rune please",
+      "views": 5,
+      "duration": 24.3,
+      "created_at": "2026-12-31T14:02:27Z",
+      "url": "https://www.twitch.tv/topson/clip/GoldenEnjoyableApeRalpherZ-qmeLTdA3MxMmK33i",
+      "language": "en",
+      "score": 0.92
+    }
   }
 }

@@ -5880,5 +5880,52 @@
         "due": "2026-12-31T18:00:00.000Z"
       }
     }
+  },
+  "vod2973956649-19568": {
+    "meta": {
+      "clip_id": "vod2973956649-19568",
+      "clip_url": "https://www.twitch.tv/videos/2973956649?t=5h26m8s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2973956649-19568.mp4",
+      "hook": "Топсон в шоці від цієї катки",
+      "caption": "Топсон у повному захваті від цього хаосу на Ogre Magi. А ваші файти так само виглядають?",
+      "seo_line": "Topson Ogre Magi хаотичний файт у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#topson",
+        "#дота2українською"
+      ],
+      "hero": "Ogre Magi",
+      "hero_source": "hud",
+      "score": 6,
+      "what_happens": "Топсон бере участь у хаотичному командному файті на Ogre Magi та заявляє, що ця гра просто божевільна.",
+      "reason": "Динамічна командна битва та реакція Топсона, але бракує одного яскравого сольного соковитого моменту.",
+      "window": [
+        24.5,
+        44.5
+      ],
+      "length_s": 22.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2026-12-31T16:07:30.807034+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b367dc6f45ada97933177b4",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2026-12-31T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b367dc9e5f07711bfb9c9ca",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2026-12-31T20:30:00.000Z"
+      }
+    }
   }
 }
