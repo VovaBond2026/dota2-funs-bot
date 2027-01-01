@@ -861,7 +861,7 @@
  },
  "2974833566": {
   "streamer": "Topson",
-  "scanned": 29501,
+  "scanned": 31657,
   "cut": [
    179,
    57,
@@ -874,7 +874,9 @@
    27687,
    27345,
    28865,
-   29500
+   29500,
+   29815,
+   30456
   ],
   "title": "Hi"
  },
@@ -891,8 +893,20 @@
  },
  "2974837198": {
   "streamer": "SingSing",
-  "scanned": 28948,
-  "cut": [],
+  "scanned": 30350,
+  "cut": [
+   29663,
+   28956
+  ],
   "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2"
+ },
+ "2974932265": {
+  "streamer": "qojqva",
+  "scanned": 19000,
+  "cut": [
+   10297,
+   8386
+  ],
+  "title": "back january 1st!"
  }
 }

@@ -132068,5 +132068,1450 @@
       "language": "en",
       "score": 1.67
     }
+  },
+  "vod2974932265-10262": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "qojqva під час стадії піків грає у браузерну вікторину, помиляється в географічному питанні та емоційно згоряє.",
+    "reason": "Кліп не містить геймплею Dota 2 — стрімер просто грає у вікторину в браузері під час очікування. Стрімер qojqva має низьке охоплення на каналі.",
+    "best_start": 33.0,
+    "best_end": 42.0,
+    "peak_time": 35.0,
+    "hook": "qojqva згорів через вікторину",
+    "seo_line": "qojqva помилився у вікторині під час піків | Dota 2",
+    "caption": "qojqva вирішив розігріти мізки у вікторині під час стадії піків, але географія підвела. Знаєте де знаходиться Грузія?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "Це неправда! О мій Бог!"
+      },
+      {
+        "i": 2,
+        "text": "Чорт, я не помітив гребану Грузію! Чорт!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 8.69,
+        "end": 12.11,
+        "text": "Radiant team pick what the fuck is zap?",
+        "words": [
+          {
+            "start": 8.69,
+            "end": 9.63,
+            "word": "Radiant"
+          },
+          {
+            "start": 9.63,
+            "end": 9.93,
+            "word": "team"
+          },
+          {
+            "start": 9.93,
+            "end": 10.37,
+            "word": "pick"
+          },
+          {
+            "start": 10.37,
+            "end": 10.93,
+            "word": "what"
+          },
+          {
+            "start": 10.93,
+            "end": 11.07,
+            "word": "the"
+          },
+          {
+            "start": 11.07,
+            "end": 11.35,
+            "word": "fuck"
+          },
+          {
+            "start": 11.35,
+            "end": 11.57,
+            "word": "is"
+          },
+          {
+            "start": 11.57,
+            "end": 12.11,
+            "word": "zap?"
+          }
+        ]
+      },
+      {
+        "start": 33.76,
+        "end": 37.5,
+        "text": "That's not true. Oh my god. Oh",
+        "words": [
+          {
+            "start": 33.76,
+            "end": 34.4,
+            "word": "That's"
+          },
+          {
+            "start": 34.4,
+            "end": 34.52,
+            "word": "not"
+          },
+          {
+            "start": 34.52,
+            "end": 34.7,
+            "word": "true."
+          },
+          {
+            "start": 34.78,
+            "end": 34.9,
+            "word": "Oh"
+          },
+          {
+            "start": 34.9,
+            "end": 35.06,
+            "word": "my"
+          },
+          {
+            "start": 35.06,
+            "end": 35.38,
+            "word": "god."
+          },
+          {
+            "start": 36.86,
+            "end": 37.5,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 37.5,
+        "end": 47.06,
+        "text": "Shit, I didn't see fucking Georgia team. Fuck. It's in the Levant Jordan's on Levant",
+        "words": [
+          {
+            "start": 37.5,
+            "end": 37.96,
+            "word": "Shit,"
+          },
+          {
+            "start": 38.14,
+            "end": 38.32,
+            "word": "I"
+          },
+          {
+            "start": 38.32,
+            "end": 38.64,
+            "word": "didn't"
+          },
+          {
+            "start": 38.64,
+            "end": 38.76,
+            "word": "see"
+          },
+          {
+            "start": 38.76,
+            "end": 39.06,
+            "word": "fucking"
+          },
+          {
+            "start": 39.06,
+            "end": 39.42,
+            "word": "Georgia"
+          },
+          {
+            "start": 39.42,
+            "end": 40.26,
+            "word": "team."
+          },
+          {
+            "start": 40.6,
+            "end": 41.24,
+            "word": "Fuck."
+          },
+          {
+            "start": 44.86,
+            "end": 45.5,
+            "word": "It's"
+          },
+          {
+            "start": 45.5,
+            "end": 45.6,
+            "word": "in"
+          },
+          {
+            "start": 45.6,
+            "end": 45.72,
+            "word": "the"
+          },
+          {
+            "start": 45.72,
+            "end": 46.08,
+            "word": "Levant"
+          },
+          {
+            "start": 46.08,
+            "end": 46.54,
+            "word": "Jordan's"
+          },
+          {
+            "start": 46.54,
+            "end": 46.64,
+            "word": "on"
+          },
+          {
+            "start": 46.64,
+            "end": 47.06,
+            "word": "Levant"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974932265-10262",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "back january 1st!",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T14:36:39Z",
+      "url": "https://www.twitch.tv/videos/2974932265?t=2h51m2s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 27.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974932265-10262.mp4"
+    }
+  },
+  "vod2974932265-8351": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Qojqva грає в браузерну географічну вікторину під час очікування гри в Dota 2 та помиляється у відповідях.",
+    "reason": "У кліпі немає геймплею Dota 2, це звичайна браузерна вікторина під час пошуку матчу з низьким рівнем залучення.",
+    "best_start": 20.0,
+    "best_end": 35.0,
+    "peak_time": 30.5,
+    "hook": "Коли зганьбився на простій вікторині",
+    "seo_line": "qojqva помиляється у вікторині під час очікування Dota 2",
+    "caption": "Qojqva вирішив перевірити свої знання з географії, поки шукає гру. А як у вас справи з подібними тестами?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я насправді знав це, я знав... погляньте, ну це я не знаю, чорт, моя вина, це насправді соромно, це було погано, чувак, я навіть не знаю."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 11.18,
+        "end": 46.94,
+        "text": "I, I knew that actually, I, I knew that, look at this I actually, I don't know, damn it, holy, my bad, that was embarrassing actually, well, that was not good, that was not good, well, I don't know dude, like",
+        "words": [
+          {
+            "start": 11.18,
+            "end": 11.76,
+            "word": "I,"
+          },
+          {
+            "start": 11.92,
+            "end": 12.38,
+            "word": "I"
+          },
+          {
+            "start": 12.38,
+            "end": 12.6,
+            "word": "knew"
+          },
+          {
+            "start": 12.6,
+            "end": 12.82,
+            "word": "that"
+          },
+          {
+            "start": 12.82,
+            "end": 13.26,
+            "word": "actually,"
+          },
+          {
+            "start": 13.4,
+            "end": 13.74,
+            "word": "I,"
+          },
+          {
+            "start": 14.0,
+            "end": 16.88,
+            "word": "I"
+          },
+          {
+            "start": 16.88,
+            "end": 17.08,
+            "word": "knew"
+          },
+          {
+            "start": 17.08,
+            "end": 17.42,
+            "word": "that,"
+          },
+          {
+            "start": 18.06,
+            "end": 18.28,
+            "word": "look"
+          },
+          {
+            "start": 18.28,
+            "end": 18.38,
+            "word": "at"
+          },
+          {
+            "start": 18.38,
+            "end": 18.58,
+            "word": "this"
+          },
+          {
+            "start": 18.58,
+            "end": 18.74,
+            "word": "I"
+          },
+          {
+            "start": 18.74,
+            "end": 18.92,
+            "word": "actually,"
+          },
+          {
+            "start": 19.0,
+            "end": 19.08,
+            "word": "I"
+          },
+          {
+            "start": 19.08,
+            "end": 19.24,
+            "word": "don't"
+          },
+          {
+            "start": 19.24,
+            "end": 19.74,
+            "word": "know,"
+          },
+          {
+            "start": 20.84,
+            "end": 21.14,
+            "word": "damn"
+          },
+          {
+            "start": 21.14,
+            "end": 21.82,
+            "word": "it,"
+          },
+          {
+            "start": 31.46,
+            "end": 32.02,
+            "word": "holy,"
+          },
+          {
+            "start": 34.23,
+            "end": 34.69,
+            "word": "my"
+          },
+          {
+            "start": 34.69,
+            "end": 34.95,
+            "word": "bad,"
+          },
+          {
+            "start": 35.33,
+            "end": 35.53,
+            "word": "that"
+          },
+          {
+            "start": 35.53,
+            "end": 35.83,
+            "word": "was"
+          },
+          {
+            "start": 35.83,
+            "end": 36.19,
+            "word": "embarrassing"
+          },
+          {
+            "start": 36.19,
+            "end": 36.45,
+            "word": "actually,"
+          },
+          {
+            "start": 36.61,
+            "end": 36.75,
+            "word": "well,"
+          },
+          {
+            "start": 37.43,
+            "end": 37.65,
+            "word": "that"
+          },
+          {
+            "start": 37.65,
+            "end": 37.81,
+            "word": "was"
+          },
+          {
+            "start": 37.81,
+            "end": 37.99,
+            "word": "not"
+          },
+          {
+            "start": 37.99,
+            "end": 38.23,
+            "word": "good,"
+          },
+          {
+            "start": 38.47,
+            "end": 38.81,
+            "word": "that"
+          },
+          {
+            "start": 38.81,
+            "end": 39.19,
+            "word": "was"
+          },
+          {
+            "start": 39.19,
+            "end": 39.77,
+            "word": "not"
+          },
+          {
+            "start": 39.77,
+            "end": 40.25,
+            "word": "good,"
+          },
+          {
+            "start": 43.24,
+            "end": 43.76,
+            "word": "well,"
+          },
+          {
+            "start": 45.2,
+            "end": 45.84,
+            "word": "I"
+          },
+          {
+            "start": 45.84,
+            "end": 46.08,
+            "word": "don't"
+          },
+          {
+            "start": 46.08,
+            "end": 46.28,
+            "word": "know"
+          },
+          {
+            "start": 46.28,
+            "end": 46.48,
+            "word": "dude,"
+          },
+          {
+            "start": 46.74,
+            "end": 46.94,
+            "word": "like"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974932265-8351",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "back january 1st!",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T14:36:39Z",
+      "url": "https://www.twitch.tv/videos/2974932265?t=2h19m11s",
+      "login": "qojqva",
+      "language": "en",
+      "score": 26.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974932265-8351.mp4"
+    }
+  },
+  "vod2974833566-29780": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Earth Spirit",
+    "hero_source": "hud",
+    "what_happens": "Топсон завершує матч перемогою на Earth Spirit, відкриває свою історію ідіветься на 9000 MMR.",
+    "reason": "Більшу частину відео займає екран перемоги та меню, а сама реакція стримера на 9k MMR є стриманою та вимагає контексту.",
+    "best_start": 39.0,
+    "best_end": 49.0,
+    "peak_time": 43.5,
+    "hook": "Топсон повернув собі 9k MMR",
+    "seo_line": "Topson Earth Spirit повернув 9k MMR у Dota 2",
+    "caption": "Топсон знову апнув 9000 MMR після чергової перемоги в рейтингу. А який ваш поточний MMR у Дота 2?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Перемога Radiant"
+      },
+      {
+        "i": 1,
+        "text": "Гей, 9k повернулися!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 12.14,
+        "end": 13.68,
+        "text": "Radiant victory",
+        "words": [
+          {
+            "start": 12.14,
+            "end": 13.08,
+            "word": "Radiant"
+          },
+          {
+            "start": 13.08,
+            "end": 13.68,
+            "word": "victory"
+          }
+        ]
+      },
+      {
+        "start": 42.73,
+        "end": 44.57,
+        "text": "Hey, 9k is back",
+        "words": [
+          {
+            "start": 42.73,
+            "end": 43.49,
+            "word": "Hey,"
+          },
+          {
+            "start": 43.81,
+            "end": 44.19,
+            "word": "9k"
+          },
+          {
+            "start": 44.19,
+            "end": 44.35,
+            "word": "is"
+          },
+          {
+            "start": 44.35,
+            "end": 44.57,
+            "word": "back"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-29780",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=8h16m20s",
+      "login": "topson",
+      "language": "en",
+      "score": 18.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-29780.mp4"
+    }
+  },
+  "vod2974833566-30421": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Monkey King розмінюється ударами з Invoker на міді та переживає влучання Sun Strike.",
+    "reason": "Звичайний спокійний лейнінг на перших хвилинах без убивств та емоцій стрімера, кліп не має вірусного потенціалу.",
+    "best_start": 20.0,
+    "best_end": 37.0,
+    "peak_time": 33.0,
+    "hook": "Топсон ледь пережив цей санстрайк",
+    "seo_line": "Topson Monkey King стоїть мід проти Invoker | Dota 2",
+    "caption": "Топсон на Monkey King вистоює проти ворожого Invoker на міді. Часто граєте цей матчап у пабліку?",
+    "hashtags": [
+      "#dota2','#дота2','#monkeyking','#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Кур'єра Сил Світла вбито."
+      },
+      {
+        "i": 1,
+        "text": "Звіть мене королем."
+      },
+      {
+        "i": 2,
+        "text": "Дуже шкода."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 23.86,
+        "end": 26.14,
+        "text": "Radiant's career has been killed.",
+        "words": [
+          {
+            "start": 23.86,
+            "end": 24.78,
+            "word": "Radiant's"
+          },
+          {
+            "start": 24.78,
+            "end": 25.0,
+            "word": "career"
+          },
+          {
+            "start": 25.0,
+            "end": 25.46,
+            "word": "has"
+          },
+          {
+            "start": 25.46,
+            "end": 25.66,
+            "word": "been"
+          },
+          {
+            "start": 25.66,
+            "end": 26.14,
+            "word": "killed."
+          }
+        ]
+      },
+      {
+        "start": 39.59,
+        "end": 40.57,
+        "text": "Called king.",
+        "words": [
+          {
+            "start": 39.59,
+            "end": 40.05,
+            "word": "Called"
+          },
+          {
+            "start": 40.05,
+            "end": 40.57,
+            "word": "king."
+          }
+        ]
+      },
+      {
+        "start": 48.35,
+        "end": 49.33,
+        "text": "So sorry.",
+        "words": [
+          {
+            "start": 48.35,
+            "end": 48.67,
+            "word": "So"
+          },
+          {
+            "start": 48.67,
+            "end": 49.33,
+            "word": "sorry."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-30421",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=8h27m1s",
+      "login": "topson",
+      "language": "en",
+      "score": 18.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-30421.mp4"
+    }
+  },
+  "vod2974837198-29628": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Muerta",
+    "hero_source": "hud",
+    "what_happens": "SingSing скаржиться на те, що рикошети Муерти в івенті виявилися абсолютно даремними.",
+    "reason": "Звичайні роздуми стрімера про баланс здібностей в івенті без епічного моменту, вбивства чи гучної емоції.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 2.0,
+    "hook": "SingSing розчарований рикошетами Муерти",
+    "seo_line": "SingSing Muerta скаржиться на рикошети Dota 2",
+    "caption": "SingSing вважає, що рикошети Муерти в івенті абсолютно марні. А ви вже пробували цей режим?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#singsing",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ці рикошети абсолютно даремні, чувак. Жах."
+      },
+      {
+        "i": 1,
+        "text": "Там їх 10 штук, але всі вони марні."
+      },
+      {
+        "i": 2,
+        "text": "Я думав, це буде круто."
+      },
+      {
+        "i": 3,
+        "text": "Бо в звичайній Доті рикошет — це один із найкращих спелів."
+      },
+      {
+        "i": 4,
+        "text": "Для автоатак та фарму."
+      },
+      {
+        "i": 5,
+        "text": "А тут це повна лажа."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.52,
+        "end": 4.48,
+        "text": "These bounces are fucking useless, dude. Holy.",
+        "words": [
+          {
+            "start": 1.52,
+            "end": 2.02,
+            "word": "These"
+          },
+          {
+            "start": 2.02,
+            "end": 2.3,
+            "word": "bounces"
+          },
+          {
+            "start": 2.3,
+            "end": 2.5,
+            "word": "are"
+          },
+          {
+            "start": 2.5,
+            "end": 2.78,
+            "word": "fucking"
+          },
+          {
+            "start": 2.78,
+            "end": 3.32,
+            "word": "useless,"
+          },
+          {
+            "start": 3.54,
+            "end": 3.66,
+            "word": "dude."
+          },
+          {
+            "start": 4.12,
+            "end": 4.48,
+            "word": "Holy."
+          }
+        ]
+      },
+      {
+        "start": 7.14,
+        "end": 8.78,
+        "text": "That's 10 of them, but they're all useless.",
+        "words": [
+          {
+            "start": 7.14,
+            "end": 7.5,
+            "word": "That's"
+          },
+          {
+            "start": 7.5,
+            "end": 7.66,
+            "word": "10"
+          },
+          {
+            "start": 7.66,
+            "end": 7.78,
+            "word": "of"
+          },
+          {
+            "start": 7.78,
+            "end": 7.92,
+            "word": "them,"
+          },
+          {
+            "start": 7.92,
+            "end": 8.06,
+            "word": "but"
+          },
+          {
+            "start": 8.06,
+            "end": 8.22,
+            "word": "they're"
+          },
+          {
+            "start": 8.22,
+            "end": 8.4,
+            "word": "all"
+          },
+          {
+            "start": 8.4,
+            "end": 8.78,
+            "word": "useless."
+          }
+        ]
+      },
+      {
+        "start": 30.85,
+        "end": 32.41,
+        "text": "I thought it was gonna be nice.",
+        "words": [
+          {
+            "start": 30.85,
+            "end": 31.21,
+            "word": "I"
+          },
+          {
+            "start": 31.21,
+            "end": 31.33,
+            "word": "thought"
+          },
+          {
+            "start": 31.33,
+            "end": 31.83,
+            "word": "it"
+          },
+          {
+            "start": 31.83,
+            "end": 31.93,
+            "word": "was"
+          },
+          {
+            "start": 31.93,
+            "end": 32.05,
+            "word": "gonna"
+          },
+          {
+            "start": 32.05,
+            "end": 32.23,
+            "word": "be"
+          },
+          {
+            "start": 32.23,
+            "end": 32.41,
+            "word": "nice."
+          }
+        ]
+      },
+      {
+        "start": 34.07,
+        "end": 38.93,
+        "text": "Because in Dota, like, no more Dota, the bounce is like one of the best spells he can get.",
+        "words": [
+          {
+            "start": 34.07,
+            "end": 34.09,
+            "word": "Because"
+          },
+          {
+            "start": 34.09,
+            "end": 34.33,
+            "word": "in"
+          },
+          {
+            "start": 34.33,
+            "end": 34.53,
+            "word": "Dota,"
+          },
+          {
+            "start": 34.81,
+            "end": 34.91,
+            "word": "like,"
+          },
+          {
+            "start": 34.95,
+            "end": 35.07,
+            "word": "no"
+          },
+          {
+            "start": 35.07,
+            "end": 35.25,
+            "word": "more"
+          },
+          {
+            "start": 35.25,
+            "end": 35.43,
+            "word": "Dota,"
+          },
+          {
+            "start": 35.59,
+            "end": 35.65,
+            "word": "the"
+          },
+          {
+            "start": 35.65,
+            "end": 35.89,
+            "word": "bounce"
+          },
+          {
+            "start": 35.89,
+            "end": 36.05,
+            "word": "is"
+          },
+          {
+            "start": 36.05,
+            "end": 36.17,
+            "word": "like"
+          },
+          {
+            "start": 36.17,
+            "end": 36.37,
+            "word": "one"
+          },
+          {
+            "start": 36.37,
+            "end": 36.49,
+            "word": "of"
+          },
+          {
+            "start": 36.49,
+            "end": 36.67,
+            "word": "the"
+          },
+          {
+            "start": 36.67,
+            "end": 38.19,
+            "word": "best"
+          },
+          {
+            "start": 38.19,
+            "end": 38.45,
+            "word": "spells"
+          },
+          {
+            "start": 38.45,
+            "end": 38.59,
+            "word": "he"
+          },
+          {
+            "start": 38.59,
+            "end": 38.69,
+            "word": "can"
+          },
+          {
+            "start": 38.69,
+            "end": 38.93,
+            "word": "get."
+          }
+        ]
+      },
+      {
+        "start": 40.71,
+        "end": 41.87,
+        "text": "Like, all the attacking farming.",
+        "words": [
+          {
+            "start": 40.71,
+            "end": 41.07,
+            "word": "Like,"
+          },
+          {
+            "start": 41.15,
+            "end": 41.25,
+            "word": "all"
+          },
+          {
+            "start": 41.25,
+            "end": 41.33,
+            "word": "the"
+          },
+          {
+            "start": 41.33,
+            "end": 41.51,
+            "word": "attacking"
+          },
+          {
+            "start": 41.51,
+            "end": 41.87,
+            "word": "farming."
+          }
+        ]
+      },
+      {
+        "start": 44.78,
+        "end": 46.28,
+        "text": "I hear it, there's a complete dogwater.",
+        "words": [
+          {
+            "start": 44.78,
+            "end": 44.98,
+            "word": "I"
+          },
+          {
+            "start": 44.98,
+            "end": 45.16,
+            "word": "hear"
+          },
+          {
+            "start": 45.16,
+            "end": 45.32,
+            "word": "it,"
+          },
+          {
+            "start": 45.4,
+            "end": 45.46,
+            "word": "there's"
+          },
+          {
+            "start": 45.46,
+            "end": 45.58,
+            "word": "a"
+          },
+          {
+            "start": 45.58,
+            "end": 45.84,
+            "word": "complete"
+          },
+          {
+            "start": 45.84,
+            "end": 46.28,
+            "word": "dogwater."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974837198-29628",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:28:23Z",
+      "url": "https://www.twitch.tv/videos/2974837198?t=8h13m48s",
+      "login": "singsing",
+      "language": "en",
+      "score": 16.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974837198-29628.mp4"
+    }
+  },
+  "vod2974837198-28921": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Muerta",
+    "hero_source": "hud",
+    "what_happens": "SingSing грає в особливий івент-режим на Muerta і випадково затягується в портал переходу етапу, через що голосно обурюється.",
+    "reason": "Кумедна реакція стрімера на затягування в портал, але це івент-режим з низькою вірусністю для ширшої аудиторії.",
+    "best_start": 22.0,
+    "best_end": 38.0,
+    "peak_time": 32.0,
+    "hook": "SingSing випадково залетів у портал",
+    "seo_line": "SingSing на Muerta випадково пройшов етап івент режиму | Dota 2",
+    "caption": "SingSing не хотів переходити на наступну стадію, але гра вирішила за нього. Граєте в нові івенти Доти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#singsing",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Та давай, тримай це, о боже."
+      },
+      {
+        "i": 1,
+        "text": "Хлопці, пора йти. Ні, НІ! Бл*дь!"
+      },
+      {
+        "i": 2,
+        "text": "О боже, що це таке? Язик лизнув тебе..."
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 0.5,
+        "end": 19.42,
+        "text": "Yeah, yeah, take this oh dear",
+        "words": [
+          {
+            "start": 0.5,
+            "end": 1.3,
+            "word": "Yeah,"
+          },
+          {
+            "start": 1.34,
+            "end": 2.34,
+            "word": "yeah,"
+          },
+          {
+            "start": 2.34,
+            "end": 3.12,
+            "word": "take"
+          },
+          {
+            "start": 3.12,
+            "end": 3.48,
+            "word": "this"
+          },
+          {
+            "start": 3.48,
+            "end": 4.56,
+            "word": "oh"
+          },
+          {
+            "start": 19.12,
+            "end": 19.42,
+            "word": "dear"
+          }
+        ]
+      },
+      {
+        "start": 20.6,
+        "end": 32.51,
+        "text": "Kids from my dad real quick time to go. No, no",
+        "words": [
+          {
+            "start": 20.6,
+            "end": 21.12,
+            "word": "Kids"
+          },
+          {
+            "start": 21.12,
+            "end": 21.98,
+            "word": "from"
+          },
+          {
+            "start": 24.92,
+            "end": 25.38,
+            "word": "my"
+          },
+          {
+            "start": 25.38,
+            "end": 25.52,
+            "word": "dad"
+          },
+          {
+            "start": 25.52,
+            "end": 25.76,
+            "word": "real"
+          },
+          {
+            "start": 25.76,
+            "end": 25.94,
+            "word": "quick"
+          },
+          {
+            "start": 25.94,
+            "end": 26.48,
+            "word": "time"
+          },
+          {
+            "start": 26.48,
+            "end": 26.62,
+            "word": "to"
+          },
+          {
+            "start": 26.62,
+            "end": 26.86,
+            "word": "go."
+          },
+          {
+            "start": 30.81,
+            "end": 31.67,
+            "word": "No,"
+          },
+          {
+            "start": 31.89,
+            "end": 32.51,
+            "word": "no"
+          }
+        ]
+      },
+      {
+        "start": 32.51,
+        "end": 48.73,
+        "text": "Oh my god is this the tongue gave you the lick spell Empress",
+        "words": [
+          {
+            "start": 32.51,
+            "end": 33.95,
+            "word": "Oh"
+          },
+          {
+            "start": 33.95,
+            "end": 34.93,
+            "word": "my"
+          },
+          {
+            "start": 34.93,
+            "end": 35.19,
+            "word": "god"
+          },
+          {
+            "start": 35.19,
+            "end": 35.45,
+            "word": "is"
+          },
+          {
+            "start": 35.45,
+            "end": 36.53,
+            "word": "this"
+          },
+          {
+            "start": 36.53,
+            "end": 36.79,
+            "word": "the"
+          },
+          {
+            "start": 36.79,
+            "end": 37.13,
+            "word": "tongue"
+          },
+          {
+            "start": 37.13,
+            "end": 38.17,
+            "word": "gave"
+          },
+          {
+            "start": 45.85,
+            "end": 46.05,
+            "word": "you"
+          },
+          {
+            "start": 46.05,
+            "end": 46.17,
+            "word": "the"
+          },
+          {
+            "start": 46.17,
+            "end": 46.61,
+            "word": "lick"
+          },
+          {
+            "start": 46.61,
+            "end": 48.31,
+            "word": "spell"
+          },
+          {
+            "start": 48.31,
+            "end": 48.73,
+            "word": "Empress"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974837198-28921",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:28:23Z",
+      "url": "https://www.twitch.tv/videos/2974837198?t=8h2m1s",
+      "login": "singsing",
+      "language": "en",
+      "score": 15.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974837198-28921.mp4"
+    }
+  },
+  "TransparentZanyWoodpeckerMingLee-otWJgv6vobdjR3Yl": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Batrider",
+    "hero_source": "hud",
+    "what_happens": "Qojqva чекає на відродження на Batrider і розмірковує про легку перемогу в пізній стадії гри.",
+    "reason": "Повна відсутність екшену або яскравих емоцій: герой мертвий, а стрімер просто спокійно розмовляє про гру.",
+    "best_start": 3.5,
+    "best_end": 13.5,
+    "peak_time": 9.0,
+    "hook": "Qojqva впевнений у легкій перемозі",
+    "seo_line": "qojqva на Batrider розмірковує про перемогу Dota 2",
+    "caption": "Qojqva вважає, що таку гру неможливо віддати в лейті. Як часто ви завчасно вірите у власну перемогу?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#qojqva",
+      "#batrider"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Не знаю, чи не зурочу, але цю гру нереально програти в лейті"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 4.21,
+        "end": 12.23,
+        "text": "I don't know if I'm going to drink sip by saying this, but I think this game is like low-key unloosable late game",
+        "words": [
+          {
+            "start": 4.21,
+            "end": 4.65,
+            "word": "I"
+          },
+          {
+            "start": 4.65,
+            "end": 4.81,
+            "word": "don't"
+          },
+          {
+            "start": 4.81,
+            "end": 4.81,
+            "word": "know"
+          },
+          {
+            "start": 4.81,
+            "end": 5.21,
+            "word": "if"
+          },
+          {
+            "start": 5.21,
+            "end": 5.61,
+            "word": "I'm"
+          },
+          {
+            "start": 5.61,
+            "end": 5.87,
+            "word": "going"
+          },
+          {
+            "start": 5.87,
+            "end": 5.93,
+            "word": "to"
+          },
+          {
+            "start": 5.93,
+            "end": 6.13,
+            "word": "drink"
+          },
+          {
+            "start": 6.13,
+            "end": 6.31,
+            "word": "sip"
+          },
+          {
+            "start": 6.31,
+            "end": 6.47,
+            "word": "by"
+          },
+          {
+            "start": 6.47,
+            "end": 6.65,
+            "word": "saying"
+          },
+          {
+            "start": 6.65,
+            "end": 6.85,
+            "word": "this,"
+          },
+          {
+            "start": 6.93,
+            "end": 7.09,
+            "word": "but"
+          },
+          {
+            "start": 7.09,
+            "end": 7.77,
+            "word": "I"
+          },
+          {
+            "start": 7.77,
+            "end": 8.11,
+            "word": "think"
+          },
+          {
+            "start": 8.11,
+            "end": 8.31,
+            "word": "this"
+          },
+          {
+            "start": 8.31,
+            "end": 8.51,
+            "word": "game"
+          },
+          {
+            "start": 8.51,
+            "end": 8.67,
+            "word": "is"
+          },
+          {
+            "start": 8.67,
+            "end": 8.85,
+            "word": "like"
+          },
+          {
+            "start": 8.85,
+            "end": 9.15,
+            "word": "low"
+          },
+          {
+            "start": 9.15,
+            "end": 9.39,
+            "word": "-key"
+          },
+          {
+            "start": 9.39,
+            "end": 10.09,
+            "word": "unloosable"
+          },
+          {
+            "start": 10.09,
+            "end": 11.79,
+            "word": "late"
+          },
+          {
+            "start": 11.79,
+            "end": 12.23,
+            "word": "game"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "TransparentZanyWoodpeckerMingLee-otWJgv6vobdjR3Yl",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "That didn't age well... Or did it?",
+      "views": 13,
+      "duration": 13.6,
+      "created_at": "2027-01-01T19:51:59Z",
+      "url": "https://www.twitch.tv/qojqva/clip/TransparentZanyWoodpeckerMingLee-otWJgv6vobdjR3Yl",
+      "language": "en",
+      "score": 2.89
+    }
   }
 }

@@ -6375,5 +6375,52 @@
         "due": "2027-01-01T20:30:00.000Z"
       }
     }
+  },
+  "vod2974833566-29780": {
+    "meta": {
+      "clip_id": "vod2974833566-29780",
+      "clip_url": "https://www.twitch.tv/videos/2974833566?t=8h16m20s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2974833566-29780.mp4",
+      "hook": "Топсон повернув собі 9k MMR",
+      "caption": "Топсон знову апнув 9000 MMR після чергової перемоги в рейтингу. А який ваш поточний MMR у Дота 2?",
+      "seo_line": "Topson Earth Spirit повернув 9k MMR у Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#topson"
+      ],
+      "hero": "Earth Spirit",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Топсон завершує матч перемогою на Earth Spirit, відкриває свою історію ідіветься на 9000 MMR.",
+      "reason": "Більшу частину відео займає екран перемоги та меню, а сама реакція стримера на 9k MMR є стриманою та вимагає контексту.",
+      "window": [
+        38.5,
+        49.5
+      ],
+      "length_s": 13.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2027-01-01T20:21:54.264420+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b380ae4687d1c8de08ebbbe",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-02T08:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b380ae5d126f6a1d50e08c3",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-02T08:00:00.000Z"
+      }
+    }
   }
 }
