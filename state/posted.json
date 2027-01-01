@@ -6364,15 +6364,17 @@
         "via": "zernio",
         "post_id": "6b37c37ec798ff1144e1f6ea",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2027-01-01T20:30:00.000Z"
+        "status": "sending",
+        "due": "2027-01-01T20:30:00.000Z",
+        "metrics_at": "2027-01-01T20:31:11.589484+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b37c380a31dd3ae29b1235e",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2027-01-01T20:30:00.000Z"
+        "status": "sending",
+        "due": "2027-01-01T20:30:00.000Z",
+        "metrics_at": "2027-01-01T20:31:11.589484+00:00"
       }
     }
   },
