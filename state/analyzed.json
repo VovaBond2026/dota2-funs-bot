@@ -131350,5 +131350,723 @@
       "score": 21.4,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-27310.mp4"
     }
+  },
+  "vod2974833566-28830": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Earth Spirit",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Earth Spirit вривається в сутичку в лісі та роздратовано скаржиться на постійні стани суперника.",
+    "reason": "Звичайний фрагмент рядового файту без яскравого хайлайту, курйозного моменту чи вибухової емоції, який навряд завіруситься в соцмережах.",
+    "best_start": 14.0,
+    "best_end": 27.0,
+    "peak_time": 21.0,
+    "hook": "Топсон згорів через постійні стани",
+    "seo_line": "Topson Earth Spirit врив у файт Dota 2",
+    "caption": "Топсон натрапив на суперників, які не дають навіть покотитися. Часто горите через контроль у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це так бісить, бро."
+      },
+      {
+        "i": 1,
+        "text": "Завжди чекає, поки я покочуся, і просто дає стан."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 22.9,
+        "end": 23.6,
+        "text": "I mean, it's so annoying.",
+        "words": [
+          {
+            "start": 22.9,
+            "end": 22.96,
+            "word": "I"
+          },
+          {
+            "start": 22.96,
+            "end": 22.98,
+            "word": "mean,"
+          },
+          {
+            "start": 23.1,
+            "end": 23.18,
+            "word": "it's"
+          },
+          {
+            "start": 23.18,
+            "end": 23.34,
+            "word": "so"
+          },
+          {
+            "start": 23.34,
+            "end": 23.6,
+            "word": "annoying."
+          }
+        ]
+      },
+      {
+        "start": 42.85,
+        "end": 46.63,
+        "text": "Always just waiting and waiting until I roll and then he just stuns me.",
+        "words": [
+          {
+            "start": 42.85,
+            "end": 43.21,
+            "word": "Always"
+          },
+          {
+            "start": 43.21,
+            "end": 43.49,
+            "word": "just"
+          },
+          {
+            "start": 43.49,
+            "end": 43.85,
+            "word": "waiting"
+          },
+          {
+            "start": 43.85,
+            "end": 44.11,
+            "word": "and"
+          },
+          {
+            "start": 44.11,
+            "end": 44.43,
+            "word": "waiting"
+          },
+          {
+            "start": 44.43,
+            "end": 45.19,
+            "word": "until"
+          },
+          {
+            "start": 45.19,
+            "end": 45.37,
+            "word": "I"
+          },
+          {
+            "start": 45.37,
+            "end": 45.53,
+            "word": "roll"
+          },
+          {
+            "start": 45.53,
+            "end": 45.71,
+            "word": "and"
+          },
+          {
+            "start": 45.71,
+            "end": 45.83,
+            "word": "then"
+          },
+          {
+            "start": 45.83,
+            "end": 45.91,
+            "word": "he"
+          },
+          {
+            "start": 45.91,
+            "end": 46.07,
+            "word": "just"
+          },
+          {
+            "start": 46.07,
+            "end": 46.45,
+            "word": "stuns"
+          },
+          {
+            "start": 46.45,
+            "end": 46.63,
+            "word": "me."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-28830",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=8h0m30s",
+      "login": "topson",
+      "language": "en",
+      "score": 17.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-28830.mp4"
+    }
+  },
+  "vod2974833566-29465": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Earth Spirit",
+    "hero_source": "hud",
+    "what_happens": "Topson пересувається картою на Earth Spirit під час розміну вежами та невеликих сутичок.",
+    "reason": "Звичайний рутинний геймплей без яскравих моментів, епічних мувів чи видовищної реакції стрімера.",
+    "best_start": 30.0,
+    "best_end": 45.0,
+    "peak_time": 36.0,
+    "hook": "Топсон контролює карту на Earth Spirit",
+    "seo_line": "Topson Earth Spirit звичайний геймплей та розмін вежами Dota 2",
+    "caption": "Топсон спокійно грає на Earth Spirit під час файтів. Чи граєте ви зараз на Earth Spirit у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ваша нижня вежа під атакою"
+      },
+      {
+        "i": 1,
+        "text": "Ваша нижня вежа під атакою"
+      },
+      {
+        "i": 2,
+        "text": "Споруди Тьми укріплено"
+      },
+      {
+        "i": 3,
+        "text": "Ваша нижня вежа під атакою, нижня вежа ворога впала"
+      },
+      {
+        "i": 4,
+        "text": "Ваша нижня вежа під атакою, вашу нижню вежу зруйновано"
+      },
+      {
+        "i": 5,
+        "text": "Середня вежа ворога"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.32,
+        "end": 4.56,
+        "text": "Your bottom tower is under attack",
+        "words": [
+          {
+            "start": 2.32,
+            "end": 2.84,
+            "word": "Your"
+          },
+          {
+            "start": 2.84,
+            "end": 3.24,
+            "word": "bottom"
+          },
+          {
+            "start": 3.24,
+            "end": 3.62,
+            "word": "tower"
+          },
+          {
+            "start": 3.62,
+            "end": 3.94,
+            "word": "is"
+          },
+          {
+            "start": 3.94,
+            "end": 4.14,
+            "word": "under"
+          },
+          {
+            "start": 4.14,
+            "end": 4.56,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 11.05,
+        "end": 13.67,
+        "text": "Your bottom tower is under attack",
+        "words": [
+          {
+            "start": 11.05,
+            "end": 11.89,
+            "word": "Your"
+          },
+          {
+            "start": 11.89,
+            "end": 12.29,
+            "word": "bottom"
+          },
+          {
+            "start": 12.29,
+            "end": 12.71,
+            "word": "tower"
+          },
+          {
+            "start": 12.71,
+            "end": 13.03,
+            "word": "is"
+          },
+          {
+            "start": 13.03,
+            "end": 13.21,
+            "word": "under"
+          },
+          {
+            "start": 13.21,
+            "end": 13.67,
+            "word": "attack"
+          }
+        ]
+      },
+      {
+        "start": 14.53,
+        "end": 16.85,
+        "text": "Dire structures are fortified",
+        "words": [
+          {
+            "start": 14.53,
+            "end": 15.07,
+            "word": "Dire"
+          },
+          {
+            "start": 15.07,
+            "end": 15.77,
+            "word": "structures"
+          },
+          {
+            "start": 15.77,
+            "end": 16.17,
+            "word": "are"
+          },
+          {
+            "start": 16.17,
+            "end": 16.85,
+            "word": "fortified"
+          }
+        ]
+      },
+      {
+        "start": 20.45,
+        "end": 27.97,
+        "text": "Your bottom tower is under attack the enemy's bottom tower has fallen",
+        "words": [
+          {
+            "start": 20.45,
+            "end": 20.93,
+            "word": "Your"
+          },
+          {
+            "start": 20.93,
+            "end": 21.31,
+            "word": "bottom"
+          },
+          {
+            "start": 21.31,
+            "end": 21.73,
+            "word": "tower"
+          },
+          {
+            "start": 21.73,
+            "end": 22.05,
+            "word": "is"
+          },
+          {
+            "start": 22.05,
+            "end": 22.25,
+            "word": "under"
+          },
+          {
+            "start": 22.25,
+            "end": 22.69,
+            "word": "attack"
+          },
+          {
+            "start": 22.69,
+            "end": 23.69,
+            "word": "the"
+          },
+          {
+            "start": 25.87,
+            "end": 26.37,
+            "word": "enemy's"
+          },
+          {
+            "start": 26.37,
+            "end": 26.69,
+            "word": "bottom"
+          },
+          {
+            "start": 26.69,
+            "end": 27.13,
+            "word": "tower"
+          },
+          {
+            "start": 27.13,
+            "end": 27.53,
+            "word": "has"
+          },
+          {
+            "start": 27.53,
+            "end": 27.97,
+            "word": "fallen"
+          }
+        ]
+      },
+      {
+        "start": 29.13,
+        "end": 41.25,
+        "text": "Your bottom tower is under attack your bottom tower has fallen",
+        "words": [
+          {
+            "start": 29.13,
+            "end": 29.97,
+            "word": "Your"
+          },
+          {
+            "start": 29.97,
+            "end": 30.37,
+            "word": "bottom"
+          },
+          {
+            "start": 30.37,
+            "end": 30.77,
+            "word": "tower"
+          },
+          {
+            "start": 30.77,
+            "end": 31.09,
+            "word": "is"
+          },
+          {
+            "start": 31.09,
+            "end": 31.29,
+            "word": "under"
+          },
+          {
+            "start": 31.29,
+            "end": 31.77,
+            "word": "attack"
+          },
+          {
+            "start": 31.77,
+            "end": 32.65,
+            "word": "your"
+          },
+          {
+            "start": 39.43,
+            "end": 39.83,
+            "word": "bottom"
+          },
+          {
+            "start": 39.83,
+            "end": 40.29,
+            "word": "tower"
+          },
+          {
+            "start": 40.29,
+            "end": 40.67,
+            "word": "has"
+          },
+          {
+            "start": 40.67,
+            "end": 41.25,
+            "word": "fallen"
+          }
+        ]
+      },
+      {
+        "start": 41.25,
+        "end": 49.77,
+        "text": "The enemy's middle tower",
+        "words": [
+          {
+            "start": 41.25,
+            "end": 41.71,
+            "word": "The"
+          },
+          {
+            "start": 47.47,
+            "end": 49.13,
+            "word": "enemy's"
+          },
+          {
+            "start": 49.13,
+            "end": 49.35,
+            "word": "middle"
+          },
+          {
+            "start": 49.35,
+            "end": 49.77,
+            "word": "tower"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-29465",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=8h11m5s",
+      "login": "topson",
+      "language": "en",
+      "score": 15.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-29465.mp4"
+    }
+  },
+  "CogentSpookyDunlinSpicyBoy-bT4sLfMk7mrHvxm5": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спокійно фармить лінію на інвокері та розмовляє з чатом.",
+    "reason": "Відео складається звичайного фарму та балаканини без яскравого екшену, файту чи факапу, через що не тримає увагу.",
+    "best_start": 21.0,
+    "best_end": 38.0,
+    "peak_time": 25.5,
+    "hook": "Денді на лінії",
+    "seo_line": "Денді фармить лінію в Dota 2",
+    "caption": "Класичний фарм від легенди. А як проходить ваш соло матч у пабліку?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "First you wish"
+      },
+      {
+        "i": 1,
+        "text": "Don't blame me."
+      },
+      {
+        "i": 2,
+        "text": "It's a risky business by your compass."
+      },
+      {
+        "i": 3,
+        "text": "This will trim your sales"
+      },
+      {
+        "i": 4,
+        "text": "You don't have a sign so you say"
+      },
+      {
+        "i": 5,
+        "text": "Set my gym I"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 2.06,
+        "end": 3.28,
+        "text": "First you wish",
+        "words": [
+          {
+            "start": 2.06,
+            "end": 2.62,
+            "word": "First"
+          },
+          {
+            "start": 2.62,
+            "end": 2.84,
+            "word": "you"
+          },
+          {
+            "start": 2.84,
+            "end": 3.28,
+            "word": "wish"
+          }
+        ]
+      },
+      {
+        "start": 12.45,
+        "end": 24.88,
+        "text": "Don't blame me. It's a risky business by your compass. This will trim your sales",
+        "words": [
+          {
+            "start": 12.45,
+            "end": 13.23,
+            "word": "Don't"
+          },
+          {
+            "start": 13.23,
+            "end": 13.55,
+            "word": "blame"
+          },
+          {
+            "start": 13.55,
+            "end": 13.87,
+            "word": "me."
+          },
+          {
+            "start": 13.89,
+            "end": 14.35,
+            "word": "It's"
+          },
+          {
+            "start": 14.35,
+            "end": 14.41,
+            "word": "a"
+          },
+          {
+            "start": 14.41,
+            "end": 14.69,
+            "word": "risky"
+          },
+          {
+            "start": 14.69,
+            "end": 15.21,
+            "word": "business"
+          },
+          {
+            "start": 15.21,
+            "end": 16.27,
+            "word": "by"
+          },
+          {
+            "start": 17.87,
+            "end": 18.21,
+            "word": "your"
+          },
+          {
+            "start": 18.21,
+            "end": 18.69,
+            "word": "compass."
+          },
+          {
+            "start": 22.76,
+            "end": 23.54,
+            "word": "This"
+          },
+          {
+            "start": 23.54,
+            "end": 23.68,
+            "word": "will"
+          },
+          {
+            "start": 23.68,
+            "end": 23.96,
+            "word": "trim"
+          },
+          {
+            "start": 23.96,
+            "end": 24.2,
+            "word": "your"
+          },
+          {
+            "start": 24.2,
+            "end": 24.88,
+            "word": "sales"
+          }
+        ]
+      },
+      {
+        "start": 36.16,
+        "end": 44.03,
+        "text": "You don't have a sign so you say",
+        "words": [
+          {
+            "start": 36.16,
+            "end": 36.55,
+            "word": "You"
+          },
+          {
+            "start": 36.55,
+            "end": 37.33,
+            "word": "don't"
+          },
+          {
+            "start": 37.33,
+            "end": 37.57,
+            "word": "have"
+          },
+          {
+            "start": 37.57,
+            "end": 37.79,
+            "word": "a"
+          },
+          {
+            "start": 37.79,
+            "end": 38.27,
+            "word": "sign"
+          },
+          {
+            "start": 38.27,
+            "end": 39.33,
+            "word": "so"
+          },
+          {
+            "start": 43.27,
+            "end": 43.53,
+            "word": "you"
+          },
+          {
+            "start": 43.53,
+            "end": 44.03,
+            "word": "say"
+          }
+        ]
+      },
+      {
+        "start": 49.12,
+        "end": 51.44,
+        "text": "Set my gym I",
+        "words": [
+          {
+            "start": 49.12,
+            "end": 49.9,
+            "word": "Set"
+          },
+          {
+            "start": 49.9,
+            "end": 50.16,
+            "word": "my"
+          },
+          {
+            "start": 50.16,
+            "end": 50.5,
+            "word": "gym"
+          },
+          {
+            "start": 50.5,
+            "end": 51.44,
+            "word": "I"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CogentSpookyDunlinSpicyBoy-bT4sLfMk7mrHvxm5",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today)",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2027-01-01T17:18:23Z",
+      "url": "https://www.twitch.tv/dendi/clip/CogentSpookyDunlinSpicyBoy-bT4sLfMk7mrHvxm5",
+      "language": "en",
+      "score": 1.67
+    }
   }
 }
