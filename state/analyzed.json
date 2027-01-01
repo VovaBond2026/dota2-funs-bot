@@ -134639,5 +134639,667 @@
       "language": "en",
       "score": 0.86
     }
+  },
+  "NurturingBraveMosquitoCurseLit-JRIz5cMt6Qrw8Di0": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "SingSing разом із тіммейтами переглядає ачівки та обирає героїв для кастомного режиму Midway of Madness.",
+    "reason": "У відео немає реального геймплею Dota 2, лише перебування в меню та вибір героя для кастомки.",
+    "best_start": 44.0,
+    "best_end": 59.0,
+    "peak_time": 47.0,
+    "hook": "SingSing ледь випадково не пікнув ЦМку",
+    "seo_line": "SingSing обирає героя для кастомки в Dota 2",
+    "caption": "SingSing ледь не пікнув ЦМку для проходження сьомої складності. А ви вже закрили всі ачівки в цьому режимі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#singsing"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Добре, сьомий рівень."
+      },
+      {
+        "i": 1,
+        "text": "Так, з яйцями більше повторювати не будемо."
+      },
+      {
+        "i": 2,
+        "text": "Ну, треба бути готовим. Я не знав, що на той файт потрібні всі ці сапорт-айтеми."
+      },
+      {
+        "i": 3,
+        "text": "Так, тобі потрібен як мінімум Wind Waker і Blink на ту бійку."
+      },
+      {
+        "i": 4,
+        "text": "Якби не та штука Горгони, мене б просто стерло променем."
+      },
+      {
+        "i": 5,
+        "text": "Я граю на кожному герої, це моя мета. Хто там наступний потрібен?"
+      },
+      {
+        "i": 6,
+        "text": "Ачівки в Midway of Madness."
+      },
+      {
+        "i": 7,
+        "text": "О боже, я ледь не пікнув ЦМ! Про що я думав... нанести 15 тисяч шкоди."
+      },
+      {
+        "i": 8,
+        "text": "О, Муерта тут непогана."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.62,
+        "end": 2.14,
+        "text": "All right, tier seven",
+        "words": [
+          {
+            "start": 0.62,
+            "end": 1.16,
+            "word": "All"
+          },
+          {
+            "start": 1.16,
+            "end": 1.56,
+            "word": "right,"
+          },
+          {
+            "start": 1.56,
+            "end": 1.82,
+            "word": "tier"
+          },
+          {
+            "start": 1.82,
+            "end": 2.14,
+            "word": "seven"
+          }
+        ]
+      },
+      {
+        "start": 4.7,
+        "end": 7.69,
+        "text": "Yes, probably not doing eggs again",
+        "words": [
+          {
+            "start": 4.7,
+            "end": 5.1,
+            "word": "Yes,"
+          },
+          {
+            "start": 6.45,
+            "end": 6.85,
+            "word": "probably"
+          },
+          {
+            "start": 6.85,
+            "end": 7.01,
+            "word": "not"
+          },
+          {
+            "start": 7.01,
+            "end": 7.19,
+            "word": "doing"
+          },
+          {
+            "start": 7.19,
+            "end": 7.43,
+            "word": "eggs"
+          },
+          {
+            "start": 7.43,
+            "end": 7.69,
+            "word": "again"
+          }
+        ]
+      },
+      {
+        "start": 8.97,
+        "end": 13.89,
+        "text": "Well, I just have to be ready for it. I didn't know you need all the support and for that fight",
+        "words": [
+          {
+            "start": 8.97,
+            "end": 9.37,
+            "word": "Well,"
+          },
+          {
+            "start": 10.15,
+            "end": 10.51,
+            "word": "I"
+          },
+          {
+            "start": 10.51,
+            "end": 10.61,
+            "word": "just"
+          },
+          {
+            "start": 10.61,
+            "end": 10.77,
+            "word": "have"
+          },
+          {
+            "start": 10.77,
+            "end": 10.85,
+            "word": "to"
+          },
+          {
+            "start": 10.85,
+            "end": 10.97,
+            "word": "be"
+          },
+          {
+            "start": 10.97,
+            "end": 11.15,
+            "word": "ready"
+          },
+          {
+            "start": 11.15,
+            "end": 11.43,
+            "word": "for"
+          },
+          {
+            "start": 11.43,
+            "end": 11.63,
+            "word": "it."
+          },
+          {
+            "start": 11.67,
+            "end": 11.99,
+            "word": "I"
+          },
+          {
+            "start": 11.99,
+            "end": 12.19,
+            "word": "didn't"
+          },
+          {
+            "start": 12.19,
+            "end": 12.39,
+            "word": "know"
+          },
+          {
+            "start": 12.39,
+            "end": 12.51,
+            "word": "you"
+          },
+          {
+            "start": 12.51,
+            "end": 12.65,
+            "word": "need"
+          },
+          {
+            "start": 12.65,
+            "end": 12.81,
+            "word": "all"
+          },
+          {
+            "start": 12.81,
+            "end": 12.93,
+            "word": "the"
+          },
+          {
+            "start": 12.93,
+            "end": 13.23,
+            "word": "support"
+          },
+          {
+            "start": 13.23,
+            "end": 13.41,
+            "word": "and"
+          },
+          {
+            "start": 13.41,
+            "end": 13.59,
+            "word": "for"
+          },
+          {
+            "start": 13.59,
+            "end": 13.73,
+            "word": "that"
+          },
+          {
+            "start": 13.73,
+            "end": 13.89,
+            "word": "fight"
+          }
+        ]
+      },
+      {
+        "start": 13.89,
+        "end": 18.63,
+        "text": "Yeah, you kind of need at least wouldn't wake up and blink play that fight",
+        "words": [
+          {
+            "start": 13.89,
+            "end": 14.65,
+            "word": "Yeah,"
+          },
+          {
+            "start": 14.67,
+            "end": 15.07,
+            "word": "you"
+          },
+          {
+            "start": 15.07,
+            "end": 15.31,
+            "word": "kind"
+          },
+          {
+            "start": 15.31,
+            "end": 15.39,
+            "word": "of"
+          },
+          {
+            "start": 15.39,
+            "end": 15.59,
+            "word": "need"
+          },
+          {
+            "start": 15.59,
+            "end": 16.27,
+            "word": "at"
+          },
+          {
+            "start": 16.27,
+            "end": 16.49,
+            "word": "least"
+          },
+          {
+            "start": 16.49,
+            "end": 16.71,
+            "word": "wouldn't"
+          },
+          {
+            "start": 16.71,
+            "end": 16.87,
+            "word": "wake"
+          },
+          {
+            "start": 16.87,
+            "end": 17.01,
+            "word": "up"
+          },
+          {
+            "start": 17.01,
+            "end": 17.19,
+            "word": "and"
+          },
+          {
+            "start": 17.19,
+            "end": 17.55,
+            "word": "blink"
+          },
+          {
+            "start": 17.55,
+            "end": 18.21,
+            "word": "play"
+          },
+          {
+            "start": 18.21,
+            "end": 18.39,
+            "word": "that"
+          },
+          {
+            "start": 18.39,
+            "end": 18.63,
+            "word": "fight"
+          }
+        ]
+      },
+      {
+        "start": 20.65,
+        "end": 24.65,
+        "text": "I mean if I didn't have a gorgon thingy. I was fucked by the beam",
+        "words": [
+          {
+            "start": 20.65,
+            "end": 21.05,
+            "word": "I"
+          },
+          {
+            "start": 21.05,
+            "end": 21.13,
+            "word": "mean"
+          },
+          {
+            "start": 21.13,
+            "end": 21.25,
+            "word": "if"
+          },
+          {
+            "start": 21.25,
+            "end": 21.33,
+            "word": "I"
+          },
+          {
+            "start": 21.33,
+            "end": 21.53,
+            "word": "didn't"
+          },
+          {
+            "start": 21.53,
+            "end": 21.73,
+            "word": "have"
+          },
+          {
+            "start": 21.73,
+            "end": 21.93,
+            "word": "a"
+          },
+          {
+            "start": 21.93,
+            "end": 22.39,
+            "word": "gorgon"
+          },
+          {
+            "start": 22.39,
+            "end": 23.35,
+            "word": "thingy."
+          },
+          {
+            "start": 23.57,
+            "end": 23.97,
+            "word": "I"
+          },
+          {
+            "start": 23.97,
+            "end": 24.07,
+            "word": "was"
+          },
+          {
+            "start": 24.07,
+            "end": 24.27,
+            "word": "fucked"
+          },
+          {
+            "start": 24.27,
+            "end": 24.43,
+            "word": "by"
+          },
+          {
+            "start": 24.43,
+            "end": 24.51,
+            "word": "the"
+          },
+          {
+            "start": 24.51,
+            "end": 24.65,
+            "word": "beam"
+          }
+        ]
+      },
+      {
+        "start": 25.57,
+        "end": 31.85,
+        "text": "Yeah, I'm playing your character. That's my goal here. Which ones are I need next?",
+        "words": [
+          {
+            "start": 25.57,
+            "end": 25.97,
+            "word": "Yeah,"
+          },
+          {
+            "start": 28.15,
+            "end": 28.55,
+            "word": "I'm"
+          },
+          {
+            "start": 28.55,
+            "end": 28.73,
+            "word": "playing"
+          },
+          {
+            "start": 28.73,
+            "end": 28.89,
+            "word": "your"
+          },
+          {
+            "start": 28.89,
+            "end": 29.23,
+            "word": "character."
+          },
+          {
+            "start": 29.61,
+            "end": 29.65,
+            "word": "That's"
+          },
+          {
+            "start": 29.65,
+            "end": 29.79,
+            "word": "my"
+          },
+          {
+            "start": 29.79,
+            "end": 29.99,
+            "word": "goal"
+          },
+          {
+            "start": 29.99,
+            "end": 30.23,
+            "word": "here."
+          },
+          {
+            "start": 30.43,
+            "end": 30.83,
+            "word": "Which"
+          },
+          {
+            "start": 30.83,
+            "end": 31.03,
+            "word": "ones"
+          },
+          {
+            "start": 31.03,
+            "end": 31.25,
+            "word": "are"
+          },
+          {
+            "start": 31.25,
+            "end": 31.31,
+            "word": "I"
+          },
+          {
+            "start": 31.31,
+            "end": 31.41,
+            "word": "need"
+          },
+          {
+            "start": 31.41,
+            "end": 31.85,
+            "word": "next?"
+          }
+        ]
+      },
+      {
+        "start": 36.64,
+        "end": 38.4,
+        "text": "Midway of madness achievements",
+        "words": [
+          {
+            "start": 36.64,
+            "end": 37.04,
+            "word": "Midway"
+          },
+          {
+            "start": 37.04,
+            "end": 37.16,
+            "word": "of"
+          },
+          {
+            "start": 37.16,
+            "end": 37.46,
+            "word": "madness"
+          },
+          {
+            "start": 37.46,
+            "end": 38.4,
+            "word": "achievements"
+          }
+        ]
+      },
+      {
+        "start": 46.08,
+        "end": 57.85,
+        "text": "Oh my god, I almost picked CM. Oh my goodness. What am I thinking get 15,000 damage. Oh",
+        "words": [
+          {
+            "start": 46.08,
+            "end": 46.32,
+            "word": "Oh"
+          },
+          {
+            "start": 46.32,
+            "end": 46.32,
+            "word": "my"
+          },
+          {
+            "start": 46.32,
+            "end": 46.32,
+            "word": "god,"
+          },
+          {
+            "start": 46.36,
+            "end": 46.4,
+            "word": "I"
+          },
+          {
+            "start": 46.4,
+            "end": 46.56,
+            "word": "almost"
+          },
+          {
+            "start": 46.56,
+            "end": 46.76,
+            "word": "picked"
+          },
+          {
+            "start": 46.76,
+            "end": 47.04,
+            "word": "CM."
+          },
+          {
+            "start": 47.26,
+            "end": 47.38,
+            "word": "Oh"
+          },
+          {
+            "start": 47.38,
+            "end": 47.56,
+            "word": "my"
+          },
+          {
+            "start": 47.56,
+            "end": 47.8,
+            "word": "goodness."
+          },
+          {
+            "start": 47.96,
+            "end": 47.98,
+            "word": "What"
+          },
+          {
+            "start": 47.98,
+            "end": 48.04,
+            "word": "am"
+          },
+          {
+            "start": 48.04,
+            "end": 48.12,
+            "word": "I"
+          },
+          {
+            "start": 48.12,
+            "end": 48.4,
+            "word": "thinking"
+          },
+          {
+            "start": 48.4,
+            "end": 49.1,
+            "word": "get"
+          },
+          {
+            "start": 54.32,
+            "end": 54.72,
+            "word": "15"
+          },
+          {
+            "start": 54.72,
+            "end": 55.04,
+            "word": ",000"
+          },
+          {
+            "start": 55.04,
+            "end": 55.36,
+            "word": "damage."
+          },
+          {
+            "start": 57.49,
+            "end": 57.85,
+            "word": "Oh"
+          }
+        ]
+      },
+      {
+        "start": 57.85,
+        "end": 59.25,
+        "text": "Mortage you're pretty cool in this",
+        "words": [
+          {
+            "start": 57.85,
+            "end": 58.41,
+            "word": "Mortage"
+          },
+          {
+            "start": 58.41,
+            "end": 58.57,
+            "word": "you're"
+          },
+          {
+            "start": 58.57,
+            "end": 58.69,
+            "word": "pretty"
+          },
+          {
+            "start": 58.69,
+            "end": 58.99,
+            "word": "cool"
+          },
+          {
+            "start": 58.99,
+            "end": 59.09,
+            "word": "in"
+          },
+          {
+            "start": 59.09,
+            "end": 59.25,
+            "word": "this"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "NurturingBraveMosquitoCurseLit-JRIz5cMt6Qrw8Di0",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2",
+      "views": 5,
+      "duration": 60,
+      "created_at": "2027-01-01T19:08:36Z",
+      "url": "https://www.twitch.tv/singsing/clip/NurturingBraveMosquitoCurseLit-JRIz5cMt6Qrw8Di0",
+      "language": "en",
+      "score": 0.6
+    }
   }
 }
