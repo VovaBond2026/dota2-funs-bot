@@ -6257,14 +6257,16 @@
         "post_id": "6b375da494d74499e7eb25dc",
         "channel_id": "6b23ec18091548e817d40353",
         "status": "scheduled",
-        "due": "2027-01-01T15:00:00.000Z"
+        "due": "2027-01-01T15:00:00.000Z",
+        "metrics_at": "2027-01-01T15:01:46.264257+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b375da6b9dbc9b8a26a01ad",
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
-        "due": "2027-01-01T15:00:00.000Z"
+        "due": "2027-01-01T15:00:00.000Z",
+        "metrics_at": "2027-01-01T15:01:46.264257+00:00"
       }
     }
   },
@@ -6312,6 +6314,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2027-01-01T18:00:00.000Z"
+      }
+    }
+  },
+  "InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl": {
+    "meta": {
+      "clip_id": "InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl",
+      "clip_url": "https://www.twitch.tv/topson/clip/InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl.mp4",
+      "hook": "Невдалий вліт на Клокверку",
+      "caption": "Хотів зробити гарний ініціейт, але ворожа команда була проти. Як часто у вас бувають такі вліти?",
+      "seo_line": "Topson Clockwerk невдалий вліт у ворогів Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#clockwerk"
+      ],
+      "hero": "Clockwerk",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "Стрімер на Clockwerk залітає Хукшотом у групу ворогів біля бази, але миттєво помирає.",
+      "reason": "Звичайний швидкий фейловий вліт без яскравих емоцій чи шаленого перевороту.",
+      "window": [
+        0.0,
+        12.5
+      ],
+      "length_s": 15.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2027-01-01T15:17:16.400707+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b37c37ec798ff1144e1f6ea",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-01T20:30:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b37c380a31dd3ae29b1235e",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-01T20:30:00.000Z"
       }
     }
   }

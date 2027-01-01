@@ -128396,5 +128396,517 @@
       "language": "en",
       "score": 1.81
     }
+  },
+  "vod2974833566-8705": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Topson забирає руну мудрості на Clockwerk, йде на топ-лінію та швидко помирає у бійці.",
+    "reason": "Звичайний рутинний момент з мінімальною динамікою та без яскравих емоцій чи епічного файту.",
+    "best_start": 12.0,
+    "best_end": 26.0,
+    "peak_time": 22.0,
+    "hook": "Топсон невдало увірвався в заміс",
+    "seo_line": "Topson Clockwerk смерть у замісі Dota 2",
+    "caption": "Topson вирішив зайти у заміс після руни мудрості, але суперники швидко його зрізали. Як думаєте, чи варто було уриватися?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Обоє під вежею."
+      },
+      {
+        "i": 1,
+        "text": "Гуд, найс."
+      },
+      {
+        "i": 2,
+        "text": "Я йду фармити."
+      },
+      {
+        "i": 3,
+        "text": "Ні, вони обоє на вежі."
+      },
+      {
+        "i": 4,
+        "text": "Я не хочу, щоб вони йшли до мене,"
+      },
+      {
+        "i": 5,
+        "text": "бо не знаю, де вони."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 10.1,
+        "end": 11.7,
+        "text": "Both of them are towered.",
+        "words": [
+          {
+            "start": 10.1,
+            "end": 10.62,
+            "word": "Both"
+          },
+          {
+            "start": 10.62,
+            "end": 10.76,
+            "word": "of"
+          },
+          {
+            "start": 10.76,
+            "end": 10.86,
+            "word": "them"
+          },
+          {
+            "start": 10.86,
+            "end": 10.86,
+            "word": "are"
+          },
+          {
+            "start": 10.86,
+            "end": 11.7,
+            "word": "towered."
+          }
+        ]
+      },
+      {
+        "start": 24.08,
+        "end": 24.6,
+        "text": "Good nice.",
+        "words": [
+          {
+            "start": 24.08,
+            "end": 24.28,
+            "word": "Good"
+          },
+          {
+            "start": 24.28,
+            "end": 24.6,
+            "word": "nice."
+          }
+        ]
+      },
+      {
+        "start": 31.84,
+        "end": 37.66,
+        "text": "I'm powering.",
+        "words": [
+          {
+            "start": 31.84,
+            "end": 31.98,
+            "word": "I'm"
+          },
+          {
+            "start": 35.86,
+            "end": 37.66,
+            "word": "powering."
+          }
+        ]
+      },
+      {
+        "start": 39.04,
+        "end": 40.86,
+        "text": "No, both of them are on the tower.",
+        "words": [
+          {
+            "start": 39.04,
+            "end": 39.52,
+            "word": "No,"
+          },
+          {
+            "start": 39.9,
+            "end": 40.2,
+            "word": "both"
+          },
+          {
+            "start": 40.2,
+            "end": 40.32,
+            "word": "of"
+          },
+          {
+            "start": 40.32,
+            "end": 40.46,
+            "word": "them"
+          },
+          {
+            "start": 40.46,
+            "end": 40.46,
+            "word": "are"
+          },
+          {
+            "start": 40.46,
+            "end": 40.58,
+            "word": "on"
+          },
+          {
+            "start": 40.58,
+            "end": 40.66,
+            "word": "the"
+          },
+          {
+            "start": 40.66,
+            "end": 40.86,
+            "word": "tower."
+          }
+        ]
+      },
+      {
+        "start": 41.18,
+        "end": 42.96,
+        "text": "I don't want them to come to me,",
+        "words": [
+          {
+            "start": 41.18,
+            "end": 41.66,
+            "word": "I"
+          },
+          {
+            "start": 41.66,
+            "end": 41.76,
+            "word": "don't"
+          },
+          {
+            "start": 41.76,
+            "end": 41.92,
+            "word": "want"
+          },
+          {
+            "start": 41.92,
+            "end": 42.42,
+            "word": "them"
+          },
+          {
+            "start": 42.42,
+            "end": 42.66,
+            "word": "to"
+          },
+          {
+            "start": 42.66,
+            "end": 42.72,
+            "word": "come"
+          },
+          {
+            "start": 42.72,
+            "end": 42.96,
+            "word": "to"
+          },
+          {
+            "start": 42.96,
+            "end": 42.96,
+            "word": "me,"
+          }
+        ]
+      },
+      {
+        "start": 42.96,
+        "end": 44.8,
+        "text": "because I don't know where they are.",
+        "words": [
+          {
+            "start": 42.96,
+            "end": 43.18,
+            "word": "because"
+          },
+          {
+            "start": 43.18,
+            "end": 43.54,
+            "word": "I"
+          },
+          {
+            "start": 43.54,
+            "end": 43.54,
+            "word": "don't"
+          },
+          {
+            "start": 43.54,
+            "end": 44.18,
+            "word": "know"
+          },
+          {
+            "start": 44.18,
+            "end": 44.4,
+            "word": "where"
+          },
+          {
+            "start": 44.4,
+            "end": 44.74,
+            "word": "they"
+          },
+          {
+            "start": 44.74,
+            "end": 44.8,
+            "word": "are."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-8705",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=2h25m5s",
+      "login": "topson",
+      "language": "en",
+      "score": 23.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-8705.mp4"
+    }
+  },
+  "vod2974833566-3905": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Топсон на Clockwerk помиляється і помирає в річці, після чого філософськи коментує ситуацію.",
+    "reason": "Звичайна смерть у пабліку без шалених емоцій чи супер-аутплею, невисокий вірусний потенціал.",
+    "best_start": 34.0,
+    "best_end": 49.0,
+    "peak_time": 40.0,
+    "hook": "Топсон та його філософія після смерті",
+    "seo_line": "Topson Clockwerk помирає у річці Dota 2",
+    "caption": "Топсон на Clockwerk потрапив у халепу, але поставився до цього спокійно. Часто потрапляєте у подібні ситуації?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Вашу нижню вежу атакують..."
+      },
+      {
+        "i": 1,
+        "text": "Ваша середня вежа упала. Всяке лайно трапляється. Можемо ми просто..."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 14.74,
+        "end": 38.17,
+        "text": "Your bottom tower is under attack your top",
+        "words": [
+          {
+            "start": 14.74,
+            "end": 15.24,
+            "word": "Your"
+          },
+          {
+            "start": 15.24,
+            "end": 15.6,
+            "word": "bottom"
+          },
+          {
+            "start": 15.6,
+            "end": 16.02,
+            "word": "tower"
+          },
+          {
+            "start": 16.02,
+            "end": 16.34,
+            "word": "is"
+          },
+          {
+            "start": 16.34,
+            "end": 16.52,
+            "word": "under"
+          },
+          {
+            "start": 16.52,
+            "end": 16.98,
+            "word": "attack"
+          },
+          {
+            "start": 16.98,
+            "end": 17.84,
+            "word": "your"
+          },
+          {
+            "start": 37.87,
+            "end": 38.17,
+            "word": "top"
+          }
+        ]
+      },
+      {
+        "start": 38.17,
+        "end": 49.77,
+        "text": "Your middle tower has fallen. It's a lot of shit happens. Can we just make",
+        "words": [
+          {
+            "start": 38.17,
+            "end": 38.87,
+            "word": "Your"
+          },
+          {
+            "start": 38.87,
+            "end": 44.43,
+            "word": "middle"
+          },
+          {
+            "start": 44.43,
+            "end": 44.87,
+            "word": "tower"
+          },
+          {
+            "start": 44.87,
+            "end": 45.23,
+            "word": "has"
+          },
+          {
+            "start": 45.23,
+            "end": 45.69,
+            "word": "fallen."
+          },
+          {
+            "start": 46.51,
+            "end": 47.23,
+            "word": "It's"
+          },
+          {
+            "start": 47.23,
+            "end": 47.27,
+            "word": "a"
+          },
+          {
+            "start": 47.27,
+            "end": 47.39,
+            "word": "lot"
+          },
+          {
+            "start": 47.39,
+            "end": 47.63,
+            "word": "of"
+          },
+          {
+            "start": 47.63,
+            "end": 48.07,
+            "word": "shit"
+          },
+          {
+            "start": 48.07,
+            "end": 48.43,
+            "word": "happens."
+          },
+          {
+            "start": 48.65,
+            "end": 48.87,
+            "word": "Can"
+          },
+          {
+            "start": 48.87,
+            "end": 48.99,
+            "word": "we"
+          },
+          {
+            "start": 48.99,
+            "end": 49.31,
+            "word": "just"
+          },
+          {
+            "start": 49.31,
+            "end": 49.77,
+            "word": "make"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-3905",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=1h5m5s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-3905.mp4"
+    }
+  },
+  "InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Clockwerk",
+    "hero_source": "hud",
+    "what_happens": "Стрімер на Clockwerk залітає Хукшотом у групу ворогів біля бази, але миттєво помирає.",
+    "reason": "Звичайний швидкий фейловий вліт без яскравих емоцій чи шаленого перевороту.",
+    "best_start": 0.0,
+    "best_end": 12.0,
+    "peak_time": 10.0,
+    "hook": "Невдалий вліт на Клокверку",
+    "seo_line": "Topson Clockwerk невдалий вліт у ворогів Dota 2",
+    "caption": "Хотів зробити гарний ініціейт, але ворожа команда була проти. Як часто у вас бувають такі вліти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#clockwerk"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я нічого не бачу"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.78,
+        "end": 3.02,
+        "text": "I can't see anything",
+        "words": [
+          {
+            "start": 1.78,
+            "end": 2.3,
+            "word": "I"
+          },
+          {
+            "start": 2.3,
+            "end": 2.98,
+            "word": "can't"
+          },
+          {
+            "start": 2.98,
+            "end": 2.98,
+            "word": "see"
+          },
+          {
+            "start": 2.98,
+            "end": 3.02,
+            "word": "anything"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "live",
+      "title": "as",
+      "views": 7,
+      "duration": 12.5,
+      "created_at": "2027-01-01T14:33:58Z",
+      "url": "https://www.twitch.tv/topson/clip/InspiringInnocentGiraffeEagleEye-ff0Ma6hm_eUquzHl",
+      "language": "en",
+      "score": 2.09
+    }
   }
 }
