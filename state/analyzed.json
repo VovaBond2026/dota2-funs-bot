@@ -128908,5 +128908,1074 @@
       "language": "en",
       "score": 2.09
     }
+  },
+  "vod2974852041-14076": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Pudge",
+    "hero_source": "title",
+    "what_happens": "Денді грає у браузерну королівську битву на Пуджах Hook Royale та бере топ-1.",
+    "reason": "Це браузерна мінігра Hook Royale, а не клієнт Dota 2 (за правилами для не-Dota контенту оцінка 1).",
+    "best_start": 23.0,
+    "best_end": 42.0,
+    "peak_time": 34.5,
+    "hook": "Денді розриває королівську битву на Пуджах",
+    "seo_line": "Dendi Pudge перемагає в Hook Royale Dota 2",
+    "caption": "Денді вирішив відпочити від матчмейкінгу та виграв королівську битву на Пуджах. Грав коли-небудь у Hook Royale?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О дідько, Альф тут."
+      },
+      {
+        "i": 1,
+        "text": "Він штовхнув мене під вежу."
+      },
+      {
+        "i": 2,
+        "text": "Рекрути."
+      },
+      {
+        "i": 3,
+        "text": "Альф мене щойно розніс."
+      },
+      {
+        "i": 4,
+        "text": "Хлопці, не я, не чіпайте мене!"
+      },
+      {
+        "i": 5,
+        "text": "Охолоньте."
+      },
+      {
+        "i": 6,
+        "text": "Є-є-є!"
+      },
+      {
+        "i": 7,
+        "text": "Так, крихітко!"
+      },
+      {
+        "i": 8,
+        "text": "Дуже сильний."
+      },
+      {
+        "i": 9,
+        "text": "О так, так."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 2.48,
+        "end": 4.06,
+        "text": "Oh shit, Alf is here.",
+        "words": [
+          {
+            "start": 2.48,
+            "end": 3.02,
+            "word": "Oh"
+          },
+          {
+            "start": 3.02,
+            "end": 3.18,
+            "word": "shit,"
+          },
+          {
+            "start": 3.48,
+            "end": 3.68,
+            "word": "Alf"
+          },
+          {
+            "start": 3.68,
+            "end": 3.86,
+            "word": "is"
+          },
+          {
+            "start": 3.86,
+            "end": 4.06,
+            "word": "here."
+          }
+        ]
+      },
+      {
+        "start": 4.92,
+        "end": 6.14,
+        "text": "He pushed me into tower.",
+        "words": [
+          {
+            "start": 4.92,
+            "end": 5.36,
+            "word": "He"
+          },
+          {
+            "start": 5.36,
+            "end": 5.54,
+            "word": "pushed"
+          },
+          {
+            "start": 5.54,
+            "end": 5.68,
+            "word": "me"
+          },
+          {
+            "start": 5.68,
+            "end": 5.82,
+            "word": "into"
+          },
+          {
+            "start": 5.82,
+            "end": 6.14,
+            "word": "tower."
+          }
+        ]
+      },
+      {
+        "start": 6.62,
+        "end": 7.06,
+        "text": "Heralds.",
+        "words": [
+          {
+            "start": 6.62,
+            "end": 7.06,
+            "word": "Heralds."
+          }
+        ]
+      },
+      {
+        "start": 10.99,
+        "end": 13.09,
+        "text": "Alf just wrecked me.",
+        "words": [
+          {
+            "start": 10.99,
+            "end": 11.43,
+            "word": "Alf"
+          },
+          {
+            "start": 11.43,
+            "end": 11.73,
+            "word": "just"
+          },
+          {
+            "start": 11.73,
+            "end": 13.01,
+            "word": "wrecked"
+          },
+          {
+            "start": 13.01,
+            "end": 13.09,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 17.21,
+        "end": 18.81,
+        "text": "Guys, not me, not me, not me, not me.",
+        "words": [
+          {
+            "start": 17.21,
+            "end": 17.49,
+            "word": "Guys,"
+          },
+          {
+            "start": 17.63,
+            "end": 17.71,
+            "word": "not"
+          },
+          {
+            "start": 17.71,
+            "end": 17.89,
+            "word": "me,"
+          },
+          {
+            "start": 17.95,
+            "end": 18.03,
+            "word": "not"
+          },
+          {
+            "start": 18.03,
+            "end": 18.19,
+            "word": "me,"
+          },
+          {
+            "start": 18.27,
+            "end": 18.35,
+            "word": "not"
+          },
+          {
+            "start": 18.35,
+            "end": 18.49,
+            "word": "me,"
+          },
+          {
+            "start": 18.55,
+            "end": 18.63,
+            "word": "not"
+          },
+          {
+            "start": 18.63,
+            "end": 18.81,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 18.99,
+        "end": 19.15,
+        "text": "Chill.",
+        "words": [
+          {
+            "start": 18.99,
+            "end": 19.15,
+            "word": "Chill."
+          }
+        ]
+      },
+      {
+        "start": 34.55,
+        "end": 34.99,
+        "text": "Yes!",
+        "words": [
+          {
+            "start": 34.55,
+            "end": 34.99,
+            "word": "Yes!"
+          }
+        ]
+      },
+      {
+        "start": 37.91,
+        "end": 38.79,
+        "text": "Yes, baby.",
+        "words": [
+          {
+            "start": 37.91,
+            "end": 38.35,
+            "word": "Yes,"
+          },
+          {
+            "start": 38.53,
+            "end": 38.79,
+            "word": "baby."
+          }
+        ]
+      },
+      {
+        "start": 45.13,
+        "end": 46.01,
+        "text": "So strong.",
+        "words": [
+          {
+            "start": 45.13,
+            "end": 45.57,
+            "word": "So"
+          },
+          {
+            "start": 45.57,
+            "end": 46.01,
+            "word": "strong."
+          }
+        ]
+      },
+      {
+        "start": 46.55,
+        "end": 47.77,
+        "text": "Oh, yeah, yeah.",
+        "words": [
+          {
+            "start": 46.55,
+            "end": 46.95,
+            "word": "Oh,"
+          },
+          {
+            "start": 47.13,
+            "end": 47.35,
+            "word": "yeah,"
+          },
+          {
+            "start": 47.49,
+            "end": 47.77,
+            "word": "yeah."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974852041-14076",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T12:02:44Z",
+      "url": "https://www.twitch.tv/videos/2974852041?t=3h54m36s",
+      "login": "dendi",
+      "language": "en",
+      "score": 32.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974852041-14076.mp4"
+    }
+  },
+  "vod2974833566-14666": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Bex & Bogg",
+    "hero_source": "hud",
+    "what_happens": "Топсон на стадії драфту обирає Bex & Bogg та висловлює співчуття гравцям, які досі грають на 60 Гц.",
+    "reason": "У кліпі відсутній реальний ігровий екшен — лише стадія піку героїв і коротка розмовна фраза.",
+    "best_start": 31.0,
+    "best_end": 44.5,
+    "peak_time": 39.0,
+    "hook": "Топсон про гру на 60 Герцах",
+    "seo_line": "Topson Bex & Bogg думка про 60 Гц монітори | Dota 2",
+    "caption": "Топсон вважає гру на 60 Гц справжньою мукою. А яка герцовка у вашого монітора?",
+    "hashtags": [
+      "#дота2",
+      "#dota2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Залишилося 10 секунд"
+      },
+      {
+        "i": 1,
+        "text": "П'ять секунд... ваш вибір. Якщо ви досі граєте на 60 Герцах..."
+      },
+      {
+        "i": 2,
+        "text": "Мені вас справді шкода"
+      },
+      {
+        "i": 3,
+        "text": "Це просто жесть"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 5.81,
+        "end": 7.41,
+        "text": "10 seconds remaining",
+        "words": [
+          {
+            "start": 5.81,
+            "end": 6.41,
+            "word": "10"
+          },
+          {
+            "start": 6.41,
+            "end": 6.85,
+            "word": "seconds"
+          },
+          {
+            "start": 6.85,
+            "end": 7.41,
+            "word": "remaining"
+          }
+        ]
+      },
+      {
+        "start": 10.85,
+        "end": 38.73,
+        "text": "Five seconds remaining your turn to pick if you're still playing 60 Hertz",
+        "words": [
+          {
+            "start": 10.85,
+            "end": 11.45,
+            "word": "Five"
+          },
+          {
+            "start": 11.45,
+            "end": 12.05,
+            "word": "seconds"
+          },
+          {
+            "start": 12.05,
+            "end": 12.57,
+            "word": "remaining"
+          },
+          {
+            "start": 12.57,
+            "end": 13.71,
+            "word": "your"
+          },
+          {
+            "start": 17.33,
+            "end": 17.81,
+            "word": "turn"
+          },
+          {
+            "start": 17.81,
+            "end": 18.09,
+            "word": "to"
+          },
+          {
+            "start": 18.09,
+            "end": 18.39,
+            "word": "pick"
+          },
+          {
+            "start": 18.39,
+            "end": 19.27,
+            "word": "if"
+          },
+          {
+            "start": 37.67,
+            "end": 37.81,
+            "word": "you're"
+          },
+          {
+            "start": 37.81,
+            "end": 37.93,
+            "word": "still"
+          },
+          {
+            "start": 37.93,
+            "end": 38.13,
+            "word": "playing"
+          },
+          {
+            "start": 38.13,
+            "end": 38.47,
+            "word": "60"
+          },
+          {
+            "start": 38.47,
+            "end": 38.73,
+            "word": "Hertz"
+          }
+        ]
+      },
+      {
+        "start": 38.73,
+        "end": 39.67,
+        "text": "I feel bad for you though",
+        "words": [
+          {
+            "start": 38.73,
+            "end": 38.93,
+            "word": "I"
+          },
+          {
+            "start": 38.93,
+            "end": 39.05,
+            "word": "feel"
+          },
+          {
+            "start": 39.05,
+            "end": 39.25,
+            "word": "bad"
+          },
+          {
+            "start": 39.25,
+            "end": 39.43,
+            "word": "for"
+          },
+          {
+            "start": 39.43,
+            "end": 39.51,
+            "word": "you"
+          },
+          {
+            "start": 39.51,
+            "end": 39.67,
+            "word": "though"
+          }
+        ]
+      },
+      {
+        "start": 40.43,
+        "end": 41.65,
+        "text": "That is rough",
+        "words": [
+          {
+            "start": 40.43,
+            "end": 41.03,
+            "word": "That"
+          },
+          {
+            "start": 41.03,
+            "end": 41.45,
+            "word": "is"
+          },
+          {
+            "start": 41.45,
+            "end": 41.65,
+            "word": "rough"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-14666",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=4h4m26s",
+      "login": "topson",
+      "language": "en",
+      "score": 27.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-14666.mp4"
+    }
+  },
+  "SpeedySullenSharkNinjaGrumpy-fieYH9a0mJtfr8rF": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Silencer",
+    "hero_source": "hud",
+    "what_happens": "Dendi грає на Silencer у міді проти Earthshaker та міркує над помилкою у стартовому закупі предметів.",
+    "reason": "Звичайний спокійний початок матчу та роздуми про стартовий білд без кілів, смертей чи яскравих емоцій.",
+    "best_start": 24.0,
+    "best_end": 44.0,
+    "peak_time": 29.5,
+    "hook": "Денді помилився із закупом у міді",
+    "seo_line": "Dendi Silencer помилка стартового закупу в міді | Dota 2",
+    "caption": "Dendi розбирає стартовий білд Silencer проти мідового Шейкера. А що ви першим ділом купуєте проти мілішників у міді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Хто в міді, хлопці? Шейкер? Здається, Шейкер, так?"
+      },
+      {
+        "i": 1,
+        "text": "Треба взяти стіки якомога швидше. Ми взяли трохи статів на старті"
+      },
+      {
+        "i": 2,
+        "text": "Взагалі, замість цього треба було стік проти Шейкера. Здається, я налажав. І танго мені не потрібне"
+      },
+      {
+        "i": 3,
+        "text": "Я міг вийти в фул стати проти Шейкера, адже він мілішник, а я ренджовик"
+      },
+      {
+        "i": 4,
+        "text": "Так, можна було зіграти розумніше"
+      },
+      {
+        "i": 5,
+        "text": "Але давайте трохи розважимось"
+      },
+      {
+        "i": 6,
+        "text": "Вдар мене, бро. Не дуже добре. Стіки трохи запізно"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 0.11,
+        "end": 2.77,
+        "text": "Who is middle guys? Is it shaker? I think it's shaker, right?",
+        "words": [
+          {
+            "start": 0.11,
+            "end": 0.57,
+            "word": "Who"
+          },
+          {
+            "start": 0.57,
+            "end": 0.63,
+            "word": "is"
+          },
+          {
+            "start": 0.63,
+            "end": 0.85,
+            "word": "middle"
+          },
+          {
+            "start": 0.85,
+            "end": 1.05,
+            "word": "guys?"
+          },
+          {
+            "start": 1.19,
+            "end": 1.23,
+            "word": "Is"
+          },
+          {
+            "start": 1.23,
+            "end": 1.35,
+            "word": "it"
+          },
+          {
+            "start": 1.35,
+            "end": 1.59,
+            "word": "shaker?"
+          },
+          {
+            "start": 1.85,
+            "end": 1.95,
+            "word": "I"
+          },
+          {
+            "start": 1.95,
+            "end": 2.07,
+            "word": "think"
+          },
+          {
+            "start": 2.07,
+            "end": 2.25,
+            "word": "it's"
+          },
+          {
+            "start": 2.25,
+            "end": 2.55,
+            "word": "shaker,"
+          },
+          {
+            "start": 2.73,
+            "end": 2.77,
+            "word": "right?"
+          }
+        ]
+      },
+      {
+        "start": 3.49,
+        "end": 7.79,
+        "text": "This is good to get sticks as fast as we can. We got some stats early",
+        "words": [
+          {
+            "start": 3.49,
+            "end": 3.93,
+            "word": "This"
+          },
+          {
+            "start": 3.93,
+            "end": 4.07,
+            "word": "is"
+          },
+          {
+            "start": 4.07,
+            "end": 4.21,
+            "word": "good"
+          },
+          {
+            "start": 4.21,
+            "end": 4.47,
+            "word": "to"
+          },
+          {
+            "start": 4.47,
+            "end": 4.79,
+            "word": "get"
+          },
+          {
+            "start": 4.79,
+            "end": 5.35,
+            "word": "sticks"
+          },
+          {
+            "start": 5.35,
+            "end": 5.79,
+            "word": "as"
+          },
+          {
+            "start": 5.79,
+            "end": 6.01,
+            "word": "fast"
+          },
+          {
+            "start": 6.01,
+            "end": 6.25,
+            "word": "as"
+          },
+          {
+            "start": 6.25,
+            "end": 6.39,
+            "word": "we"
+          },
+          {
+            "start": 6.39,
+            "end": 6.61,
+            "word": "can."
+          },
+          {
+            "start": 6.73,
+            "end": 6.77,
+            "word": "We"
+          },
+          {
+            "start": 6.77,
+            "end": 6.93,
+            "word": "got"
+          },
+          {
+            "start": 6.93,
+            "end": 7.13,
+            "word": "some"
+          },
+          {
+            "start": 7.13,
+            "end": 7.41,
+            "word": "stats"
+          },
+          {
+            "start": 7.41,
+            "end": 7.79,
+            "word": "early"
+          }
+        ]
+      },
+      {
+        "start": 9.75,
+        "end": 15.71,
+        "text": "Actually, this thing could be a stick against shaker. I think it's fucked up by me. Also, I don't need tango",
+        "words": [
+          {
+            "start": 9.75,
+            "end": 10.19,
+            "word": "Actually,"
+          },
+          {
+            "start": 10.41,
+            "end": 10.79,
+            "word": "this"
+          },
+          {
+            "start": 10.79,
+            "end": 10.97,
+            "word": "thing"
+          },
+          {
+            "start": 10.97,
+            "end": 11.13,
+            "word": "could"
+          },
+          {
+            "start": 11.13,
+            "end": 11.31,
+            "word": "be"
+          },
+          {
+            "start": 11.31,
+            "end": 11.43,
+            "word": "a"
+          },
+          {
+            "start": 11.43,
+            "end": 11.59,
+            "word": "stick"
+          },
+          {
+            "start": 11.59,
+            "end": 12.05,
+            "word": "against"
+          },
+          {
+            "start": 12.05,
+            "end": 12.45,
+            "word": "shaker."
+          },
+          {
+            "start": 12.57,
+            "end": 12.67,
+            "word": "I"
+          },
+          {
+            "start": 12.67,
+            "end": 12.83,
+            "word": "think"
+          },
+          {
+            "start": 12.83,
+            "end": 13.15,
+            "word": "it's"
+          },
+          {
+            "start": 13.15,
+            "end": 13.43,
+            "word": "fucked"
+          },
+          {
+            "start": 13.43,
+            "end": 13.63,
+            "word": "up"
+          },
+          {
+            "start": 13.63,
+            "end": 13.79,
+            "word": "by"
+          },
+          {
+            "start": 13.79,
+            "end": 14.01,
+            "word": "me."
+          },
+          {
+            "start": 14.45,
+            "end": 14.81,
+            "word": "Also,"
+          },
+          {
+            "start": 14.91,
+            "end": 15.01,
+            "word": "I"
+          },
+          {
+            "start": 15.01,
+            "end": 15.19,
+            "word": "don't"
+          },
+          {
+            "start": 15.19,
+            "end": 15.31,
+            "word": "need"
+          },
+          {
+            "start": 15.31,
+            "end": 15.71,
+            "word": "tango"
+          }
+        ]
+      },
+      {
+        "start": 15.71,
+        "end": 19.69,
+        "text": "I could go full stats against shaker since he's melee and I'm a range",
+        "words": [
+          {
+            "start": 15.71,
+            "end": 15.81,
+            "word": "I"
+          },
+          {
+            "start": 15.81,
+            "end": 15.93,
+            "word": "could"
+          },
+          {
+            "start": 15.93,
+            "end": 16.15,
+            "word": "go"
+          },
+          {
+            "start": 16.15,
+            "end": 16.55,
+            "word": "full"
+          },
+          {
+            "start": 16.55,
+            "end": 16.91,
+            "word": "stats"
+          },
+          {
+            "start": 16.91,
+            "end": 17.23,
+            "word": "against"
+          },
+          {
+            "start": 17.23,
+            "end": 17.53,
+            "word": "shaker"
+          },
+          {
+            "start": 17.53,
+            "end": 17.85,
+            "word": "since"
+          },
+          {
+            "start": 17.85,
+            "end": 18.27,
+            "word": "he's"
+          },
+          {
+            "start": 18.27,
+            "end": 18.77,
+            "word": "melee"
+          },
+          {
+            "start": 18.77,
+            "end": 19.05,
+            "word": "and"
+          },
+          {
+            "start": 19.05,
+            "end": 19.21,
+            "word": "I'm"
+          },
+          {
+            "start": 19.21,
+            "end": 19.35,
+            "word": "a"
+          },
+          {
+            "start": 19.35,
+            "end": 19.69,
+            "word": "range"
+          }
+        ]
+      },
+      {
+        "start": 20.79,
+        "end": 23.01,
+        "text": "Right, so he could be smarter",
+        "words": [
+          {
+            "start": 20.79,
+            "end": 21.23,
+            "word": "Right,"
+          },
+          {
+            "start": 21.49,
+            "end": 21.85,
+            "word": "so"
+          },
+          {
+            "start": 21.85,
+            "end": 22.35,
+            "word": "he"
+          },
+          {
+            "start": 22.35,
+            "end": 22.49,
+            "word": "could"
+          },
+          {
+            "start": 22.49,
+            "end": 22.65,
+            "word": "be"
+          },
+          {
+            "start": 22.65,
+            "end": 23.01,
+            "word": "smarter"
+          }
+        ]
+      },
+      {
+        "start": 24.35,
+        "end": 26.99,
+        "text": "But let's start having some fun",
+        "words": [
+          {
+            "start": 24.35,
+            "end": 24.79,
+            "word": "But"
+          },
+          {
+            "start": 24.79,
+            "end": 25.13,
+            "word": "let's"
+          },
+          {
+            "start": 25.13,
+            "end": 25.39,
+            "word": "start"
+          },
+          {
+            "start": 25.39,
+            "end": 25.93,
+            "word": "having"
+          },
+          {
+            "start": 25.93,
+            "end": 26.41,
+            "word": "some"
+          },
+          {
+            "start": 26.41,
+            "end": 26.99,
+            "word": "fun"
+          }
+        ]
+      },
+      {
+        "start": 30.11,
+        "end": 56.0,
+        "text": "Hit me bro. Not very good. Sticks are a bit late",
+        "words": [
+          {
+            "start": 30.11,
+            "end": 30.57,
+            "word": "Hit"
+          },
+          {
+            "start": 30.57,
+            "end": 30.75,
+            "word": "me"
+          },
+          {
+            "start": 30.75,
+            "end": 30.99,
+            "word": "bro."
+          },
+          {
+            "start": 53.1,
+            "end": 53.62,
+            "word": "Not"
+          },
+          {
+            "start": 53.62,
+            "end": 53.9,
+            "word": "very"
+          },
+          {
+            "start": 53.9,
+            "end": 54.12,
+            "word": "good."
+          },
+          {
+            "start": 55.04,
+            "end": 55.38,
+            "word": "Sticks"
+          },
+          {
+            "start": 55.38,
+            "end": 55.54,
+            "word": "are"
+          },
+          {
+            "start": 55.54,
+            "end": 55.64,
+            "word": "a"
+          },
+          {
+            "start": 55.64,
+            "end": 55.74,
+            "word": "bit"
+          },
+          {
+            "start": 55.74,
+            "end": 56.0,
+            "word": "late"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SpeedySullenSharkNinjaGrumpy-fieYH9a0mJtfr8rF",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today)",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2027-01-01T12:12:48Z",
+      "url": "https://www.twitch.tv/dendi/clip/SpeedySullenSharkNinjaGrumpy-fieYH9a0mJtfr8rF",
+      "language": "en",
+      "score": 0.79
+    }
   }
 }
