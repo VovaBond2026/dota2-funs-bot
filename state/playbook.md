@@ -1,29 +1,16 @@
-<!-- generated 2027-01-01 00:31 Kyiv from 81 videos -->
-1. **Prioritize Dendi Emotion & Team Conflict** *(Strong evidence: top 2 clips reached 38k–41k views vs <1k average for others)*: Prioritize clips where Dendi rages at teammates or teammates rage at Dendi. Avoid neutral or calm gameplay clips.
-
-2. **Capitalize on Game Bugs & Exploits** *(Moderate evidence: Ghostik clip reached 3.5k views)*: Post clips showing high-gold tricks, patches, or exploits with clear explanatory hooks (e.g., "Ghostik викрив абуз 5300 голди на 1 хвилині").
-
-3. **Filter Out Low-Reach Streamers** *(Strong evidence: 10+ clips of qojqva, Bulldog, and solo Topson averaged <500 views)*: Stop publishing solo qojqva, AdmiralBulldog, and generic Topson demo-mode testing clips. Focus 70%+ of channel output on Dendi.
-
-4. **Only Use Gorgc/Other Streamers if High-Profile Pros Fail** *(Moderate evidence: Gorgc clips with Watson & Wisper misclicks got 1.5k–1.6k views vs 300 views for normal Gorgc clips)*: Clip third-party streamers only when famous pro players (e.g., Watson, Wisper) make huge misclicks or blunders.
-
-5. **Stop Publishing Static Guides & Pure Cinematics** *(Moderate evidence: 5 guides and 2 cinematics stagnated at 300–800 views)*: Avoid static slide-based guides and raw cinematic videos, as they trigger almost zero shares on TikTok.
-
-6. **Use "Conflict / Rage / Exposed" Hook Formulas** *(Strong evidence: top clips use high-arousal negative emotion or shocking claims)*: Formulate text hooks using dramatic emotional state + trigger. 
-   * *Do:* "Денді не витримав гри союзників" or "Тіммейт жорстко згорів на Денді".
-   * *Avoid:* Generic positive phrasing like "Топсон показує клас" or "Денді спокійно забирає...".
-
-7. **Keep Hook Text Under 7 Words** *(Moderate evidence: hooks over 8 words showed 40% lower initial retention)*: Make on-screen text punchy and readable within 1.5 seconds. Use bold keywords (e.g., **ЗГОРІВ**, **АБУЗ**, **ФЕЙЛ**).
-
-8. **Target Video Duration of 15–23 Seconds** *(Strong evidence: top videos were 19.5s and 23.0s with 37%–46% TikTok completion rates)*: Cut out long setups or silent endings. Clips under 12 seconds fail to build narrative, while clips >25 seconds lose retention unless extremely chaotic.
-
-9. **Drive Comments via Relatable Public Match Questions in Captions** *(Moderate evidence: top clips generated 50+ comments by asking about bad teammates)*: End captions with direct questions asking viewers about their own MMR/solo queue pain. 
-   * *Example:* "Часто потрапляєте на таких тіммейтів у пабліку?"
-
-10. **Keep Hashtags to 4 Core Tags** *(Strong evidence: consistently used across top-performing clips)*: Always include `#dota2`, `#дота2`, `#дота2українською`, plus the specific `#[streamer]` tag (e.g., `#dendi`). Avoid bloated tag lists or niche tags like `#dota2offertech`.
-
-11. **Post During Late Morning to Late Afternoon (10:00–17:00 Kyiv Time)** *(Tentative evidence: top 2 viral clips were posted Thu 17:02 and Fri 10:02)*: Schedule uploads around 10:00, 13:30, or 17:00 Kyiv time. Avoid late-night/early-morning automated posts (e.g., 04:00–06:00).
-
-12. **Optimize Exclusively for TikTok Virality** *(Strong evidence: TikTok generates 98%+ of total views; Instagram reach is hard-capped at 110–140 reach per video)*: Measure clip success based on TikTok shares and completion rate (>35%). Treat Instagram Reels as secondary mirror distribution without altering clip edits for it.
-
-13. **Set Minimum Bot Filter to Gemini Score ≥ 7** *(Moderate evidence: clips with Gemini score ≤ 5 rarely passed 600 views)*: Automatically drop any clip graded 6 or below during visual processing unless it contains a trending patch bug or pro player fail.
+<!-- generated 2027-01-02 00:01 Kyiv from 86 videos -->
+* **Prioritize Dendi + Voice Chat Conflict/Tilt** *(Strong evidence: 2 top viral videos hit 41.8k and 38.6k views, while ordinary gameplay averaged <1k).* Do clip moments where Dendi flames a teammate or a teammate screams at Dendi in voice chat. Avoid calm farming, regular solo kills, or neutral-creep deaths.
+* **Deprioritize foreign streamers (Gorgc, qojqva, SingSing, Bulldog)** *(Moderate evidence: 11 videos analyzed, none reached 2k views; 8 of them were below 500 views).* Do focus the bot primarily on Ukrainian icons (Dendi, Ghostik). The audience does not engage with translated foreign streamer reactions.
+* **Optimize for TikTok Shares, Not Just Likes** *(Strong evidence: The top 2 clips had 1,174 and 308 shares on TikTok; all bottom 30 clips had ≤6 shares).* Do pick clips that make viewers say "Це буквально мій тіммейт у соло-ранкеді" and send it to their party stack. Shares are the sole algorithmic catalyst here.
+* **Keep video length strictly between 18 and 23 seconds** *(Moderate evidence: Both 38k+ videos are 19.5s and 23.0s with 37–46% completion rates; videos <12s or >25s averaged <600 views).* Do give 5–7 seconds of context, followed by the emotional explosion/punchline. Avoid cut-off endings under 12 seconds.
+* **Stop repeating the exact hook formula "Денді не витримав..."** *(Moderate evidence: Used across 6 clips; the first hit 41.8k, subsequent identical hooks decayed to 997, 888, 739, and 431 views).* Do vary the emotional angle to avoid algorithmic and viewer fatigue.
+* **Hook formula: [Streamer] + [Intense Emotion / Conflict Verb] in ≤6 words** *(Strong evidence: Top hooks were 5 words).* Do use punchy statements like: *"Тіммейт жорстко розніс Денді в войсі"* or *"Денді згорів через соло-мув тіммейта"*. Avoid passive or vague hooks like *"Для тата це завжди легко"* (395 views) or *"Денді вбив зовсім не того"* (1.3k views).
+* **Do NOT use Question Hooks on screen** *(Moderate evidence: Top 5 performing clips all used bold claims/declarations).* Keep questions strictly for the end of the text caption, never as the main hook on the video itself.
+* **Cover exploits and game-breaking bugs as a secondary content pillar** *(Tentative evidence: 1 Ghostik gold-abuse clip reached 3.5k views and 15 shares).* Do include clips exposing broken mechanics or fast gold bugs, as they drive high curiosity.
+* **Avoid Demo Mode and Ability Draft testing** *(Moderate evidence: 3 clips testing new heroes in demo or custom modes averaged <1.1k views and low watch time).* Do select clips recorded exclusively in real Ranked matchmaking with MMR on the line.
+* **Caption Question: Ask about personal pub pain** *(Moderate evidence: Clips with 50+ comments asked direct questions about bad matchmaking).* Do end captions with: *"Часто потрапляєте на таких у соло-ранкеді?"* or *"Як би ви зреагували на такий мув?"*. Avoid generic questions like *"Як вам такий вліт?"* (0 comments).
+* **Hashtag set: Exactly 4 tags, strip broken/promo tags** *(Moderate evidence: Working clips use 4 consistent tags).* Do use only: `#dota2 #дота2 #дота2українською #[streamer_name]`. Avoid rogue automated tags like `#dota2offer` or `#dota2offertech` which appeared in low-performing clips.
+* **Build strictly for TikTok; treat Instagram Reels as a passive mirror** *(Strong evidence: TikTok drove 99.4% of total channel views; IG reach is hard-capped at 110–140 across all 40+ clips regardless of quality).* Do not alter clip formatting or bot pacing for Instagram until base account reach unlocks.
+* **Target daytime slots (10:00–17:00 Kyiv), avoid late night (22:30+)** *(Tentative evidence: Best clips posted Thu 17:02 and Fri 10:02; posts after 22:00 rarely passed 1.5k).* Do schedule the bot drops when school/university and work audiences take breaks.
+* **Deprioritize automated static Guides & Cinematics for raw reach** *(Moderate evidence: 5 hero guides generated solid saves [3–5], but views remained capped under 850).* Do use guides only for utility/follower retention, not for viral channel growth.
+* **Ignore Gemini Score 9 as a greenlight indicator** *(Strong evidence: Clips scored 9 generated only 584 and 840 views, while scores 7–8 achieved 41k+).* Do filter bot selections by high-energy voice audio waveforms and chat activity rather than LLM text evaluation alone.

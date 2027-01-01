@@ -133513,5 +133513,1131 @@
       "language": "en",
       "score": 2.89
     }
+  },
+  "vod2974833566-32934": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон роздивляється історію своїх матчів у меню та розмірковує, чому після лузстріку хочеться грати більше.",
+    "reason": "Кліп містить лише роздуми стрімера в меню гри без ігрового геймплею або екшену.",
+    "best_start": 33.0,
+    "best_end": 47.0,
+    "peak_time": 36.0,
+    "hook": "Топсон пояснив феномен лузстріків у Доті",
+    "seo_line": "Topson роздумує про лузстріки та перемоги в Dota 2",
+    "caption": "Топсон вважає, що серія поразок змушує грати ще більше, бо після перемоги ви вже почуваєтеся задоволеними. А ви зупиняєтеся після перемоги чи граєте до останнього?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 1,
+        "text": "Дота приносить задоволення, коли перемагаєш."
+      },
+      {
+        "i": 2,
+        "text": "Насправді, коли у тебе серія поразок, хочеться грати більше,"
+      },
+      {
+        "i": 3,
+        "text": "ніж коли виграєш."
+      },
+      {
+        "i": 4,
+        "text": "Коли перемагаєш — ти вже задоволений,"
+      },
+      {
+        "i": 5,
+        "text": "і думаєш: «окей, тепер можна зупинитися»."
+      },
+      {
+        "i": 6,
+        "text": "Натхненний цим, зіграю ще одну катку."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 2.13,
+        "end": 6.73,
+        "text": "It's 12 games and I'm dead.",
+        "words": [
+          {
+            "start": 2.13,
+            "end": 2.41,
+            "word": "It's"
+          },
+          {
+            "start": 2.41,
+            "end": 2.61,
+            "word": "12"
+          },
+          {
+            "start": 2.61,
+            "end": 2.89,
+            "word": "games"
+          },
+          {
+            "start": 2.89,
+            "end": 5.59,
+            "word": "and"
+          },
+          {
+            "start": 5.59,
+            "end": 5.91,
+            "word": "I'm"
+          },
+          {
+            "start": 5.91,
+            "end": 6.73,
+            "word": "dead."
+          }
+        ]
+      },
+      {
+        "start": 33.44,
+        "end": 34.54,
+        "text": "Dota is fun when you win.",
+        "words": [
+          {
+            "start": 33.44,
+            "end": 33.72,
+            "word": "Dota"
+          },
+          {
+            "start": 33.72,
+            "end": 33.9,
+            "word": "is"
+          },
+          {
+            "start": 33.9,
+            "end": 34.08,
+            "word": "fun"
+          },
+          {
+            "start": 34.08,
+            "end": 34.24,
+            "word": "when"
+          },
+          {
+            "start": 34.24,
+            "end": 34.36,
+            "word": "you"
+          },
+          {
+            "start": 34.36,
+            "end": 34.54,
+            "word": "win."
+          }
+        ]
+      },
+      {
+        "start": 35.1,
+        "end": 38.58,
+        "text": "Actually, when you're lose streaking, you feel like playing more than when you're winning.",
+        "words": [
+          {
+            "start": 35.1,
+            "end": 35.44,
+            "word": "Actually,"
+          },
+          {
+            "start": 35.54,
+            "end": 35.72,
+            "word": "when"
+          },
+          {
+            "start": 35.72,
+            "end": 35.88,
+            "word": "you're"
+          },
+          {
+            "start": 35.88,
+            "end": 36.04,
+            "word": "lose"
+          },
+          {
+            "start": 36.04,
+            "end": 36.4,
+            "word": "streaking,"
+          },
+          {
+            "start": 36.56,
+            "end": 36.64,
+            "word": "you"
+          },
+          {
+            "start": 36.64,
+            "end": 36.86,
+            "word": "feel"
+          },
+          {
+            "start": 36.86,
+            "end": 36.98,
+            "word": "like"
+          },
+          {
+            "start": 36.98,
+            "end": 37.18,
+            "word": "playing"
+          },
+          {
+            "start": 37.18,
+            "end": 37.48,
+            "word": "more"
+          },
+          {
+            "start": 37.48,
+            "end": 38.14,
+            "word": "than"
+          },
+          {
+            "start": 38.14,
+            "end": 38.3,
+            "word": "when"
+          },
+          {
+            "start": 38.3,
+            "end": 38.44,
+            "word": "you're"
+          },
+          {
+            "start": 38.44,
+            "end": 38.58,
+            "word": "winning."
+          }
+        ]
+      },
+      {
+        "start": 38.8,
+        "end": 40.14,
+        "text": "When you're winning, you're satisfied.",
+        "words": [
+          {
+            "start": 38.8,
+            "end": 38.88,
+            "word": "When"
+          },
+          {
+            "start": 38.88,
+            "end": 39.0,
+            "word": "you're"
+          },
+          {
+            "start": 39.0,
+            "end": 39.18,
+            "word": "winning,"
+          },
+          {
+            "start": 39.28,
+            "end": 39.42,
+            "word": "you're"
+          },
+          {
+            "start": 39.42,
+            "end": 40.14,
+            "word": "satisfied."
+          }
+        ]
+      },
+      {
+        "start": 40.82,
+        "end": 42.2,
+        "text": "So I feel like, okay, I can stop now.",
+        "words": [
+          {
+            "start": 40.82,
+            "end": 40.84,
+            "word": "So"
+          },
+          {
+            "start": 40.84,
+            "end": 40.92,
+            "word": "I"
+          },
+          {
+            "start": 40.92,
+            "end": 41.0,
+            "word": "feel"
+          },
+          {
+            "start": 41.0,
+            "end": 41.2,
+            "word": "like,"
+          },
+          {
+            "start": 41.26,
+            "end": 41.44,
+            "word": "okay,"
+          },
+          {
+            "start": 41.54,
+            "end": 41.62,
+            "word": "I"
+          },
+          {
+            "start": 41.62,
+            "end": 41.76,
+            "word": "can"
+          },
+          {
+            "start": 41.76,
+            "end": 41.96,
+            "word": "stop"
+          },
+          {
+            "start": 41.96,
+            "end": 42.2,
+            "word": "now."
+          }
+        ]
+      },
+      {
+        "start": 44.92,
+        "end": 46.88,
+        "text": "Inspired by this, I will go one more round. That's good.",
+        "words": [
+          {
+            "start": 44.92,
+            "end": 45.28,
+            "word": "Inspired"
+          },
+          {
+            "start": 45.28,
+            "end": 45.42,
+            "word": "by"
+          },
+          {
+            "start": 45.42,
+            "end": 45.6,
+            "word": "this,"
+          },
+          {
+            "start": 45.7,
+            "end": 45.72,
+            "word": "I"
+          },
+          {
+            "start": 45.72,
+            "end": 45.82,
+            "word": "will"
+          },
+          {
+            "start": 45.82,
+            "end": 45.94,
+            "word": "go"
+          },
+          {
+            "start": 45.94,
+            "end": 46.12,
+            "word": "one"
+          },
+          {
+            "start": 46.12,
+            "end": 46.32,
+            "word": "more"
+          },
+          {
+            "start": 46.32,
+            "end": 46.48,
+            "word": "round."
+          },
+          {
+            "start": 46.64,
+            "end": 46.74,
+            "word": "That's"
+          },
+          {
+            "start": 46.74,
+            "end": 46.88,
+            "word": "good."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-32934",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=9h8m54s",
+      "login": "topson",
+      "language": "en",
+      "score": 23.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-32934.mp4"
+    }
+  },
+  "vod2974833566-33259": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон оцінює стадію драфту та бідкається через те, що суперники пікнули героя Бекса.",
+    "reason": "На відео лише стадія вибору героїв у меню без геймплею та яскравих дій.",
+    "best_start": 20.0,
+    "best_end": 40.0,
+    "peak_time": 32.0,
+    "hook": "Топсон здається ще на драфті",
+    "seo_line": "Topson драфт та новий герой Bex у Dota 2",
+    "caption": "Топсон побачив Бекса в ворожій команді й одразу засумнівався у перемозі. Часто зустрічаєте такого героя в ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Черга ворогів пікати... Мабуть, найкращі шанси..."
+      },
+      {
+        "i": 1,
+        "text": "перемогти, якщо викластися на повну, тож зробімо це. Я хочу виграти."
+      },
+      {
+        "i": 2,
+        "text": "У них Бекс, ми програли. Чи програв Бекс хоч одну гру сьогодні?"
+      },
+      {
+        "i": 3,
+        "text": "Не думаю, у нього десь 10-0 за сьогодні."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 21.86,
+        "text": "to pick enemies turn to pick enemies turn to pick might have the best chances to",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.38,
+            "word": "to"
+          },
+          {
+            "start": 0.38,
+            "end": 0.7,
+            "word": "pick"
+          },
+          {
+            "start": 10.65,
+            "end": 11.69,
+            "word": "enemies"
+          },
+          {
+            "start": 11.69,
+            "end": 12.23,
+            "word": "turn"
+          },
+          {
+            "start": 12.23,
+            "end": 12.55,
+            "word": "to"
+          },
+          {
+            "start": 12.55,
+            "end": 12.91,
+            "word": "pick"
+          },
+          {
+            "start": 12.91,
+            "end": 14.45,
+            "word": "enemies"
+          },
+          {
+            "start": 14.45,
+            "end": 14.93,
+            "word": "turn"
+          },
+          {
+            "start": 14.93,
+            "end": 15.31,
+            "word": "to"
+          },
+          {
+            "start": 15.31,
+            "end": 15.89,
+            "word": "pick"
+          },
+          {
+            "start": 15.89,
+            "end": 17.07,
+            "word": "might"
+          },
+          {
+            "start": 19.86,
+            "end": 20.88,
+            "word": "have"
+          },
+          {
+            "start": 20.88,
+            "end": 21.02,
+            "word": "the"
+          },
+          {
+            "start": 21.02,
+            "end": 21.2,
+            "word": "best"
+          },
+          {
+            "start": 21.2,
+            "end": 21.56,
+            "word": "chances"
+          },
+          {
+            "start": 21.56,
+            "end": 21.86,
+            "word": "to"
+          }
+        ]
+      },
+      {
+        "start": 21.86,
+        "end": 27.58,
+        "text": "win by playing for this game so let's do it I want to win enemy pickle faster I",
+        "words": [
+          {
+            "start": 21.86,
+            "end": 22.0,
+            "word": "win"
+          },
+          {
+            "start": 22.0,
+            "end": 22.16,
+            "word": "by"
+          },
+          {
+            "start": 22.16,
+            "end": 22.42,
+            "word": "playing"
+          },
+          {
+            "start": 22.42,
+            "end": 22.68,
+            "word": "for"
+          },
+          {
+            "start": 22.68,
+            "end": 22.88,
+            "word": "this"
+          },
+          {
+            "start": 22.88,
+            "end": 23.14,
+            "word": "game"
+          },
+          {
+            "start": 23.14,
+            "end": 23.38,
+            "word": "so"
+          },
+          {
+            "start": 23.38,
+            "end": 23.6,
+            "word": "let's"
+          },
+          {
+            "start": 23.6,
+            "end": 23.78,
+            "word": "do"
+          },
+          {
+            "start": 23.78,
+            "end": 24.1,
+            "word": "it"
+          },
+          {
+            "start": 24.1,
+            "end": 24.74,
+            "word": "I"
+          },
+          {
+            "start": 24.74,
+            "end": 24.88,
+            "word": "want"
+          },
+          {
+            "start": 24.88,
+            "end": 24.98,
+            "word": "to"
+          },
+          {
+            "start": 24.98,
+            "end": 25.22,
+            "word": "win"
+          },
+          {
+            "start": 25.22,
+            "end": 26.1,
+            "word": "enemy"
+          },
+          {
+            "start": 26.1,
+            "end": 26.44,
+            "word": "pickle"
+          },
+          {
+            "start": 26.44,
+            "end": 26.9,
+            "word": "faster"
+          },
+          {
+            "start": 26.9,
+            "end": 27.58,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 27.58,
+        "end": 36.37,
+        "text": "wanted picks enemy has becks we lost as Becks lost a single game today in my",
+        "words": [
+          {
+            "start": 27.58,
+            "end": 28.06,
+            "word": "wanted"
+          },
+          {
+            "start": 28.06,
+            "end": 28.5,
+            "word": "picks"
+          },
+          {
+            "start": 28.5,
+            "end": 29.76,
+            "word": "enemy"
+          },
+          {
+            "start": 31.26,
+            "end": 31.54,
+            "word": "has"
+          },
+          {
+            "start": 31.54,
+            "end": 31.86,
+            "word": "becks"
+          },
+          {
+            "start": 31.86,
+            "end": 32.0,
+            "word": "we"
+          },
+          {
+            "start": 32.0,
+            "end": 32.22,
+            "word": "lost"
+          },
+          {
+            "start": 32.22,
+            "end": 33.48,
+            "word": "as"
+          },
+          {
+            "start": 34.89,
+            "end": 35.11,
+            "word": "Becks"
+          },
+          {
+            "start": 35.11,
+            "end": 35.29,
+            "word": "lost"
+          },
+          {
+            "start": 35.29,
+            "end": 35.47,
+            "word": "a"
+          },
+          {
+            "start": 35.47,
+            "end": 35.63,
+            "word": "single"
+          },
+          {
+            "start": 35.63,
+            "end": 35.85,
+            "word": "game"
+          },
+          {
+            "start": 35.85,
+            "end": 36.09,
+            "word": "today"
+          },
+          {
+            "start": 36.09,
+            "end": 36.23,
+            "word": "in"
+          },
+          {
+            "start": 36.23,
+            "end": 36.37,
+            "word": "my"
+          }
+        ]
+      },
+      {
+        "start": 36.37,
+        "end": 40.79,
+        "text": "games I don't think so yes like like in 10 and 0 today",
+        "words": [
+          {
+            "start": 36.37,
+            "end": 36.59,
+            "word": "games"
+          },
+          {
+            "start": 36.59,
+            "end": 36.69,
+            "word": "I"
+          },
+          {
+            "start": 36.69,
+            "end": 36.85,
+            "word": "don't"
+          },
+          {
+            "start": 36.85,
+            "end": 36.95,
+            "word": "think"
+          },
+          {
+            "start": 36.95,
+            "end": 37.25,
+            "word": "so"
+          },
+          {
+            "start": 37.25,
+            "end": 39.15,
+            "word": "yes"
+          },
+          {
+            "start": 39.15,
+            "end": 39.45,
+            "word": "like"
+          },
+          {
+            "start": 39.45,
+            "end": 39.67,
+            "word": "like"
+          },
+          {
+            "start": 39.67,
+            "end": 39.85,
+            "word": "in"
+          },
+          {
+            "start": 39.85,
+            "end": 40.15,
+            "word": "10"
+          },
+          {
+            "start": 40.15,
+            "end": 40.31,
+            "word": "and"
+          },
+          {
+            "start": 40.31,
+            "end": 40.51,
+            "word": "0"
+          },
+          {
+            "start": 40.51,
+            "end": 40.79,
+            "word": "today"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-33259",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=9h14m19s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-33259.mp4"
+    }
+  },
+  "GlamorousEnchantingApeEagleEye-1ecVExYMcZ-JBaEy": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Muerta",
+    "hero_source": "hud",
+    "what_happens": "SingSing разом із командою добиває боса Cogliacci The Puppet King в івентовому режимі Dota 2.",
+    "reason": "Спокійне проходження івентового боса іноземним стрімером без високої динаміки чи яскравих емоцій.",
+    "best_start": 30.0,
+    "best_end": 52.0,
+    "peak_time": 41.0,
+    "hook": "SingSing перемагає фінального боса",
+    "seo_line": "SingSing Muerta перемогa боса Cogliacci | Dota 2",
+    "caption": "SingSing легко закрив боса у кастомному режимі Dota 2. Часто граєте в такі івенти?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#singsing"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Зрозумів тебе, бро"
+      },
+      {
+        "i": 1,
+        "text": "Схоже, це набагато краще, ніж очікувалося, купа моментів, де він майже не наносить шкоди"
+      },
+      {
+        "i": 2,
+        "text": "Мені пора йти, ГГ, поясню все завтра"
+      },
+      {
+        "i": 3,
+        "text": "ГГ, легка гра, дякую Jack Flame за 29 місяців"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.52,
+        "text": "Got you, bro",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "Got"
+          },
+          {
+            "start": 0.14,
+            "end": 0.3,
+            "word": "you,"
+          },
+          {
+            "start": 0.38,
+            "end": 0.52,
+            "word": "bro"
+          }
+        ]
+      },
+      {
+        "start": 2.62,
+        "end": 33.74,
+        "text": "Like it's a lot better than expected here so many moments where he just doesn't do damage",
+        "words": [
+          {
+            "start": 2.62,
+            "end": 3.1,
+            "word": "Like"
+          },
+          {
+            "start": 29.28,
+            "end": 29.76,
+            "word": "it's"
+          },
+          {
+            "start": 29.76,
+            "end": 29.84,
+            "word": "a"
+          },
+          {
+            "start": 29.84,
+            "end": 30.06,
+            "word": "lot"
+          },
+          {
+            "start": 30.06,
+            "end": 30.3,
+            "word": "better"
+          },
+          {
+            "start": 30.3,
+            "end": 30.44,
+            "word": "than"
+          },
+          {
+            "start": 30.44,
+            "end": 30.74,
+            "word": "expected"
+          },
+          {
+            "start": 30.74,
+            "end": 31.08,
+            "word": "here"
+          },
+          {
+            "start": 31.08,
+            "end": 31.98,
+            "word": "so"
+          },
+          {
+            "start": 31.98,
+            "end": 32.1,
+            "word": "many"
+          },
+          {
+            "start": 32.1,
+            "end": 32.36,
+            "word": "moments"
+          },
+          {
+            "start": 32.36,
+            "end": 32.56,
+            "word": "where"
+          },
+          {
+            "start": 32.56,
+            "end": 32.7,
+            "word": "he"
+          },
+          {
+            "start": 32.7,
+            "end": 32.8,
+            "word": "just"
+          },
+          {
+            "start": 32.8,
+            "end": 33.04,
+            "word": "doesn't"
+          },
+          {
+            "start": 33.04,
+            "end": 33.42,
+            "word": "do"
+          },
+          {
+            "start": 33.42,
+            "end": 33.74,
+            "word": "damage"
+          }
+        ]
+      },
+      {
+        "start": 46.47,
+        "end": 49.69,
+        "text": "I got to go gg's explain my tomorrow",
+        "words": [
+          {
+            "start": 46.47,
+            "end": 46.95,
+            "word": "I"
+          },
+          {
+            "start": 46.95,
+            "end": 47.43,
+            "word": "got"
+          },
+          {
+            "start": 47.43,
+            "end": 47.63,
+            "word": "to"
+          },
+          {
+            "start": 47.63,
+            "end": 47.87,
+            "word": "go"
+          },
+          {
+            "start": 47.87,
+            "end": 48.73,
+            "word": "gg's"
+          },
+          {
+            "start": 48.73,
+            "end": 49.19,
+            "word": "explain"
+          },
+          {
+            "start": 49.19,
+            "end": 49.39,
+            "word": "my"
+          },
+          {
+            "start": 49.39,
+            "end": 49.69,
+            "word": "tomorrow"
+          }
+        ]
+      },
+      {
+        "start": 54.67,
+        "end": 59.79,
+        "text": "Ggs easy game he's like a jack flame for the 29 months",
+        "words": [
+          {
+            "start": 54.67,
+            "end": 55.15,
+            "word": "Ggs"
+          },
+          {
+            "start": 55.15,
+            "end": 55.63,
+            "word": "easy"
+          },
+          {
+            "start": 55.63,
+            "end": 56.01,
+            "word": "game"
+          },
+          {
+            "start": 56.01,
+            "end": 58.15,
+            "word": "he's"
+          },
+          {
+            "start": 58.15,
+            "end": 58.37,
+            "word": "like"
+          },
+          {
+            "start": 58.37,
+            "end": 58.51,
+            "word": "a"
+          },
+          {
+            "start": 58.51,
+            "end": 58.65,
+            "word": "jack"
+          },
+          {
+            "start": 58.65,
+            "end": 58.91,
+            "word": "flame"
+          },
+          {
+            "start": 58.91,
+            "end": 59.09,
+            "word": "for"
+          },
+          {
+            "start": 59.09,
+            "end": 59.21,
+            "word": "the"
+          },
+          {
+            "start": 59.21,
+            "end": 59.49,
+            "word": "29"
+          },
+          {
+            "start": 59.49,
+            "end": 59.79,
+            "word": "months"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "GlamorousEnchantingApeEagleEye-1ecVExYMcZ-JBaEy",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2",
+      "views": 6,
+      "duration": 60,
+      "created_at": "2027-01-01T19:54:36Z",
+      "url": "https://www.twitch.tv/singsing/clip/GlamorousEnchantingApeEagleEye-1ecVExYMcZ-JBaEy",
+      "language": "en",
+      "score": 1.07
+    }
+  },
+  "CaringVenomousMarjoramWholeWheat-UFpioi7aYYQdSnjs": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Batrider",
+    "hero_source": "hud",
+    "what_happens": "Qojqva на Batrider спокійно закінчує матч на базі ворога під фінальний екран перемоги Radiant.",
+    "reason": "Звичайне завершення матчу без яскравих файтів, хайлайтів чи сильних емоцій від стрімера.",
+    "best_start": 0.0,
+    "best_end": 11.0,
+    "peak_time": 7.5,
+    "hook": "Кінець гри на високому рейтингу",
+    "seo_line": "qojqva Batrider завершення матчу в пабліку Dota 2",
+    "caption": "Спокійний фінал гри від qojqva на Batrider. Часто берете цього героя у поточному патчі?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "О, думаю це він, це Кеннон... це частково моя провина."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 9.15,
+        "end": 10.53,
+        "text": "Oh, I think it's him, it's Cannon.",
+        "words": [
+          {
+            "start": 9.15,
+            "end": 9.47,
+            "word": "Oh,"
+          },
+          {
+            "start": 9.51,
+            "end": 9.51,
+            "word": "I"
+          },
+          {
+            "start": 9.51,
+            "end": 9.65,
+            "word": "think"
+          },
+          {
+            "start": 9.65,
+            "end": 9.81,
+            "word": "it's"
+          },
+          {
+            "start": 9.81,
+            "end": 9.91,
+            "word": "him,"
+          },
+          {
+            "start": 10.03,
+            "end": 10.25,
+            "word": "it's"
+          },
+          {
+            "start": 10.25,
+            "end": 10.53,
+            "word": "Cannon."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "CaringVenomousMarjoramWholeWheat-UFpioi7aYYQdSnjs",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "It didn't age well(",
+      "views": 8,
+      "duration": 10.8,
+      "created_at": "2027-01-01T19:54:06Z",
+      "url": "https://www.twitch.tv/qojqva/clip/CaringVenomousMarjoramWholeWheat-UFpioi7aYYQdSnjs",
+      "language": "en",
+      "score": 0.86
+    }
   }
 }
