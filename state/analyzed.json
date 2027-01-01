@@ -129977,5 +129977,771 @@
       "language": "en",
       "score": 0.79
     }
+  },
+  "vod2974833566-24386": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "Queen of Pain",
+    "hero_source": "hud",
+    "what_happens": "Топсон розбирає нові зміни патчу для Queen of Pain та розмірковує про її шкоду на лайні.",
+    "reason": "У відео немає геймплею — лише розбір патчноутів у головному меню під час пошуку гри.",
+    "best_start": 11.0,
+    "best_end": 26.0,
+    "peak_time": 22.0,
+    "hook": "Топсон оцінює зміни на Квіну",
+    "seo_line": "Topson Queen of Pain розбір патчу Dota 2",
+    "caption": "Топсон розбирає зміни Shadow Strike для Queen of Pain. Як вам оновлення на Квіну?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Десь на 20%, вони трохи послабили її таланти та ультимейт шкоду, але загалом те саме"
+      },
+      {
+        "i": 1,
+        "text": "урон зі скороченням тривалості, хоча на лайні можна й далі спамити, це більше"
+      },
+      {
+        "i": 2,
+        "text": "DPS, кінджал 2-го рівня вже можна постійно тримати на ньому, тож зрештою це"
+      },
+      {
+        "i": 3,
+        "text": "більше шкоди, якщо вони намагаються стояти лайн, вже з 1-го рівня спамиш, але"
+      },
+      {
+        "i": 4,
+        "text": "насправді не дуже хочеться, це не так вже й круто"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 19.1,
+        "text": "by like 20%, they just nerfed a little bit his talents and the ulti damage, same overall",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.1,
+            "word": "by"
+          },
+          {
+            "start": 0.1,
+            "end": 0.22,
+            "word": "like"
+          },
+          {
+            "start": 0.22,
+            "end": 1.16,
+            "word": "20%,"
+          },
+          {
+            "start": 5.61,
+            "end": 6.55,
+            "word": "they"
+          },
+          {
+            "start": 10.77,
+            "end": 11.79,
+            "word": "just"
+          },
+          {
+            "start": 11.79,
+            "end": 12.11,
+            "word": "nerfed"
+          },
+          {
+            "start": 12.11,
+            "end": 12.25,
+            "word": "a"
+          },
+          {
+            "start": 12.25,
+            "end": 12.37,
+            "word": "little"
+          },
+          {
+            "start": 12.37,
+            "end": 12.53,
+            "word": "bit"
+          },
+          {
+            "start": 12.53,
+            "end": 12.71,
+            "word": "his"
+          },
+          {
+            "start": 12.71,
+            "end": 13.09,
+            "word": "talents"
+          },
+          {
+            "start": 13.09,
+            "end": 13.93,
+            "word": "and"
+          },
+          {
+            "start": 13.93,
+            "end": 14.09,
+            "word": "the"
+          },
+          {
+            "start": 14.09,
+            "end": 14.33,
+            "word": "ulti"
+          },
+          {
+            "start": 14.33,
+            "end": 14.57,
+            "word": "damage,"
+          },
+          {
+            "start": 18.32,
+            "end": 18.88,
+            "word": "same"
+          },
+          {
+            "start": 18.88,
+            "end": 19.1,
+            "word": "overall"
+          }
+        ]
+      },
+      {
+        "start": 19.1,
+        "end": 25.42,
+        "text": "damage with the duration reduction, yeah but in the lane you can keep spamming, it's more",
+        "words": [
+          {
+            "start": 19.1,
+            "end": 19.44,
+            "word": "damage"
+          },
+          {
+            "start": 19.44,
+            "end": 19.64,
+            "word": "with"
+          },
+          {
+            "start": 19.64,
+            "end": 19.76,
+            "word": "the"
+          },
+          {
+            "start": 19.76,
+            "end": 20.0,
+            "word": "duration"
+          },
+          {
+            "start": 20.0,
+            "end": 20.44,
+            "word": "reduction,"
+          },
+          {
+            "start": 21.1,
+            "end": 22.06,
+            "word": "yeah"
+          },
+          {
+            "start": 22.06,
+            "end": 22.24,
+            "word": "but"
+          },
+          {
+            "start": 22.24,
+            "end": 22.52,
+            "word": "in"
+          },
+          {
+            "start": 22.52,
+            "end": 22.64,
+            "word": "the"
+          },
+          {
+            "start": 22.64,
+            "end": 22.84,
+            "word": "lane"
+          },
+          {
+            "start": 22.84,
+            "end": 23.16,
+            "word": "you"
+          },
+          {
+            "start": 23.16,
+            "end": 23.76,
+            "word": "can"
+          },
+          {
+            "start": 23.76,
+            "end": 24.02,
+            "word": "keep"
+          },
+          {
+            "start": 24.02,
+            "end": 24.44,
+            "word": "spamming,"
+          },
+          {
+            "start": 24.78,
+            "end": 25.2,
+            "word": "it's"
+          },
+          {
+            "start": 25.2,
+            "end": 25.42,
+            "word": "more"
+          }
+        ]
+      },
+      {
+        "start": 25.42,
+        "end": 36.12,
+        "text": "dps, level 2 dagger already, you can have it permanently on him, so in the end it's",
+        "words": [
+          {
+            "start": 25.42,
+            "end": 25.82,
+            "word": "dps,"
+          },
+          {
+            "start": 29.2,
+            "end": 29.64,
+            "word": "level"
+          },
+          {
+            "start": 29.64,
+            "end": 29.82,
+            "word": "2"
+          },
+          {
+            "start": 29.82,
+            "end": 30.12,
+            "word": "dagger"
+          },
+          {
+            "start": 30.12,
+            "end": 30.58,
+            "word": "already,"
+          },
+          {
+            "start": 31.32,
+            "end": 31.62,
+            "word": "you"
+          },
+          {
+            "start": 31.62,
+            "end": 31.76,
+            "word": "can"
+          },
+          {
+            "start": 31.76,
+            "end": 32.0,
+            "word": "have"
+          },
+          {
+            "start": 32.0,
+            "end": 32.28,
+            "word": "it"
+          },
+          {
+            "start": 32.28,
+            "end": 32.64,
+            "word": "permanently"
+          },
+          {
+            "start": 32.64,
+            "end": 32.98,
+            "word": "on"
+          },
+          {
+            "start": 32.98,
+            "end": 33.16,
+            "word": "him,"
+          },
+          {
+            "start": 35.12,
+            "end": 35.36,
+            "word": "so"
+          },
+          {
+            "start": 35.36,
+            "end": 35.52,
+            "word": "in"
+          },
+          {
+            "start": 35.52,
+            "end": 35.66,
+            "word": "the"
+          },
+          {
+            "start": 35.66,
+            "end": 35.8,
+            "word": "end"
+          },
+          {
+            "start": 35.8,
+            "end": 36.12,
+            "word": "it's"
+          }
+        ]
+      },
+      {
+        "start": 36.12,
+        "end": 43.2,
+        "text": "more damage, if they keep trying to lane, level 1 already you can spam it, but you",
+        "words": [
+          {
+            "start": 36.12,
+            "end": 36.26,
+            "word": "more"
+          },
+          {
+            "start": 36.26,
+            "end": 36.5,
+            "word": "damage,"
+          },
+          {
+            "start": 37.08,
+            "end": 37.24,
+            "word": "if"
+          },
+          {
+            "start": 37.24,
+            "end": 37.62,
+            "word": "they"
+          },
+          {
+            "start": 37.62,
+            "end": 37.78,
+            "word": "keep"
+          },
+          {
+            "start": 37.78,
+            "end": 38.1,
+            "word": "trying"
+          },
+          {
+            "start": 38.1,
+            "end": 38.28,
+            "word": "to"
+          },
+          {
+            "start": 38.28,
+            "end": 38.5,
+            "word": "lane,"
+          },
+          {
+            "start": 39.56,
+            "end": 39.84,
+            "word": "level"
+          },
+          {
+            "start": 39.84,
+            "end": 40.18,
+            "word": "1"
+          },
+          {
+            "start": 40.18,
+            "end": 40.42,
+            "word": "already"
+          },
+          {
+            "start": 40.42,
+            "end": 40.62,
+            "word": "you"
+          },
+          {
+            "start": 40.62,
+            "end": 40.76,
+            "word": "can"
+          },
+          {
+            "start": 40.76,
+            "end": 40.98,
+            "word": "spam"
+          },
+          {
+            "start": 40.98,
+            "end": 41.24,
+            "word": "it,"
+          },
+          {
+            "start": 42.0,
+            "end": 42.92,
+            "word": "but"
+          },
+          {
+            "start": 42.92,
+            "end": 43.2,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 43.2,
+        "end": 46.72,
+        "text": "don't really want to, it's not that good",
+        "words": [
+          {
+            "start": 43.2,
+            "end": 43.3,
+            "word": "don't"
+          },
+          {
+            "start": 43.3,
+            "end": 43.38,
+            "word": "really"
+          },
+          {
+            "start": 43.38,
+            "end": 43.6,
+            "word": "want"
+          },
+          {
+            "start": 43.6,
+            "end": 43.78,
+            "word": "to,"
+          },
+          {
+            "start": 45.86,
+            "end": 46.22,
+            "word": "it's"
+          },
+          {
+            "start": 46.22,
+            "end": 46.34,
+            "word": "not"
+          },
+          {
+            "start": 46.34,
+            "end": 46.52,
+            "word": "that"
+          },
+          {
+            "start": 46.52,
+            "end": 46.72,
+            "word": "good"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-24386",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=6h46m26s",
+      "login": "topson",
+      "language": "en",
+      "score": 20.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-24386.mp4"
+    }
+  },
+  "vod2974833566-24616": {
+    "highlight_score": 2,
+    "is_dota_gameplay": true,
+    "hero": "Magnus",
+    "hero_source": "hud",
+    "what_happens": "Топсон купує початкові предмети на Магнусі, розмовляє про свої попередні матчі та йде на лінію під смоком.",
+    "reason": "У кліпі немає яскравих ігрових моментів, вбивств чи екшену — лише звичайний початок матчу та роздуми стрімера.",
+    "best_start": 28.0,
+    "best_end": 48.0,
+    "peak_time": 33.5,
+    "hook": "Топсон про свої останні ігри",
+    "seo_line": "Topson Magnus початок матчу та роздуми про ігри Dota 2",
+    "caption": "Топсон вирішив дати відпочинок своєму Клокверку. А на скількох іграх за день ви зазвичай зупиняєтесь?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Нехай спробують мене зупинити."
+      },
+      {
+        "i": 1,
+        "text": "Готуйтесь до битви."
+      },
+      {
+        "i": 2,
+        "text": "Я не буду більше грати на Клоку сьогодні."
+      },
+      {
+        "i": 3,
+        "text": "Нехай Клок відпочине."
+      },
+      {
+        "i": 4,
+        "text": "Зіграв десь 20 ігор за останні кілька днів."
+      },
+      {
+        "i": 5,
+        "text": "Маю грати часто, тоді вийде."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.05,
+        "end": 1.99,
+        "text": "Let them try and stop me.",
+        "words": [
+          {
+            "start": 0.05,
+            "end": 0.39,
+            "word": "Let"
+          },
+          {
+            "start": 0.39,
+            "end": 0.63,
+            "word": "them"
+          },
+          {
+            "start": 0.63,
+            "end": 1.09,
+            "word": "try"
+          },
+          {
+            "start": 1.09,
+            "end": 1.37,
+            "word": "and"
+          },
+          {
+            "start": 1.37,
+            "end": 1.71,
+            "word": "stop"
+          },
+          {
+            "start": 1.71,
+            "end": 1.99,
+            "word": "me."
+          }
+        ]
+      },
+      {
+        "start": 8.8,
+        "end": 10.1,
+        "text": "Prepare for battle.",
+        "words": [
+          {
+            "start": 8.8,
+            "end": 9.28,
+            "word": "Prepare"
+          },
+          {
+            "start": 9.28,
+            "end": 9.74,
+            "word": "for"
+          },
+          {
+            "start": 9.74,
+            "end": 10.1,
+            "word": "battle."
+          }
+        ]
+      },
+      {
+        "start": 28.41,
+        "end": 29.91,
+        "text": "I mean, I'm not playing more clock today.",
+        "words": [
+          {
+            "start": 28.41,
+            "end": 28.71,
+            "word": "I"
+          },
+          {
+            "start": 28.71,
+            "end": 28.81,
+            "word": "mean,"
+          },
+          {
+            "start": 28.85,
+            "end": 28.99,
+            "word": "I'm"
+          },
+          {
+            "start": 28.99,
+            "end": 29.15,
+            "word": "not"
+          },
+          {
+            "start": 29.15,
+            "end": 29.33,
+            "word": "playing"
+          },
+          {
+            "start": 29.33,
+            "end": 29.47,
+            "word": "more"
+          },
+          {
+            "start": 29.47,
+            "end": 29.65,
+            "word": "clock"
+          },
+          {
+            "start": 29.65,
+            "end": 29.91,
+            "word": "today."
+          }
+        ]
+      },
+      {
+        "start": 33.26,
+        "end": 34.44,
+        "text": "Let the clock rest.",
+        "words": [
+          {
+            "start": 33.26,
+            "end": 33.54,
+            "word": "Let"
+          },
+          {
+            "start": 33.54,
+            "end": 33.68,
+            "word": "the"
+          },
+          {
+            "start": 33.68,
+            "end": 33.96,
+            "word": "clock"
+          },
+          {
+            "start": 33.96,
+            "end": 34.44,
+            "word": "rest."
+          }
+        ]
+      },
+      {
+        "start": 38.15,
+        "end": 40.33,
+        "text": "Played like 20 games in the last few days.",
+        "words": [
+          {
+            "start": 38.15,
+            "end": 38.63,
+            "word": "Played"
+          },
+          {
+            "start": 38.63,
+            "end": 38.79,
+            "word": "like"
+          },
+          {
+            "start": 38.79,
+            "end": 39.03,
+            "word": "20"
+          },
+          {
+            "start": 39.03,
+            "end": 39.33,
+            "word": "games"
+          },
+          {
+            "start": 39.33,
+            "end": 39.59,
+            "word": "in"
+          },
+          {
+            "start": 39.59,
+            "end": 39.73,
+            "word": "the"
+          },
+          {
+            "start": 39.73,
+            "end": 39.93,
+            "word": "last"
+          },
+          {
+            "start": 39.93,
+            "end": 40.13,
+            "word": "few"
+          },
+          {
+            "start": 40.13,
+            "end": 40.33,
+            "word": "days."
+          }
+        ]
+      },
+      {
+        "start": 46.59,
+        "end": 47.87,
+        "text": "I have to play often, then I might.",
+        "words": [
+          {
+            "start": 46.59,
+            "end": 46.69,
+            "word": "I"
+          },
+          {
+            "start": 46.69,
+            "end": 46.79,
+            "word": "have"
+          },
+          {
+            "start": 46.79,
+            "end": 46.91,
+            "word": "to"
+          },
+          {
+            "start": 46.91,
+            "end": 47.05,
+            "word": "play"
+          },
+          {
+            "start": 47.05,
+            "end": 47.29,
+            "word": "often,"
+          },
+          {
+            "start": 47.43,
+            "end": 47.59,
+            "word": "then"
+          },
+          {
+            "start": 47.59,
+            "end": 47.71,
+            "word": "I"
+          },
+          {
+            "start": 47.71,
+            "end": 47.87,
+            "word": "might."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-24616",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=6h50m16s",
+      "login": "topson",
+      "language": "en",
+      "score": 20.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-24616.mp4"
+    }
   }
 }

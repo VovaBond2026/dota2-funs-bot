@@ -861,14 +861,16 @@
  },
  "2974833566": {
   "streamer": "Topson",
-  "scanned": 24302,
+  "scanned": 25911,
   "cut": [
    179,
    57,
    8740,
    3940,
    14701,
-   14544
+   14544,
+   24421,
+   24651
   ],
   "title": "Hi"
  },
@@ -882,5 +884,11 @@
    11620
   ],
   "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays"
+ },
+ "2974837198": {
+  "streamer": "SingSing",
+  "scanned": 25335,
+  "cut": [],
+  "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2"
  }
 }
