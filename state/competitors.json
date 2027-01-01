@@ -39096,6 +39096,234 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "IahKGriRJPw": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=IahKGriRJPw",
+   "channel": "Mr. ABC Dota 2",
+   "title": "Never Give Silencer Discord Admin | Dota 2",
+   "published": "2026-12-27T15:30:25+00:00",
+   "views": 311,
+   "ratio": 0.05,
+   "analysed_at": "2027-01-01T00:03:02+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 90,
+   "content_type": "meme edit",
+   "first_2s_visual": "Dark Discord chat layout with Invoker avatar posting 'watch this combo 10-spell diff' followed by an animated mini-game pop-up.",
+   "first_2s_audio": "Discord ping notification sound followed by quirky, repetitive music and UI typing sound effects.",
+   "hook_text": "watch this combo",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Invoker posts 'watch this combo 10-spell diff' in a mock Discord team-chat."
+    },
+    {
+     "t": 2,
+     "what": "Invoker combo simulator runs E-E-E-R (Sun Strike) on a stunned Pudge and completely misses."
+    },
+    {
+     "t": 5,
+     "what": "Invoker deflects blame in chat: 'zero wards report CM'. Crystal Maiden roasts him for missing a stunned hero."
+    },
+    {
+     "t": 10,
+     "what": "Silencer asks for admin for 5 seconds; admin role is granted."
+    },
+    {
+     "t": 13,
+     "what": "Invoker starts to flame ('LISTEN HERE YOU HERALD'), but Silencer triggers Global Silence to timeout the whole team."
+    },
+    {
+     "t": 22,
+     "what": "Silencer enjoys the quiet until the silence expires; CM warns about the enemy carry, so Silencer mutes her directly."
+    },
+    {
+     "t": 32,
+     "what": "Silencer purchases Refresher Orb and casts Global Silence #2."
+    },
+    {
+     "t": 35,
+     "what": "Silencer opens the video settings and drags the background music volume slider to 0% to mute the editor track."
+    },
+    {
+     "t": 40,
+     "what": "Teammates react with emergency emojis; Ancient health drops to 0%, but Silencer thanks them for 'fire reacts'."
+    },
+    {
+     "t": 53,
+     "what": "Silencer checks the member list and tags Rubick asking if he is good."
+    },
+    {
+     "t": 58,
+     "what": "Rubick asks to borrow the ult; Silencer claims you cannot steal a Discord role."
+    },
+    {
+     "t": 105,
+     "what": "Rubick casts Spell Steal, stealing both Global Silence and Server Admin."
+    },
+    {
+     "t": 113,
+     "what": "Rubick casts Global Silence and bans Silencer for 7 days."
+    },
+    {
+     "t": 118,
+     "what": "Rubick unmutes CM, but when Invoker tries to start a 40-minute lecture, Rubick immediately bans him too."
+    },
+    {
+     "t": 124,
+     "what": "CM thanks Rubick; Rubick casually notes their Ancient fell (-30 MMR, Dire Victory) as Invoker disconnects."
+    }
+   ],
+   "payoff_at_s": 106,
+   "ending": "Dire Victory / -30 MMR defeat popup appears, Invoker leaves the server, fades out on the Discord chat.",
+   "loops": false,
+   "layout": "9:16 vertical 2D Discord animation mockup with custom hero illustrations and UI elements",
+   "editing": "Keyframe animated UI, animated hero avatars, comic text popups, custom sound design, slider interaction",
+   "subtitles": "All dialogue and jokes are rendered directly as styled text messages within the mock Discord chat interface",
+   "sound": "Quirky cuckoo clock soundtrack, Discord notification pings, Dota 2 in-game ability sounds (Sun Strike, Global Silence, Spell Steal), custom silence gag",
+   "emotion": "amusement",
+   "context_needed": true,
+   "title_analysis": "Contextual punchline hook ('Never Give Silencer Discord Admin') warning the viewer about the skit premise.",
+   "why": "Massively flopped (311 views, 0.05x median) primarily due to extreme runtime (90 seconds) combined with a slow-reading text chat gimmick. YouTube Shorts viewers overwhelmingly drop off in the first 3 seconds when faced with silent text reading and no voice acting or real gameplay. Pacing drags through unnecessary filler (refresher gag, volume slider gag) before reaching the Rubick payoff at 66s.",
+   "copy_for_us": "Never use long, silent text-based roleplay skits. Hook viewers instantly with authentic streamer voice audio, intense gameplay clips, and keep the video under 30-40 seconds to prevent massive retention drop-offs.",
+   "replicable": 1,
+   "heroes": [
+    "Invoker",
+    "Pudge",
+    "Crystal Maiden",
+    "Silencer",
+    "Rubick"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "6fU0BOic9A4": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=6fU0BOic9A4",
+   "channel": "Pirate (dota shorts)",
+   "title": "Perfect timing SF 😈 #dota2 #дота2 #dota2highlights #dota2indonesia",
+   "published": "2026-12-30T22:16:55+00:00",
+   "views": 74145,
+   "ratio": 9.73,
+   "analysed_at": "2027-01-01T00:05:46+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 15,
+   "content_type": "outplay",
+   "first_2s_visual": "Shadow Fiend at mid lane fighting an enemy hero near trees with interface and HUD cropped at the bottom.",
+   "first_2s_audio": "Dota 2 in-game combat sound effects, auto-attack hits, and ability casting noises.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Shadow Fiend is engaged by an enemy hero in the mid river area."
+    },
+    {
+     "t": 3,
+     "what": "Shadow Fiend turns and quickly shreds the enemy hero with high physical damage."
+    },
+    {
+     "t": 5,
+     "what": "Enemy hero dies, kill gold popup appears; Shadow Fiend attacks nearby units."
+    },
+    {
+     "t": 7,
+     "what": "Shadow Fiend activates invisibility (Shadow Blade/Silver Edge) and repositions."
+    },
+    {
+     "t": 9,
+     "what": "Shadow Fiend starts channeling Requiem of Souls invisibly right in front of incoming enemies."
+    },
+    {
+     "t": 11,
+     "what": "Requiem explodes point-blank, instantly blowing up two enemies for a double kill."
+    },
+    {
+     "t": 13,
+     "what": "Shadow Fiend finishes off the last remaining feared enemy for a triple kill."
+    },
+    {
+     "t": 14,
+     "what": "Triple kill banner pops up and Shadow Fiend's iconic laugh plays as the clip cuts."
+    }
+   ],
+   "payoff_at_s": 11,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on the hero action, with top HUD scorebar and bottom hero status/inventory UI overlay retained.",
+   "editing": "Clean replay camera framing following the hero, no meme zooms or artificial cuts.",
+   "subtitles": "none",
+   "sound": "Game sounds, hero ability effects, announcer kill announcements, and Shadow Fiend voice lines.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Curiosity and promise of satisfying skill execution ('Perfect timing SF 😈').",
+   "why": "Extremely high action density in under 15 seconds: an opening kill within 4s keeps viewer retention high, followed immediately by an invisible Requiem setup that detonates for an instant double kill at 0:11. The visual and sound satisfaction of a point-blank Shadow Fiend ultimate is universally understood by any Dota player without needing streamer context.",
+   "copy_for_us": "Keep highlight clips tightly trimmed to 12-15 seconds where action starts immediately in the first 2 seconds and culminates in a major spell payoff.",
+   "replicable": 4,
+   "heroes": [
+    "Shadow Fiend"
+   ],
+   "language": "en",
+   "who": "Ackelis"
+  },
+  "4hw8LtlP8LQ": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=4hw8LtlP8LQ",
+   "channel": "Rampage Clip TV",
+   "title": "WTF Axe 5 Culling Blade #dota2 #дота2",
+   "published": "2026-12-29T21:00:18+00:00",
+   "views": 35416,
+   "ratio": 4.81,
+   "analysed_at": "2027-01-01T00:07:44+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 22.0,
+   "content_type": "outplay",
+   "first_2s_visual": "Axe standing near enemy tier 3 tower, game score 33 to 29",
+   "first_2s_audio": "Announcer voice says 'The middle tower has fallen', followed by chaotic teamfight sounds",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Axe positions near enemy base, middle tower falls"
+    },
+    {
+     "t": 2.0,
+     "what": "Teamfight breaks out, Axe blinks into multiple enemies and uses Culling Blade"
+    },
+    {
+     "t": 5.0,
+     "what": "Double kill announcement, Axe spins and kills more heroes"
+    },
+    {
+     "t": 8.0,
+     "what": "Triple kill announcement, chaotic spell effects everywhere"
+    },
+    {
+     "t": 12.0,
+     "what": "Ultra kill announcement, Axe continues chasing remaining heroes"
+    },
+    {
+     "t": 20.0,
+     "what": "Rampage achieved, final enemy killed with Culling Blade"
+    }
+   ],
+   "payoff_at_s": 20.0,
+   "ending": "fade out on rampage announcement",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on teamfight action",
+   "editing": "clean clip with standard gameplay UI, occasional kill streak banner notifications, no heavy meme inserts",
+   "subtitles": "none",
+   "sound": "in-game announcer voices, hero spell sounds, attack hits, background music",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop of hero and highlight feature (Axe 5 Culling Blade) creating curiosity about how the chain kills happened",
+   "why": "The clip performs well because it immediately drops the viewer into high-stakes action with a multi-kill sequence that peaks at a satisfying Rampage, requiring zero prior context to appreciate the satisfying Culling Blade executions.",
+   "copy_for_us": "Keep full-action teamfight clips that result in a Rampage or iconic hero combo without unnecessary intro fluff.",
+   "replicable": 5,
+   "heroes": [
+    "Axe"
+   ],
+   "language": "English",
+   "who": "unknown"
   }
  },
  "synth_at": "2026-12-31T17:32:25+00:00",
