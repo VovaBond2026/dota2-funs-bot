@@ -127966,5 +127966,435 @@
       "language": "en",
       "score": 1.39
     }
+  },
+  "vod2974833566-144": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Topson на стадії вибору героїв дивується раптовій популярності Вайпера в пабліках.",
+    "reason": "У відео немає реального геймплею — лише стадія піків та коротке буденне міркування стрімера без екшену чи яскравих емоцій.",
+    "best_start": 32.0,
+    "best_end": 46.0,
+    "peak_time": 36.5,
+    "hook": "Вайпер знову повернувся в мету",
+    "seo_line": "Topson дивується піку Viper на драфті | Dota 2",
+    "caption": "Топсон не розуміє, чому йому постійно беруть Вайпера в останніх матчах. Часто бачите його у своїх катках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Твій хід обирати... залишилося 10 секунд... 5 секунд"
+      },
+      {
+        "i": 1,
+        "text": "Вайпер."
+      },
+      {
+        "i": 2,
+        "text": "Вайпер знову стає метою? Мені постійно трапляються Вайпери."
+      },
+      {
+        "i": 3,
+        "text": "Цікаво."
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 10.29,
+        "end": 31.98,
+        "text": "Your turn to pick ten seconds remaining five seconds remaining",
+        "words": [
+          {
+            "start": 10.29,
+            "end": 10.85,
+            "word": "Your"
+          },
+          {
+            "start": 10.85,
+            "end": 11.33,
+            "word": "turn"
+          },
+          {
+            "start": 11.33,
+            "end": 11.55,
+            "word": "to"
+          },
+          {
+            "start": 11.55,
+            "end": 11.85,
+            "word": "pick"
+          },
+          {
+            "start": 11.85,
+            "end": 12.77,
+            "word": "ten"
+          },
+          {
+            "start": 25.79,
+            "end": 26.39,
+            "word": "seconds"
+          },
+          {
+            "start": 26.39,
+            "end": 26.93,
+            "word": "remaining"
+          },
+          {
+            "start": 26.93,
+            "end": 28.05,
+            "word": "five"
+          },
+          {
+            "start": 30.9,
+            "end": 31.5,
+            "word": "seconds"
+          },
+          {
+            "start": 31.5,
+            "end": 31.98,
+            "word": "remaining"
+          }
+        ]
+      },
+      {
+        "start": 36.16,
+        "end": 36.68,
+        "text": "Viper",
+        "words": [
+          {
+            "start": 36.16,
+            "end": 36.68,
+            "word": "Viper"
+          }
+        ]
+      },
+      {
+        "start": 37.76,
+        "end": 41.32,
+        "text": "It's wiper becoming meta again. I'm letting us do wipers",
+        "words": [
+          {
+            "start": 37.76,
+            "end": 38.32,
+            "word": "It's"
+          },
+          {
+            "start": 38.32,
+            "end": 38.62,
+            "word": "wiper"
+          },
+          {
+            "start": 38.62,
+            "end": 38.9,
+            "word": "becoming"
+          },
+          {
+            "start": 38.9,
+            "end": 39.22,
+            "word": "meta"
+          },
+          {
+            "start": 39.22,
+            "end": 39.6,
+            "word": "again."
+          },
+          {
+            "start": 39.68,
+            "end": 40.24,
+            "word": "I'm"
+          },
+          {
+            "start": 40.24,
+            "end": 40.38,
+            "word": "letting"
+          },
+          {
+            "start": 40.38,
+            "end": 40.56,
+            "word": "us"
+          },
+          {
+            "start": 40.56,
+            "end": 40.7,
+            "word": "do"
+          },
+          {
+            "start": 40.7,
+            "end": 41.32,
+            "word": "wipers"
+          }
+        ]
+      },
+      {
+        "start": 44.44,
+        "end": 44.92,
+        "text": "interesting",
+        "words": [
+          {
+            "start": 44.44,
+            "end": 44.92,
+            "word": "interesting"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-144",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=0h2m24s",
+      "login": "topson",
+      "language": "en",
+      "score": 19.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-144.mp4"
+    }
+  },
+  "vod2974833566-22": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон знаходиться на екрані драфту Immortal Draft і вітає гравців із Новим роком.",
+    "reason": "Відео містить лише меню Immortal Draft та вітання, ігровий процес повністю відсутній.",
+    "best_start": 30.0,
+    "best_end": 45.0,
+    "peak_time": 37.5,
+    "hook": "Топсон на драфті",
+    "seo_line": "Topson Immortal Draft вітання з Новим роком Dota 2",
+    "caption": "Topson шукає матч у режимі Immortal Draft і вітає усіх. А скільки часу ви зазвичай витрачаєте на драфт?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Йо, йо, йо, йо, йо!"
+      },
+      {
+        "i": 1,
+        "text": "З Новим роком, хлопці!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.7,
+        "end": 37.35,
+        "text": "Dire team pick enemies turn to pick yo, yo, yo, yo, yo, yo, yo",
+        "words": [
+          {
+            "start": 18.7,
+            "end": 19.28,
+            "word": "Dire"
+          },
+          {
+            "start": 19.28,
+            "end": 19.78,
+            "word": "team"
+          },
+          {
+            "start": 19.78,
+            "end": 20.14,
+            "word": "pick"
+          },
+          {
+            "start": 20.14,
+            "end": 20.78,
+            "word": "enemies"
+          },
+          {
+            "start": 25.74,
+            "end": 26.28,
+            "word": "turn"
+          },
+          {
+            "start": 26.28,
+            "end": 26.6,
+            "word": "to"
+          },
+          {
+            "start": 26.6,
+            "end": 26.88,
+            "word": "pick"
+          },
+          {
+            "start": 30.02,
+            "end": 31.16,
+            "word": "yo,"
+          },
+          {
+            "start": 31.16,
+            "end": 31.56,
+            "word": "yo,"
+          },
+          {
+            "start": 31.56,
+            "end": 31.78,
+            "word": "yo,"
+          },
+          {
+            "start": 31.78,
+            "end": 31.98,
+            "word": "yo,"
+          },
+          {
+            "start": 31.98,
+            "end": 33.24,
+            "word": "yo,"
+          },
+          {
+            "start": 36.03,
+            "end": 36.37,
+            "word": "yo,"
+          },
+          {
+            "start": 36.37,
+            "end": 37.35,
+            "word": "yo"
+          }
+        ]
+      },
+      {
+        "start": 37.35,
+        "end": 38.11,
+        "text": "Happy new year guys",
+        "words": [
+          {
+            "start": 37.35,
+            "end": 37.49,
+            "word": "Happy"
+          },
+          {
+            "start": 37.49,
+            "end": 37.65,
+            "word": "new"
+          },
+          {
+            "start": 37.65,
+            "end": 37.81,
+            "word": "year"
+          },
+          {
+            "start": 37.81,
+            "end": 38.11,
+            "word": "guys"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-22",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=0h0m22s",
+      "login": "topson",
+      "language": "en",
+      "score": 18.9,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-22.mp4"
+    }
+  },
+  "PlumpObliqueDillRiPepperonis-wmE2aswXvi01iHJT": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Oracle",
+    "hero_source": "hud",
+    "what_happens": "Topson грає на Oracle на лінії проти Sand King під час звичайної стадії лайнінгу.",
+    "reason": "Рутинна гра на лінії без яскравих моментів, вбивств чи виразних емоцій.",
+    "best_start": 45.0,
+    "best_end": 60.0,
+    "peak_time": 58.0,
+    "hook": "Топсон скаржиться на відсутність сентрі",
+    "seo_line": "Topson Oracle звичайний лейнінг проти Sand King | Dota 2",
+    "caption": "Звичайна стадія лайнінгу від Топсона. А ви купуєте варди самі у пабліках?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Soup не дав мені сентрі"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 58.15,
+        "end": 59.75,
+        "text": "I soup didn't give me a sentry",
+        "words": [
+          {
+            "start": 58.15,
+            "end": 58.63,
+            "word": "I"
+          },
+          {
+            "start": 58.63,
+            "end": 58.87,
+            "word": "soup"
+          },
+          {
+            "start": 58.87,
+            "end": 59.15,
+            "word": "didn't"
+          },
+          {
+            "start": 59.15,
+            "end": 59.23,
+            "word": "give"
+          },
+          {
+            "start": 59.23,
+            "end": 59.35,
+            "word": "me"
+          },
+          {
+            "start": 59.35,
+            "end": 59.39,
+            "word": "a"
+          },
+          {
+            "start": 59.39,
+            "end": 59.75,
+            "word": "sentry"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "PlumpObliqueDillRiPepperonis-wmE2aswXvi01iHJT",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "Hi",
+      "views": 158,
+      "duration": 60,
+      "created_at": "2026-12-31T10:25:22Z",
+      "url": "https://www.twitch.tv/topson/clip/PlumpObliqueDillRiPepperonis-wmE2aswXvi01iHJT",
+      "language": "en",
+      "score": 1.81
+    }
   }
 }

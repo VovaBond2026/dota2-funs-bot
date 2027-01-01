@@ -6178,15 +6178,17 @@
         "via": "zernio",
         "post_id": "6b36df079806941141cdc675",
         "channel_id": "6b23ec18091548e817d40353",
-        "status": "scheduled",
-        "due": "2027-01-01T11:30:00.000Z"
+        "status": "sending",
+        "due": "2027-01-01T11:30:00.000Z",
+        "metrics_at": "2027-01-01T11:31:11.853776+00:00"
       },
       "tiktok": {
         "via": "zernio",
         "post_id": "6b36df09537b3c30bbd0c0d1",
         "channel_id": "6b23ebc96b72cbf2f762497b",
-        "status": "scheduled",
-        "due": "2027-01-01T11:30:00.000Z"
+        "status": "sending",
+        "due": "2027-01-01T11:30:00.000Z",
+        "metrics_at": "2027-01-01T11:31:11.853776+00:00"
       }
     }
   },
@@ -6234,6 +6236,53 @@
         "channel_id": "6b23ebc96b72cbf2f762497b",
         "status": "scheduled",
         "due": "2027-01-01T15:00:00.000Z"
+      }
+    }
+  },
+  "LongDistinctBatKevinTurtle-R8a7S3dHo2VZ6DD1": {
+    "meta": {
+      "clip_id": "LongDistinctBatKevinTurtle-R8a7S3dHo2VZ6DD1",
+      "clip_url": "https://www.twitch.tv/singsing/clip/LongDistinctBatKevinTurtle-R8a7S3dHo2VZ6DD1",
+      "streamer": "SingSing",
+      "twitch": "https://twitch.tv/singsing",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/LongDistinctBatKevinTurtle-R8a7S3dHo2VZ6DD1.mp4",
+      "hook": "SingSing у шоці від скалювання босів",
+      "caption": "SingSing розбирається з механіками кастомного режиму в Dota 2. А ви часто граєте в кастомки?",
+      "seo_line": "SingSing Doom кастомний режим Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#singsing",
+        "#дота2українською"
+      ],
+      "hero": "Doom",
+      "hero_source": "hud",
+      "score": 5,
+      "what_happens": "SingSing грає на Doom у кастомному режимі Dota 2 та обговорює скалювання ворогів із командою.",
+      "reason": "Звичайний фрагмент проходження кастомного режиму без яскравих моментів, фейлів чи епічних бійок, що має низький вірусний потенціал.",
+      "window": [
+        10.5,
+        26.5
+      ],
+      "length_s": 18.5,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2027-01-01T11:35:55.497723+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b378f9e9f4241a449bd6029",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-01T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b378fa0e5da1c0b554c8a9c",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-01T18:00:00.000Z"
       }
     }
   }
