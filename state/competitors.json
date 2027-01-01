@@ -39324,6 +39324,177 @@
    ],
    "language": "English",
    "who": "unknown"
+  },
+  "usgP8b5ZGEM": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=usgP8b5ZGEM",
+   "channel": "Dota Labyrinth",
+   "title": "#dota2",
+   "published": "2026-12-27T18:42:46+00:00",
+   "views": 183,
+   "ratio": 0.05,
+   "analysed_at": "2027-01-01T00:33:36+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 41.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson playing Puck in the top half of the split-screen, game gameplay in the bottom half showing Puck escaping a gank in the jungle.",
+   "first_2s_audio": "Game sound effects and a voice saying 'Behold'.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Puck is ganked in the jungle, uses orb to escape."
+    },
+    {
+     "t": 4,
+     "what": "Topson reacts calmly, microing his hero."
+    },
+    {
+     "t": 10,
+     "what": "Teamfight erupts in the jungle with multiple heroes casting spells."
+    },
+    {
+     "t": 26,
+     "what": "Ad banner popup for 'Tasty' with promo code D2LAB in Russian."
+    },
+    {
+     "t": 35,
+     "what": "Topson turns around in the fight and secures a double kill."
+    }
+   ],
+   "payoff_at_s": 39,
+   "ending": "cut right after the double kill",
+   "loops": false,
+   "layout": "9:16 crop, top half webcam of Topson, bottom half gameplay",
+   "editing": "split screen, sponsor banner overlay at 26 seconds, standard game footage",
+   "subtitles": "none",
+   "sound": "game audio, Russian voiceover for the ad at 26 seconds, no prominent streamer mic commentary",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "hashtag only, lacks curiosity gap or searchable terms",
+   "why": "It flopped because the video is over 40 seconds long without a strong hook text or quick payoff, and an abrupt Russian sponsor ad at 26 seconds ruins the pacing and viewer retention.",
+   "copy_for_us": "Keep clips under 25 seconds, remove mid-video ad overlays, and add a punchy hook text at 0s.",
+   "replicable": 4,
+   "heroes": [
+    "Puck"
+   ],
+   "language": "Russian",
+   "who": "Topson"
+  },
+  "C_4w389WPEA": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=C_4w389WPEA",
+   "channel": "Pirate (dota shorts)",
+   "title": "POV your carry got solod by a support 🫪 #dota2 #дота2 #dota2wtf#dota2indonesia",
+   "published": "2026-12-30T22:16:40+00:00",
+   "views": 41012,
+   "ratio": 5.38,
+   "analysed_at": "2027-01-01T00:34:31+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 14.1,
+   "content_type": "pro fail",
+   "first_2s_visual": "Shadow Demon walking near a ramp in the jungle with enemy heroes visible above.",
+   "first_2s_audio": "Game ambient sound and subtle spell effect cues.",
+   "hook_text": "/DOTA_PIRATE",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Shadow Demon walks near the high ground staircase."
+    },
+    {
+     "t": 2.1,
+     "what": "Clinkz and team engage in a chaotic fight on the stairs."
+    },
+    {
+     "t": 8.0,
+     "what": "Clinkz unleashes massive burning barrage damage."
+    },
+    {
+     "t": 13.0,
+     "what": "Clinkz gets destroyed and killed rapidly."
+    }
+   ],
+   "payoff_at_s": 13.5,
+   "ending": "cut right after the death",
+   "loops": true,
+   "layout": "9:16 vertical crop focused on the top-lane jungle stairs teamfight.",
+   "editing": "clean gameplay capture with watermark overlay, no heavy zooms or meme inserts, natural speed.",
+   "subtitles": "none",
+   "sound": "standard Dota 2 in-game sound effects and announcer cues",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "relatable POV format highlighting an unexpected funny interaction",
+   "why": "The video succeeded because the title sets up a humorous expectation and the visual payoff features a high-net-worth carry hero getting completely outplayed and soloed in a chaotic teamfight.",
+   "copy_for_us": "Use POV title formats for clips where a carry hero dies in an embarrassing or unexpected way.",
+   "replicable": 5,
+   "heroes": [
+    "Clinkz",
+    "Shadow Demon"
+   ],
+   "language": "en",
+   "who": "unknown"
+  },
+  "WQqRiA0R-4k": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=WQqRiA0R-4k",
+   "channel": "Dota Labyrinth",
+   "title": "Topson Shows Extra Good RP Dodge on Troll Warlord in Dota 2 #outplay #dota2 #gaming #outplayed",
+   "published": "2026-12-16T11:00:04+00:00",
+   "views": 14192,
+   "ratio": 4.12,
+   "analysed_at": "2027-01-01T00:36:49+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 11.5,
+   "content_type": "outplay",
+   "first_2s_visual": "Topson webcam and Troll Warlord portrait on top; in-game view below shows Troll Warlord trading hits with Magnus at Radiant mid river as Magnus winds up Reverse Polarity.",
+   "first_2s_audio": "In-game combat sounds: Troll Warlord melee attacks and Magnus ability sound effects; Topson is silently focused.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0.0,
+     "what": "Topson on Troll Warlord is trading hits with enemy Magnus in the Radiant mid lane near the river."
+    },
+    {
+     "t": 1.0,
+     "what": "Magnus initiates Reverse Polarity; Topson turns back instantly, dodging the RP radius by a few pixels."
+    },
+    {
+     "t": 2.5,
+     "what": "Magnus whiffs RP completely; Topson immediately turns back and begins chasing Magnus down the river."
+    },
+    {
+     "t": 5.5,
+     "what": "An animated sponsor banner for TastyDrop pops over the screen with Russian promotional voiceover."
+    },
+    {
+     "t": 9.5,
+     "what": "The ad disappears; Topson continues beating down Magnus as Earth Spirit rolls in."
+    },
+    {
+     "t": 11.0,
+     "what": "Topson silently tracks Magnus as the clip cuts off."
+    }
+   ],
+   "payoff_at_s": 1.5,
+   "ending": "cut right after the reaction",
+   "loops": false,
+   "layout": "Vertical 9:16 layout split into top section (streamer webcam on left, hero portrait/HUD on right with 'TOPSON' banner) and bottom 16:9 gameplay crop focused on mid lane.",
+   "editing": "Single raw Twitch cut with UI overlay framing, plus an intrusive 4-second middle sponsor ad pop-up overlay.",
+   "subtitles": "none",
+   "sound": "Raw Dota 2 gameplay sound effects and background stream audio, interrupted at second 5.5 by loud Russian sponsor voiceover.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "name drop",
+   "why": "The video delivers the core payoff immediately at second 1 (pixel-perfect RP dodge against Magnus), hooking the viewer with zero fluff. Because the dodge happens so fast and within pixels, viewers naturally rewatch the first 2 seconds to see how close it was, driving retention over 100% despite the aggressive mid-video ad insert.",
+   "copy_for_us": "Put the insane micro-play (dodging a major ultimate like RP or Black Hole) in the very first 2 seconds. When the play happens instantly, viewers rewatch multiple times to see the cursor movement and spacing.",
+   "replicable": 5,
+   "heroes": [
+    "Troll Warlord",
+    "Magnus",
+    "Earth Spirit"
+   ],
+   "language": "ru",
+   "who": "Topson"
   }
  },
  "synth_at": "2026-12-31T17:32:25+00:00",
