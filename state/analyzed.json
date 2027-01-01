@@ -130743,5 +130743,612 @@
       "score": 20.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-24616.mp4"
     }
+  },
+  "vod2974833566-27652": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон пояснює під час пошуку матчу, чому більше не проводить індивідуальне тренерство у Dota 2.",
+    "reason": "У відео немає геймплею, а лише перебування в меню та розмови про вартість тренувань.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 7.0,
+    "hook": "Чому Топсон відмовився від тренерства",
+    "seo_line": "Topson розповів чому не проводить тренування у Dota 2",
+    "caption": "Топсон пояснив, чому не проводить індивідуальні тренування для гравців. А ви б хотіли уроки від дворазового чемпіона інтенсиву?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це було десь шість років тому, з мене вистачить тренерства. Я ніколи не проводив"
+      },
+      {
+        "i": 1,
+        "text": "індивідуальних тренувань один на один. Причина, чому я цим не займаюся — це було б занадто"
+      },
+      {
+        "i": 2,
+        "text": "дорого. Я не хочу робити це дешево, а платити стільки мало хто захоче."
+      },
+      {
+        "i": 3,
+        "text": "Тому я просто цим не займаюся."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.14,
+        "text": "videos was it like six years ago that's enough coaching for me I've never done",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.42,
+            "word": "videos"
+          },
+          {
+            "start": 0.42,
+            "end": 2.48,
+            "word": "was"
+          },
+          {
+            "start": 2.48,
+            "end": 2.58,
+            "word": "it"
+          },
+          {
+            "start": 2.58,
+            "end": 2.72,
+            "word": "like"
+          },
+          {
+            "start": 2.72,
+            "end": 2.88,
+            "word": "six"
+          },
+          {
+            "start": 2.88,
+            "end": 3.08,
+            "word": "years"
+          },
+          {
+            "start": 3.08,
+            "end": 3.32,
+            "word": "ago"
+          },
+          {
+            "start": 3.32,
+            "end": 4.32,
+            "word": "that's"
+          },
+          {
+            "start": 6.5,
+            "end": 6.7,
+            "word": "enough"
+          },
+          {
+            "start": 6.7,
+            "end": 7.04,
+            "word": "coaching"
+          },
+          {
+            "start": 7.04,
+            "end": 7.3,
+            "word": "for"
+          },
+          {
+            "start": 7.3,
+            "end": 7.5,
+            "word": "me"
+          },
+          {
+            "start": 7.5,
+            "end": 9.7,
+            "word": "I've"
+          },
+          {
+            "start": 9.7,
+            "end": 9.88,
+            "word": "never"
+          },
+          {
+            "start": 9.88,
+            "end": 10.14,
+            "word": "done"
+          }
+        ]
+      },
+      {
+        "start": 10.14,
+        "end": 33.6,
+        "text": "one-on-one coaching the reason I'm not doing it is because it would be too",
+        "words": [
+          {
+            "start": 10.14,
+            "end": 10.36,
+            "word": "one"
+          },
+          {
+            "start": 10.36,
+            "end": 10.46,
+            "word": "-on"
+          },
+          {
+            "start": 10.46,
+            "end": 10.58,
+            "word": "-one"
+          },
+          {
+            "start": 10.58,
+            "end": 10.96,
+            "word": "coaching"
+          },
+          {
+            "start": 10.96,
+            "end": 12.02,
+            "word": "the"
+          },
+          {
+            "start": 31.82,
+            "end": 32.0,
+            "word": "reason"
+          },
+          {
+            "start": 32.0,
+            "end": 32.2,
+            "word": "I'm"
+          },
+          {
+            "start": 32.2,
+            "end": 32.32,
+            "word": "not"
+          },
+          {
+            "start": 32.32,
+            "end": 32.54,
+            "word": "doing"
+          },
+          {
+            "start": 32.54,
+            "end": 32.72,
+            "word": "it"
+          },
+          {
+            "start": 32.72,
+            "end": 32.86,
+            "word": "is"
+          },
+          {
+            "start": 32.86,
+            "end": 33.08,
+            "word": "because"
+          },
+          {
+            "start": 33.08,
+            "end": 33.24,
+            "word": "it"
+          },
+          {
+            "start": 33.24,
+            "end": 33.32,
+            "word": "would"
+          },
+          {
+            "start": 33.32,
+            "end": 33.46,
+            "word": "be"
+          },
+          {
+            "start": 33.46,
+            "end": 33.6,
+            "word": "too"
+          }
+        ]
+      },
+      {
+        "start": 33.6,
+        "end": 45.21,
+        "text": "expensive I don't want to do it for cheap diet team pick I don't want to pay",
+        "words": [
+          {
+            "start": 33.6,
+            "end": 34.02,
+            "word": "expensive"
+          },
+          {
+            "start": 34.02,
+            "end": 34.26,
+            "word": "I"
+          },
+          {
+            "start": 34.26,
+            "end": 34.34,
+            "word": "don't"
+          },
+          {
+            "start": 34.34,
+            "end": 34.42,
+            "word": "want"
+          },
+          {
+            "start": 34.42,
+            "end": 34.52,
+            "word": "to"
+          },
+          {
+            "start": 34.52,
+            "end": 34.62,
+            "word": "do"
+          },
+          {
+            "start": 34.62,
+            "end": 34.74,
+            "word": "it"
+          },
+          {
+            "start": 34.74,
+            "end": 35.0,
+            "word": "for"
+          },
+          {
+            "start": 35.0,
+            "end": 36.16,
+            "word": "cheap"
+          },
+          {
+            "start": 39.01,
+            "end": 40.23,
+            "word": "diet"
+          },
+          {
+            "start": 40.23,
+            "end": 40.77,
+            "word": "team"
+          },
+          {
+            "start": 40.77,
+            "end": 41.19,
+            "word": "pick"
+          },
+          {
+            "start": 41.19,
+            "end": 41.71,
+            "word": "I"
+          },
+          {
+            "start": 43.95,
+            "end": 44.07,
+            "word": "don't"
+          },
+          {
+            "start": 44.07,
+            "end": 44.17,
+            "word": "want"
+          },
+          {
+            "start": 44.17,
+            "end": 44.83,
+            "word": "to"
+          },
+          {
+            "start": 44.83,
+            "end": 45.21,
+            "word": "pay"
+          }
+        ]
+      },
+      {
+        "start": 45.21,
+        "end": 49.05,
+        "text": "that much your turn to pick enemies turn to pick",
+        "words": [
+          {
+            "start": 45.21,
+            "end": 45.73,
+            "word": "that"
+          },
+          {
+            "start": 45.73,
+            "end": 46.11,
+            "word": "much"
+          },
+          {
+            "start": 46.11,
+            "end": 46.39,
+            "word": "your"
+          },
+          {
+            "start": 46.39,
+            "end": 46.73,
+            "word": "turn"
+          },
+          {
+            "start": 46.73,
+            "end": 47.09,
+            "word": "to"
+          },
+          {
+            "start": 47.09,
+            "end": 47.41,
+            "word": "pick"
+          },
+          {
+            "start": 47.41,
+            "end": 47.97,
+            "word": "enemies"
+          },
+          {
+            "start": 47.97,
+            "end": 48.53,
+            "word": "turn"
+          },
+          {
+            "start": 48.53,
+            "end": 48.83,
+            "word": "to"
+          },
+          {
+            "start": 48.83,
+            "end": 49.05,
+            "word": "pick"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-27652",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=7h40m52s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-27652.mp4"
+    }
+  },
+  "vod2974833566-27310": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Topson переглядає профілі гравців у режимі спостерігача та дивується, звідки в матчі взявся гравець з рангом Archon.",
+    "reason": "Кліп містить лише перегляд меню та таблиці лідерів без цікавого геймплею чи яскравих емоцій.",
+    "best_start": 36.0,
+    "best_end": 48.0,
+    "peak_time": 40.5,
+    "hook": "Топсон знайшов Архона у матчі",
+    "seo_line": "Topson дивується рангу Archon у Dota 2",
+    "caption": "Топсон у режимі спостерігача здивувався рангу одного з гравців. А який ранг зараз у вас?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#topson",
+      "#дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Заходимо з цими хлопцями... Що це таке?"
+      },
+      {
+        "i": 1,
+        "text": "Що це за Архон? Чому тут Архон? Чому він грає у цій грі?"
+      },
+      {
+        "i": 2,
+        "text": "Що це таке?"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.26,
+        "end": 18.38,
+        "text": "Turn him with these calves playing. What is this?",
+        "words": [
+          {
+            "start": 1.26,
+            "end": 1.74,
+            "word": "Turn"
+          },
+          {
+            "start": 1.74,
+            "end": 1.88,
+            "word": "him"
+          },
+          {
+            "start": 1.88,
+            "end": 2.0,
+            "word": "with"
+          },
+          {
+            "start": 2.0,
+            "end": 2.16,
+            "word": "these"
+          },
+          {
+            "start": 2.16,
+            "end": 2.36,
+            "word": "calves"
+          },
+          {
+            "start": 2.36,
+            "end": 2.74,
+            "word": "playing."
+          },
+          {
+            "start": 17.18,
+            "end": 17.68,
+            "word": "What"
+          },
+          {
+            "start": 17.68,
+            "end": 17.96,
+            "word": "is"
+          },
+          {
+            "start": 17.96,
+            "end": 18.38,
+            "word": "this?"
+          }
+        ]
+      },
+      {
+        "start": 37.4,
+        "end": 43.35,
+        "text": "What is that arc arc on when is there some arc on why is he playing some arc on game?",
+        "words": [
+          {
+            "start": 37.4,
+            "end": 37.64,
+            "word": "What"
+          },
+          {
+            "start": 39.11,
+            "end": 39.73,
+            "word": "is"
+          },
+          {
+            "start": 39.73,
+            "end": 39.87,
+            "word": "that"
+          },
+          {
+            "start": 39.87,
+            "end": 40.25,
+            "word": "arc"
+          },
+          {
+            "start": 40.25,
+            "end": 40.57,
+            "word": "arc"
+          },
+          {
+            "start": 40.57,
+            "end": 40.85,
+            "word": "on"
+          },
+          {
+            "start": 40.85,
+            "end": 41.11,
+            "word": "when"
+          },
+          {
+            "start": 41.11,
+            "end": 41.21,
+            "word": "is"
+          },
+          {
+            "start": 41.21,
+            "end": 41.29,
+            "word": "there"
+          },
+          {
+            "start": 41.29,
+            "end": 41.45,
+            "word": "some"
+          },
+          {
+            "start": 41.45,
+            "end": 41.79,
+            "word": "arc"
+          },
+          {
+            "start": 41.79,
+            "end": 42.01,
+            "word": "on"
+          },
+          {
+            "start": 42.01,
+            "end": 42.27,
+            "word": "why"
+          },
+          {
+            "start": 42.27,
+            "end": 42.37,
+            "word": "is"
+          },
+          {
+            "start": 42.37,
+            "end": 42.43,
+            "word": "he"
+          },
+          {
+            "start": 42.43,
+            "end": 42.61,
+            "word": "playing"
+          },
+          {
+            "start": 42.61,
+            "end": 42.73,
+            "word": "some"
+          },
+          {
+            "start": 42.73,
+            "end": 43.01,
+            "word": "arc"
+          },
+          {
+            "start": 43.01,
+            "end": 43.13,
+            "word": "on"
+          },
+          {
+            "start": 43.13,
+            "end": 43.35,
+            "word": "game?"
+          }
+        ]
+      },
+      {
+        "start": 44.85,
+        "end": 45.67,
+        "text": "What is this?",
+        "words": [
+          {
+            "start": 44.85,
+            "end": 45.35,
+            "word": "What"
+          },
+          {
+            "start": 45.35,
+            "end": 45.47,
+            "word": "is"
+          },
+          {
+            "start": 45.47,
+            "end": 45.67,
+            "word": "this?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2974833566-27310",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-01T11:19:12Z",
+      "url": "https://www.twitch.tv/videos/2974833566?t=7h35m10s",
+      "login": "topson",
+      "language": "en",
+      "score": 21.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2974833566-27310.mp4"
+    }
   }
 }
