@@ -913,20 +913,27 @@
  },
  "2975691998": {
   "streamer": "AdmiralBulldog",
-  "scanned": 12416,
+  "scanned": 14230,
   "cut": []
  },
  "2975741426": {
   "streamer": "Topson",
-  "scanned": 4560,
+  "scanned": 6374,
   "cut": [
    309,
    96,
    2043,
    1067,
    2801,
-   3265
+   3265,
+   5173,
+   5772
   ],
   "title": "Hi"
+ },
+ "2975787834": {
+  "streamer": "Dendi",
+  "scanned": 0,
+  "cut": []
  }
 }

@@ -137087,5 +137087,306 @@
       "score": 21.0,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-3230.mp4"
     }
+  },
+  "vod2975741426-5737": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон вибирає персонажів у меню драфту на стрімі.",
+    "reason": "Це звичайний вибір героїв у меню без активного геймплею, хайлайтів чи яскравих емоцій, що робить його нудним для TikTok.",
+    "best_start": 0.0,
+    "best_end": 10.0,
+    "peak_time": 1.0,
+    "hook": "Топсон готується до чергової гри",
+    "seo_line": "Topson вибирає героя у меню Dota 2",
+    "caption": "Як проходить ваш драфт у рейтингових іграх? На якого героя чекаєте?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "дота2українською",
+      "topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Your turn to pick."
+      },
+      {
+        "i": 1,
+        "text": "Please turn to pick."
+      },
+      {
+        "i": 2,
+        "text": "Me or I don't care."
+      },
+      {
+        "i": 3,
+        "text": "Your turn to pick."
+      },
+      {
+        "i": 4,
+        "text": "Green chick or Dr. Boom?"
+      },
+      {
+        "i": 5,
+        "text": "God, Dr. Boom is the channel."
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 29.38,
+        "text": "Your turn to pick. Your turn to pick.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.14,
+            "word": "Your"
+          },
+          {
+            "start": 0.14,
+            "end": 0.54,
+            "word": "turn"
+          },
+          {
+            "start": 0.54,
+            "end": 0.8,
+            "word": "to"
+          },
+          {
+            "start": 0.8,
+            "end": 1.08,
+            "word": "pick."
+          },
+          {
+            "start": 27.96,
+            "end": 28.4,
+            "word": "Your"
+          },
+          {
+            "start": 28.4,
+            "end": 28.8,
+            "word": "turn"
+          },
+          {
+            "start": 28.8,
+            "end": 29.1,
+            "word": "to"
+          },
+          {
+            "start": 29.1,
+            "end": 29.38,
+            "word": "pick."
+          }
+        ]
+      },
+      {
+        "start": 30.24,
+        "end": 38.21,
+        "text": "Please turn to pick. Your turn to pick.",
+        "words": [
+          {
+            "start": 30.24,
+            "end": 30.58,
+            "word": "Please"
+          },
+          {
+            "start": 33.02,
+            "end": 33.46,
+            "word": "turn"
+          },
+          {
+            "start": 33.46,
+            "end": 33.76,
+            "word": "to"
+          },
+          {
+            "start": 33.76,
+            "end": 34.02,
+            "word": "pick."
+          },
+          {
+            "start": 37.05,
+            "end": 37.19,
+            "word": "Your"
+          },
+          {
+            "start": 37.19,
+            "end": 37.65,
+            "word": "turn"
+          },
+          {
+            "start": 37.65,
+            "end": 37.95,
+            "word": "to"
+          },
+          {
+            "start": 37.95,
+            "end": 38.21,
+            "word": "pick."
+          }
+        ]
+      },
+      {
+        "start": 38.55,
+        "end": 40.97,
+        "text": "Me or I don't care. That's a nickname.",
+        "words": [
+          {
+            "start": 38.55,
+            "end": 38.97,
+            "word": "Me"
+          },
+          {
+            "start": 38.97,
+            "end": 39.19,
+            "word": "or"
+          },
+          {
+            "start": 39.19,
+            "end": 39.47,
+            "word": "I"
+          },
+          {
+            "start": 39.47,
+            "end": 39.73,
+            "word": "don't"
+          },
+          {
+            "start": 39.73,
+            "end": 39.93,
+            "word": "care."
+          },
+          {
+            "start": 40.69,
+            "end": 40.79,
+            "word": "That's"
+          },
+          {
+            "start": 40.79,
+            "end": 40.79,
+            "word": "a"
+          },
+          {
+            "start": 40.79,
+            "end": 40.97,
+            "word": "nickname."
+          }
+        ]
+      },
+      {
+        "start": 42.69,
+        "end": 44.17,
+        "text": "Your turn to pick.",
+        "words": [
+          {
+            "start": 42.69,
+            "end": 43.11,
+            "word": "Your"
+          },
+          {
+            "start": 43.11,
+            "end": 43.57,
+            "word": "turn"
+          },
+          {
+            "start": 43.57,
+            "end": 43.87,
+            "word": "to"
+          },
+          {
+            "start": 43.87,
+            "end": 44.17,
+            "word": "pick."
+          }
+        ]
+      },
+      {
+        "start": 45.31,
+        "end": 46.77,
+        "text": "Green chick or Dr. Boom?",
+        "words": [
+          {
+            "start": 45.31,
+            "end": 45.61,
+            "word": "Green"
+          },
+          {
+            "start": 45.61,
+            "end": 45.83,
+            "word": "chick"
+          },
+          {
+            "start": 45.83,
+            "end": 46.11,
+            "word": "or"
+          },
+          {
+            "start": 46.11,
+            "end": 46.35,
+            "word": "Dr."
+          },
+          {
+            "start": 46.65,
+            "end": 46.77,
+            "word": "Boom?"
+          }
+        ]
+      },
+      {
+        "start": 48.11,
+        "end": 49.81,
+        "text": "God, Dr. Boom is the channel.",
+        "words": [
+          {
+            "start": 48.11,
+            "end": 48.69,
+            "word": "God,"
+          },
+          {
+            "start": 48.87,
+            "end": 48.99,
+            "word": "Dr."
+          },
+          {
+            "start": 49.21,
+            "end": 49.31,
+            "word": "Boom"
+          },
+          {
+            "start": 49.31,
+            "end": 49.53,
+            "word": "is"
+          },
+          {
+            "start": 49.53,
+            "end": 49.65,
+            "word": "the"
+          },
+          {
+            "start": 49.65,
+            "end": 49.81,
+            "word": "channel."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-5737",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=1h35m37s",
+      "login": "topson",
+      "language": "en",
+      "score": 18.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-5737.mp4"
+    }
   }
 }
