@@ -137388,5 +137388,1348 @@
       "score": 18.1,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-5737.mp4"
     }
+  },
+  "vod2975787834-110": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді спілкується з чатом на фоні заставки очікування стриму та розповідає про свій графік.",
+    "reason": "У відео повністю відсутній геймплей Dota 2, на екрані лише статична заставка очікування стриму.",
+    "best_start": 33.8,
+    "best_end": 49.0,
+    "peak_time": 35.0,
+    "hook": "Денді про свій графік стримів",
+    "seo_line": "Dendi розповідає про графік трансляцій Dota 2",
+    "caption": "Денді ділиться планами щодо графіку своїх стримів. Стежите за трансляціями Dendi?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Йо, як справи, хлопці? Стримуємо щодня?"
+      },
+      {
+        "i": 1,
+        "text": "Завтра я не зможу стримити, але в понеділок повернуся"
+      },
+      {
+        "i": 2,
+        "text": "Тож не кожен день, але я намагаюся стримити якомога більше"
+      },
+      {
+        "i": 3,
+        "text": "Очевидно"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 33.78,
+        "end": 36.88,
+        "text": "Yo, what's up? What's up guys streaming every day?",
+        "words": [
+          {
+            "start": 33.78,
+            "end": 34.4,
+            "word": "Yo,"
+          },
+          {
+            "start": 34.48,
+            "end": 34.88,
+            "word": "what's"
+          },
+          {
+            "start": 34.88,
+            "end": 35.02,
+            "word": "up?"
+          },
+          {
+            "start": 35.1,
+            "end": 35.26,
+            "word": "What's"
+          },
+          {
+            "start": 35.26,
+            "end": 35.32,
+            "word": "up"
+          },
+          {
+            "start": 35.32,
+            "end": 35.56,
+            "word": "guys"
+          },
+          {
+            "start": 35.56,
+            "end": 36.26,
+            "word": "streaming"
+          },
+          {
+            "start": 36.26,
+            "end": 36.56,
+            "word": "every"
+          },
+          {
+            "start": 36.56,
+            "end": 36.88,
+            "word": "day?"
+          }
+        ]
+      },
+      {
+        "start": 38.1,
+        "end": 41.62,
+        "text": "Tomorrow I cannot stream but on Monday I'll be back",
+        "words": [
+          {
+            "start": 38.1,
+            "end": 38.62,
+            "word": "Tomorrow"
+          },
+          {
+            "start": 38.62,
+            "end": 38.92,
+            "word": "I"
+          },
+          {
+            "start": 38.92,
+            "end": 39.22,
+            "word": "cannot"
+          },
+          {
+            "start": 39.22,
+            "end": 39.62,
+            "word": "stream"
+          },
+          {
+            "start": 39.62,
+            "end": 40.48,
+            "word": "but"
+          },
+          {
+            "start": 40.48,
+            "end": 40.62,
+            "word": "on"
+          },
+          {
+            "start": 40.62,
+            "end": 40.88,
+            "word": "Monday"
+          },
+          {
+            "start": 40.88,
+            "end": 41.22,
+            "word": "I'll"
+          },
+          {
+            "start": 41.22,
+            "end": 41.34,
+            "word": "be"
+          },
+          {
+            "start": 41.34,
+            "end": 41.62,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 43.15,
+        "end": 47.37,
+        "text": "So not every day, but I'm trying guys to stream as much as I can",
+        "words": [
+          {
+            "start": 43.15,
+            "end": 44.05,
+            "word": "So"
+          },
+          {
+            "start": 44.05,
+            "end": 44.27,
+            "word": "not"
+          },
+          {
+            "start": 44.27,
+            "end": 44.55,
+            "word": "every"
+          },
+          {
+            "start": 44.55,
+            "end": 44.79,
+            "word": "day,"
+          },
+          {
+            "start": 44.81,
+            "end": 44.97,
+            "word": "but"
+          },
+          {
+            "start": 44.97,
+            "end": 45.15,
+            "word": "I'm"
+          },
+          {
+            "start": 45.15,
+            "end": 45.47,
+            "word": "trying"
+          },
+          {
+            "start": 45.47,
+            "end": 45.81,
+            "word": "guys"
+          },
+          {
+            "start": 45.81,
+            "end": 46.07,
+            "word": "to"
+          },
+          {
+            "start": 46.07,
+            "end": 46.31,
+            "word": "stream"
+          },
+          {
+            "start": 46.31,
+            "end": 46.61,
+            "word": "as"
+          },
+          {
+            "start": 46.61,
+            "end": 46.83,
+            "word": "much"
+          },
+          {
+            "start": 46.83,
+            "end": 47.01,
+            "word": "as"
+          },
+          {
+            "start": 47.01,
+            "end": 47.13,
+            "word": "I"
+          },
+          {
+            "start": 47.13,
+            "end": 47.37,
+            "word": "can"
+          }
+        ]
+      },
+      {
+        "start": 48.43,
+        "end": 48.95,
+        "text": "obviously",
+        "words": [
+          {
+            "start": 48.43,
+            "end": 48.95,
+            "word": "obviously"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975787834-110",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today) mb party today?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T12:01:45Z",
+      "url": "https://www.twitch.tv/videos/2975787834?t=0h1m50s",
+      "login": "dendi",
+      "language": "en",
+      "score": 30.8,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975787834-110.mp4"
+    }
+  },
+  "vod2975787834-406": {
+    "highlight_score": 3,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді сидить у меню Dota 2 під час пошуку матчу та читає смішні поради з чату.",
+    "reason": "У відео відсутній геймплей: стрімер просто сидить у меню пошуку гри та читає коментарі.",
+    "best_start": 31.0,
+    "best_end": 50.0,
+    "peak_time": 38.0,
+    "hook": "Головне правило дотера від Денді",
+    "seo_line": "Dendi читає поради чату в меню Dota 2",
+    "caption": "Денді зачитує базис для кожного соло-гравця. А як ви відмазуєтесь після невдалого файту?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Окей, і врешті-решт ти фейлиш зі скілами і тобі соромно. О так, це хороша порада."
+      },
+      {
+        "i": 1,
+        "text": "Завжди звинувачуй команду."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 31.59,
+        "end": 44.32,
+        "text": "Okay, and finally you cut your casks and we messed up and you're ashamed. Oh, yeah, that's a good one. That's a good one",
+        "words": [
+          {
+            "start": 31.59,
+            "end": 32.15,
+            "word": "Okay,"
+          },
+          {
+            "start": 37.58,
+            "end": 37.86,
+            "word": "and"
+          },
+          {
+            "start": 37.86,
+            "end": 38.44,
+            "word": "finally"
+          },
+          {
+            "start": 38.44,
+            "end": 38.62,
+            "word": "you"
+          },
+          {
+            "start": 38.62,
+            "end": 39.06,
+            "word": "cut"
+          },
+          {
+            "start": 39.06,
+            "end": 39.26,
+            "word": "your"
+          },
+          {
+            "start": 39.26,
+            "end": 39.68,
+            "word": "casks"
+          },
+          {
+            "start": 39.68,
+            "end": 39.86,
+            "word": "and"
+          },
+          {
+            "start": 39.86,
+            "end": 40.02,
+            "word": "we"
+          },
+          {
+            "start": 40.02,
+            "end": 40.3,
+            "word": "messed"
+          },
+          {
+            "start": 40.3,
+            "end": 40.58,
+            "word": "up"
+          },
+          {
+            "start": 40.58,
+            "end": 40.86,
+            "word": "and"
+          },
+          {
+            "start": 40.86,
+            "end": 41.14,
+            "word": "you're"
+          },
+          {
+            "start": 41.14,
+            "end": 41.5,
+            "word": "ashamed."
+          },
+          {
+            "start": 41.8,
+            "end": 42.18,
+            "word": "Oh,"
+          },
+          {
+            "start": 42.18,
+            "end": 42.94,
+            "word": "yeah,"
+          },
+          {
+            "start": 42.94,
+            "end": 43.18,
+            "word": "that's"
+          },
+          {
+            "start": 43.18,
+            "end": 43.26,
+            "word": "a"
+          },
+          {
+            "start": 43.26,
+            "end": 43.4,
+            "word": "good"
+          },
+          {
+            "start": 43.4,
+            "end": 43.62,
+            "word": "one."
+          },
+          {
+            "start": 43.74,
+            "end": 43.86,
+            "word": "That's"
+          },
+          {
+            "start": 43.86,
+            "end": 43.92,
+            "word": "a"
+          },
+          {
+            "start": 43.92,
+            "end": 44.04,
+            "word": "good"
+          },
+          {
+            "start": 44.04,
+            "end": 44.32,
+            "word": "one"
+          }
+        ]
+      },
+      {
+        "start": 48.56,
+        "end": 49.64,
+        "text": "Always blame team",
+        "words": [
+          {
+            "start": 48.56,
+            "end": 49.12,
+            "word": "Always"
+          },
+          {
+            "start": 49.12,
+            "end": 49.4,
+            "word": "blame"
+          },
+          {
+            "start": 49.4,
+            "end": 49.64,
+            "word": "team"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975787834-406",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today) mb party today?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T12:01:45Z",
+      "url": "https://www.twitch.tv/videos/2975787834?t=0h6m46s",
+      "login": "dendi",
+      "language": "en",
+      "score": 28.4,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975787834-406.mp4"
+    }
+  },
+  "vod2975741426-7984": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон купує початкові предмети на стадії стратегії та аналізує доцільність Orchid проти ворожого піку.",
+    "reason": "Кліп містить лише вибір предметів у меню перед матчем, без геймплею, бійок чи яскравих емоцій.",
+    "best_start": 18.5,
+    "best_end": 42.0,
+    "peak_time": 28.0,
+    "hook": "Топсон аналізує закуп перед матчем",
+    "seo_line": "Topson Monkey King розбирає закуп проти Storm Spirit | Dota 2",
+    "caption": "Топсон розмірковує про доцільність покупки Orchid Malevolence проти Шторма та Войд Спіріта. Збираєте Орхід у таких іграх?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Шторм і Войд Спіріт, якби й була гра для Орхіда, то ця, але, мабуть..."
+      },
+      {
+        "i": 1,
+        "text": "все одно не варто."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 18.93,
+        "end": 41.42,
+        "text": "Storm and Void Spirit, if there ever was an Orchid game this would be it, but probably",
+        "words": [
+          {
+            "start": 18.93,
+            "end": 19.57,
+            "word": "Storm"
+          },
+          {
+            "start": 27.92,
+            "end": 29.02,
+            "word": "and"
+          },
+          {
+            "start": 29.02,
+            "end": 29.26,
+            "word": "Void"
+          },
+          {
+            "start": 29.26,
+            "end": 29.48,
+            "word": "Spirit,"
+          },
+          {
+            "start": 29.78,
+            "end": 31.58,
+            "word": "if"
+          },
+          {
+            "start": 31.58,
+            "end": 32.42,
+            "word": "there"
+          },
+          {
+            "start": 32.42,
+            "end": 32.66,
+            "word": "ever"
+          },
+          {
+            "start": 32.66,
+            "end": 33.26,
+            "word": "was"
+          },
+          {
+            "start": 33.26,
+            "end": 33.44,
+            "word": "an"
+          },
+          {
+            "start": 33.44,
+            "end": 33.82,
+            "word": "Orchid"
+          },
+          {
+            "start": 33.82,
+            "end": 34.06,
+            "word": "game"
+          },
+          {
+            "start": 34.06,
+            "end": 34.26,
+            "word": "this"
+          },
+          {
+            "start": 34.26,
+            "end": 34.42,
+            "word": "would"
+          },
+          {
+            "start": 34.42,
+            "end": 34.72,
+            "word": "be"
+          },
+          {
+            "start": 34.72,
+            "end": 35.18,
+            "word": "it,"
+          },
+          {
+            "start": 35.2,
+            "end": 35.78,
+            "word": "but"
+          },
+          {
+            "start": 39.04,
+            "end": 41.42,
+            "word": "probably"
+          }
+        ]
+      },
+      {
+        "start": 41.42,
+        "end": 42.38,
+        "text": "still not good.",
+        "words": [
+          {
+            "start": 41.42,
+            "end": 41.76,
+            "word": "still"
+          },
+          {
+            "start": 41.76,
+            "end": 42.18,
+            "word": "not"
+          },
+          {
+            "start": 42.18,
+            "end": 42.38,
+            "word": "good."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-7984",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=2h13m4s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-7984.mp4"
+    }
+  },
+  "vod2975741426-8191": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон робить швидке вбивство на міді та спокійно продовжує фармити лінію.",
+    "reason": "Низька динаміка: після швидкого кілла на початку кліпу йде майже 40 секунд пасивного фарму та спокійних роздумів без емоцій.",
+    "best_start": 0.0,
+    "best_end": 6.5,
+    "peak_time": 5.0,
+    "hook": "Топсон забрав ворожого мідлайнера на старті",
+    "seo_line": "Topson Monkey King забрав мідлайнера Dota 2",
+    "caption": "Топсон на Monkey King легенько забирає соломідника на самому початку гри. Часто виграєте мід на перших хвилинах?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 1,
+        "text": "Гадаю, так"
+      },
+      {
+        "i": 2,
+        "text": "Все нормально"
+      },
+      {
+        "i": 3,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 4,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 5,
+        "text": "Гадаю, так"
+      },
+      {
+        "i": 6,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 7,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 8,
+        "text": "Я більше не можу тиснути на цій лінії"
+      },
+      {
+        "i": 9,
+        "text": "Думаю, ми можемо це викупити"
+      },
+      {
+        "i": 10,
+        "text": "Так, це стається за хвилину"
+      },
+      {
+        "i": 11,
+        "text": "Тож, думаю, гра стає пасивною"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 8.56,
+        "end": 10.88,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 8.56,
+            "end": 9.02,
+            "word": "I"
+          },
+          {
+            "start": 9.02,
+            "end": 9.06,
+            "word": "think"
+          },
+          {
+            "start": 9.06,
+            "end": 9.38,
+            "word": "we"
+          },
+          {
+            "start": 9.38,
+            "end": 9.98,
+            "word": "can"
+          },
+          {
+            "start": 9.98,
+            "end": 10.88,
+            "word": "buy"
+          },
+          {
+            "start": 10.88,
+            "end": 10.88,
+            "word": "this"
+          },
+          {
+            "start": 10.88,
+            "end": 10.88,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 10.88,
+        "end": 11.72,
+        "text": "I think so",
+        "words": [
+          {
+            "start": 10.88,
+            "end": 11.1,
+            "word": "I"
+          },
+          {
+            "start": 11.1,
+            "end": 11.38,
+            "word": "think"
+          },
+          {
+            "start": 11.38,
+            "end": 11.72,
+            "word": "so"
+          }
+        ]
+      },
+      {
+        "start": 15.94,
+        "end": 16.72,
+        "text": "That's fine",
+        "words": [
+          {
+            "start": 15.94,
+            "end": 16.5,
+            "word": "That's"
+          },
+          {
+            "start": 16.5,
+            "end": 16.72,
+            "word": "fine"
+          }
+        ]
+      },
+      {
+        "start": 17.82,
+        "end": 19.94,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 17.82,
+            "end": 18.38,
+            "word": "I"
+          },
+          {
+            "start": 18.38,
+            "end": 18.5,
+            "word": "think"
+          },
+          {
+            "start": 18.5,
+            "end": 18.8,
+            "word": "we"
+          },
+          {
+            "start": 18.8,
+            "end": 18.8,
+            "word": "can"
+          },
+          {
+            "start": 18.8,
+            "end": 18.92,
+            "word": "buy"
+          },
+          {
+            "start": 18.92,
+            "end": 19.94,
+            "word": "this"
+          },
+          {
+            "start": 19.94,
+            "end": 19.94,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 19.94,
+        "end": 25.58,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 19.94,
+            "end": 20.4,
+            "word": "I"
+          },
+          {
+            "start": 20.4,
+            "end": 21.96,
+            "word": "think"
+          },
+          {
+            "start": 21.96,
+            "end": 22.32,
+            "word": "we"
+          },
+          {
+            "start": 22.32,
+            "end": 22.32,
+            "word": "can"
+          },
+          {
+            "start": 22.32,
+            "end": 23.42,
+            "word": "buy"
+          },
+          {
+            "start": 23.42,
+            "end": 25.24,
+            "word": "this"
+          },
+          {
+            "start": 25.24,
+            "end": 25.58,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 25.58,
+        "end": 28.69,
+        "text": "I think so",
+        "words": [
+          {
+            "start": 25.58,
+            "end": 25.58,
+            "word": "I"
+          },
+          {
+            "start": 27.89,
+            "end": 28.43,
+            "word": "think"
+          },
+          {
+            "start": 28.43,
+            "end": 28.69,
+            "word": "so"
+          }
+        ]
+      },
+      {
+        "start": 28.69,
+        "end": 29.59,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 28.69,
+            "end": 28.69,
+            "word": "I"
+          },
+          {
+            "start": 28.69,
+            "end": 28.75,
+            "word": "think"
+          },
+          {
+            "start": 28.75,
+            "end": 28.75,
+            "word": "we"
+          },
+          {
+            "start": 28.75,
+            "end": 28.75,
+            "word": "can"
+          },
+          {
+            "start": 28.75,
+            "end": 29.03,
+            "word": "buy"
+          },
+          {
+            "start": 29.03,
+            "end": 29.39,
+            "word": "this"
+          },
+          {
+            "start": 29.39,
+            "end": 29.59,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 29.59,
+        "end": 29.89,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 29.59,
+            "end": 29.59,
+            "word": "I"
+          },
+          {
+            "start": 29.59,
+            "end": 29.59,
+            "word": "think"
+          },
+          {
+            "start": 29.59,
+            "end": 29.59,
+            "word": "we"
+          },
+          {
+            "start": 29.59,
+            "end": 29.59,
+            "word": "can"
+          },
+          {
+            "start": 29.59,
+            "end": 29.59,
+            "word": "buy"
+          },
+          {
+            "start": 29.59,
+            "end": 29.89,
+            "word": "this"
+          },
+          {
+            "start": 29.89,
+            "end": 29.89,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 33.31,
+        "end": 35.35,
+        "text": "There's no way for me to press round this lane anymore",
+        "words": [
+          {
+            "start": 33.31,
+            "end": 33.81,
+            "word": "There's"
+          },
+          {
+            "start": 33.81,
+            "end": 33.91,
+            "word": "no"
+          },
+          {
+            "start": 33.91,
+            "end": 34.05,
+            "word": "way"
+          },
+          {
+            "start": 34.05,
+            "end": 34.17,
+            "word": "for"
+          },
+          {
+            "start": 34.17,
+            "end": 34.29,
+            "word": "me"
+          },
+          {
+            "start": 34.29,
+            "end": 34.37,
+            "word": "to"
+          },
+          {
+            "start": 34.37,
+            "end": 34.57,
+            "word": "press"
+          },
+          {
+            "start": 34.57,
+            "end": 34.79,
+            "word": "round"
+          },
+          {
+            "start": 34.79,
+            "end": 34.93,
+            "word": "this"
+          },
+          {
+            "start": 34.93,
+            "end": 35.07,
+            "word": "lane"
+          },
+          {
+            "start": 35.07,
+            "end": 35.35,
+            "word": "anymore"
+          }
+        ]
+      },
+      {
+        "start": 35.35,
+        "end": 36.65,
+        "text": "I think we can buy this back",
+        "words": [
+          {
+            "start": 35.35,
+            "end": 35.61,
+            "word": "I"
+          },
+          {
+            "start": 35.61,
+            "end": 35.77,
+            "word": "think"
+          },
+          {
+            "start": 35.77,
+            "end": 36.21,
+            "word": "we"
+          },
+          {
+            "start": 36.21,
+            "end": 36.21,
+            "word": "can"
+          },
+          {
+            "start": 36.21,
+            "end": 36.37,
+            "word": "buy"
+          },
+          {
+            "start": 36.37,
+            "end": 36.37,
+            "word": "this"
+          },
+          {
+            "start": 36.37,
+            "end": 36.65,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 36.65,
+        "end": 39.61,
+        "text": "Yeah, this ever happens in a minute",
+        "words": [
+          {
+            "start": 36.65,
+            "end": 37.03,
+            "word": "Yeah,"
+          },
+          {
+            "start": 37.03,
+            "end": 37.57,
+            "word": "this"
+          },
+          {
+            "start": 37.57,
+            "end": 38.87,
+            "word": "ever"
+          },
+          {
+            "start": 38.87,
+            "end": 39.19,
+            "word": "happens"
+          },
+          {
+            "start": 39.19,
+            "end": 39.35,
+            "word": "in"
+          },
+          {
+            "start": 39.35,
+            "end": 39.35,
+            "word": "a"
+          },
+          {
+            "start": 39.35,
+            "end": 39.61,
+            "word": "minute"
+          }
+        ]
+      },
+      {
+        "start": 39.61,
+        "end": 41.23,
+        "text": "So I think it's getting passive",
+        "words": [
+          {
+            "start": 39.61,
+            "end": 40.15,
+            "word": "So"
+          },
+          {
+            "start": 40.15,
+            "end": 40.27,
+            "word": "I"
+          },
+          {
+            "start": 40.27,
+            "end": 40.41,
+            "word": "think"
+          },
+          {
+            "start": 40.41,
+            "end": 40.73,
+            "word": "it's"
+          },
+          {
+            "start": 40.73,
+            "end": 40.87,
+            "word": "getting"
+          },
+          {
+            "start": 40.87,
+            "end": 41.23,
+            "word": "passive"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-8191",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=2h16m31s",
+      "login": "topson",
+      "language": "en",
+      "score": 21.5,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-8191.mp4"
+    }
+  },
+  "MildJollyMarrowTheRinger-XhKn2HTmEcKT9UXe": {
+    "highlight_score": 4,
+    "is_dota_gameplay": true,
+    "hero": "Rubick",
+    "hero_source": "hud",
+    "what_happens": "Денді на Rubick бере участь у замісі в лісі та спокійно коментує гру.",
+    "reason": "У кліпі відсутній яскравий емоційний вибух, конфлікт у войсі чи епічний хайлайт, це звичайна рутинна сутичка.",
+    "best_start": 33.0,
+    "best_end": 50.0,
+    "peak_time": 41.0,
+    "hook": "Денді оцінює дії своєї команди",
+    "seo_line": "Dendi Rubick файт у лісі та коментарі | Dota 2",
+    "caption": "Денді розмірковує про дії союзників прямо під час масового замісу. А ви часто коментуєте гру вголос?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ваша середня вежа під атакою."
+      },
+      {
+        "i": 1,
+        "text": "Я десь там усередині."
+      },
+      {
+        "i": 2,
+        "text": "А ти?"
+      },
+      {
+        "i": 3,
+        "text": "Чи може цей хлопець це перевірити?"
+      },
+      {
+        "i": 4,
+        "text": "Так."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 32.0,
+        "end": 34.32,
+        "text": "Your middle tower is under attack.",
+        "words": [
+          {
+            "start": 32.0,
+            "end": 32.84,
+            "word": "Your"
+          },
+          {
+            "start": 32.84,
+            "end": 33.04,
+            "word": "middle"
+          },
+          {
+            "start": 33.04,
+            "end": 33.44,
+            "word": "tower"
+          },
+          {
+            "start": 33.44,
+            "end": 33.76,
+            "word": "is"
+          },
+          {
+            "start": 33.76,
+            "end": 33.96,
+            "word": "under"
+          },
+          {
+            "start": 33.96,
+            "end": 34.32,
+            "word": "attack."
+          }
+        ]
+      },
+      {
+        "start": 36.14,
+        "end": 37.8,
+        "text": "I'm somewhere in it.",
+        "words": [
+          {
+            "start": 36.14,
+            "end": 36.98,
+            "word": "I'm"
+          },
+          {
+            "start": 36.98,
+            "end": 36.98,
+            "word": "somewhere"
+          },
+          {
+            "start": 36.98,
+            "end": 37.68,
+            "word": "in"
+          },
+          {
+            "start": 37.68,
+            "end": 37.8,
+            "word": "it."
+          }
+        ]
+      },
+      {
+        "start": 41.92,
+        "end": 43.02,
+        "text": "And you?",
+        "words": [
+          {
+            "start": 41.92,
+            "end": 41.92,
+            "word": "And"
+          },
+          {
+            "start": 41.92,
+            "end": 43.02,
+            "word": "you?"
+          }
+        ]
+      },
+      {
+        "start": 45.94,
+        "end": 47.92,
+        "text": "Could this guy check it?",
+        "words": [
+          {
+            "start": 45.94,
+            "end": 46.78,
+            "word": "Could"
+          },
+          {
+            "start": 46.78,
+            "end": 47.32,
+            "word": "this"
+          },
+          {
+            "start": 47.32,
+            "end": 47.44,
+            "word": "guy"
+          },
+          {
+            "start": 47.44,
+            "end": 47.74,
+            "word": "check"
+          },
+          {
+            "start": 47.74,
+            "end": 47.92,
+            "word": "it?"
+          }
+        ]
+      },
+      {
+        "start": 48.34,
+        "end": 48.56,
+        "text": "Yeah.",
+        "words": [
+          {
+            "start": 48.34,
+            "end": 48.56,
+            "word": "Yeah."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "MildJollyMarrowTheRinger-XhKn2HTmEcKT9UXe",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "this week",
+      "title": "nish nish nish",
+      "views": 19,
+      "duration": 60,
+      "created_at": "2027-01-01T16:37:23Z",
+      "url": "https://www.twitch.tv/dendi/clip/MildJollyMarrowTheRinger-XhKn2HTmEcKT9UXe",
+      "language": "en",
+      "score": 0.75
+    }
   }
 }
