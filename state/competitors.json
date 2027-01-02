@@ -40949,6 +40949,205 @@
    "heroes": [],
    "language": "English",
    "who": "Kaori, Topson, 9Class"
+  },
+  "FlHORR5ba6c": {
+   "kind": "flop",
+   "url": "https://www.youtube.com/watch?v=FlHORR5ba6c",
+   "channel": "Rampage Clip TV",
+   "title": "Bex & Bogg BRUTAL Play #dota2 #дота2",
+   "published": "2026-12-27T11:00:07+00:00",
+   "views": 1285,
+   "ratio": 0.17,
+   "analysed_at": "2027-01-02T00:33:10+00:00",
+   "model": "gemini-flash-latest",
+   "duration_s": 23.9,
+   "content_type": "outplay",
+   "first_2s_visual": "Windranger moving through Dire jungle near river, teamfight visual clutter starting with spells flying",
+   "first_2s_audio": "In-game fight sound effects, spell casting, auto-attack impacts",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Windranger approaches teamfight near Dire jungle ramp"
+    },
+    {
+     "t": 3,
+     "what": "Teamfight breaks out with Focus Fire activated, particle effects exploding"
+    },
+    {
+     "t": 9,
+     "what": "Phoenix Supernova and multiple AoE spells cast in the cluster"
+    },
+    {
+     "t": 10,
+     "what": "Double kill announcement appears on screen"
+    },
+    {
+     "t": 12,
+     "what": "Triple kill announcement as Windranger melts targets"
+    },
+    {
+     "t": 15,
+     "what": "Ultra kill announcement secured amidst chaos"
+    },
+    {
+     "t": 19,
+     "what": "Windranger focuses down the final enemy hero"
+    },
+    {
+     "t": 22,
+     "what": "Rampage announcement pops up"
+    },
+    {
+     "t": 23,
+     "what": "Video cuts abruptly right after the Rampage sound"
+    }
+   ],
+   "payoff_at_s": 22.0,
+   "ending": "cut right after the Rampage sound",
+   "loops": false,
+   "layout": "Vertical 9:16 crop of standard Dota 2 spectator screen with HUD top bar and bottom hero panel preserved, black borders with channel logo at top",
+   "editing": "Clean replay cut, no additional zooms, no meme cuts, watermark overlay in center-bottom",
+   "subtitles": "none",
+   "sound": "Standard in-game Dota 2 sound effects and default kill announcer",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Name drop of an unknown pub player ('Bex & Bogg') with generic hyperbole ('BRUTAL Play'), giving viewers zero reason to click or care",
+   "why": "It flopped because it is just a generic pub Rampage replay. In the first 2 seconds there is no hook text, no facecam, no streamer commentary, and no distinct build or funny situation—just visual particle spam. Spectating an unknown player right-clicking enemies to a standard Rampage lacks personality and retention power compared to pro plays or streamer rage clips.",
+   "copy_for_us": "Never post raw Rampages of unknown players without a clear storyline or hook. For our bot, prioritize streamer reactions/cam and add clear bold Ukrainian subtitles explaining why the play is impressive or funny in the first second.",
+   "replicable": 3,
+   "heroes": [
+    "Windranger",
+    "Phoenix",
+    "Sand King",
+    "Pugna"
+   ],
+   "language": "en",
+   "who": "unknown"
+  },
+  "AMBfE3Ajra8": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=AMBfE3Ajra8",
+   "channel": "Rampage Clip TV",
+   "title": "Faceless Void INSANE Chrono #dota2 #дота2",
+   "published": "2026-12-31T11:00:13+00:00",
+   "views": 29730,
+   "ratio": 4.03,
+   "analysed_at": "2027-01-02T00:34:32+00:00",
+   "model": "gemini-3.5-flash",
+   "duration_s": 38,
+   "content_type": "outplay",
+   "first_2s_visual": "Faceless Void moving along the mid lane toward enemy heroes with UI HUD visible at the bottom.",
+   "first_2s_audio": "In-game Dota 2 hero attack sounds and spell casting audio.",
+   "hook_text": "none",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Faceless Void advances down mid lane toward teamfight area."
+    },
+    {
+     "t": 5,
+     "what": "Teamfight erupts near Radiant mid tower."
+    },
+    {
+     "t": 9,
+     "what": "Faceless Void casts Chronosphere, catching multiple enemy heroes."
+    },
+    {
+     "t": 14,
+     "what": "Void attacks frozen enemies inside Chronosphere with team spell support."
+    },
+    {
+     "t": 17,
+     "what": "Chronosphere expires; Void gets Double Kill."
+    },
+    {
+     "t": 22,
+     "what": "Void pursues fleeing enemies and secures Triple Kill."
+    },
+    {
+     "t": 29,
+     "what": "Void continues chasing into the jungle area, landing Ultra Kill."
+    },
+    {
+     "t": 37,
+     "what": "Void gets final kill for the RAMPAGE announcement."
+    }
+   ],
+   "payoff_at_s": 37,
+   "ending": "Cuts right after the Rampage screen banner and announcer voice line.",
+   "loops": false,
+   "layout": "9:16 vertical crop centered on Faceless Void action with black padding top and bottom.",
+   "editing": "Raw gameplay camera clip with watermark text added in lower center.",
+   "subtitles": "none",
+   "sound": "In-game hero dialogue, spell sound effects, and standard Dota 2 killstreak announcer audio.",
+   "emotion": "awe",
+   "context_needed": false,
+   "title_analysis": "Uses high-hype phrasing ('INSANE Chrono') along with language-targeted hashtags (#dota2 #дота2) to capture search traffic for big play highlights.",
+   "why": "The video succeeded (4x channel average) because it features a clear escalation path. Dropping a multi-man Chronosphere at sec 9 hooks viewers, and sequential kill announcements (Double at sec 17, Triple at sec 22, Ultra at sec 29, Rampage at sec 37) force high viewer retention all the way to the end.",
+   "copy_for_us": "Select Twitch clips that feature a multi-kill escalation leading up to a Rampage so viewers are compelled to watch through to the final payoff at the very end.",
+   "replicable": 4,
+   "heroes": [
+    "Faceless Void"
+   ],
+   "language": "English",
+   "who": "unknown"
+  },
+  "1sQk9R-7uvU": {
+   "kind": "winner",
+   "url": "https://www.youtube.com/watch?v=1sQk9R-7uvU",
+   "channel": "Dota Labyrinth",
+   "title": "#dota2",
+   "published": "2026-12-25T16:37:40+00:00",
+   "views": 14207,
+   "ratio": 3.99,
+   "analysed_at": "2027-01-02T00:36:00+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "duration_s": 19,
+   "content_type": "streamer rage",
+   "first_2s_visual": "Split screen showing streamer Gorgc with glasses and headphones on top, and gameplay of Tiny fighting in the river on the bottom.",
+   "first_2s_audio": "Game sounds and a streamer whispering 'He's just being mean'.",
+   "hook_text": "Madness on him",
+   "beats": [
+    {
+     "t": 0,
+     "what": "Streamer facing camera while Tiny starts fighting near bottom river rune."
+    },
+    {
+     "t": 2,
+     "what": "Tiny gets stunned and takes heavy damage in team fight."
+    },
+    {
+     "t": 6,
+     "what": "Ad banner pops up for a promo code while streamer complains."
+    },
+    {
+     "t": 11,
+     "what": "Gameplay resumes with Tiny buying and using Mask of Madness."
+    },
+    {
+     "t": 17,
+     "what": "Tiny dies to enemy attacks, leading to first blood."
+    }
+   ],
+   "payoff_at_s": 18,
+   "ending": "cut right after the death and first blood announcement",
+   "loops": false,
+   "layout": "9:16 vertical crop with facecam on top and gameplay on bottom",
+   "editing": "split-screen layout, pop-up promotional banner inserted mid-video, standard game audio and microphone commentary",
+   "subtitles": "white word-by-word captions at the bottom center of the gameplay screen",
+   "sound": "streamer voice commentary, standard Dota 2 sound effects and announcer voice",
+   "emotion": "schadenfreude",
+   "context_needed": false,
+   "title_analysis": "uses hashtag for discoverability",
+   "why": "The video succeeded because of the recognizable streamer reaction combined with a humorous misplay (buying Madness and immediately dying), creating high engagement within a short 19-second duration.",
+   "copy_for_us": "Always pair pro streamer facecams with funny early game item fails like Mask of Madness to instantly hook viewers.",
+   "replicable": 4,
+   "heroes": [
+    "Tiny"
+   ],
+   "language": "English",
+   "who": "Gorgc"
   }
  },
  "synth_at": "2027-01-01T14:02:10+00:00",
