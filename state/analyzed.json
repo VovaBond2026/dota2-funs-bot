@@ -135889,5 +135889,115 @@
       "language": "en",
       "score": 0.67
     }
+  },
+  "MistyCulturedRingCorgiDerp-L5r0UNBa7ePVmCpw": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Topson сидить на екрані вибору героїв перед матчем і вітає з Новим роком.",
+    "reason": "На відео лише екран драфту та очікування гри без ігрових моментів чи яскравих емоцій.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 10.0,
+    "hook": "Топсон на драфті перед матчем",
+    "seo_line": "Topson на екрані драфту Dota 2",
+    "caption": "Топсон готується до чергового матчу в Dota 2. Часто дивитеся його стріми?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "З Новим роком."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 10.45,
+        "end": 11.47,
+        "text": "I've been with you, Rah.",
+        "words": [
+          {
+            "start": 10.45,
+            "end": 10.75,
+            "word": "I've"
+          },
+          {
+            "start": 10.75,
+            "end": 10.97,
+            "word": "been"
+          },
+          {
+            "start": 10.97,
+            "end": 11.19,
+            "word": "with"
+          },
+          {
+            "start": 11.19,
+            "end": 11.37,
+            "word": "you,"
+          },
+          {
+            "start": 11.41,
+            "end": 11.47,
+            "word": "Rah."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "MistyCulturedRingCorgiDerp-L5r0UNBa7ePVmCpw",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "Hi",
+      "views": 256,
+      "duration": 30,
+      "created_at": "2027-01-01T11:20:40Z",
+      "url": "https://www.twitch.tv/topson/clip/MistyCulturedRingCorgiDerp-L5r0UNBa7ePVmCpw",
+      "language": "en",
+      "score": 3.63
+    }
+  },
+  "PunchyCredulousSparrowRaccAttack-qZPoEmSenczI6CCQ": {
+    "highlight_score": 1,
+    "is_dota_gameplay": false,
+    "hero": "Batrider",
+    "hero_source": "hud",
+    "what_happens": "Стрімер перебуває на стадії піку та налаштування стратегії в меню Dota 2.",
+    "reason": "На відео зафіксовано лише меню вибору героїв та стадію стратегії без екшену чи геймплею.",
+    "best_start": 0.0,
+    "best_end": 15.0,
+    "peak_time": 1.0,
+    "hook": "Стадія вибору героя",
+    "seo_line": "qojqva Batrider стадія піку та стратегії Dota 2",
+    "caption": "Звичайна стадія піку перед початком матчу. На яких героях зараз граєте в ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#qojqva"
+    ],
+    "subtitles_uk": [],
+    "_model": "gemini-3.5-flash",
+    "segments": [],
+    "candidate": {
+      "id": "PunchyCredulousSparrowRaccAttack-qZPoEmSenczI6CCQ",
+      "streamer": "qojqva",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "RAnk 148! HAPPY NEW YEAR! !YOUTUBE !IG",
+      "views": 98,
+      "duration": 60,
+      "created_at": "2027-01-01T14:38:40Z",
+      "url": "https://www.twitch.tv/qojqva/clip/PunchyCredulousSparrowRaccAttack-qZPoEmSenczI6CCQ",
+      "language": "en",
+      "score": 1.68
+    }
   }
 }
