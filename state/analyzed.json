@@ -135301,5 +135301,593 @@
       "language": "en",
       "score": 0.6
     }
+  },
+  "SpoopyPoliteKoalaDoritosChip-pgwzrkU8ZLl_YLaG": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Timbersaw",
+    "hero_source": "hud",
+    "what_happens": "СінґСінґ гине від променів боса в Лабіринті Аганіма, проте його тіммейт на тоненького добиває Аганіма і витягує гру.",
+    "reason": "Події відбуваються у старому івент-моді Лабіринт Аганіма, стрімер гине посеред файту і просто коментує перемогу тіммейта.",
+    "best_start": 39.0,
+    "best_end": 58.0,
+    "peak_time": 55.5,
+    "hook": "СінґСінґ пройшов Лабіринт Аганіма на останніх секундах",
+    "seo_line": "SingSing Timbersaw пройшов Лабіринт Аганіма Dota 2",
+    "caption": "Шалена заруба проти фінального боса в Лабіринті Аганіма. А вам вдавалося пройти останній рівень складності?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#singsing"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Чувак, нереально, як ми взагалі це задоджили"
+      },
+      {
+        "i": 1,
+        "text": "Ти просто задоджив. Так, хлопці, ми зможемо, ми..."
+      },
+      {
+        "i": 2,
+        "text": "Ми закриємо це, заберіть коробки з маною, але якщо чесно, було б непогано не тягнути мене назад"
+      },
+      {
+        "i": 3,
+        "text": "настільки сильно, але мене..."
+      },
+      {
+        "i": 4,
+        "text": "просто вщент розплющило між цими променями"
+      },
+      {
+        "i": 5,
+        "text": "Так, о, цей довгий, здається..."
+      },
+      {
+        "i": 6,
+        "text": "Гори, заразо! Гарно!"
+      },
+      {
+        "i": 7,
+        "text": "Очистися вогнем!"
+      },
+      {
+        "i": 8,
+        "text": "Добре, хлопці, ми зробили це!"
+      },
+      {
+        "i": 9,
+        "text": "Ні, ні, ще ні, ще трошки. Гарно! Ми пройшли це!"
+      }
+    ],
+    "_model": "gemini-flash-latest",
+    "segments": [
+      {
+        "start": 1.17,
+        "end": 4.25,
+        "text": "Dude, there's no way how we dodged this",
+        "words": [
+          {
+            "start": 1.17,
+            "end": 1.83,
+            "word": "Dude,"
+          },
+          {
+            "start": 2.07,
+            "end": 2.35,
+            "word": "there's"
+          },
+          {
+            "start": 2.35,
+            "end": 2.55,
+            "word": "no"
+          },
+          {
+            "start": 2.55,
+            "end": 2.87,
+            "word": "way"
+          },
+          {
+            "start": 2.87,
+            "end": 3.11,
+            "word": "how"
+          },
+          {
+            "start": 3.11,
+            "end": 3.29,
+            "word": "we"
+          },
+          {
+            "start": 3.29,
+            "end": 3.69,
+            "word": "dodged"
+          },
+          {
+            "start": 3.69,
+            "end": 4.25,
+            "word": "this"
+          }
+        ]
+      },
+      {
+        "start": 6.09,
+        "end": 17.04,
+        "text": "You just dodged it. Well guys, we got this we",
+        "words": [
+          {
+            "start": 6.09,
+            "end": 6.53,
+            "word": "You"
+          },
+          {
+            "start": 6.53,
+            "end": 6.77,
+            "word": "just"
+          },
+          {
+            "start": 6.77,
+            "end": 7.01,
+            "word": "dodged"
+          },
+          {
+            "start": 7.01,
+            "end": 7.25,
+            "word": "it."
+          },
+          {
+            "start": 14.66,
+            "end": 15.1,
+            "word": "Well"
+          },
+          {
+            "start": 15.1,
+            "end": 15.28,
+            "word": "guys,"
+          },
+          {
+            "start": 15.36,
+            "end": 15.4,
+            "word": "we"
+          },
+          {
+            "start": 15.4,
+            "end": 15.52,
+            "word": "got"
+          },
+          {
+            "start": 15.52,
+            "end": 15.78,
+            "word": "this"
+          },
+          {
+            "start": 15.78,
+            "end": 17.04,
+            "word": "we"
+          }
+        ]
+      },
+      {
+        "start": 18.22,
+        "end": 25.41,
+        "text": "We got this guy's get these like at these mana boxes for you, but I'd appreciate you guys to that hold me back",
+        "words": [
+          {
+            "start": 18.22,
+            "end": 18.66,
+            "word": "We"
+          },
+          {
+            "start": 18.66,
+            "end": 18.84,
+            "word": "got"
+          },
+          {
+            "start": 18.84,
+            "end": 19.04,
+            "word": "this"
+          },
+          {
+            "start": 19.04,
+            "end": 19.38,
+            "word": "guy's"
+          },
+          {
+            "start": 19.38,
+            "end": 19.5,
+            "word": "get"
+          },
+          {
+            "start": 19.5,
+            "end": 19.66,
+            "word": "these"
+          },
+          {
+            "start": 19.66,
+            "end": 19.86,
+            "word": "like"
+          },
+          {
+            "start": 19.86,
+            "end": 20.02,
+            "word": "at"
+          },
+          {
+            "start": 20.02,
+            "end": 20.14,
+            "word": "these"
+          },
+          {
+            "start": 20.14,
+            "end": 20.32,
+            "word": "mana"
+          },
+          {
+            "start": 20.32,
+            "end": 20.56,
+            "word": "boxes"
+          },
+          {
+            "start": 20.56,
+            "end": 20.78,
+            "word": "for"
+          },
+          {
+            "start": 20.78,
+            "end": 20.9,
+            "word": "you,"
+          },
+          {
+            "start": 20.9,
+            "end": 20.98,
+            "word": "but"
+          },
+          {
+            "start": 20.98,
+            "end": 22.1,
+            "word": "I'd"
+          },
+          {
+            "start": 24.05,
+            "end": 24.29,
+            "word": "appreciate"
+          },
+          {
+            "start": 24.29,
+            "end": 24.53,
+            "word": "you"
+          },
+          {
+            "start": 24.53,
+            "end": 24.67,
+            "word": "guys"
+          },
+          {
+            "start": 24.67,
+            "end": 24.79,
+            "word": "to"
+          },
+          {
+            "start": 24.79,
+            "end": 24.91,
+            "word": "that"
+          },
+          {
+            "start": 24.91,
+            "end": 25.05,
+            "word": "hold"
+          },
+          {
+            "start": 25.05,
+            "end": 25.19,
+            "word": "me"
+          },
+          {
+            "start": 25.19,
+            "end": 25.41,
+            "word": "back"
+          }
+        ]
+      },
+      {
+        "start": 25.41,
+        "end": 27.37,
+        "text": "So much to be honest, but I",
+        "words": [
+          {
+            "start": 25.41,
+            "end": 25.65,
+            "word": "So"
+          },
+          {
+            "start": 25.65,
+            "end": 25.85,
+            "word": "much"
+          },
+          {
+            "start": 25.85,
+            "end": 26.01,
+            "word": "to"
+          },
+          {
+            "start": 26.01,
+            "end": 26.09,
+            "word": "be"
+          },
+          {
+            "start": 26.09,
+            "end": 26.27,
+            "word": "honest,"
+          },
+          {
+            "start": 26.29,
+            "end": 26.67,
+            "word": "but"
+          },
+          {
+            "start": 26.67,
+            "end": 27.37,
+            "word": "I"
+          }
+        ]
+      },
+      {
+        "start": 28.33,
+        "end": 31.65,
+        "text": "Got fucking squash between two of these beams",
+        "words": [
+          {
+            "start": 28.33,
+            "end": 28.47,
+            "word": "Got"
+          },
+          {
+            "start": 28.47,
+            "end": 29.11,
+            "word": "fucking"
+          },
+          {
+            "start": 29.11,
+            "end": 29.73,
+            "word": "squash"
+          },
+          {
+            "start": 29.73,
+            "end": 30.29,
+            "word": "between"
+          },
+          {
+            "start": 30.29,
+            "end": 30.95,
+            "word": "two"
+          },
+          {
+            "start": 30.95,
+            "end": 31.09,
+            "word": "of"
+          },
+          {
+            "start": 31.09,
+            "end": 31.23,
+            "word": "these"
+          },
+          {
+            "start": 31.23,
+            "end": 31.65,
+            "word": "beams"
+          }
+        ]
+      },
+      {
+        "start": 35.27,
+        "end": 39.04,
+        "text": "Yeah, oh, it's a long one trying I think",
+        "words": [
+          {
+            "start": 35.27,
+            "end": 35.71,
+            "word": "Yeah,"
+          },
+          {
+            "start": 35.71,
+            "end": 36.15,
+            "word": "oh,"
+          },
+          {
+            "start": 36.17,
+            "end": 36.25,
+            "word": "it's"
+          },
+          {
+            "start": 36.25,
+            "end": 36.33,
+            "word": "a"
+          },
+          {
+            "start": 36.33,
+            "end": 36.47,
+            "word": "long"
+          },
+          {
+            "start": 36.47,
+            "end": 37.23,
+            "word": "one"
+          },
+          {
+            "start": 38.48,
+            "end": 38.76,
+            "word": "trying"
+          },
+          {
+            "start": 38.76,
+            "end": 38.94,
+            "word": "I"
+          },
+          {
+            "start": 38.94,
+            "end": 39.04,
+            "word": "think"
+          }
+        ]
+      },
+      {
+        "start": 40.12,
+        "end": 41.84,
+        "text": "Burn bitch nice",
+        "words": [
+          {
+            "start": 40.12,
+            "end": 40.56,
+            "word": "Burn"
+          },
+          {
+            "start": 40.56,
+            "end": 41.0,
+            "word": "bitch"
+          },
+          {
+            "start": 41.0,
+            "end": 41.84,
+            "word": "nice"
+          }
+        ]
+      },
+      {
+        "start": 44.12,
+        "end": 45.78,
+        "text": "By fire be purged",
+        "words": [
+          {
+            "start": 44.12,
+            "end": 44.66,
+            "word": "By"
+          },
+          {
+            "start": 44.66,
+            "end": 45.02,
+            "word": "fire"
+          },
+          {
+            "start": 45.02,
+            "end": 45.24,
+            "word": "be"
+          },
+          {
+            "start": 45.24,
+            "end": 45.78,
+            "word": "purged"
+          }
+        ]
+      },
+      {
+        "start": 45.78,
+        "end": 48.42,
+        "text": "All right guys, we did it",
+        "words": [
+          {
+            "start": 45.78,
+            "end": 46.38,
+            "word": "All"
+          },
+          {
+            "start": 46.38,
+            "end": 47.36,
+            "word": "right"
+          },
+          {
+            "start": 47.36,
+            "end": 47.48,
+            "word": "guys,"
+          },
+          {
+            "start": 47.56,
+            "end": 47.66,
+            "word": "we"
+          },
+          {
+            "start": 47.66,
+            "end": 47.8,
+            "word": "did"
+          },
+          {
+            "start": 47.8,
+            "end": 48.42,
+            "word": "it"
+          }
+        ]
+      },
+      {
+        "start": 49.64,
+        "end": 56.14,
+        "text": "No, no, not yet one more. Nice. We did it",
+        "words": [
+          {
+            "start": 49.64,
+            "end": 50.28,
+            "word": "No,"
+          },
+          {
+            "start": 50.3,
+            "end": 50.42,
+            "word": "no,"
+          },
+          {
+            "start": 50.42,
+            "end": 50.52,
+            "word": "not"
+          },
+          {
+            "start": 50.52,
+            "end": 50.68,
+            "word": "yet"
+          },
+          {
+            "start": 50.68,
+            "end": 51.34,
+            "word": "one"
+          },
+          {
+            "start": 51.34,
+            "end": 51.62,
+            "word": "more."
+          },
+          {
+            "start": 53.84,
+            "end": 54.48,
+            "word": "Nice."
+          },
+          {
+            "start": 54.56,
+            "end": 54.96,
+            "word": "We"
+          },
+          {
+            "start": 54.96,
+            "end": 55.82,
+            "word": "did"
+          },
+          {
+            "start": 55.82,
+            "end": 56.14,
+            "word": "it"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "SpoopyPoliteKoalaDoritosChip-pgwzrkU8ZLl_YLaG",
+      "streamer": "SingSing",
+      "streamer_lang": "en",
+      "source": "last stream 2027-01-01",
+      "title": "HCGF little bit - DOTA EVENT GAMING AFTER !RIP1 !RIP2",
+      "views": 8,
+      "duration": 60,
+      "created_at": "2027-01-01T19:05:56Z",
+      "url": "https://www.twitch.tv/singsing/clip/SpoopyPoliteKoalaDoritosChip-pgwzrkU8ZLl_YLaG",
+      "language": "en",
+      "score": 0.67
+    }
   }
 }
