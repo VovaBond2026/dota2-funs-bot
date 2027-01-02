@@ -136145,5 +136145,202 @@
       "score": 18.8,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-61.mp4"
     }
+  },
+  "vod2975741426-1032": {
+    "highlight_score": 5,
+    "is_dota_gameplay": true,
+    "hero": "Oracle",
+    "hero_source": "hud",
+    "what_happens": "Топсон дивується і скаржиться, як їхня команда програла файт трьох сильних героїв проти двох слабких.",
+    "reason": "Звичайний момент із скаргами стрімера англійською мовою без яскравого фейлу чи епічного кілла.",
+    "best_start": 22.0,
+    "best_end": 37.0,
+    "peak_time": 30.0,
+    "hook": "Топсон у шоці від поразки 3 в 2",
+    "seo_line": "Topson Oracle дивується поразці у командному файті | Dota 2",
+    "caption": "Топсон так і не зрозумів, як вони програли заміс із перевагою у героях. Часто потрапляєте на такі дивні файти у соло-ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Я взагалі не розумію цю гру, як вони це роблять"
+      },
+      {
+        "i": 1,
+        "text": "з двома жахливими героями, коли у нас три сильних?"
+      }
+    ],
+    "_model": "gemini-3.6-flash",
+    "segments": [
+      {
+        "start": 14.32,
+        "end": 33.15,
+        "text": "13 room bottom, that's in each sense, I don't understand this game, how can they do this",
+        "words": [
+          {
+            "start": 14.32,
+            "end": 14.84,
+            "word": "13"
+          },
+          {
+            "start": 14.84,
+            "end": 15.0,
+            "word": "room"
+          },
+          {
+            "start": 15.0,
+            "end": 15.28,
+            "word": "bottom,"
+          },
+          {
+            "start": 22.73,
+            "end": 23.89,
+            "word": "that's"
+          },
+          {
+            "start": 23.89,
+            "end": 24.05,
+            "word": "in"
+          },
+          {
+            "start": 24.05,
+            "end": 24.23,
+            "word": "each"
+          },
+          {
+            "start": 24.23,
+            "end": 24.49,
+            "word": "sense,"
+          },
+          {
+            "start": 25.01,
+            "end": 26.27,
+            "word": "I"
+          },
+          {
+            "start": 26.27,
+            "end": 30.05,
+            "word": "don't"
+          },
+          {
+            "start": 30.05,
+            "end": 30.31,
+            "word": "understand"
+          },
+          {
+            "start": 30.31,
+            "end": 30.51,
+            "word": "this"
+          },
+          {
+            "start": 30.51,
+            "end": 30.69,
+            "word": "game,"
+          },
+          {
+            "start": 31.81,
+            "end": 32.29,
+            "word": "how"
+          },
+          {
+            "start": 32.29,
+            "end": 32.45,
+            "word": "can"
+          },
+          {
+            "start": 32.45,
+            "end": 32.65,
+            "word": "they"
+          },
+          {
+            "start": 32.65,
+            "end": 32.81,
+            "word": "do"
+          },
+          {
+            "start": 32.81,
+            "end": 33.15,
+            "word": "this"
+          }
+        ]
+      },
+      {
+        "start": 33.15,
+        "end": 36.79,
+        "text": "with two shitty heroes, when we have three strong heroes.",
+        "words": [
+          {
+            "start": 33.15,
+            "end": 33.41,
+            "word": "with"
+          },
+          {
+            "start": 33.41,
+            "end": 33.65,
+            "word": "two"
+          },
+          {
+            "start": 33.65,
+            "end": 33.89,
+            "word": "shitty"
+          },
+          {
+            "start": 33.89,
+            "end": 34.17,
+            "word": "heroes,"
+          },
+          {
+            "start": 35.77,
+            "end": 35.87,
+            "word": "when"
+          },
+          {
+            "start": 35.87,
+            "end": 35.99,
+            "word": "we"
+          },
+          {
+            "start": 35.99,
+            "end": 36.13,
+            "word": "have"
+          },
+          {
+            "start": 36.13,
+            "end": 36.29,
+            "word": "three"
+          },
+          {
+            "start": 36.29,
+            "end": 36.53,
+            "word": "strong"
+          },
+          {
+            "start": 36.53,
+            "end": 36.79,
+            "word": "heroes."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-1032",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=0h17m12s",
+      "login": "topson",
+      "language": "en",
+      "score": 17.7,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-1032.mp4"
+    }
   }
 }
