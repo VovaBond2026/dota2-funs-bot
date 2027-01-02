@@ -136342,5 +136342,750 @@
       "score": 17.7,
       "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-1032.mp4"
     }
+  },
+  "vod2975741426-2766": {
+    "highlight_score": 2,
+    "is_dota_gameplay": false,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Топсон у меню гри розбирає героїв та статистику матчів.",
+    "reason": "Це просто перегляд меню та статистика, без геймплею та динаміки, що не цікаво для TikTok.",
+    "best_start": 0.0,
+    "best_end": 10.0,
+    "peak_time": 1.0,
+    "hook": "Топсон розбирає статистику матчів",
+    "seo_line": "Топсон аналізує статистику та героїв у меню Dota 2",
+    "caption": "Цікаво аналізуєте свої ігри перед стартом? Як часто дивитесь статистику?",
+    "hashtags": [
+      "dota2",
+      "дота2",
+      "topson",
+      "дота2українською"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "думаю, його найбільша проблема в тому, що він супер слабкий для Аганіма"
+      },
+      {
+        "i": 1,
+        "text": "на лайні ти ніколи не виграєш свої лінії, ти просто будеш стояти внічию"
+      },
+      {
+        "i": 2,
+        "text": "особливо на офлейні, ти просто нічого особливого не робиш, а фармиш Аганім"
+      },
+      {
+        "i": 3,
+        "text": "якщо отримуєш Аганім — готовий до бою, і починаєш скейлитися в лейтгейм"
+      },
+      {
+        "i": 4,
+        "text": "ти стаєш найсильнішим героєм на лейті у всій грі, це смішна частина про нього"
+      }
+    ],
+    "_model": "gemini-3.5-flash-lite",
+    "segments": [
+      {
+        "start": 1.01,
+        "end": 11.4,
+        "text": "think he's biggest problem is like he's super weak for agonims like lane you",
+        "words": [
+          {
+            "start": 1.01,
+            "end": 1.67,
+            "word": "think"
+          },
+          {
+            "start": 1.67,
+            "end": 2.29,
+            "word": "he's"
+          },
+          {
+            "start": 2.29,
+            "end": 3.79,
+            "word": "biggest"
+          },
+          {
+            "start": 3.79,
+            "end": 4.23,
+            "word": "problem"
+          },
+          {
+            "start": 4.23,
+            "end": 4.61,
+            "word": "is"
+          },
+          {
+            "start": 4.61,
+            "end": 4.97,
+            "word": "like"
+          },
+          {
+            "start": 4.97,
+            "end": 5.23,
+            "word": "he's"
+          },
+          {
+            "start": 5.23,
+            "end": 5.41,
+            "word": "super"
+          },
+          {
+            "start": 5.41,
+            "end": 5.69,
+            "word": "weak"
+          },
+          {
+            "start": 5.69,
+            "end": 5.93,
+            "word": "for"
+          },
+          {
+            "start": 5.93,
+            "end": 6.41,
+            "word": "agonims"
+          },
+          {
+            "start": 6.41,
+            "end": 7.51,
+            "word": "like"
+          },
+          {
+            "start": 10.8,
+            "end": 11.16,
+            "word": "lane"
+          },
+          {
+            "start": 11.16,
+            "end": 11.4,
+            "word": "you"
+          }
+        ]
+      },
+      {
+        "start": 11.4,
+        "end": 19.18,
+        "text": "will never like win your lanes really you will just draw it's on off lane",
+        "words": [
+          {
+            "start": 11.4,
+            "end": 11.52,
+            "word": "will"
+          },
+          {
+            "start": 11.52,
+            "end": 11.76,
+            "word": "never"
+          },
+          {
+            "start": 11.76,
+            "end": 12.22,
+            "word": "like"
+          },
+          {
+            "start": 12.22,
+            "end": 12.96,
+            "word": "win"
+          },
+          {
+            "start": 12.96,
+            "end": 13.12,
+            "word": "your"
+          },
+          {
+            "start": 13.12,
+            "end": 13.38,
+            "word": "lanes"
+          },
+          {
+            "start": 13.38,
+            "end": 13.7,
+            "word": "really"
+          },
+          {
+            "start": 13.7,
+            "end": 14.24,
+            "word": "you"
+          },
+          {
+            "start": 14.24,
+            "end": 14.38,
+            "word": "will"
+          },
+          {
+            "start": 14.38,
+            "end": 14.62,
+            "word": "just"
+          },
+          {
+            "start": 14.62,
+            "end": 15.22,
+            "word": "draw"
+          },
+          {
+            "start": 15.22,
+            "end": 16.22,
+            "word": "it's"
+          },
+          {
+            "start": 18.66,
+            "end": 18.82,
+            "word": "on"
+          },
+          {
+            "start": 18.82,
+            "end": 19.04,
+            "word": "off"
+          },
+          {
+            "start": 19.04,
+            "end": 19.18,
+            "word": "lane"
+          }
+        ]
+      },
+      {
+        "start": 19.18,
+        "end": 23.88,
+        "text": "especially you just you're not really doing much just farming agonims once",
+        "words": [
+          {
+            "start": 19.18,
+            "end": 19.44,
+            "word": "especially"
+          },
+          {
+            "start": 19.44,
+            "end": 19.86,
+            "word": "you"
+          },
+          {
+            "start": 19.86,
+            "end": 20.08,
+            "word": "just"
+          },
+          {
+            "start": 20.08,
+            "end": 20.86,
+            "word": "you're"
+          },
+          {
+            "start": 20.86,
+            "end": 20.98,
+            "word": "not"
+          },
+          {
+            "start": 20.98,
+            "end": 21.2,
+            "word": "really"
+          },
+          {
+            "start": 21.2,
+            "end": 21.42,
+            "word": "doing"
+          },
+          {
+            "start": 21.42,
+            "end": 21.8,
+            "word": "much"
+          },
+          {
+            "start": 21.8,
+            "end": 22.64,
+            "word": "just"
+          },
+          {
+            "start": 22.64,
+            "end": 22.86,
+            "word": "farming"
+          },
+          {
+            "start": 22.86,
+            "end": 23.4,
+            "word": "agonims"
+          },
+          {
+            "start": 23.4,
+            "end": 23.88,
+            "word": "once"
+          }
+        ]
+      },
+      {
+        "start": 23.88,
+        "end": 31.84,
+        "text": "you get agonims yeah you are good to go and you scale you scale into late",
+        "words": [
+          {
+            "start": 23.88,
+            "end": 24.02,
+            "word": "you"
+          },
+          {
+            "start": 24.02,
+            "end": 24.14,
+            "word": "get"
+          },
+          {
+            "start": 24.14,
+            "end": 24.64,
+            "word": "agonims"
+          },
+          {
+            "start": 24.64,
+            "end": 24.82,
+            "word": "yeah"
+          },
+          {
+            "start": 24.82,
+            "end": 25.06,
+            "word": "you"
+          },
+          {
+            "start": 25.06,
+            "end": 25.66,
+            "word": "are"
+          },
+          {
+            "start": 25.66,
+            "end": 27.06,
+            "word": "good"
+          },
+          {
+            "start": 27.06,
+            "end": 27.42,
+            "word": "to"
+          },
+          {
+            "start": 27.42,
+            "end": 27.64,
+            "word": "go"
+          },
+          {
+            "start": 27.64,
+            "end": 28.66,
+            "word": "and"
+          },
+          {
+            "start": 30.42,
+            "end": 30.52,
+            "word": "you"
+          },
+          {
+            "start": 30.52,
+            "end": 30.84,
+            "word": "scale"
+          },
+          {
+            "start": 30.84,
+            "end": 31.24,
+            "word": "you"
+          },
+          {
+            "start": 31.24,
+            "end": 31.44,
+            "word": "scale"
+          },
+          {
+            "start": 31.44,
+            "end": 31.62,
+            "word": "into"
+          },
+          {
+            "start": 31.62,
+            "end": 31.84,
+            "word": "late"
+          }
+        ]
+      },
+      {
+        "start": 31.84,
+        "end": 39.04,
+        "text": "game like you're like the hardest scaling hero in the in the game that's",
+        "words": [
+          {
+            "start": 31.84,
+            "end": 32.1,
+            "word": "game"
+          },
+          {
+            "start": 34.56,
+            "end": 35.66,
+            "word": "like"
+          },
+          {
+            "start": 35.66,
+            "end": 35.82,
+            "word": "you're"
+          },
+          {
+            "start": 35.82,
+            "end": 35.98,
+            "word": "like"
+          },
+          {
+            "start": 35.98,
+            "end": 36.08,
+            "word": "the"
+          },
+          {
+            "start": 36.08,
+            "end": 36.3,
+            "word": "hardest"
+          },
+          {
+            "start": 36.3,
+            "end": 36.76,
+            "word": "scaling"
+          },
+          {
+            "start": 36.76,
+            "end": 37.14,
+            "word": "hero"
+          },
+          {
+            "start": 37.14,
+            "end": 37.38,
+            "word": "in"
+          },
+          {
+            "start": 37.38,
+            "end": 37.5,
+            "word": "the"
+          },
+          {
+            "start": 37.5,
+            "end": 37.76,
+            "word": "in"
+          },
+          {
+            "start": 37.76,
+            "end": 37.86,
+            "word": "the"
+          },
+          {
+            "start": 37.86,
+            "end": 38.12,
+            "word": "game"
+          },
+          {
+            "start": 38.12,
+            "end": 39.04,
+            "word": "that's"
+          }
+        ]
+      },
+      {
+        "start": 41.63,
+        "end": 42.61,
+        "text": "the funny part about him",
+        "words": [
+          {
+            "start": 41.63,
+            "end": 41.71,
+            "word": "the"
+          },
+          {
+            "start": 41.71,
+            "end": 41.91,
+            "word": "funny"
+          },
+          {
+            "start": 41.91,
+            "end": 42.15,
+            "word": "part"
+          },
+          {
+            "start": 42.15,
+            "end": 42.39,
+            "word": "about"
+          },
+          {
+            "start": 42.39,
+            "end": 42.61,
+            "word": "him"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-2766",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=0h46m6s",
+      "login": "topson",
+      "language": "en",
+      "score": 22.6,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-2766.mp4"
+    }
+  },
+  "vod2975741426-3230": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон грає на Monkey King на центральній лінії, отримує шкоду і спокійно коментує пересування гравців по карті.",
+    "reason": "Звичайний розмірений геймплей на перших хвилинах гри без яскравих вбивств, епічних розворотів чи високих емоцій.",
+    "best_start": 20.0,
+    "best_end": 36.0,
+    "peak_time": 24.0,
+    "hook": "Топсон оцінює муви своїх тіммейтів",
+    "seo_line": "Topson Monkey King здивований розміщенням гравців на карті Dota 2",
+    "caption": "Топсон не розуміє, чому тіммейти залишають свої лінії на перших хвилинах. Часто таке бачите у соло-ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Це закінчується тут!"
+      },
+      {
+        "i": 1,
+        "text": "Іди сюди і допоможи!"
+      },
+      {
+        "i": 2,
+        "text": "Так боляче."
+      },
+      {
+        "i": 3,
+        "text": "Саме так."
+      },
+      {
+        "i": 4,
+        "text": "Чому він тут?"
+      },
+      {
+        "i": 5,
+        "text": "Просто йди грай вниз."
+      },
+      {
+        "i": 6,
+        "text": "Йди грай вниз."
+      },
+      {
+        "i": 7,
+        "text": "Ти кидаєш свою лінію."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 6.42,
+        "end": 8.18,
+        "text": "It ends here!",
+        "words": [
+          {
+            "start": 6.42,
+            "end": 7.0,
+            "word": "It"
+          },
+          {
+            "start": 7.0,
+            "end": 7.6,
+            "word": "ends"
+          },
+          {
+            "start": 7.6,
+            "end": 8.18,
+            "word": "here!"
+          }
+        ]
+      },
+      {
+        "start": 8.94,
+        "end": 10.26,
+        "text": "Get over here and help!",
+        "words": [
+          {
+            "start": 8.94,
+            "end": 9.46,
+            "word": "Get"
+          },
+          {
+            "start": 9.46,
+            "end": 9.7,
+            "word": "over"
+          },
+          {
+            "start": 9.7,
+            "end": 9.92,
+            "word": "here"
+          },
+          {
+            "start": 9.92,
+            "end": 10.06,
+            "word": "and"
+          },
+          {
+            "start": 10.06,
+            "end": 10.26,
+            "word": "help!"
+          }
+        ]
+      },
+      {
+        "start": 15.36,
+        "end": 16.02,
+        "text": "So pain.",
+        "words": [
+          {
+            "start": 15.36,
+            "end": 15.62,
+            "word": "So"
+          },
+          {
+            "start": 15.62,
+            "end": 16.02,
+            "word": "pain."
+          }
+        ]
+      },
+      {
+        "start": 18.09,
+        "end": 18.77,
+        "text": "That's right.",
+        "words": [
+          {
+            "start": 18.09,
+            "end": 18.51,
+            "word": "That's"
+          },
+          {
+            "start": 18.51,
+            "end": 18.77,
+            "word": "right."
+          }
+        ]
+      },
+      {
+        "start": 33.21,
+        "end": 34.45,
+        "text": "Why is he here?",
+        "words": [
+          {
+            "start": 33.21,
+            "end": 33.35,
+            "word": "Why"
+          },
+          {
+            "start": 33.35,
+            "end": 34.03,
+            "word": "is"
+          },
+          {
+            "start": 34.03,
+            "end": 34.19,
+            "word": "he"
+          },
+          {
+            "start": 34.19,
+            "end": 34.45,
+            "word": "here?"
+          }
+        ]
+      },
+      {
+        "start": 38.88,
+        "end": 39.8,
+        "text": "Just go play bottom.",
+        "words": [
+          {
+            "start": 38.88,
+            "end": 39.14,
+            "word": "Just"
+          },
+          {
+            "start": 39.14,
+            "end": 39.34,
+            "word": "go"
+          },
+          {
+            "start": 39.34,
+            "end": 39.54,
+            "word": "play"
+          },
+          {
+            "start": 39.54,
+            "end": 39.8,
+            "word": "bottom."
+          }
+        ]
+      },
+      {
+        "start": 40.44,
+        "end": 41.24,
+        "text": "Go play bottom.",
+        "words": [
+          {
+            "start": 40.44,
+            "end": 40.7,
+            "word": "Go"
+          },
+          {
+            "start": 40.7,
+            "end": 40.94,
+            "word": "play"
+          },
+          {
+            "start": 40.94,
+            "end": 41.24,
+            "word": "bottom."
+          }
+        ]
+      },
+      {
+        "start": 41.54,
+        "end": 43.14,
+        "text": "You leave your lane.",
+        "words": [
+          {
+            "start": 41.54,
+            "end": 41.58,
+            "word": "You"
+          },
+          {
+            "start": 41.58,
+            "end": 42.22,
+            "word": "leave"
+          },
+          {
+            "start": 42.22,
+            "end": 42.5,
+            "word": "your"
+          },
+          {
+            "start": 42.5,
+            "end": 43.14,
+            "word": "lane."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-3230",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=0h53m50s",
+      "login": "topson",
+      "language": "en",
+      "score": 21.0,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-3230.mp4"
+    }
   }
 }
