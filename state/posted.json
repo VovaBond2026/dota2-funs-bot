@@ -6563,5 +6563,52 @@
         "due": "2027-01-02T15:00:00.000Z"
       }
     }
+  },
+  "vod2975741426-8946": {
+    "meta": {
+      "clip_id": "vod2975741426-8946",
+      "clip_url": "https://www.twitch.tv/videos/2975741426?t=2h29m6s",
+      "streamer": "Topson",
+      "twitch": "https://twitch.tv/topson",
+      "video": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/out/queue/vod2975741426-8946.mp4",
+      "hook": "Топсон показує ідеальний ультимейт на Monkey King",
+      "caption": "Topson знову показує високий рівень гри на Monkey King у командній бійці. Часто вдається так ідеально поставити арену?",
+      "seo_line": "Topson Monkey King ідеальний файт та ультимейт Dota 2",
+      "hashtags": [
+        "#dota2",
+        "#дота2",
+        "#дота2українською",
+        "#topson"
+      ],
+      "hero": "Monkey King",
+      "hero_source": "hud",
+      "score": 7,
+      "what_happens": "Topson на Monkey King кастує ідеальний Wukong's Command у вузькому проході та розносить ворогів у бійці.",
+      "reason": "Чистий і видовищний момент з майстерним використанням ультимейта Monkey King від Topson.",
+      "window": [
+        17.5,
+        29.0
+      ],
+      "length_s": 14.0,
+      "cover_ms": 1500,
+      "model": "gemini-3.5-flash",
+      "created": "2027-01-02T13:10:04.282591+00:00"
+    },
+    "posts": {
+      "instagram": {
+        "via": "zernio",
+        "post_id": "6b38f72ee2f2f793c387b01a",
+        "channel_id": "6b23ec18091548e817d40353",
+        "status": "scheduled",
+        "due": "2027-01-02T18:00:00.000Z"
+      },
+      "tiktok": {
+        "via": "zernio",
+        "post_id": "6b38f730113124f73b3df142",
+        "channel_id": "6b23ebc96b72cbf2f762497b",
+        "status": "scheduled",
+        "due": "2027-01-02T18:00:00.000Z"
+      }
+    }
   }
 }

@@ -138731,5 +138731,918 @@
       "language": "en",
       "score": 0.75
     }
+  },
+  "vod2975787834-2315": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Disruptor",
+    "hero_source": "hud",
+    "what_happens": "Денді переміщується картою та спокійно обговорює із тиммейтом покупку предметів.",
+    "reason": "У відео немає епічних боїв, файтів чи яскравих емоцій, лише звичайна розмова під час фарму.",
+    "best_start": 34.0,
+    "best_end": 49.0,
+    "peak_time": 36.0,
+    "hook": "Денді спілкується з чатом",
+    "seo_line": "Dendi Disruptor обговорює білд предметів у матчі Dota 2",
+    "caption": "Денді цікавиться, чому чат сьогодні такий мовчазний. А які предмети ви купуєте на Disruptor?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Може дати глімпс?"
+      },
+      {
+        "i": 1,
+        "text": "Мабуть, занадто далеко."
+      },
+      {
+        "i": 2,
+        "text": "Йому дуже пощастило зі щитом."
+      },
+      {
+        "i": 3,
+        "text": "Так, піде."
+      },
+      {
+        "i": 4,
+        "text": "Добре, я задалеко від тебе."
+      },
+      {
+        "i": 5,
+        "text": "Взагалі, можу взяти Владмір для тебе."
+      },
+      {
+        "i": 6,
+        "text": "Чому чат такий мовчазний, хлопці?"
+      },
+      {
+        "i": 7,
+        "text": "Йо, як справи, чат?"
+      },
+      {
+        "i": 8,
+        "text": "Чат, чат, чат."
+      },
+      {
+        "i": 9,
+        "text": "Подумай про Аганім, можливо."
+      },
+      {
+        "i": 10,
+        "text": "Він досить дорогий."
+      },
+      {
+        "i": 11,
+        "text": "Думаєш, він нам потрібен?"
+      },
+      {
+        "i": 12,
+        "text": "У них немає BKB."
+      },
+      {
+        "i": 13,
+        "text": "Так, але..."
+      },
+      {
+        "i": 14,
+        "text": "Та навіть не знаю."
+      },
+      {
+        "i": 15,
+        "text": "Ходімо візьмемо."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 1.24,
+        "end": 2.0,
+        "text": "Maybe I glimpsed.",
+        "words": [
+          {
+            "start": 1.24,
+            "end": 1.6,
+            "word": "Maybe"
+          },
+          {
+            "start": 1.6,
+            "end": 1.72,
+            "word": "I"
+          },
+          {
+            "start": 1.72,
+            "end": 2.0,
+            "word": "glimpsed."
+          }
+        ]
+      },
+      {
+        "start": 3.32,
+        "end": 4.1,
+        "text": "Maybe too far.",
+        "words": [
+          {
+            "start": 3.32,
+            "end": 3.62,
+            "word": "Maybe"
+          },
+          {
+            "start": 3.62,
+            "end": 3.84,
+            "word": "too"
+          },
+          {
+            "start": 3.84,
+            "end": 4.1,
+            "word": "far."
+          }
+        ]
+      },
+      {
+        "start": 8.09,
+        "end": 9.37,
+        "text": "That's the luckiest shield.",
+        "words": [
+          {
+            "start": 8.09,
+            "end": 8.45,
+            "word": "That's"
+          },
+          {
+            "start": 8.45,
+            "end": 8.55,
+            "word": "the"
+          },
+          {
+            "start": 8.55,
+            "end": 9.03,
+            "word": "luckiest"
+          },
+          {
+            "start": 9.03,
+            "end": 9.37,
+            "word": "shield."
+          }
+        ]
+      },
+      {
+        "start": 12.59,
+        "end": 13.07,
+        "text": "Yeah, it will.",
+        "words": [
+          {
+            "start": 12.59,
+            "end": 12.95,
+            "word": "Yeah,"
+          },
+          {
+            "start": 12.99,
+            "end": 13.01,
+            "word": "it"
+          },
+          {
+            "start": 13.01,
+            "end": 13.07,
+            "word": "will."
+          }
+        ]
+      },
+      {
+        "start": 15.71,
+        "end": 17.07,
+        "text": "Okay, I'm so far for you.",
+        "words": [
+          {
+            "start": 15.71,
+            "end": 16.07,
+            "word": "Okay,"
+          },
+          {
+            "start": 16.29,
+            "end": 16.43,
+            "word": "I'm"
+          },
+          {
+            "start": 16.43,
+            "end": 16.61,
+            "word": "so"
+          },
+          {
+            "start": 16.61,
+            "end": 16.79,
+            "word": "far"
+          },
+          {
+            "start": 16.79,
+            "end": 16.97,
+            "word": "for"
+          },
+          {
+            "start": 16.97,
+            "end": 17.07,
+            "word": "you."
+          }
+        ]
+      },
+      {
+        "start": 24.34,
+        "end": 25.84,
+        "text": "Actually, I might go last for you, too.",
+        "words": [
+          {
+            "start": 24.34,
+            "end": 24.7,
+            "word": "Actually,"
+          },
+          {
+            "start": 24.74,
+            "end": 24.78,
+            "word": "I"
+          },
+          {
+            "start": 24.78,
+            "end": 24.86,
+            "word": "might"
+          },
+          {
+            "start": 24.86,
+            "end": 25.04,
+            "word": "go"
+          },
+          {
+            "start": 25.04,
+            "end": 25.34,
+            "word": "last"
+          },
+          {
+            "start": 25.34,
+            "end": 25.58,
+            "word": "for"
+          },
+          {
+            "start": 25.58,
+            "end": 25.7,
+            "word": "you,"
+          },
+          {
+            "start": 25.76,
+            "end": 25.84,
+            "word": "too."
+          }
+        ]
+      },
+      {
+        "start": 34.58,
+        "end": 35.92,
+        "text": "Why is chat so quiet, guys?",
+        "words": [
+          {
+            "start": 34.58,
+            "end": 34.94,
+            "word": "Why"
+          },
+          {
+            "start": 34.94,
+            "end": 35.06,
+            "word": "is"
+          },
+          {
+            "start": 35.06,
+            "end": 35.2,
+            "word": "chat"
+          },
+          {
+            "start": 35.2,
+            "end": 35.4,
+            "word": "so"
+          },
+          {
+            "start": 35.4,
+            "end": 35.68,
+            "word": "quiet,"
+          },
+          {
+            "start": 35.74,
+            "end": 35.92,
+            "word": "guys?"
+          }
+        ]
+      },
+      {
+        "start": 36.08,
+        "end": 36.7,
+        "text": "Yo, what's up chat?",
+        "words": [
+          {
+            "start": 36.08,
+            "end": 36.2,
+            "word": "Yo,"
+          },
+          {
+            "start": 36.24,
+            "end": 36.38,
+            "word": "what's"
+          },
+          {
+            "start": 36.38,
+            "end": 36.5,
+            "word": "up"
+          },
+          {
+            "start": 36.5,
+            "end": 36.7,
+            "word": "chat?"
+          }
+        ]
+      },
+      {
+        "start": 37.0,
+        "end": 37.66,
+        "text": "Chat, chat, chat.",
+        "words": [
+          {
+            "start": 37.0,
+            "end": 37.16,
+            "word": "Chat,"
+          },
+          {
+            "start": 37.24,
+            "end": 37.4,
+            "word": "chat,"
+          },
+          {
+            "start": 37.5,
+            "end": 37.66,
+            "word": "chat."
+          }
+        ]
+      },
+      {
+        "start": 38.22,
+        "end": 39.26,
+        "text": "Consider eggs, maybe.",
+        "words": [
+          {
+            "start": 38.22,
+            "end": 38.58,
+            "word": "Consider"
+          },
+          {
+            "start": 38.58,
+            "end": 38.94,
+            "word": "eggs,"
+          },
+          {
+            "start": 39.0,
+            "end": 39.26,
+            "word": "maybe."
+          }
+        ]
+      },
+      {
+        "start": 40.36,
+        "end": 41.4,
+        "text": "It's pretty expensive.",
+        "words": [
+          {
+            "start": 40.36,
+            "end": 40.72,
+            "word": "It's"
+          },
+          {
+            "start": 40.72,
+            "end": 40.94,
+            "word": "pretty"
+          },
+          {
+            "start": 40.94,
+            "end": 41.4,
+            "word": "expensive."
+          }
+        ]
+      },
+      {
+        "start": 41.64,
+        "end": 42.44,
+        "text": "You think we will need it?",
+        "words": [
+          {
+            "start": 41.64,
+            "end": 41.66,
+            "word": "You"
+          },
+          {
+            "start": 41.66,
+            "end": 41.82,
+            "word": "think"
+          },
+          {
+            "start": 41.82,
+            "end": 41.98,
+            "word": "we"
+          },
+          {
+            "start": 41.98,
+            "end": 42.08,
+            "word": "will"
+          },
+          {
+            "start": 42.08,
+            "end": 42.26,
+            "word": "need"
+          },
+          {
+            "start": 42.26,
+            "end": 42.44,
+            "word": "it?"
+          }
+        ]
+      },
+      {
+        "start": 42.68,
+        "end": 43.8,
+        "text": "There's no BKBs on them.",
+        "words": [
+          {
+            "start": 42.68,
+            "end": 42.96,
+            "word": "There's"
+          },
+          {
+            "start": 42.96,
+            "end": 43.08,
+            "word": "no"
+          },
+          {
+            "start": 43.08,
+            "end": 43.54,
+            "word": "BKBs"
+          },
+          {
+            "start": 43.54,
+            "end": 43.66,
+            "word": "on"
+          },
+          {
+            "start": 43.66,
+            "end": 43.8,
+            "word": "them."
+          }
+        ]
+      },
+      {
+        "start": 46.83,
+        "end": 47.39,
+        "text": "Yeah, but...",
+        "words": [
+          {
+            "start": 46.83,
+            "end": 47.11,
+            "word": "Yeah,"
+          },
+          {
+            "start": 47.11,
+            "end": 47.39,
+            "word": "but..."
+          }
+        ]
+      },
+      {
+        "start": 47.81,
+        "end": 48.53,
+        "text": "Yeah, I don't know.",
+        "words": [
+          {
+            "start": 47.81,
+            "end": 48.09,
+            "word": "Yeah,"
+          },
+          {
+            "start": 48.13,
+            "end": 48.19,
+            "word": "I"
+          },
+          {
+            "start": 48.19,
+            "end": 48.33,
+            "word": "don't"
+          },
+          {
+            "start": 48.33,
+            "end": 48.53,
+            "word": "know."
+          }
+        ]
+      },
+      {
+        "start": 48.99,
+        "end": 49.53,
+        "text": "Let's go get it.",
+        "words": [
+          {
+            "start": 48.99,
+            "end": 49.13,
+            "word": "Let's"
+          },
+          {
+            "start": 49.13,
+            "end": 49.25,
+            "word": "go"
+          },
+          {
+            "start": 49.25,
+            "end": 49.39,
+            "word": "get"
+          },
+          {
+            "start": 49.39,
+            "end": 49.53,
+            "word": "it."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975787834-2315",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today) mb party today?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T12:01:45Z",
+      "url": "https://www.twitch.tv/videos/2975787834?t=0h38m35s",
+      "login": "dendi",
+      "language": "en",
+      "score": 26.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975787834-2315.mp4"
+    }
+  },
+  "vod2975787834-2673": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "unknown",
+    "hero_source": "unknown",
+    "what_happens": "Денді говорить у грі та слухає звук, але нічого цікавого не відбувається.",
+    "reason": "Це звичайний фрагмент гри без будь-яких яскравих моментів, кіллів чи емоцій.",
+    "best_start": 0.0,
+    "best_end": 5.0,
+    "peak_time": 0.5,
+    "hook": "Денді грає в доту",
+    "seo_line": "Денді грає в матч Dota 2",
+    "caption": "Звичайна гра від легенди. Як вам такий початок?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#dendi"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Ді шли фо чі?"
+      }
+    ],
+    "_model": "gemini-flash-lite-latest",
+    "segments": [
+      {
+        "start": 45.48,
+        "end": 49.9,
+        "text": "Did you hear that?",
+        "words": [
+          {
+            "start": 45.48,
+            "end": 46.88,
+            "word": "Did"
+          },
+          {
+            "start": 48.48,
+            "end": 49.88,
+            "word": "you"
+          },
+          {
+            "start": 49.88,
+            "end": 49.9,
+            "word": "hear"
+          },
+          {
+            "start": 49.9,
+            "end": 49.9,
+            "word": "that?"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975787834-2673",
+      "streamer": "Dendi",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "NEW YEAR! NEW CLIMB! new HOOK ROYALE! Happy Holidays (no cam today) mb party today?",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T12:01:45Z",
+      "url": "https://www.twitch.tv/videos/2975787834?t=0h44m33s",
+      "login": "dendi",
+      "language": "en",
+      "score": 21.3,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975787834-2673.mp4"
+    }
+  },
+  "vod2975741426-8360": {
+    "highlight_score": 3,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Топсон грає на міді за Monkey King, після чого бій переривається паузою в грі.",
+    "reason": "У кліпі немає видовищних моментів чи яскравих емоцій, більша частина відео — це звичайне стояння на лінії та пауза.",
+    "best_start": 10.0,
+    "best_end": 28.0,
+    "peak_time": 25.0,
+    "hook": "Пауза прямо під час бійки",
+    "seo_line": "Topson Monkey King пауза під час файту | Dota 2",
+    "caption": "Коли розганяється бійка, але хтось ставить паузу. Часто потрапляєте на таке у соло-ранкеді?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Іди сюди і допоможи!"
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 11.66,
+        "end": 12.84,
+        "text": "get over here and help",
+        "words": [
+          {
+            "start": 11.66,
+            "end": 12.0,
+            "word": "get"
+          },
+          {
+            "start": 12.0,
+            "end": 12.24,
+            "word": "over"
+          },
+          {
+            "start": 12.24,
+            "end": 12.48,
+            "word": "here"
+          },
+          {
+            "start": 12.48,
+            "end": 12.62,
+            "word": "and"
+          },
+          {
+            "start": 12.62,
+            "end": 12.84,
+            "word": "help"
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-8360",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=2h19m20s",
+      "login": "topson",
+      "language": "en",
+      "score": 19.1,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-8360.mp4"
+    }
+  },
+  "vod2975741426-8946": {
+    "highlight_score": 7,
+    "is_dota_gameplay": true,
+    "hero": "Monkey King",
+    "hero_source": "hud",
+    "what_happens": "Topson на Monkey King кастує ідеальний Wukong's Command у вузькому проході та розносить ворогів у бійці.",
+    "reason": "Чистий і видовищний момент з майстерним використанням ультимейта Monkey King від Topson.",
+    "best_start": 18.0,
+    "best_end": 28.5,
+    "peak_time": 22.0,
+    "hook": "Топсон показує ідеальний ультимейт на Monkey King",
+    "seo_line": "Topson Monkey King ідеальний файт та ультимейт Dota 2",
+    "caption": "Topson знову показує високий рівень гри на Monkey King у командній бійці. Часто вдається так ідеально поставити арену?",
+    "hashtags": [
+      "#dota2",
+      "#дота2",
+      "#дота2українською",
+      "#topson"
+    ],
+    "subtitles_uk": [
+      {
+        "i": 0,
+        "text": "Сюди!"
+      },
+      {
+        "i": 1,
+        "text": "Грьобана душа, вони просто..."
+      },
+      {
+        "i": 2,
+        "text": "Хіба всі дерева на карті не падають, коли вони це тиснуть?"
+      },
+      {
+        "i": 3,
+        "text": "А, так, я можу..."
+      },
+      {
+        "i": 4,
+        "text": "...обрати захід."
+      }
+    ],
+    "_model": "gemini-3.5-flash",
+    "segments": [
+      {
+        "start": 0.69,
+        "end": 1.71,
+        "text": "Over here!",
+        "words": [
+          {
+            "start": 0.69,
+            "end": 1.35,
+            "word": "Over"
+          },
+          {
+            "start": 1.35,
+            "end": 1.71,
+            "word": "here!"
+          }
+        ]
+      },
+      {
+        "start": 32.75,
+        "end": 34.73,
+        "text": "Fucking backsoul, they just...",
+        "words": [
+          {
+            "start": 32.75,
+            "end": 33.25,
+            "word": "Fucking"
+          },
+          {
+            "start": 33.25,
+            "end": 33.75,
+            "word": "backsoul,"
+          },
+          {
+            "start": 33.87,
+            "end": 33.97,
+            "word": "they"
+          },
+          {
+            "start": 33.97,
+            "end": 34.73,
+            "word": "just..."
+          }
+        ]
+      },
+      {
+        "start": 34.73,
+        "end": 37.65,
+        "text": "Aren't you all trees in the whole map when they press it?",
+        "words": [
+          {
+            "start": 34.73,
+            "end": 35.01,
+            "word": "Aren't"
+          },
+          {
+            "start": 35.01,
+            "end": 35.03,
+            "word": "you"
+          },
+          {
+            "start": 35.03,
+            "end": 35.15,
+            "word": "all"
+          },
+          {
+            "start": 35.15,
+            "end": 35.37,
+            "word": "trees"
+          },
+          {
+            "start": 35.37,
+            "end": 35.63,
+            "word": "in"
+          },
+          {
+            "start": 35.63,
+            "end": 35.75,
+            "word": "the"
+          },
+          {
+            "start": 35.75,
+            "end": 35.95,
+            "word": "whole"
+          },
+          {
+            "start": 35.95,
+            "end": 36.39,
+            "word": "map"
+          },
+          {
+            "start": 36.39,
+            "end": 36.97,
+            "word": "when"
+          },
+          {
+            "start": 36.97,
+            "end": 37.13,
+            "word": "they"
+          },
+          {
+            "start": 37.13,
+            "end": 37.41,
+            "word": "press"
+          },
+          {
+            "start": 37.41,
+            "end": 37.65,
+            "word": "it?"
+          }
+        ]
+      },
+      {
+        "start": 46.8,
+        "end": 48.52,
+        "text": "Ah, yes, I can...",
+        "words": [
+          {
+            "start": 46.8,
+            "end": 47.06,
+            "word": "Ah,"
+          },
+          {
+            "start": 47.14,
+            "end": 47.3,
+            "word": "yes,"
+          },
+          {
+            "start": 47.42,
+            "end": 47.52,
+            "word": "I"
+          },
+          {
+            "start": 47.52,
+            "end": 48.52,
+            "word": "can..."
+          }
+        ]
+      },
+      {
+        "start": 49.1,
+        "end": 49.84,
+        "text": "...pick west.",
+        "words": [
+          {
+            "start": 49.1,
+            "end": 49.6,
+            "word": "...pick"
+          },
+          {
+            "start": 49.6,
+            "end": 49.84,
+            "word": "west."
+          }
+        ]
+      }
+    ],
+    "candidate": {
+      "id": "vod2975741426-8946",
+      "streamer": "Topson",
+      "streamer_lang": "en",
+      "source": "stream recording",
+      "title": "Hi",
+      "views": 0,
+      "duration": 50.0,
+      "created_at": "2027-01-02T10:14:45Z",
+      "url": "https://www.twitch.tv/videos/2975741426?t=2h29m6s",
+      "login": "topson",
+      "language": "en",
+      "score": 16.2,
+      "local_path": "/home/runner/work/dota2-funs-bot/dota2-funs-bot/downloads/vod2975741426-8946.mp4"
+    }
   }
 }
